@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "method": "WebP downsampling and encoding of matching release render PNGs, with source and output SHA-256.",
+  "files": [
+    {
+      "path": "docs/assets/v7/overview.webp",
+      "label": "V7：整体环境全景",
+      "release": "V7",
+      "width": 1280,
+      "height": 720,
+      "sha256": "bf8dac9234f2f4ef1fb3e5673bbbe8d67c48afe5c90fea097f40b434b6f029f3",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/04_Environment_Overview.png",
+        "sha256": "362a77660bd0f2537207084c23cff69bfbfff06698429a855daaad78c143e926",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/v7/approach.webp",
+      "label": "第一人称接近天空树",
+      "release": "V7",
+      "width": 1000,
+      "height": 563,
+      "sha256": "e51704393e4668f3a8e5348bccd1a595c46e988a4bd8750c8629c29c674c0f27",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/01_FirstPerson_Approach.png",
+        "sha256": "88c1ac6e46763a412bf4f8f900fe5ee07830ed72f77ffd0d1ab5d822f8b1199d",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/v7/entrance.webp",
+      "label": "树根、入口与檐下叶群",
+      "release": "V7",
+      "width": 1000,
+      "height": 563,
+      "sha256": "cace84d41b8cdb1091c4a1581636c3593f573043672cdcd1ec600cab3ab8e455",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/02_Entrance_Warm.png",
+        "sha256": "b305c3652c54fbacdc1ec74cb09a3fe9e1532d6ab53f405badd7ed1709ba37ff",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/v7/interior.webp",
+      "label": "主活动室，TV007–TV009 空间重建",
+      "release": "V7",
+      "width": 1000,
+      "height": 563,
+      "sha256": "d0add30980609cd8d18b3634d580afac976521191744882c7c222df64411145a",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/03_Main_Interior.png",
+        "sha256": "d62b5245be5aea91f08f0ac0dff704417f93ff8c180a8cd8387a0de98ceb49da",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/v7/underside.webp",
+      "label": "树下仰视与下垂叶群",
+      "release": "V7",
+      "width": 1000,
+      "height": 563,
+      "sha256": "135b7b65e20fc7cee42fd9475369df894a681c91204220849f755d6b96d734fb",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/05_Lower_Canopy.png",
+        "sha256": "4b5a11b2beb303f1ddb0aa58741ddcfed82d12cb74bced903f075c8d8858ddc5",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/v7/golden.webp",
+      "label": "全冠金色点亮，设计重建",
+      "release": "V7",
+      "width": 1000,
+      "height": 563,
+      "sha256": "138c8d540b588cbfe70b7f32f07ade15e335ed4fe29b5edbc4682a97ed6ee038",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/06_Golden_Canopy.png",
+        "sha256": "09da44e5130ccad1486297258f6ea6248faff34d349b056abc106b9fba84ea6a",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Film_Base.webp",
+      "label": "Film_Base",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "37c4d3828f361207f4748af3db4542b0eefce1174ca15c278f763b10532d5889",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Film_Base.png",
+        "sha256": "29f039a15fc67f47011f5bf45dee9a1d2dafde0b0055b245856562a5ebb8876b",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Spring_Morning.webp",
+      "label": "Spring_Morning",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "bc2655045708ebfacb6749e026e14b0d924174407030d04048f35c2861e77b77",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Spring_Morning.png",
+        "sha256": "5d43feb50ad6915608b2f462affa46dc4f7e232f28fe28c48574dcf92659108f",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Summer_Day.webp",
+      "label": "Summer_Day",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "c1519b692bdbeb0fccff6f3157e0fce8da5f0cab66e9577edf0bbb8ad8b50272",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Summer_Day.png",
+        "sha256": "30ec070bbde124f975f61311ca6efbbc818ad185d456104b1f6763162994adc1",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Autumn_Sunset.webp",
+      "label": "Autumn_Sunset",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "68f1ade91034f63c6c5acf41b81c02c95892f5e3022efe8b3a4f02ac4f2984ba",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Autumn_Sunset.png",
+        "sha256": "e677cafed1cd8e1cdde4347f310ae69569148e8a49029d64e6cb9cc3473d29ef",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Winter_Snow.webp",
+      "label": "Winter_Snow",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "955cb3b8c0d3ef2a66f543d1d858d13fff18f9f606632b5ac9b0b08b4a692dea",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Winter_Snow.png",
+        "sha256": "b9f228f4ea7f58be6d5f4097ec32f145efb8cb2ebb43a73f345f9992ff91fde8",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Clear_Night.webp",
+      "label": "Clear_Night",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "60b8583908666dd657b1ca49f4da039cb3bcfcba70268e7053919777eecf23b3",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Clear_Night.png",
+        "sha256": "f20d1c8c255d1beeafa07e6c34403988741f388618688d7c20f40a4e1a650d05",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Cloudy_Day.webp",
+      "label": "Cloudy_Day",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "87ae7396d67cee0102b75053a93d7387d8d9b1a1cd512f47671e28ef164b49b8",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Cloudy_Day.png",
+        "sha256": "e35a085a33ca2eb2df78e170799ec336918867bd8ede18c14884c12165b14a3c",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Mist_Morning.webp",
+      "label": "Mist_Morning",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "f86d580a3e1c62c234c8da7d6990760b7f1c5bbab6f7427c9ce796614ddb8cec",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Mist_Morning.png",
+        "sha256": "c1ace20d8758b0610963fff3021e70f1d7616245791721169a6c9653cdb218e8",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Rain_After.webp",
+      "label": "Rain_After",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "2ac80277be122640076ace5e120903df77aa0a341acc26ad1afcc35017803c48",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Rain_After.png",
+        "sha256": "164747e2a1bf97558a9d349233cf9dd4c4fffaf562777d258935410631cfa29a",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/presets/Film_LightsOn.webp",
+      "label": "Film_LightsOn",
+      "release": "V7",
+      "width": 480,
+      "height": 270,
+      "sha256": "4823ea20b67b93be183cf1eb9091026a3a5e9876840d015bd405a112f07403c0",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/preset_Film_LightsOn.png",
+        "sha256": "cc89c9340353c6384a4ba1c23a0cc8b76fb395d52ee2be25c0aec029c77f38de",
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "path": "docs/assets/v7/structure/Front.webp",
+      "label": "Workbench Front",
+      "release": "V7",
+      "width": 1000,
+      "height": 750,
+      "sha256": "f0c22c6ad74b46090a82813005d75ca59d354a6ab74de92ebd9afd68b6f628fe",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/structure_Front.png",
+        "sha256": "54011f3211c94d82ed0871c7eac59a7d188a5a7239a3153c8a406fe05e207741",
+        "width": 1280,
+        "height": 960
+      }
+    },
+    {
+      "path": "docs/assets/v7/structure/Back.webp",
+      "label": "Workbench Back",
+      "release": "V7",
+      "width": 1000,
+      "height": 750,
+      "sha256": "30b8f2effeb454331f3d70384ed0e45dd74920d11965205782ee4288a4d78062",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/structure_Back.png",
+        "sha256": "1e5cb609e8b0740b95938b86f9b95b7e6c02ea3cd18f9e3d057388d64b76eebb",
+        "width": 1280,
+        "height": 960
+      }
+    },
+    {
+      "path": "docs/assets/v7/structure/Side.webp",
+      "label": "Workbench Side",
+      "release": "V7",
+      "width": 1000,
+      "height": 750,
+      "sha256": "2fc4110ecb08bf0ec82f5da95b9eedaf58418977f5e5df7b2365af6a7d46115c",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/structure_Side.png",
+        "sha256": "0834758280b7578a819032a8593268af845b6c69c2552f28a382dbbd2fdc95d9",
+        "width": 1280,
+        "height": 960
+      }
+    },
+    {
+      "path": "docs/assets/v7/structure/Top.webp",
+      "label": "Workbench Top",
+      "release": "V7",
+      "width": 1000,
+      "height": 750,
+      "sha256": "f69dc337b63cc28995f1a3b638b780368e3064d0951353144bc0a34b8720b438",
+      "source": {
+        "archive": "SkyTree_Blender_Complete.zip",
+        "file": "previews_v7/structure_Top.png",
+        "sha256": "a0004c3672f7c33e7dcc6b7c0f25b9b33bb04c806d03a65dc9d7c696ccf976be",
+        "width": 1280,
+        "height": 960
+      }
+    },
+    {
+      "path": "docs/assets/history/v6.webp",
+      "label": "V6：低垂叶层",
+      "release": "V6",
+      "width": 1000,
+      "height": 563,
+      "sha256": "be9515524e0f1e566bb5cca37a7cdfa6a2b17a675f231548119da2c9ff17aabc",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V6.zip",
+        "file": "previews_v6/05_Lower_Canopy.png",
+        "sha256": "422e66b1d47471bc3c76525562f085d47ce8600dfaef3ba314401e2089f9fc7b",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v5.webp",
+      "label": "V5：环境总览",
+      "release": "V5",
+      "width": 1000,
+      "height": 563,
+      "sha256": "654d809c6f03fff569b38168e2cd3531669f9b40367e1571bc7d999ab72d8227",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V5.zip",
+        "file": "previews_v5/04_Environment_Overview.png",
+        "sha256": "df005ad7b79d978d181754dac816870e75cb780344352f85f2cea52265c26496",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v4.webp",
+      "label": "V4：环境总览，Workbench 材质色",
+      "release": "V4",
+      "width": 1000,
+      "height": 563,
+      "sha256": "777c3a715a73607a477e844f16a39245cc7ab9d54fc640e020c4caadbb83e07d",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V4.zip",
+        "file": "previews_v4/04_Environment_Overview.png",
+        "sha256": "9c2b551eb656785ac965cf55b582d64c787255d15670c305c26465ebcfb7953a",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v3.webp",
+      "label": "V3：入口连接，中性材质结构图",
+      "release": "V3",
+      "width": 1000,
+      "height": 563,
+      "sha256": "0bffabf830e34f5758feb9b2f1e0e22a6178764ec30596b967611fb001652ce9",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V3.zip",
+        "file": "previews_v3/04_Entry_Connection.png",
+        "sha256": "582586f080caa58b4c709d8d7140e0e1061ca86a3f680892913cfe8e4455f1d8",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "path": "docs/assets/history/v2.webp",
+      "label": "V2 检查点恢复：Workbench 材质色概览",
+      "release": "V2",
+      "width": 1000,
+      "height": 563,
+      "sha256": "9372ca26dd0778e0c70ded1911a12cc8f2416f1f2b6f7330611c45fc5d34943e",
+      "source": {
+        "archive": "SkyTree_V2_Recovery.zip",
+        "file": "previews/01_V2_Checkpoint_Overview.png",
+        "sha256": "f0ddbdeb9f3ccfdadc79a11b55212fcbab8b994b431e18656238f42db11d3691",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "path": "docs/assets/history/v1.webp",
+      "label": "首次交付：环境总览",
+      "release": "V1",
+      "width": 1000,
+      "height": 563,
+      "sha256": "0ad15bcb1995a085f4d0e3a0f1e525d97b9b9b713924dc4e92fe42f28b211e7a",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_20261130.zip",
+        "file": "previews/04_Environment_Overview.png",
+        "sha256": "e7ad5cd627c52ed29f50d8cca0f78f6690642accfbc2a39d4ff0dd1f6b33aeef",
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ]
+}

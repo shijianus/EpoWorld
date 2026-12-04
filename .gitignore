@@ -1,5 +1,6 @@
 __pycache__/
 *.py[cod]
+/.local/
 /SkyTree_Blender_Complete*.zip
 /SkyTree/work/
 /SkyTree/site/

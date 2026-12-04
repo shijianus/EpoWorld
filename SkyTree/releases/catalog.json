@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "repository": "shijianus/EpoWorld",
+  "latest": "V7",
+  "releases": [
+    {
+      "version": "V7",
+      "tag": "skytree-v7",
+      "kind": "original",
+      "title": "繁冠金叶与同集动画室内",
+      "filename": "SkyTree_Blender_Complete.zip",
+      "size_bytes": 542505887,
+      "sha256": "ed6b501d14e4232667ae94ca06384b4fb6d13dd6dea1310f4d6942ccf7b14e46",
+      "file_count": 544,
+      "local_paths": ["SkyTree/releases/V7/SkyTree_Blender_Complete.zip"],
+      "notes": "docs/releases/v7.md",
+      "preview": "docs/assets/v7/overview.webp"
+    },
+    {
+      "version": "V6",
+      "tag": "skytree-v6",
+      "kind": "original",
+      "title": "森荫与木香",
+      "filename": "SkyTree_Blender_Complete_V6.zip",
+      "size_bytes": 596050683,
+      "sha256": "37d4e0861b8d5fb61c126f8d88917897e4a4e24a93dd5ea02af72aa417217cbb",
+      "file_count": 445,
+      "local_paths": ["SkyTree_Blender_Complete (5).zip"],
+      "notes": "docs/releases/v6.md",
+      "preview": "docs/assets/history/v6.webp"
+    },
+    {
+      "version": "V5",
+      "tag": "skytree-v5",
+      "kind": "original",
+      "title": "树荫、小路与温暖的家",
+      "filename": "SkyTree_Blender_Complete_V5.zip",
+      "size_bytes": 545046353,
+      "sha256": "aa18899c7e30a95eb07560d38ad7e162df97a6fd7d675a945d5feff860db52de",
+      "file_count": 397,
+      "local_paths": ["SkyTree_Blender_Complete (4).zip"],
+      "notes": "docs/releases/v5.md",
+      "preview": "docs/assets/history/v5.webp"
+    },
+    {
+      "version": "V4",
+      "tag": "skytree-v4",
+      "kind": "original",
+      "title": "枝叶层级、木构与主室内",
+      "filename": "SkyTree_Blender_Complete_V4.zip",
+      "size_bytes": 331997837,
+      "sha256": "7d6b4a456f892c07403d16c62f45a1212b47cfb06e6d9c36e7a7ab4f5e4a52d8",
+      "file_count": 278,
+      "local_paths": ["SkyTree_Blender_Complete (2).zip", "SkyTree_Blender_Complete (3).zip"],
+      "notes": "docs/releases/v4.md",
+      "preview": "docs/assets/history/v4.webp"
+    },
+    {
+      "version": "V3",
+      "tag": "skytree-v3",
+      "kind": "original",
+      "title": "木体、入口与院落修补",
+      "filename": "SkyTree_Blender_Complete_V3.zip",
+      "size_bytes": 80153726,
+      "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2",
+      "file_count": 160,
+      "local_paths": ["SkyTree_Blender_Complete (1).zip"],
+      "notes": "docs/releases/v3.md",
+      "preview": "docs/assets/history/v3.webp"
+    },
+    {
+      "version": "V2",
+      "tag": "skytree-v2-recovery",
+      "kind": "recovery",
+      "title": "原检查点与查看器恢复",
+      "filename": "SkyTree_V2_Recovery.zip",
+      "size_bytes": 19677613,
+      "sha256": "9388031a05dc9540576e4e1866c086434d645ab965b3b7d4e2e9cc319cb5b683",
+      "file_count": 13,
+      "local_paths": [".local/skytree/SkyTree_V2_Recovery.zip"],
+      "notes": "docs/releases/v2.md",
+      "preview": "docs/assets/history/v2.webp"
+    },
+    {
+      "version": "V1",
+      "tag": "skytree-v1",
+      "kind": "original",
+      "title": "首次完整交付",
+      "filename": "SkyTree_Blender_Complete_20261130.zip",
+      "size_bytes": 168564968,
+      "sha256": "f85b4aeda07b15dcffdd7c95495196a423f5895930b5593aac5cf021792fc199",
+      "file_count": 131,
+      "local_paths": ["SkyTree_Blender_Complete.zip", "SkyTree_Blender_Complete(6).zip"],
+      "notes": "docs/releases/v1.md",
+      "preview": "docs/assets/history/v1.webp"
+    }
+  ]
+}

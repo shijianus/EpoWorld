@@ -1,1 +1,2 @@
 /SkyTree/releases/** -text
+/docs/assets/**/*.webp binary
