@@ -1,0 +1,66 @@
+{
+  "release_version": "V7",
+  "release_date": "2026-12-01",
+  "timezone": "America/Los_Angeles",
+  "title": "天空樹 V7 · 繁冠金葉・原作室內",
+  "status": "Local native/export/media artifacts built; final archive/publication metadata is recorded separately after packaging.",
+  "native": "SkyTree_Master.blend",
+  "base_glb": "exports/SkyTree_Base.glb",
+  "base_glb_quality": "standard",
+  "local_viewer": "SkyTree_Local_Viewer.html",
+  "complete_site_source": "site_source/",
+  "public_origin": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site",
+  "archive_filename": "SkyTree_Blender_Complete.zip",
+  "source_master_sha256": "51012ceac975e0b68e5d86ea7f2b72097ada7c9ee8d301c5cf8a1d6970bea2cf",
+  "native_scene_sha256": "911a13a16a78a90995c17650b5d5f90cc3a7397e97b34bad6baedbb39f558936",
+  "blender_version": "4.3.2",
+  "native_fps": 60,
+  "main_tree_leaves": 33789,
+  "preserved_v5_leaves": 10528,
+  "quality_triangles": {
+    "mobile": 423203,
+    "standard": 693151,
+    "high": 1038001,
+    "ultra": 1528792
+  },
+  "completed_media_counts": {
+    "main_1080p_keys": 6,
+    "preset_comparisons": 10,
+    "videos": 4,
+    "native_8k_stills": 2
+  },
+  "current_reports": [
+    "native_scene_v7.json",
+    "reports/v7/canopy_v7.json",
+    "reports/v7/interior_v7.json",
+    "reports/v7/runtime_asset_report.json",
+    "render_production_v7.json",
+    "reports/v7/navigation_build.json",
+    "reports/v7/camera_route_v7.json",
+    "reports/v7/completed_delivery_media.json",
+    "reports/v7/viewer_implementation.json",
+    "proportions_v7.json",
+    "spatial_repairs_v7.json",
+    "export_stats_v7.json"
+  ],
+  "current_controls": "scripts/v7/environment_controls_v7.json",
+  "special_state_notice": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+  "historical_release_metadata": [
+    {
+      "version": "RECOVERED_V1",
+      "record": "history/recovered_v1/release_info.json",
+      "scope": "Historical original metadata; not current V7 counts or rendering claims."
+    },
+    {
+      "version": "V3",
+      "record": "history/v4/release_info.json",
+      "scope": "Historical original metadata; not current V7 counts or rendering claims."
+    },
+    {
+      "version": "V5",
+      "record": "history/v5/release_info.json",
+      "scope": "Historical original metadata; not current V7 counts or rendering claims."
+    }
+  ],
+  "archive_hash_policy": "Complete ZIP hash, size and actual publication tool result are supplied outside the package after packaging; the archive cannot hash or contain itself."
+}

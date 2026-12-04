@@ -1,0 +1,379 @@
+{
+  "blender_target": "4.3.2",
+  "seed": 260113,
+  "parameters": {
+    "time_of_day": {
+      "min": 0.0,
+      "max": 24.0,
+      "default": 13.4,
+      "description": "小时；太阳/月亮、世界天空、主光、环境光、星光"
+    },
+    "season_phase": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.25,
+      "description": "四季循环：0/1春；0.25夏；0.5秋；0.75冬，区间线性混合"
+    },
+    "cloud_amount": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.2,
+      "description": "云体、全天空阴云混合与直射光衰减"
+    },
+    "fog_density": {
+      "min": 0.0,
+      "max": 0.035,
+      "default": 0.0007,
+      "description": "体积散射密度，单位约为米的倒数"
+    },
+    "rain_amount": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "室外降雨可见度；主树屋和三个农舍采用固定屋顶排除区。"
+    },
+    "snowfall_amount": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "室外雪花可见度；独立于积雪厚度，采用四处固定屋顶排除区。"
+    },
+    "snow_cover": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "独立 Snow_* 上向雪层厚度与可见性"
+    },
+    "wind_strength": {
+      "min": 0.0,
+      "max": 2.0,
+      "default": 0.24,
+      "description": "叶簇/草轻摆，云移动及雨雪倾斜"
+    },
+    "wind_direction": {
+      "min": 0.0,
+      "max": 360.0,
+      "default": 35.0,
+      "description": "度，世界XY平面内风的移动方向"
+    },
+    "special_light_mix": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "电影点灯重建开关/渐变，分组错开亮起"
+    },
+    "special_light_strength": {
+      "min": 0.0,
+      "max": 5.0,
+      "default": 1.0,
+      "description": "灯具自发光与同步实际灯光的共同强度"
+    },
+    "preview_quality": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 1.0,
+      "description": "0预览/1完整；增加云体、雨雪细节层；渲染采样另由渲染配置控制"
+    },
+    "wetness": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "雨后地表湿润度，可独立于降雨量保留"
+    }
+  },
+  "presets": [
+    {
+      "name": "Film_Base",
+      "frame": 1,
+      "parameters": {
+        "time_of_day": 13.4,
+        "season_phase": 0.25,
+        "cloud_amount": 0.2,
+        "fog_density": 0.0007,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.24,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "电影主参考启发的基准；绝对尺度、背面及空间连接为工程推定"
+    },
+    {
+      "name": "Spring_Morning",
+      "frame": 41,
+      "parameters": {
+        "time_of_day": 7.6,
+        "season_phase": 0.0,
+        "cloud_amount": 0.18,
+        "fog_density": 0.0013,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.15,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展"
+    },
+    {
+      "name": "Summer_Day",
+      "frame": 81,
+      "parameters": {
+        "time_of_day": 12.8,
+        "season_phase": 0.25,
+        "cloud_amount": 0.12,
+        "fog_density": 0.0004,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.3,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展，保留电影主参考蓝绿色冠层身份"
+    },
+    {
+      "name": "Autumn_Sunset",
+      "frame": 121,
+      "parameters": {
+        "time_of_day": 17.6,
+        "season_phase": 0.5,
+        "cloud_amount": 0.28,
+        "fog_density": 0.0012,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.32,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展；仅部分暖色变化，不替换为红枫"
+    },
+    {
+      "name": "Winter_Snow",
+      "frame": 161,
+      "parameters": {
+        "time_of_day": 10.2,
+        "season_phase": 0.75,
+        "cloud_amount": 0.62,
+        "fog_density": 0.0022,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.62,
+        "snow_cover": 0.8,
+        "wind_strength": 0.22,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展；保留常绿主冠，独立上向积雪层"
+    },
+    {
+      "name": "Clear_Night",
+      "frame": 201,
+      "parameters": {
+        "time_of_day": 22.3,
+        "season_phase": 0.25,
+        "cloud_amount": 0.04,
+        "fog_density": 0.0006,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.12,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展"
+    },
+    {
+      "name": "Cloudy_Day",
+      "frame": 241,
+      "parameters": {
+        "time_of_day": 13.0,
+        "season_phase": 0.25,
+        "cloud_amount": 0.88,
+        "fog_density": 0.0013,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.42,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展；云量可继续调至1成为阴天"
+    },
+    {
+      "name": "Mist_Morning",
+      "frame": 281,
+      "parameters": {
+        "time_of_day": 7.9,
+        "season_phase": 0.12,
+        "cloud_amount": 0.4,
+        "fog_density": 0.008,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.08,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "设计扩展"
+    },
+    {
+      "name": "Rain_After",
+      "frame": 321,
+      "parameters": {
+        "time_of_day": 14.5,
+        "season_phase": 0.25,
+        "cloud_amount": 0.74,
+        "fog_density": 0.003,
+        "rain_amount": 0.22,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.5,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.8
+      },
+      "evidence": "设计扩展；小雨与雨后湿润可独立控制"
+    },
+    {
+      "name": "Film_LightsOn",
+      "frame": 361,
+      "parameters": {
+        "time_of_day": 18.25,
+        "season_phase": 0.25,
+        "cloud_amount": 0.2,
+        "fog_density": 0.0016,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.14,
+        "wind_direction": 35.0,
+        "special_light_mix": 1.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "evidence": "依据剧情线索重建，具体灯光细节待原片核验。 黄昏是本项目展示选择，未认定为原片时段。"
+    }
+  ],
+  "demos": {
+    "day_night": [
+      1001,
+      1241
+    ],
+    "seasons": [
+      1301,
+      1541
+    ],
+    "special_lights": [
+      1601,
+      1841
+    ],
+    "first_person_walk": [
+      2001,
+      2720
+    ],
+    "rain_to_after": [
+      3001,
+      3241
+    ]
+  },
+  "special_notice": "依据剧情线索重建，具体灯光细节待原片核验。",
+  "native_driver_method": "simple expressions; no Python namespace or frame handler",
+  "bound_snow_objects": 170,
+  "bound_wind_objects": 1238,
+  "precipitation_shelter_exclusion_radius_m": 17,
+  "camera_rig": {
+    "camera": "FP_Start",
+    "frames": [
+      2001,
+      2720
+    ],
+    "duration_seconds": 30.0,
+    "eye_height_default_m": 1.6,
+    "eye_offset_object": "FP_Rig",
+    "eye_offset_property": "eye_height_offset"
+  },
+  "additional_seasonal_materials": "Grass_Blade, Grass_Tip, Field_*",
+  "stable_partial_leaf_density": "sorted LeafCluster_* objects, every ninth object; autumn scale ×0.82, winter ×0.88, with continuous interpolation",
+  "precipitation_shelter_exclusion_zones": [
+    {
+      "name": "主树屋",
+      "center_xy_m": [
+        0,
+        0
+      ],
+      "radius_m": 17
+    },
+    {
+      "name": "西侧农舍",
+      "center_xy_m": [
+        -48,
+        -12
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东南农舍",
+      "center_xy_m": [
+        42,
+        -48
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东北农舍",
+      "center_xy_m": [
+        36,
+        36
+      ],
+      "radius_m": 15
+    }
+  ],
+  "precipitation_shelter_method": "降水采用固定基准XY排除区：主树屋(0,0)半径17m；三个农舍(-48,-12)、(42,-48)、(36,36)各半径15m，包含保守的风漂移余量。这是按现有屋顶布置制作的排除范围，不是通用屋顶碰撞；新增或移动建筑需同步修改排除区。",
+  "environment_timeline_action": "ENV_Timeline_All_States",
+  "native_preset_actions": {
+    "Film_Base": "ENV_PRESET__Film_Base",
+    "Spring_Morning": "ENV_PRESET__Spring_Morning",
+    "Summer_Day": "ENV_PRESET__Summer_Day",
+    "Autumn_Sunset": "ENV_PRESET__Autumn_Sunset",
+    "Winter_Snow": "ENV_PRESET__Winter_Snow",
+    "Clear_Night": "ENV_PRESET__Clear_Night",
+    "Cloudy_Day": "ENV_PRESET__Cloudy_Day",
+    "Mist_Morning": "ENV_PRESET__Mist_Morning",
+    "Rain_After": "ENV_PRESET__Rain_After",
+    "Film_LightsOn": "ENV_PRESET__Film_LightsOn"
+  },
+  "native_preset_action_keyframes": [
+    1,
+    3241
+  ],
+  "precipitation_wind_method": "云与雨雪均沿+cos/+sin的风向移动；雨丝上端向上风倾斜，降水横向漂移复用既有竖向下落fmod相位。这是统一方向的展示近似，不是流体模拟。"
+}

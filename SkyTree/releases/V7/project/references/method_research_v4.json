@@ -1,0 +1,258 @@
+{
+  "version": "V4-method-research-1",
+  "research_date": "2026-12-01",
+  "scope": "Production methods for canopy hierarchy, branch-leaf attachment, negative space and coherent treehouse support layers.",
+  "authorization": "User explicitly authorized research into other animation/game projects for V4 visual improvement.",
+  "evidence_boundary": {
+    "original_film_evidence_changed": false,
+    "method_sources_are_not_Mole_design_evidence": true,
+    "new_geometry_label": "本项目自制 / 方法参考转译 / 设计扩充",
+    "special_lights_label_unchanged": "依据剧情线索重建，具体灯光细节待原片核验。"
+  },
+  "sources": [
+    {
+      "id": "M01",
+      "priority": "primary",
+      "author_or_organization": "Blender Studio / Andy Goralczyk",
+      "title": "Sprite Fright Production Log #23",
+      "url": "https://studio.blender.org/projects/sprite-fright/production-log/138/",
+      "citation_refs": [
+        "turn331396545search2"
+      ],
+      "source_type": "primary",
+      "access_scope": "Official search-indexed text; direct page returned HTTP 402; no subscriber asset accessed.",
+      "source_fact_zh": "以 Spring 制作的枝条建立可组合的细枝库，供较大树枝使用。",
+      "project_translation_zh": "自制有基部接点的枝叶组件，先由手工主枝决定冠形，再按枝条方向实例化。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M02",
+      "priority": "supporting",
+      "author_or_organization": "Blender Studio / Simon Thommes interview by Christian Bunyan",
+      "title": "One Thing I’ve Learned From Sprite Fright: Shading Edition",
+      "url": "https://studio.blender.org/blog/one-thing-ive-learned-from-sprite-fright-shading-edition/",
+      "citation_refs": [
+        "turn331396545search0"
+      ],
+      "source_type": "primary",
+      "access_scope": "Official search-indexed article text; direct page returned HTTP 402.",
+      "source_fact_zh": "程序化参数、Python 与几何节点用于可反复调整的材质和植物分布流程。",
+      "project_translation_zh": "保留可编辑控制体、分支锚点和稳定种子；自动化执行明确的美术结构。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M03",
+      "priority": "primary",
+      "author_or_organization": "Unity / SpeedTree official documentation",
+      "title": "Generation Editor — SpeedTree Modeler 10",
+      "url": "https://docs.unity.com/en-us/speedtree-modeler/10/generation-editor",
+      "citation_refs": [
+        "turn658322603view2"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full official HTML page retrieved.",
+      "source_fact_zh": "生成器父子关系表示树干、主枝、细枝、叶网格等组成关系。",
+      "project_translation_zh": "在原生 Blender 中记录父枝、分枝参数和叶组依附关系，无须 SpeedTree 软件。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M04",
+      "priority": "supporting",
+      "author_or_organization": "Unity / SpeedTree official documentation",
+      "title": "Prepare a branch or twig mesh",
+      "url": "https://docs.unity.com/en-us/speedtree-modeler/10/prepare-a-branch-or-twig-mesh",
+      "citation_refs": [
+        "turn147138639view1"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full official HTML page retrieved.",
+      "source_fact_zh": "组件原点置于枝基，并区分长枝与长叶的三维锚点。",
+      "project_translation_zh": "细枝连接母枝表面，叶组枢轴放在细枝基部，叶柄连接实际细枝。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M05",
+      "priority": "primary",
+      "author_or_organization": "Unity / SpeedTree official documentation",
+      "title": "Clusters — SpeedTree Modeler 10",
+      "url": "https://docs.unity.com/en-us/speedtree-modeler/10/clusters",
+      "citation_refs": [
+        "turn540928464view0",
+        "turn390825150view0",
+        "turn691497092view0"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full official HTML page retrieved.",
+      "source_fact_zh": "实时叶簇围绕一段有枝叶的结构组织；重叠过密可能在远处糊成整块颜色。",
+      "project_translation_zh": "转译为真正三维枝叶喷束并控制组间留空；不把贴图卡片当近景全体积替身。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M06",
+      "priority": "supporting",
+      "author_or_organization": "Unity / SpeedTree official documentation",
+      "title": "Shape control — SpeedTree Modeler 10",
+      "url": "https://docs.unity.com/en-us/speedtree-modeler/10/shape-control",
+      "citation_refs": [
+        "turn390825150view1"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full official HTML page retrieved.",
+      "source_fact_zh": "形状约束可设在不同枝级，并用自定义形状影响分枝分布。",
+      "project_translation_zh": "用不对称冠瓣控制体与空隙排除体控制大轮廓，避免同尺度球体阵列。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M07",
+      "priority": "primary",
+      "author_or_organization": "Chung Chiao Lu — artist’s own portfolio",
+      "title": "Southern Swamp Treehouse",
+      "url": "https://www.chiaoluart.com/southern-swamp-treehouse",
+      "citation_refs": [
+        "turn658322603view1"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full artist-authored portfolio HTML retrieved.",
+      "source_fact_zh": "作者从体块开始调整墙屋面不规整程度，并将木板、树皮、苔藓等材质分开制作。",
+      "project_translation_zh": "先让主梁、墙脚、檐线完整连贯，再小幅变化单件；仅借制作方法，不采用沼泽主题或其资产。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M08",
+      "priority": "primary",
+      "author_or_organization": "Nelson Treehouse",
+      "title": "Hardware Highlight: the TAB (Treehouse Attachment Bolt)",
+      "url": "https://nelsontreehouse.com/blog/hardware-highlight-tab/",
+      "citation_refs": [
+        "turn258840703view1"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full official HTML page retrieved.",
+      "source_fact_zh": "突出树体的连接件承托主梁，构件布置考虑树干增粗所需空间。",
+      "project_translation_zh": "表现树体支座到主梁的清楚支撑链，梁与树皮留可读间隙；不声明现实承载等级。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M09",
+      "priority": "supporting",
+      "author_or_organization": "Nelson Treehouse / Be in a Tree official store",
+      "title": "Get Started / Treehouse 101",
+      "url": "https://store.beinatree.com/pages/get-started",
+      "citation_refs": [
+        "turn390825150view2"
+      ],
+      "source_type": "primary",
+      "access_scope": "Full official HTML page retrieved; design and platform sections read.",
+      "source_fact_zh": "先规划树位、平台规模与入口，再排主梁和搁栅，并考虑树体运动。",
+      "project_translation_zh": "平台板、搁栅、主梁、斜撑分层；栏杆柱与墙脚落在明确承托构件上。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    },
+    {
+      "id": "M10",
+      "priority": "scope_note",
+      "author_or_organization": "Blender Studio",
+      "title": "Sprite Fright: Set Dressing Tips",
+      "url": "https://studio.blender.org/blog/sprite-fright-set-dressing-tips/",
+      "citation_refs": [
+        "turn540928464search1"
+      ],
+      "source_type": "primary",
+      "access_scope": "Official search-indexed article text; direct page returned HTTP 402.",
+      "source_fact_zh": "文章说明资产复用、集合组织与针对镜头调整场景的制作方式。",
+      "project_translation_zh": "只采用一致资产库与集合组织；连续第一人称场景不采用单镜头移景或遮挡未完成空间。",
+      "evidence_class": "method_reference_not_Mole_film_evidence",
+      "third_party_assets_downloaded": false
+    }
+  ],
+  "project_proposals_not_source_measurements": [
+    {
+      "component": "canopy_macro",
+      "suggestion": "5–7 不等大的主要冠瓣，保留主电影宽大蓝绿冠形。",
+      "source_ids": [
+        "M01",
+        "M03",
+        "M06"
+      ]
+    },
+    {
+      "component": "canopy_negative_space",
+      "suggestion": "2–3 条斜向贯通空隙；入口上方可见内部枝条。",
+      "source_ids": [
+        "M05",
+        "M06"
+      ]
+    },
+    {
+      "component": "canopy_meso",
+      "suggestion": "每冠瓣先定3–5个有父枝的枝叶喷束，避免球面均匀散点。",
+      "source_ids": [
+        "M01",
+        "M03",
+        "M04"
+      ]
+    },
+    {
+      "component": "canopy_micro",
+      "suggestion": "自制4–6种带细枝/叶柄的三维叶组；统一枢轴在枝基。",
+      "source_ids": [
+        "M01",
+        "M04",
+        "M05"
+      ]
+    },
+    {
+      "component": "spatial_layers",
+      "suggestion": "前景入口清楚、中景平台成组、后景冠层以较大安静色面组织。",
+      "source_ids": [
+        "M06",
+        "M07"
+      ]
+    },
+    {
+      "component": "treehouse_support",
+      "suggestion": "平台板→搁栅→主梁→支座/斜撑→树体，所有两端具有实际接点。",
+      "source_ids": [
+        "M08",
+        "M09"
+      ]
+    },
+    {
+      "component": "roof_connections",
+      "suggestion": "连续屋脊、椽条、檐板和瓦层；窗台/窗楣接墙柱，局部轻微手工变化。",
+      "source_ids": [
+        "M07",
+        "M09"
+      ]
+    },
+    {
+      "component": "states_and_performance",
+      "suggestion": "实例复用与稳定ID；季节变化保持同一枝条、叶组与屋架身份。",
+      "source_ids": [
+        "M02",
+        "M03",
+        "M05"
+      ]
+    }
+  ],
+  "implementation_status": "Research suggestions only. Actual executed V4 changes belong to the V4 build report.",
+  "asset_reuse": {
+    "third_party_models": false,
+    "third_party_textures": false,
+    "downloaded_reference_images": false,
+    "copied_long_form_text": false
+  },
+  "limits": [
+    "No subscriber-only Blender Studio project files or videos were accessed.",
+    "Film authenticity and exact original film geometry are not established by these method sources.",
+    "Numerical design suggestions are project choices, not official source rules or measured film dimensions."
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "version": "V6",
+  "units": "meters",
+  "evidence_level": "工程尺度與使用者授權的原創場景設計；不是原作官方尺寸。",
+  "production_method": "從既有構建報告、已輸出的 GLB POSITION 資料及原始腳本計算。未啟動 Blender、未重開工程、未重導出或修改模型。",
+  "axis_conventions": {
+    "native_blender": "X/Y horizontal, Z vertical; main entrance toward -Y",
+    "runtime_gltf": "X/Z horizontal, Y vertical; Blender (x,y,z) -> (x,z,-y)"
+  },
+  "native_foliage_report": {
+    "source": "reports/v6/foliage_v6.json coverage_finish.objects[].final_world_bounds_m",
+    "frame_context": "Coverage report records transformed Basis leaf vertices with native frame1 pivot transforms; evaluated GLB also includes active leaf shape keys, so tiny differences are expected.",
+    "leaf_count": 36826,
+    "patch_count": 32,
+    "bounds_blender_xyz_m": [
+      [
+        -16.7206,
+        -15.9781,
+        12.50966
+      ],
+      [
+        15.93991,
+        16.82501,
+        34.12173
+      ]
+    ],
+    "width_x_m": 32.66051,
+    "depth_y_m": 32.80311,
+    "vertical_extent_z_m": 21.61207,
+    "lowest_elevation_z_m": 12.50966,
+    "highest_elevation_z_m": 34.12173,
+    "layers": {
+      "outer": {
+        "bounds_blender_xyz_m": [
+          [
+            -16.7206,
+            -15.9781,
+            18.10553
+          ],
+          [
+            15.93991,
+            16.82501,
+            27.28965
+          ]
+        ],
+        "width_x_m": 32.66051,
+        "depth_y_m": 32.80311,
+        "vertical_extent_z_m": 9.18412,
+        "lowest_elevation_z_m": 18.10553,
+        "highest_elevation_z_m": 27.28965
+      },
+      "middle": {
+        "bounds_blender_xyz_m": [
+          [
+            -10.69283,
+            -11.41797,
+            22.24637
+          ],
+          [
+            10.32307,
+            10.66216,
+            31.1147
+          ]
+        ],
+        "width_x_m": 21.0159,
+        "depth_y_m": 22.08013,
+        "vertical_extent_z_m": 8.86833,
+        "lowest_elevation_z_m": 22.24637,
+        "highest_elevation_z_m": 31.1147
+      },
+      "top": {
+        "bounds_blender_xyz_m": [
+          [
+            -7.40724,
+            -7.02385,
+            27.0135
+          ],
+          [
+            6.92024,
+            5.94326,
+            34.12173
+          ]
+        ],
+        "width_x_m": 14.32748,
+        "depth_y_m": 12.96711,
+        "vertical_extent_z_m": 7.10823,
+        "lowest_elevation_z_m": 27.0135,
+        "highest_elevation_z_m": 34.12173
+      },
+      "collar": {
+        "bounds_blender_xyz_m": [
+          [
+            -9.61419,
+            -9.66675,
+            12.50966
+          ],
+          [
+            8.9924,
+            9.04387,
+            20.87808
+          ]
+        ],
+        "width_x_m": 18.60659,
+        "depth_y_m": 18.71062,
+        "vertical_extent_z_m": 8.36842,
+        "lowest_elevation_z_m": 12.50966,
+        "highest_elevation_z_m": 20.87808
+      }
+    }
+  },
+  "runtime_geometry_by_quality": {
+    "mobile": {
+      "path": "exports/SkyTree_Mobile.glb",
+      "bytes": 17661452,
+      "sha256": "e4200e0ae0be1b144dea8b2f030c682f637df502319e2a92b2e2e8335cd6eb31",
+      "source": "POSITION float buffers of the already-produced GLB, aggregated by core trunk / branch / foliage node kind.",
+      "up_axis": "Y",
+      "coordinate_mapping": "Blender (x,y,z) -> glTF (x,z,-y)",
+      "whole_tree_geometry": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.95511245727539,
+            -0.19982244074344635,
+            -17.40249252319336
+          ],
+          [
+            16.39999008178711,
+            34.35283279418945,
+            16.321720123291016
+          ]
+        ],
+        "width_x_m": 33.3551,
+        "depth_z_m": 33.72421,
+        "vertical_extent_y_m": 34.55266,
+        "lowest_elevation_y_m": -0.19982,
+        "highest_elevation_y_m": 34.35283
+      },
+      "foliage_only": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.95511245727539,
+            12.285106658935547,
+            -17.40249252319336
+          ],
+          [
+            16.39999008178711,
+            34.35283279418945,
+            16.321720123291016
+          ]
+        ],
+        "width_x_m": 33.3551,
+        "depth_z_m": 33.72421,
+        "vertical_extent_y_m": 22.06773,
+        "lowest_elevation_y_m": 12.28511,
+        "highest_elevation_y_m": 34.35283
+      },
+      "tree_mesh_nodes": 37,
+      "foliage_mesh_nodes": 32,
+      "scope": "Geometry extents only. This is not a collision shape, canopy opacity measurement or device performance test."
+    },
+    "standard": {
+      "path": "exports/SkyTree_Standard.glb",
+      "bytes": 36356312,
+      "sha256": "8d36898d576ec364d7fa22847dda183174c3534d8b13ab8c14bfefd6c069f00a",
+      "source": "POSITION float buffers of the already-produced GLB, aggregated by core trunk / branch / foliage node kind.",
+      "up_axis": "Y",
+      "coordinate_mapping": "Blender (x,y,z) -> glTF (x,z,-y)",
+      "whole_tree_geometry": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.969362258911133,
+            -0.19240409135818481,
+            -17.107938766479492
+          ],
+          [
+            16.165281295776367,
+            34.234825134277344,
+            16.198610305786133
+          ]
+        ],
+        "width_x_m": 33.13464,
+        "depth_z_m": 33.30655,
+        "vertical_extent_y_m": 34.42723,
+        "lowest_elevation_y_m": -0.1924,
+        "highest_elevation_y_m": 34.23483
+      },
+      "foliage_only": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.969362258911133,
+            12.401224136352539,
+            -17.107938766479492
+          ],
+          [
+            16.165281295776367,
+            34.234825134277344,
+            16.198610305786133
+          ]
+        ],
+        "width_x_m": 33.13464,
+        "depth_z_m": 33.30655,
+        "vertical_extent_y_m": 21.8336,
+        "lowest_elevation_y_m": 12.40122,
+        "highest_elevation_y_m": 34.23483
+      },
+      "tree_mesh_nodes": 37,
+      "foliage_mesh_nodes": 32,
+      "scope": "Geometry extents only. This is not a collision shape, canopy opacity measurement or device performance test."
+    },
+    "high": {
+      "path": "exports/SkyTree_High.glb",
+      "bytes": 53498588,
+      "sha256": "12e6e4c45d4246f426ceb54d931f26bb2b2a304d4e86e9775168ff8a3a404b7f",
+      "source": "POSITION float buffers of the already-produced GLB, aggregated by core trunk / branch / foliage node kind.",
+      "up_axis": "Y",
+      "coordinate_mapping": "Blender (x,y,z) -> glTF (x,z,-y)",
+      "whole_tree_geometry": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.805931091308594,
+            -0.1895412653684616,
+            -16.923843383789062
+          ],
+          [
+            16.018587112426758,
+            34.161067962646484,
+            16.05384063720703
+          ]
+        ],
+        "width_x_m": 32.82452,
+        "depth_z_m": 32.97768,
+        "vertical_extent_y_m": 34.35061,
+        "lowest_elevation_y_m": -0.18954,
+        "highest_elevation_y_m": 34.16107
+      },
+      "foliage_only": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.805931091308594,
+            12.471945762634277,
+            -16.923843383789062
+          ],
+          [
+            16.018587112426758,
+            34.161067962646484,
+            16.05384063720703
+          ]
+        ],
+        "width_x_m": 32.82452,
+        "depth_z_m": 32.97768,
+        "vertical_extent_y_m": 21.68912,
+        "lowest_elevation_y_m": 12.47195,
+        "highest_elevation_y_m": 34.16107
+      },
+      "tree_mesh_nodes": 37,
+      "foliage_mesh_nodes": 32,
+      "scope": "Geometry extents only. This is not a collision shape, canopy opacity measurement or device performance test."
+    },
+    "ultra": {
+      "path": "exports/SkyTree_Ultra.glb",
+      "bytes": 77676332,
+      "sha256": "db83ea3afc2810aa06792dda6b28e9f9b9e22dcf888204faf00a0222c12e2689",
+      "source": "POSITION float buffers of the already-produced GLB, aggregated by core trunk / branch / foliage node kind.",
+      "up_axis": "Y",
+      "coordinate_mapping": "Blender (x,y,z) -> glTF (x,z,-y)",
+      "whole_tree_geometry": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.718767166137695,
+            -0.19069528579711914,
+            -16.91289520263672
+          ],
+          [
+            15.940349578857422,
+            34.121734619140625,
+            15.976631164550781
+          ]
+        ],
+        "width_x_m": 32.65912,
+        "depth_z_m": 32.88953,
+        "vertical_extent_y_m": 34.31243,
+        "lowest_elevation_y_m": -0.1907,
+        "highest_elevation_y_m": 34.12173
+      },
+      "foliage_only": {
+        "bounds_gltf_xyz_m": [
+          [
+            -16.718767166137695,
+            12.509663581848145,
+            -16.82565689086914
+          ],
+          [
+            15.940349578857422,
+            34.121734619140625,
+            15.976631164550781
+          ]
+        ],
+        "width_x_m": 32.65912,
+        "depth_z_m": 32.80229,
+        "vertical_extent_y_m": 21.61207,
+        "lowest_elevation_y_m": 12.50966,
+        "highest_elevation_y_m": 34.12173
+      },
+      "tree_mesh_nodes": 37,
+      "foliage_mesh_nodes": 32,
+      "scope": "Geometry extents only. This is not a collision shape, canopy opacity measurement or device performance test."
+    }
+  },
+  "current_engineering_parameters": [
+    {
+      "part": "基部主幹名義直徑",
+      "value_m": 11.4,
+      "measurement_status": "inherited_design_parameter_not_remeasured_in_V6",
+      "source": "scripts/build_scene.py levels[0]=(0,5.7); original nominal diameter is 2 ×5.7m before fluting, root unions and later edits.",
+      "note": "樹皮起伏與外擴根部會超出此名義直徑；不得稱為 V6 實測最外徑。",
+      "relative_to_eye_height": 7.125,
+      "relative_to_inherited_entry_height": 2.98429
+    },
+    {
+      "part": "入口淨寬",
+      "value_m": 2.82,
+      "measurement_status": "V5_record_inherited_geometry_not_remeasured_in_V6",
+      "source": "proportions_v5.json",
+      "relative_to_eye_height": 1.7625,
+      "relative_to_inherited_entry_height": 0.73822
+    },
+    {
+      "part": "入口淨高",
+      "value_m": 3.82,
+      "measurement_status": "V5_record_inherited_geometry_not_remeasured_in_V6",
+      "source": "proportions_v5.json",
+      "relative_to_eye_height": 2.3875,
+      "relative_to_inherited_entry_height": 1.0
+    },
+    {
+      "part": "主要室內地面標高",
+      "value_m": 0.625,
+      "measurement_status": "V5_record_inherited_geometry_not_remeasured_in_V6",
+      "source": "proportions_v5.json; Blender Z-up",
+      "relative_to_eye_height": 0.39062,
+      "relative_to_inherited_entry_height": 0.16361
+    },
+    {
+      "part": "主要室內名義半徑",
+      "value_m": 3.62,
+      "measurement_status": "inherited_design_parameter_not_remeasured_in_V6",
+      "source": "scripts/build_scene.py cut_interior radius=3.62",
+      "relative_to_eye_height": 2.2625,
+      "relative_to_inherited_entry_height": 0.94764
+    },
+    {
+      "part": "外圍環路寬度",
+      "value_m": 4.3,
+      "measurement_status": "inherited_design_parameter_not_remeasured_in_V6",
+      "source": "scripts/build_scene.py ribbon('Road_Ring_Continuous',ring,4.3,...)",
+      "relative_to_eye_height": 2.6875,
+      "relative_to_inherited_entry_height": 1.12565
+    },
+    {
+      "part": "接近小路寬度",
+      "value_m": 4.5,
+      "measurement_status": "inherited_design_parameter_not_remeasured_in_V6",
+      "source": "scripts/build_scene.py ribbon('Road_Approach',...,4.5,...)",
+      "relative_to_eye_height": 2.8125,
+      "relative_to_inherited_entry_height": 1.17801
+    },
+    {
+      "part": "院落內環路寬度",
+      "value_m": 2.8,
+      "measurement_status": "inherited_design_parameter_not_remeasured_in_V6",
+      "source": "scripts/build_scene.py ribbon('Courtyard_Ring',...,2.8,...)",
+      "relative_to_eye_height": 1.75,
+      "relative_to_inherited_entry_height": 0.73298
+    },
+    {
+      "part": "第一人稱眼高",
+      "value_m": 1.6,
+      "measurement_status": "current_runtime_navigation_setting",
+      "source": "runtime/navigation.json eye_height",
+      "relative_to_eye_height": 1.0,
+      "relative_to_inherited_entry_height": 0.41885
+    },
+    {
+      "part": "角色簡化碰撞半徑",
+      "value_m": 0.26,
+      "measurement_status": "current_runtime_navigation_setting",
+      "source": "runtime/navigation.json radius",
+      "relative_to_eye_height": 0.1625,
+      "relative_to_inherited_entry_height": 0.06806
+    },
+    {
+      "part": "角色簡化身高",
+      "value_m": 1.8,
+      "measurement_status": "current_runtime_navigation_setting",
+      "source": "runtime/navigation.json body_height",
+      "relative_to_eye_height": 1.125,
+      "relative_to_inherited_entry_height": 0.4712
+    },
+    {
+      "part": "可跨階高設定",
+      "value_m": 0.3,
+      "measurement_status": "current_runtime_navigation_setting",
+      "source": "runtime/navigation.json step_height",
+      "relative_to_eye_height": 0.1875,
+      "relative_to_inherited_entry_height": 0.07853
+    }
+  ],
+  "road_centerline_design": {
+    "outer_ellipse_semiaxes_m": [
+      34.980000000000004,
+      31.02
+    ],
+    "courtyard_circle_radius_m": 11.1,
+    "measurement_status": "inherited_design_parameters_not_remeasured_in_V6",
+    "source": "scripts/build_scene.py ring and Courtyard_Ring construction"
+  },
+  "navigation_settings": {
+    "eye_height": 1.6,
+    "body_height": 1.8,
+    "radius": 0.26,
+    "step_height": 0.3,
+    "walk_speed": 2.2,
+    "run_multiplier": 1.45,
+    "max_slope_degrees": 42.0
+  },
+  "dimension_terms": {
+    "冠幅": "水平寬度 X 及水平縱深 Y（Blender）或 Z（glTF），兩者分別列出，不把高度當作冠幅。",
+    "樹冠垂直厚度": "最上層葉頂減最下層葉底，與從地面至樹頂的高度不同。",
+    "樹頂標高": "相對工程座標原點的最高葉頂，不等於每一地點地面至葉頂的高度。",
+    "整樹幾何高度": "包含樹幹、枝條和葉片的最高與最低座標差；根部可能延伸到地面原點以下。"
+  },
+  "historical_v5_do_not_use_as_v6": {
+    "source": "proportions_v5.json",
+    "record": {
+      "version": "V5",
+      "units": "meters",
+      "source": "Actual full-detail exported tree structure and foliage bounds at nativeframe1; glTF Y-up.",
+      "tree_bounds": [
+        [
+          -17.298431396484375,
+          -0.19069528579711914,
+          -18.050045013427734
+        ],
+        [
+          16.491268157958984,
+          34.58748245239258,
+          16.659896850585938
+        ]
+      ],
+      "tree_width_x": 33.79,
+      "tree_height_y": 34.778,
+      "tree_depth_z": 34.71,
+      "default_eye_height": 1.6,
+      "main_entry_clear_width": 2.82,
+      "main_entry_clear_height": 3.82,
+      "interior_floor_top_native_z": 0.625,
+      "scale_evidence": "工程尺度與原創設計，不是原作官方尺寸。",
+      "export_bounds_not_collision_shape": true
+    },
+    "note": "V5 的33.790m寬、34.778m高、34.710m深僅是上一版完整樹幾何資料；保留供追溯，不代替本次 V6 值。"
+  },
+  "historical_initial_nominal_design": {
+    "source": "proportions.json",
+    "record": {
+      "units": "m",
+      "axes": "Z up; entrance -Y",
+      "all_absolute_dimensions_are_engineering_choices": true,
+      "rows": [
+        {
+          "part": "主树名义高度",
+          "meters": 34.2,
+          "relative_to_eye_height": 21.375,
+          "relative_to_door_height": 8.8831,
+          "evidence": "FM001可见轮廓；绝对尺度为空间推定"
+        },
+        {
+          "part": "名义冠幅",
+          "meters": 39,
+          "relative_to_eye_height": 24.375,
+          "relative_to_door_height": 10.1299,
+          "evidence": "FM001；后侧与透视补足为空间推定"
+        },
+        {
+          "part": "基部干径",
+          "meters": 11.4,
+          "relative_to_eye_height": 7.125,
+          "relative_to_door_height": 2.961,
+          "evidence": "工程设定"
+        },
+        {
+          "part": "入口净宽",
+          "meters": 2.8,
+          "relative_to_eye_height": 1.75,
+          "relative_to_door_height": 0.7273,
+          "evidence": "A18兼容入口空间推定"
+        },
+        {
+          "part": "入口净高",
+          "meters": 3.85,
+          "relative_to_eye_height": 2.4062,
+          "relative_to_door_height": 1.0,
+          "evidence": "A18兼容入口空间推定"
+        },
+        {
+          "part": "主要室内半径",
+          "meters": 3.62,
+          "relative_to_eye_height": 2.2625,
+          "relative_to_door_height": 0.9403,
+          "evidence": "工程重建"
+        },
+        {
+          "part": "环路中心半径",
+          "meters": 33,
+          "relative_to_eye_height": 20.625,
+          "relative_to_door_height": 8.5714,
+          "evidence": "FM001布局语言；绝对位置为工程设定"
+        },
+        {
+          "part": "环路宽",
+          "meters": 4.3,
+          "relative_to_eye_height": 2.6875,
+          "relative_to_door_height": 1.1169,
+          "evidence": "工程设定"
+        },
+        {
+          "part": "第一人称眼高",
+          "meters": 1.6,
+          "relative_to_eye_height": 1.0,
+          "relative_to_door_height": 0.4156,
+          "evidence": "工程初值，可经FP_Rig调整"
+        }
+      ]
+    },
+    "note": "原始34.2m名義樹高、39m名義冠幅等是早期工程目標，不能寫成 V6 實際輸出測量值。"
+  },
+  "limitations": [
+    "道路、門洞、主幹截面和地板尺寸沒有在本次重新量測；已明確標註繼承記錄或原始設計參數。",
+    "葉片邊界是幾何極值，不代表輪廓內每個像素都被葉片遮住，也不構成全場景碰撞或可行走保證。",
+    "不同 LOD 為維持覆蓋會放大保留葉片，所以四檔的冠幅極值可略有不同；主幹、房屋和道路沒有因此移位。"
+  ]
+}

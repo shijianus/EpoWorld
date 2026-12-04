@@ -1,0 +1,1490 @@
+{
+  "version": "V6",
+  "status": "applied",
+  "authorship": "Original project design; research informs craftsmanship, not official film layout.",
+  "assigned_materials": [
+    {
+      "object": "Interior_Foundation",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Rug_Oval",
+      "material": "V6_Linen_Sage"
+    },
+    {
+      "object": "Rug_Woven_Border",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "Rug_Woven_Border.001",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "Sofa_Timber_Base",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Sofa_Orange_Back",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "Sofa_Seat",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "Sofa_Seat.001",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "Sofa_Seat.002",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "Sofa_Rolled_Arm",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Sofa_Rolled_Arm.001",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Sofa_Pillow",
+      "material": "V6_Linen_Rust"
+    },
+    {
+      "object": "Sofa_Pillow.001",
+      "material": "V6_Linen_Sage"
+    },
+    {
+      "object": "Tea_Table_Top",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Tea_Table_Leg",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Tea_Table_Leg.001",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Tea_Table_Leg.002",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Teapot_Body",
+      "material": "V6_Ceramic_Sage_Glaze"
+    },
+    {
+      "object": "Teapot_Lid",
+      "material": "V6_Ceramic_Sage_Glaze"
+    },
+    {
+      "object": "Teapot_Knob",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "Teapot_Spout",
+      "material": "V6_Ceramic_Sage_Glaze"
+    },
+    {
+      "object": "Teapot_Handle",
+      "material": "V6_Ceramic_Sage_Glaze"
+    },
+    {
+      "object": "Tea_Saucer",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "Tea_Saucer.001",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "Bookcase_Back",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "Bookcase_Shelf",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Bookcase_Shelf.001",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Bookcase_Shelf.002",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Bookcase_Shelf.003",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Bookcase_Shelf.004",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Bookcase_Side",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "Bookcase_Side.001",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "Book_00_02",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_00_05",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_00_08",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_00_11",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_01_02",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_01_05",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_01_08",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_01_11",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_02_02",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_02_05",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_02_08",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_02_11",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_03_02",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_03_05",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_03_08",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Book_03_11",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "Desk_Top",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Desk_Leg",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Desk_Leg.001",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Desk_Leg.002",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Desk_Leg.003",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Desk_Drawer",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Paper_On_Desk",
+      "material": "V6_Paper_Laid_Ivory"
+    },
+    {
+      "object": "Paper_On_Desk.001",
+      "material": "V6_Paper_Laid_Ivory"
+    },
+    {
+      "object": "Paper_On_Desk.002",
+      "material": "V6_Paper_Laid_Ivory"
+    },
+    {
+      "object": "Desk_Stool_Seat",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Stool_Leg",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Stool_Leg.001",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "Stool_Leg.002",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V2_Interior_Hollow_Teacup_00",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "V2_Interior_Cup_Handle_00",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "V2_Interior_Cup_Gold_Rim_00",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Hollow_Teacup_01",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "V2_Interior_Cup_Handle_01",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "V2_Interior_Cup_Gold_Rim_01",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_00_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_00_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_01_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_01_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_02_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_02_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_03_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_03_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_04_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_04_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_05_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_05_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_06_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_06_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_07_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_07_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_08_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_08_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_09_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_09_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_10_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_10_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_11_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_11_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_12_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_00_12_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_00_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_00_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_01_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_01_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_02_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_02_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_03_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_03_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_04_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_04_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_05_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_05_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_06_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_06_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_07_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_07_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_08_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_08_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_09_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_09_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_10_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_10_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_11_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_11_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_12_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_01_12_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_00_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_00_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_01_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_01_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_02_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_02_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_03_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_03_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_04_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_04_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_05_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_05_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_06_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_06_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_07_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_07_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_08_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_08_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_09_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_09_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_10_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_10_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_11_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_11_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_12_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_02_12_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_00_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_00_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_01_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_01_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_02_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_02_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_03_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_03_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_04_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_04_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_05_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_05_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_06_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_06_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_07_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_07_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_08_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_08_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_09_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_09_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_10_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_10_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_11_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_11_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_12_0",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Book_Foil_Book_03_12_1",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V2_Interior_Cushion_Seam_00",
+      "material": "V6_Linen_Sage"
+    },
+    {
+      "object": "V2_Interior_Cushion_Seam_01",
+      "material": "V6_Linen_Sage"
+    },
+    {
+      "object": "V2_Interior_Cushion_Seam_02",
+      "material": "V6_Linen_Sage"
+    },
+    {
+      "object": "V2_Interior_Tea_Table_Rim",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V3_Interior_Sofa_Foot_00",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V3_Interior_Sofa_Foot_01",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V3_Interior_Sofa_Foot_02",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V3_Interior_Sofa_Foot_03",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_00",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_01",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_02",
+      "material": "V6_Wood_Floor_Oak_Variant"
+    },
+    {
+      "object": "V4_Floor_Plank_03",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_04",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_05",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_06",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_07",
+      "material": "V6_Wood_Floor_Oak_Variant"
+    },
+    {
+      "object": "V4_Floor_Plank_08",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_09",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_10",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_11",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_12",
+      "material": "V6_Wood_Floor_Oak_Variant"
+    },
+    {
+      "object": "V4_Floor_Plank_13",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_14",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_15",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_16",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_17",
+      "material": "V6_Wood_Floor_Oak_Variant"
+    },
+    {
+      "object": "V4_Floor_Plank_18",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_19",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_20",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_21",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Floor_Plank_22",
+      "material": "V6_Wood_Floor_Oak_Variant"
+    },
+    {
+      "object": "V4_Floor_Plank_23",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Entry_Finish_Threshold",
+      "material": "V6_Wood_Floor_Oak"
+    },
+    {
+      "object": "V4_Wall_Continuous_Lining",
+      "material": "V6_Plaster_Lime"
+    },
+    {
+      "object": "V4_Wainscot_Panels",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Baseboard",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Chair_Rail",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Window_00_Seated_Sill",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Window_01_Fitted_Casing",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Window_01_Seated_Sill",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Window_02_Fitted_Casing",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Window_02_Seated_Sill",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Window_03_Fitted_Casing",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Window_03_Seated_Sill",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Shared_Entry_Window00_Joinery",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Wainscot_Seam_00",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_01",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_02",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_03",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_04",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_05",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_06",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_07",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_08",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_09",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_10",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_11",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_12",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_13",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_14",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_19",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_20",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Wainscot_Seam_21",
+      "material": "V6_Wood_Sage_Wash"
+    },
+    {
+      "object": "V4_Pilaster_00",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Pilaster_01",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Pilaster_02",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Panel",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Bearing_Ring",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Central_Boss",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_00",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_01",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_02",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_03",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_04",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_05",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_06",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Ceiling_Beam_07",
+      "material": "V6_Wood_Aged_Walnut"
+    },
+    {
+      "object": "V4_Pendant_Ceiling_Rosette",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Pendant_Stem",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Pendant_Hollow_Shade",
+      "material": "V6_Linen_Flax"
+    },
+    {
+      "object": "V4_Desk_Side_Apron_-1",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Desk_Side_Apron_1",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Desk_Drawer_Handle",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Mount",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Clock_Frame",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Clock_Dial",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "V4_Clock_Marker_00",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_01",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_02",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_03",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_04",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_05",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_06",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_07",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_08",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_09",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_10",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Marker_11",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Clock_Hand_Hour",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Clock_Hand_Minute",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Clock_Pin",
+      "material": "V6_Metal_Aged_Brass"
+    },
+    {
+      "object": "V4_Bookcase_Plant_Pot",
+      "material": "V6_Ceramic_Oat_Glaze"
+    },
+    {
+      "object": "V4_Bookcase_Plant_Stem_00",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Bookcase_Plant_Stem_01",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Bookcase_Plant_Stem_02",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Bookcase_Plant_Stem_03",
+      "material": "V6_Wood_Oiled_Oak"
+    },
+    {
+      "object": "V4_Bookcase_Plant_Stem_04",
+      "material": "V6_Wood_Oiled_Oak"
+    }
+  ],
+  "new_materials": [
+    "V6_Wood_Oiled_Oak",
+    "V6_Wood_Floor_Oak",
+    "V6_Wood_Floor_Oak_Variant",
+    "V6_Wood_Aged_Walnut",
+    "V6_Wood_Vertical_Panel",
+    "V6_Wood_Sage_Wash",
+    "V6_Linen_Flax",
+    "V6_Linen_Sage",
+    "V6_Linen_Rust",
+    "V6_Wicker_Willow",
+    "V6_Ceramic_Oat_Glaze",
+    "V6_Ceramic_Sage_Glaze",
+    "V6_Ceramic_Terracotta",
+    "V6_Paper_Laid_Ivory",
+    "V6_Plaster_Lime",
+    "V6_Metal_Aged_Brass",
+    "V6_Metal_Dark_Iron",
+    "V6_Paper_Book_0",
+    "V6_Paper_Book_1",
+    "V6_Paper_Book_2",
+    "V6_Paper_Book_3",
+    "V6_Paper_Book_4",
+    "V6_Bark_Grain",
+    "V6_Lamp_Glow"
+  ],
+  "removed_repeated_books_and_foil": 156,
+  "new_authored_books": 26,
+  "new_objects": [
+    "V6_Book_00_Cloth_Band_0.14",
+    "V6_Book_00_Cloth_Band_0.78",
+    "V6_Book_00_Cover_-1",
+    "V6_Book_00_Cover_1",
+    "V6_Book_00_Pages",
+    "V6_Book_00_Spine",
+    "V6_Book_01_Cloth_Band_0.14",
+    "V6_Book_01_Cloth_Band_0.78",
+    "V6_Book_01_Cover_-1",
+    "V6_Book_01_Cover_1",
+    "V6_Book_01_Pages",
+    "V6_Book_01_Spine",
+    "V6_Book_02_Cloth_Band_0.14",
+    "V6_Book_02_Cloth_Band_0.78",
+    "V6_Book_02_Cover_-1",
+    "V6_Book_02_Cover_1",
+    "V6_Book_02_Pages",
+    "V6_Book_02_Spine",
+    "V6_Book_03_Cloth_Band_0.14",
+    "V6_Book_03_Cloth_Band_0.78",
+    "V6_Book_03_Cover_-1",
+    "V6_Book_03_Cover_1",
+    "V6_Book_03_Pages",
+    "V6_Book_03_Spine",
+    "V6_Book_04_Cloth_Band_0.14",
+    "V6_Book_04_Cloth_Band_0.78",
+    "V6_Book_04_Cover_-1",
+    "V6_Book_04_Cover_1",
+    "V6_Book_04_Pages",
+    "V6_Book_04_Spine",
+    "V6_Book_05_Cloth_Band_0.14",
+    "V6_Book_05_Cloth_Band_0.78",
+    "V6_Book_05_Cover_-1",
+    "V6_Book_05_Cover_1",
+    "V6_Book_05_Pages",
+    "V6_Book_05_Spine",
+    "V6_Book_06_Cloth_Band_0.14",
+    "V6_Book_06_Cloth_Band_0.78",
+    "V6_Book_06_Cover_-1",
+    "V6_Book_06_Cover_1",
+    "V6_Book_06_Pages",
+    "V6_Book_06_Spine",
+    "V6_Book_07_Cloth_Band_0.14",
+    "V6_Book_07_Cloth_Band_0.78",
+    "V6_Book_07_Cover_-1",
+    "V6_Book_07_Cover_1",
+    "V6_Book_07_Pages",
+    "V6_Book_07_Spine",
+    "V6_Book_08_Cloth_Band_0.14",
+    "V6_Book_08_Cloth_Band_0.78",
+    "V6_Book_08_Cover_-1",
+    "V6_Book_08_Cover_1",
+    "V6_Book_08_Pages",
+    "V6_Book_08_Spine",
+    "V6_Book_09_Cloth_Band_0.14",
+    "V6_Book_09_Cloth_Band_0.78",
+    "V6_Book_09_Cover_-1",
+    "V6_Book_09_Cover_1",
+    "V6_Book_09_Pages",
+    "V6_Book_09_Spine",
+    "V6_Book_10_Cloth_Band_0.14",
+    "V6_Book_10_Cloth_Band_0.78",
+    "V6_Book_10_Cover_-1",
+    "V6_Book_10_Cover_1",
+    "V6_Book_10_Pages",
+    "V6_Book_10_Spine",
+    "V6_Book_11_Cloth_Band_0.14",
+    "V6_Book_11_Cloth_Band_0.78",
+    "V6_Book_11_Cover_-1",
+    "V6_Book_11_Cover_1",
+    "V6_Book_11_Pages",
+    "V6_Book_11_Spine",
+    "V6_Book_12_Cloth_Band_0.14",
+    "V6_Book_12_Cloth_Band_0.78",
+    "V6_Book_12_Cover_-1",
+    "V6_Book_12_Cover_1",
+    "V6_Book_12_Pages",
+    "V6_Book_12_Spine",
+    "V6_Book_13_Cloth_Band_0.14",
+    "V6_Book_13_Cloth_Band_0.78",
+    "V6_Book_13_Cover_-1",
+    "V6_Book_13_Cover_1",
+    "V6_Book_13_Pages",
+    "V6_Book_13_Spine",
+    "V6_Book_14_Cloth_Band_0.14",
+    "V6_Book_14_Cloth_Band_0.78",
+    "V6_Book_14_Cover_-1",
+    "V6_Book_14_Cover_1",
+    "V6_Book_14_Pages",
+    "V6_Book_14_Spine",
+    "V6_Book_15_Cloth_Band_0.14",
+    "V6_Book_15_Cloth_Band_0.78",
+    "V6_Book_15_Cover_-1",
+    "V6_Book_15_Cover_1",
+    "V6_Book_15_Pages",
+    "V6_Book_15_Spine",
+    "V6_Book_16_Cloth_Band_0.14",
+    "V6_Book_16_Cloth_Band_0.78",
+    "V6_Book_16_Cover_-1",
+    "V6_Book_16_Cover_1",
+    "V6_Book_16_Pages",
+    "V6_Book_16_Spine",
+    "V6_Book_17_Cloth_Band_0.14",
+    "V6_Book_17_Cloth_Band_0.78",
+    "V6_Book_17_Cover_-1",
+    "V6_Book_17_Cover_1",
+    "V6_Book_17_Pages",
+    "V6_Book_17_Spine",
+    "V6_Book_18_Cloth_Band_0.14",
+    "V6_Book_18_Cloth_Band_0.78",
+    "V6_Book_18_Cover_-1",
+    "V6_Book_18_Cover_1",
+    "V6_Book_18_Pages",
+    "V6_Book_18_Spine",
+    "V6_Book_19_Cloth_Band_0.14",
+    "V6_Book_19_Cloth_Band_0.78",
+    "V6_Book_19_Cover_-1",
+    "V6_Book_19_Cover_1",
+    "V6_Book_19_Pages",
+    "V6_Book_19_Spine",
+    "V6_Book_20_Cloth_Band_0.14",
+    "V6_Book_20_Cloth_Band_0.78",
+    "V6_Book_20_Cover_-1",
+    "V6_Book_20_Cover_1",
+    "V6_Book_20_Pages",
+    "V6_Book_20_Spine",
+    "V6_Book_21_Cloth_Band_0.14",
+    "V6_Book_21_Cloth_Band_0.78",
+    "V6_Book_21_Cover_-1",
+    "V6_Book_21_Cover_1",
+    "V6_Book_21_Pages",
+    "V6_Book_21_Spine",
+    "V6_Book_22_Cloth_Band_0.14",
+    "V6_Book_22_Cloth_Band_0.78",
+    "V6_Book_22_Cover_-1",
+    "V6_Book_22_Cover_1",
+    "V6_Book_22_Pages",
+    "V6_Book_22_Spine",
+    "V6_Book_23_Cloth_Band_0.14",
+    "V6_Book_23_Cloth_Band_0.78",
+    "V6_Book_23_Cover_-1",
+    "V6_Book_23_Cover_1",
+    "V6_Book_23_Pages",
+    "V6_Book_23_Spine",
+    "V6_Book_24_Cloth_Band_0.14",
+    "V6_Book_24_Cloth_Band_0.78",
+    "V6_Book_24_Cover_-1",
+    "V6_Book_24_Cover_1",
+    "V6_Book_24_Pages",
+    "V6_Book_24_Spine",
+    "V6_Book_25_Cloth_Band_0.14",
+    "V6_Book_25_Cloth_Band_0.78",
+    "V6_Book_25_Cover_-1",
+    "V6_Book_25_Cover_1",
+    "V6_Book_25_Pages",
+    "V6_Book_25_Spine",
+    "V6_Cabinet_Wood_Peg_-1_0.9",
+    "V6_Cabinet_Wood_Peg_-1_2.1",
+    "V6_Cabinet_Wood_Peg_-1_3.3",
+    "V6_Cabinet_Wood_Peg_1_0.9",
+    "V6_Cabinet_Wood_Peg_1_2.1",
+    "V6_Cabinet_Wood_Peg_1_3.3",
+    "V6_Curtain_Ring_-1_0",
+    "V6_Curtain_Ring_-1_1",
+    "V6_Curtain_Ring_-1_2",
+    "V6_Curtain_Ring_-1_3",
+    "V6_Curtain_Ring_-1_4",
+    "V6_Curtain_Ring_-1_5",
+    "V6_Curtain_Ring_1_0",
+    "V6_Curtain_Ring_1_1",
+    "V6_Curtain_Ring_1_2",
+    "V6_Curtain_Ring_1_3",
+    "V6_Curtain_Ring_1_4",
+    "V6_Curtain_Ring_1_5",
+    "V6_Curtain_Rod_Bracket_-1",
+    "V6_Curtain_Rod_Bracket_1",
+    "V6_Dried_Stalk_0",
+    "V6_Dried_Stalk_1",
+    "V6_Dried_Stalk_2",
+    "V6_Dried_Stalk_3",
+    "V6_Dried_Stalk_4",
+    "V6_Jar_Paper_Label_0",
+    "V6_Jar_Paper_Label_1",
+    "V6_Jar_Paper_Label_2",
+    "V6_Nesting_Bowl_0",
+    "V6_Nesting_Bowl_1",
+    "V6_Nesting_Bowl_2",
+    "V6_Pantry_Cork_0",
+    "V6_Pantry_Cork_1",
+    "V6_Pantry_Cork_2",
+    "V6_Pantry_Jar_0",
+    "V6_Pantry_Jar_1",
+    "V6_Pantry_Jar_2",
+    "V6_Pendant_Frosted_Bulb",
+    "V6_Pendant_Shade_Rib_00",
+    "V6_Pendant_Shade_Rib_01",
+    "V6_Pendant_Shade_Rib_02",
+    "V6_Pendant_Shade_Rib_03",
+    "V6_Pendant_Shade_Rib_04",
+    "V6_Pendant_Shade_Rib_05",
+    "V6_Pendant_Shade_Rib_06",
+    "V6_Pendant_Shade_Rib_07",
+    "V6_Pendant_Shade_Rib_08",
+    "V6_Pendant_Shade_Rib_09",
+    "V6_Pendant_Shade_Rib_10",
+    "V6_Pendant_Shade_Rib_11",
+    "V6_Pendant_Shade_Rim",
+    "V6_Pendant_Socket",
+    "V6_Rug_Woven_Diamond_Border",
+    "V6_Seat_Stitch_Sofa_Seat-1",
+    "V6_Seat_Stitch_Sofa_Seat.001-1",
+    "V6_Seat_Stitch_Sofa_Seat.0011",
+    "V6_Seat_Stitch_Sofa_Seat.002-1",
+    "V6_Seat_Stitch_Sofa_Seat.0021",
+    "V6_Seat_Stitch_Sofa_Seat1",
+    "V6_Shelf_Corbel_-1_1.4",
+    "V6_Shelf_Corbel_-1_2.1",
+    "V6_Shelf_Corbel_-1_2.8",
+    "V6_Shelf_Corbel_1_1.4",
+    "V6_Shelf_Corbel_1_2.1",
+    "V6_Shelf_Corbel_1_2.8",
+    "V6_Sofa_Woven_Throw",
+    "V6_Spoon_Stem",
+    "V6_Storage_Basket_A_Bottom",
+    "V6_Storage_Basket_A_Folded_Linen",
+    "V6_Storage_Basket_A_SideX-1",
+    "V6_Storage_Basket_A_SideX1",
+    "V6_Storage_Basket_A_SideY-1",
+    "V6_Storage_Basket_A_SideY1",
+    "V6_Storage_Basket_A_Upright_0",
+    "V6_Storage_Basket_A_Upright_1",
+    "V6_Storage_Basket_A_Upright_2",
+    "V6_Storage_Basket_A_Upright_3",
+    "V6_Storage_Basket_A_Upright_4",
+    "V6_Storage_Basket_A_Upright_5",
+    "V6_Storage_Basket_A_Upright_6",
+    "V6_Storage_Basket_A_Weave_0",
+    "V6_Storage_Basket_A_Weave_1",
+    "V6_Storage_Basket_A_Weave_2",
+    "V6_Storage_Basket_A_Weave_3",
+    "V6_Storage_Basket_A_Weave_4",
+    "V6_Storage_Basket_A_Weave_5",
+    "V6_Storage_Basket_A_Weave_6",
+    "V6_Storage_Basket_B_Bottom",
+    "V6_Storage_Basket_B_Folded_Linen",
+    "V6_Storage_Basket_B_SideX-1",
+    "V6_Storage_Basket_B_SideX1",
+    "V6_Storage_Basket_B_SideY-1",
+    "V6_Storage_Basket_B_SideY1",
+    "V6_Storage_Basket_B_Upright_0",
+    "V6_Storage_Basket_B_Upright_1",
+    "V6_Storage_Basket_B_Upright_2",
+    "V6_Storage_Basket_B_Upright_3",
+    "V6_Storage_Basket_B_Upright_4",
+    "V6_Storage_Basket_B_Upright_5",
+    "V6_Storage_Basket_B_Upright_6",
+    "V6_Storage_Basket_B_Weave_0",
+    "V6_Storage_Basket_B_Weave_1",
+    "V6_Storage_Basket_B_Weave_2",
+    "V6_Storage_Basket_B_Weave_3",
+    "V6_Storage_Basket_B_Weave_4",
+    "V6_Storage_Basket_B_Weave_5",
+    "V6_Storage_Basket_B_Weave_6",
+    "V6_Table_Plug_-0.75_0.36",
+    "V6_Table_Plug_-0.75_1.13",
+    "V6_Table_Plug_0.05_0.36",
+    "V6_Table_Plug_0.05_1.13",
+    "V6_Tea_Napkin",
+    "V6_Tea_Napkin_Fold",
+    "V6_Tea_Spoon_Bowl",
+    "V6_Throw_Tassel_00",
+    "V6_Throw_Tassel_01",
+    "V6_Throw_Tassel_02",
+    "V6_Throw_Tassel_03",
+    "V6_Throw_Tassel_04",
+    "V6_Throw_Tassel_05",
+    "V6_Throw_Tassel_06",
+    "V6_Throw_Tassel_07",
+    "V6_Throw_Tassel_08",
+    "V6_Throw_Tassel_09",
+    "V6_Throw_Tassel_10",
+    "V6_Throw_Tassel_11",
+    "V6_Throw_Tassel_12",
+    "V6_Throw_Tassel_13",
+    "V6_Throw_Tassel_14",
+    "V6_Throw_Tassel_15",
+    "V6_Throw_Tassel_16",
+    "V6_Upper_Crock",
+    "V6_Window01_Curtain_Rod",
+    "V6_Window01_Linen_Curtain_-1",
+    "V6_Window01_Linen_Curtain_1",
+    "V6_Window03_Curtain_Ring_-1_0",
+    "V6_Window03_Curtain_Ring_-1_1",
+    "V6_Window03_Curtain_Ring_-1_2",
+    "V6_Window03_Curtain_Ring_-1_3",
+    "V6_Window03_Curtain_Ring_-1_4",
+    "V6_Window03_Curtain_Ring_-1_5",
+    "V6_Window03_Curtain_Ring_1_0",
+    "V6_Window03_Curtain_Ring_1_1",
+    "V6_Window03_Curtain_Ring_1_2",
+    "V6_Window03_Curtain_Ring_1_3",
+    "V6_Window03_Curtain_Ring_1_4",
+    "V6_Window03_Curtain_Ring_1_5",
+    "V6_Window03_Curtain_Rod",
+    "V6_Window03_Curtain_Rod_Bracket_-1",
+    "V6_Window03_Curtain_Rod_Bracket_1",
+    "V6_Window03_Linen_Curtain_-1",
+    "V6_Window03_Linen_Curtain_1"
+  ],
+  "added_objects_count": 308,
+  "tier_objects": {
+    "0": 134,
+    "1": 90,
+    "2": 78,
+    "3": 6
+  },
+  "layout_rule": "Existing floor, openings and major furniture footprints retained. New objects use shelves, tabletops, sofa arm and overhead/sidelight mounts.",
+  "new_physical_families": [
+    "wood",
+    "bark",
+    "linen",
+    "wicker",
+    "ceramic",
+    "paper",
+    "plaster",
+    "metal"
+  ],
+  "navigation_note": "Navigation is produced again from final native geometry; no universal zero-intersection claim.",
+  "shader_origin": "Editable native generated-coordinate procedural nodes; no external assets or runtime downloads.",
+  "glazing_and_practical": {
+    "window_material": "Window_Blue",
+    "native_transmission": 0.98,
+    "native_roughness": 0.13,
+    "runtime_glass_scope": "Transparent glTF approximate pane; not native ray-traced refraction.",
+    "ceiling_practical_world_position": [
+      0,
+      0,
+      4.23
+    ],
+    "added_living_window_curtain_objects": [],
+    "textile_finish": "Three-color material patches on the existing draped throw and a 32-diamond woven rug border; original design."
+  }
+}

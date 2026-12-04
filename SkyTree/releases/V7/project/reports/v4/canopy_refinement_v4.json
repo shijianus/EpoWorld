@@ -1,0 +1,575 @@
+{
+  "version": "V4",
+  "issue_ids": [
+    "CROWN-01",
+    "CROWN-02",
+    "CROWN-03"
+  ],
+  "before": {
+    "mesh_objects": 3892,
+    "v3_repeated_fans": 3864
+  },
+  "after": {
+    "shoots": 3584,
+    "leaves": 64512,
+    "secondary_branches": 224,
+    "terminal_forks": 3584,
+    "connections": [
+      {
+        "guide": "FoliagePivot_000",
+        "origin": [
+          10.35,
+          0.0,
+          20.0
+        ],
+        "wood_anchor": [
+          10.6734,
+          1.093,
+          19.7138
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          11.5,
+          0.0,
+          20.85
+        ]
+      },
+      {
+        "guide": "FoliagePivot_001",
+        "origin": [
+          9.8206,
+          4.3724,
+          20.2463
+        ],
+        "wood_anchor": [
+          10.6606,
+          1.9165,
+          20.1996
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          10.8712,
+          4.8402,
+          21.0963
+        ]
+      },
+      {
+        "guide": "FoliagePivot_002",
+        "origin": [
+          5.1147,
+          9.2272,
+          19.9778
+        ],
+        "wood_anchor": [
+          3.412,
+          9.4361,
+          20.6835
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          5.6723,
+          10.2331,
+          20.8278
+        ]
+      },
+      {
+        "guide": "FoliagePivot_003",
+        "origin": [
+          -0.1667,
+          9.5485,
+          19.9628
+        ],
+        "wood_anchor": [
+          -2.26,
+          10.2182,
+          18.8301
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -0.1867,
+          10.6984,
+          20.8128
+        ]
+      },
+      {
+        "guide": "FoliagePivot_004",
+        "origin": [
+          -6.4362,
+          8.8587,
+          19.5308
+        ],
+        "wood_anchor": [
+          -7.197,
+          6.9598,
+          19.8354
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -7.1122,
+          9.7891,
+          20.3808
+        ]
+      },
+      {
+        "guide": "FoliagePivot_005",
+        "origin": [
+          -8.7025,
+          4.8239,
+          18.8005
+        ],
+        "wood_anchor": [
+          -7.3456,
+          6.0104,
+          19.2529
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -9.7083,
+          5.3814,
+          19.6505
+        ]
+      },
+      {
+        "guide": "FoliagePivot_006",
+        "origin": [
+          -11.3647,
+          -1.3954,
+          18.6902
+        ],
+        "wood_anchor": [
+          -10.0342,
+          -3.9259,
+          19.0068
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -12.5061,
+          -1.5356,
+          19.5402
+        ]
+      },
+      {
+        "guide": "FoliagePivot_007",
+        "origin": [
+          -8.3318,
+          -5.6199,
+          19.7362
+        ],
+        "wood_anchor": [
+          -9.821,
+          -4.9574,
+          19.4156
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -9.2852,
+          -6.263,
+          20.5862
+        ]
+      },
+      {
+        "guide": "FoliagePivot_008",
+        "origin": [
+          -4.4131,
+          -9.912,
+          20.6603
+        ],
+        "wood_anchor": [
+          -5.9307,
+          -9.8922,
+          20.5951
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -4.8808,
+          -10.9625,
+          21.5103
+        ]
+      },
+      {
+        "guide": "FoliagePivot_009",
+        "origin": [
+          0.6662,
+          -9.5267,
+          20.2866
+        ],
+        "wood_anchor": [
+          0.0723,
+          -9.6238,
+          20.4797
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          0.7464,
+          -10.6739,
+          21.1366
+        ]
+      },
+      {
+        "guide": "FoliagePivot_010",
+        "origin": [
+          6.9262,
+          -8.8651,
+          19.4605
+        ],
+        "wood_anchor": [
+          6.3418,
+          -9.499,
+          19.8229
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          7.6342,
+          -9.7713,
+          20.3105
+        ]
+      },
+      {
+        "guide": "FoliagePivot_011",
+        "origin": [
+          9.5036,
+          -3.8397,
+          19.3084
+        ],
+        "wood_anchor": [
+          9.605,
+          -4.3895,
+          19.7091
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          10.5699,
+          -4.2705,
+          20.1584
+        ]
+      },
+      {
+        "guide": "FoliagePivot_012",
+        "origin": [
+          6.5541,
+          1.1251,
+          25.7143
+        ],
+        "wood_anchor": [
+          11.3716,
+          1.7424,
+          21.7708
+        ],
+        "support_root_radius_m": 0.2209,
+        "domain_center": [
+          7.6876,
+          1.3196,
+          26.5643
+        ]
+      },
+      {
+        "guide": "FoliagePivot_013",
+        "origin": [
+          4.7067,
+          5.5578,
+          25.95
+        ],
+        "wood_anchor": [
+          8.5385,
+          7.4351,
+          22.0693
+        ],
+        "support_root_radius_m": 0.204,
+        "domain_center": [
+          5.4499,
+          6.4354,
+          26.8
+        ]
+      },
+      {
+        "guide": "FoliagePivot_014",
+        "origin": [
+          0.0288,
+          6.3623,
+          25.7178
+        ],
+        "wood_anchor": [
+          2.6279,
+          9.4792,
+          21.6851
+        ],
+        "support_root_radius_m": 0.2091,
+        "domain_center": [
+          0.0341,
+          7.5123,
+          26.5678
+        ]
+      },
+      {
+        "guide": "FoliagePivot_015",
+        "origin": [
+          -3.9303,
+          4.7273,
+          25.1263
+        ],
+        "wood_anchor": [
+          -7.6862,
+          6.8403,
+          21.6098
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -4.6655,
+          5.6116,
+          25.9763
+        ]
+      },
+      {
+        "guide": "FoliagePivot_016",
+        "origin": [
+          -7.0513,
+          1.2763,
+          24.4523
+        ],
+        "wood_anchor": [
+          -9.808,
+          1.5347,
+          22.136
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -8.1829,
+          1.4811,
+          25.3023
+        ]
+      },
+      {
+        "guide": "FoliagePivot_017",
+        "origin": [
+          -6.0067,
+          -3.4317,
+          24.0112
+        ],
+        "wood_anchor": [
+          -9.7745,
+          -4.3889,
+          19.9295
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -7.0052,
+          -4.0022,
+          24.8612
+        ]
+      },
+      {
+        "guide": "FoliagePivot_018",
+        "origin": [
+          -2.0819,
+          -5.6404,
+          24.0094
+        ],
+        "wood_anchor": [
+          -0.5865,
+          -8.8672,
+          21.1596
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          -2.4802,
+          -6.7193,
+          24.8594
+        ]
+      },
+      {
+        "guide": "FoliagePivot_019",
+        "origin": [
+          2.2535,
+          -6.2798,
+          24.4477
+        ],
+        "wood_anchor": [
+          0.1981,
+          -9.5537,
+          21.9048
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          2.6419,
+          -7.3622,
+          25.2977
+        ]
+      },
+      {
+        "guide": "FoliagePivot_020",
+        "origin": [
+          6.2861,
+          -3.6674,
+          25.121
+        ],
+        "wood_anchor": [
+          9.8144,
+          -4.5539,
+          21.2757
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          7.2794,
+          -4.2469,
+          25.971
+        ]
+      },
+      {
+        "guide": "FoliagePivot_021",
+        "origin": [
+          2.8094,
+          0.8999,
+          28.9214
+        ],
+        "wood_anchor": [
+          0.0637,
+          -0.1638,
+          23.8806
+        ],
+        "support_root_radius_m": 0.2683,
+        "domain_center": [
+          3.9046,
+          1.2507,
+          29.7714
+        ]
+      },
+      {
+        "guide": "FoliagePivot_022",
+        "origin": [
+          0.0137,
+          3.2866,
+          28.3525
+        ],
+        "wood_anchor": [
+          -0.2626,
+          0.0864,
+          23.8648
+        ],
+        "support_root_radius_m": 0.2603,
+        "domain_center": [
+          0.0185,
+          4.4366,
+          29.2025
+        ]
+      },
+      {
+        "guide": "FoliagePivot_023",
+        "origin": [
+          -3.1472,
+          1.0371,
+          27.7801
+        ],
+        "wood_anchor": [
+          -0.6001,
+          -0.2509,
+          23.9252
+        ],
+        "support_root_radius_m": 0.2282,
+        "domain_center": [
+          -4.2395,
+          1.397,
+          28.6301
+        ]
+      },
+      {
+        "guide": "FoliagePivot_024",
+        "origin": [
+          -1.7772,
+          -2.4249,
+          27.9953
+        ],
+        "wood_anchor": [
+          -0.4577,
+          -0.7289,
+          23.9162
+        ],
+        "support_root_radius_m": 0.2124,
+        "domain_center": [
+          -2.4571,
+          -3.3524,
+          28.8453
+        ]
+      },
+      {
+        "guide": "FoliagePivot_025",
+        "origin": [
+          1.5471,
+          -2.1481,
+          28.7006
+        ],
+        "wood_anchor": [
+          -0.092,
+          -0.7718,
+          23.9101
+        ],
+        "support_root_radius_m": 0.2358,
+        "domain_center": [
+          2.2192,
+          -3.0813,
+          29.5506
+        ]
+      },
+      {
+        "guide": "FoliagePivot_026",
+        "origin": [
+          -1.444,
+          -0.4769,
+          29.15
+        ],
+        "wood_anchor": [
+          -0.4615,
+          -0.1473,
+          23.8894
+        ],
+        "support_root_radius_m": 0.2087,
+        "domain_center": [
+          -0.7,
+          0.4,
+          30.0
+        ]
+      },
+      {
+        "guide": "FoliagePivot_027",
+        "origin": [
+          1.236,
+          -0.7998,
+          21.45
+        ],
+        "wood_anchor": [
+          1.1195,
+          0.4007,
+          20.985
+        ],
+        "support_root_radius_m": 0.2,
+        "domain_center": [
+          0.9,
+          0.3,
+          22.3
+        ]
+      }
+    ],
+    "removed_obsolete_floating_snow_caps": 140,
+    "winter_frost": "Native material on actual leaf surfaces, weighted by upward normal and snow_cover; not a thick snow simulation."
+  },
+  "shared_shoot_meshes": 12,
+  "leaves_per_shoot": 18,
+  "stable_seed_base": 2026120100,
+  "core_shells_or_billboards": 0,
+  "base_material_colors_changed": false,
+  "winter_frost_material_layer_added": true,
+  "method_references": [
+    "M01",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "design_evidence": "本项目设计扩展：沿用电影蓝绿色宽冠身份，生长层级参考公开制作方法；不是电影官方植物结构。",
+  "recurrence_rules": [
+    "Every leaf shoot must retain an explicit secondary branch and fork index.",
+    "Do not distribute identical compound fronds on a spherical shell.",
+    "Structural boughs never use seasonal scale; leaf density variation is local.",
+    "Keep true 3D leaf backs and thinner silhouettes; do not replace close foliage with camera-facing planes."
+  ],
+  "production_seconds": 13.799
+}

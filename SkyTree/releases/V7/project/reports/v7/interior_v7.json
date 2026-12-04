@@ -1,0 +1,2011 @@
+{
+  "version": "V7_Original_TV_Interior",
+  "source_blend_loaded": "/workspace/scratch/c607f4dbebcd/skytree_v7/package/checkpoints/01_V7_Canopy.blend",
+  "master_saved_by_module": false,
+  "source_group": {
+    "episode": "谁动了神奇笔",
+    "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+    "reference_ids": [
+      "TV007",
+      "TV008",
+      "TV009"
+    ],
+    "timestamps": {
+      "TV007": "01:24.00",
+      "TV008": "01:34.00",
+      "TV009": "01:39.00"
+    }
+  },
+  "created_objects": 239,
+  "created_mesh_objects": 198,
+  "created_base_mesh_polygons": 7040,
+  "removed_extensions": [
+    {
+      "name": "Rug_Oval",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Rug_Woven_Border",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Rug_Woven_Border.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Timber_Base",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Orange_Back",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Seat",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Seat.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Seat.002",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Rolled_Arm",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Rolled_Arm.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Pillow",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Sofa_Pillow.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Tea_Table_Top",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Tea_Table_Leg",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Tea_Table_Leg.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Tea_Table_Leg.002",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Teapot_Body",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Teapot_Lid",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Teapot_Knob",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Teapot_Spout",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Teapot_Handle",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Tea_Saucer",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Tea_Saucer.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Back",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Shelf",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Shelf.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Shelf.002",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Shelf.003",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Shelf.004",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Side",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Bookcase_Side.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_05",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_06",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_07",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_08",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_09",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_10",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_11",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_00_12",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_05",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_06",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_07",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_08",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_09",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_10",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_11",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_01_12",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_05",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_06",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_07",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_08",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_09",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_10",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_11",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_02_12",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_05",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_06",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_07",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_08",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_09",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_10",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_11",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Book_03_12",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Top",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Leg",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Leg.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Leg.002",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Leg.003",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Drawer",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Paper_On_Desk",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Paper_On_Desk.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Paper_On_Desk.002",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Desk_Stool_Seat",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Stool_Leg",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Stool_Leg.001",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "Stool_Leg.002",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Hollow_Teacup_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Tea_Surface_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cup_Handle_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cup_Gold_Rim_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Hollow_Teacup_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Tea_Surface_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cup_Handle_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cup_Gold_Rim_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_00_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_00_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_01_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_01_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_02_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_02_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_03_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_03_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_04_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_04_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_05_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_05_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_06_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_06_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_07_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_07_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_08_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_08_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_09_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_09_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_10_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_10_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_11_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_11_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_12_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_00_12_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_00_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_00_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_01_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_01_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_02_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_02_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_03_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_03_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_04_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_04_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_05_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_05_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_06_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_06_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_07_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_07_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_08_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_08_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_09_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_09_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_10_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_10_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_11_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_11_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_12_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_01_12_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_00_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_00_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_01_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_01_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_02_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_02_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_03_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_03_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_04_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_04_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_05_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_05_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_06_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_06_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_07_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_07_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_08_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_08_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_09_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_09_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_10_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_10_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_11_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_11_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_12_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_02_12_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_00_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_00_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_01_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_01_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_02_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_02_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_03_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_03_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_04_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_04_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_05_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_05_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_06_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_06_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_07_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_07_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_08_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_08_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_09_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_09_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_10_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_10_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_11_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_11_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_12_0",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Book_Foil_Book_03_12_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cushion_Seam_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cushion_Seam_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Cushion_Seam_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V2_Interior_Tea_Table_Rim",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V3_Interior_Sofa_Foot_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V3_Interior_Sofa_Foot_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V3_Interior_Sofa_Foot_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V3_Interior_Sofa_Foot_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Seating",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Tea_Table",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Tea_Service",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Writing_Desk",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Stool_Tucked",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Bookcase",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_INT_Decor",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Floor_Plank_00",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_01",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_02",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_03",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_04",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_05",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_06",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_07",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_08",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_09",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_10",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_11",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_12",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_13",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_14",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_15",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_16",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_17",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_18",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_19",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_20",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_21",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_22",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Floor_Plank_23",
+      "reason": "replace_wood_planks_with_source_stone_floor"
+    },
+    {
+      "name": "V4_Wainscot_Panels",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Chair_Rail",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_00",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_01",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_02",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_03",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_04",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_05",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_06",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_07",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_08",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_09",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_10",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_11",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_12",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_13",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_14",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_19",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_20",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Wainscot_Seam_21",
+      "reason": "remove_unselected_wood_wainscot_finish"
+    },
+    {
+      "name": "V4_Pendant_Ceiling_Rosette",
+      "reason": "pendant_shape_not_established_by_selected_three_frames"
+    },
+    {
+      "name": "V4_Pendant_Stem",
+      "reason": "pendant_shape_not_established_by_selected_three_frames"
+    },
+    {
+      "name": "V4_Pendant_Hollow_Shade",
+      "reason": "pendant_shape_not_established_by_selected_three_frames"
+    },
+    {
+      "name": "V4_Desk_Side_Apron_-1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Desk_Side_Apron_1",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Desk_Drawer_Handle",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Mount",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Frame",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Dial",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_05",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_06",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_07",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_08",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_09",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_10",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Marker_11",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Hand_Hour",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Hand_Minute",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Clock_Pin",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Pot",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Soil",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Stem_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Leaf_00",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Stem_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Leaf_01",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Stem_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Leaf_02",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Stem_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Leaf_03",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Stem_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    },
+    {
+      "name": "V4_Bookcase_Plant_Leaf_04",
+      "reason": "replace_previous_project_furniture_or_decor_with_TV007_009"
+    }
+  ],
+  "retained_structure_objects": [
+    "Interior_Foundation",
+    "V4_Entry_Finish_Threshold",
+    "V4_Wall_Continuous_Lining",
+    "V4_Baseboard",
+    "V4_Window_00_Seated_Sill",
+    "V4_Window_01_Fitted_Casing",
+    "V4_Window_01_Seated_Sill",
+    "V4_Window_02_Fitted_Casing",
+    "V4_Window_02_Seated_Sill",
+    "V4_Window_03_Fitted_Casing",
+    "V4_Window_03_Seated_Sill",
+    "V4_Shared_Entry_Window00_Joinery",
+    "V4_Pilaster_00",
+    "V4_Pilaster_01",
+    "V4_Pilaster_02",
+    "V4_Ceiling_Panel",
+    "V4_Ceiling_Bearing_Ring",
+    "V4_Ceiling_Central_Boss",
+    "V4_Ceiling_Beam_00",
+    "V4_Ceiling_Beam_01",
+    "V4_Ceiling_Beam_02",
+    "V4_Ceiling_Beam_03",
+    "V4_Ceiling_Beam_04",
+    "V4_Ceiling_Beam_05",
+    "V4_Ceiling_Beam_06",
+    "V4_Ceiling_Beam_07"
+  ],
+  "retained_interfaces": [
+    "V4_Shared_Entry_Window00_Joinery",
+    "V4_Window_00_Seated_Sill",
+    "V4_Entry_Finish_Threshold"
+  ],
+  "floor": {
+    "stone_count": 96,
+    "top_z_m": 0.625,
+    "seam_bed_z_m": 0.617,
+    "seed": 7309,
+    "threshold_exclusion": {
+      "half_width_x_m": 1.35,
+      "back_y_m": -3.02
+    },
+    "note": "All stone tops stay at .625m; continuous bed is .617m. Mat is a source-visible thin traversable finish."
+  },
+  "desk_top_z_m": 1.455,
+  "furniture_bounds_m": {
+    "Sofa": [
+      [
+        -2.75,
+        -1.625,
+        0.625
+      ],
+      [
+        -1.585,
+        1.125,
+        1.92
+      ]
+    ],
+    "CentralDesk": [
+      [
+        -1.35,
+        0.075,
+        0.625
+      ],
+      [
+        0.65,
+        1.125,
+        1.553
+      ]
+    ],
+    "GreenChair": [
+      [
+        -0.745,
+        1.28,
+        0.625
+      ],
+      [
+        0.045,
+        1.96,
+        2.205
+      ]
+    ],
+    "LeftDisplay": [
+      [
+        -2.1,
+        1.95,
+        0.625
+      ],
+      [
+        -0.86,
+        2.55,
+        2.995
+      ]
+    ],
+    "RightCabinet": [
+      [
+        2.410599,
+        0.212713,
+        0.625
+      ],
+      [
+        3.163523,
+        1.39015,
+        2.007149
+      ]
+    ]
+  },
+  "source_prop_map": [
+    {
+      "group": "V7_INT_StoneFloor",
+      "reference_ids": [
+        "TV007",
+        "TV008",
+        "TV009"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV007": "01:24.00",
+        "TV008": "01:34.00",
+        "TV009": "01:39.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Irregular warm-gray stone floor and source-visible small entrance mat.",
+      "objects": [
+        "V7_StoneFloor_ContinuousBed_00",
+        "V7_StoneFloor_ContinuousBed_01",
+        "V7_StoneFloor_ContinuousBed_02",
+        "V7_StoneFloor_000_0",
+        "V7_StoneFloor_000_1",
+        "V7_StoneFloor_001_0",
+        "V7_StoneFloor_007_0",
+        "V7_StoneFloor_008_0",
+        "V7_StoneFloor_008_1",
+        "V7_StoneFloor_009_0",
+        "V7_StoneFloor_010_0",
+        "V7_StoneFloor_011_0",
+        "V7_StoneFloor_012_0",
+        "V7_StoneFloor_012_1",
+        "V7_StoneFloor_013_0",
+        "V7_StoneFloor_013_1",
+        "V7_StoneFloor_014_0",
+        "V7_StoneFloor_015_0",
+        "V7_StoneFloor_016_0",
+        "V7_StoneFloor_017_0",
+        "V7_StoneFloor_018_0",
+        "V7_StoneFloor_019_0",
+        "V7_StoneFloor_020_0",
+        "V7_StoneFloor_021_0",
+        "V7_StoneFloor_022_0",
+        "V7_StoneFloor_023_0",
+        "V7_StoneFloor_024_0",
+        "V7_StoneFloor_025_0",
+        "V7_StoneFloor_026_0",
+        "V7_StoneFloor_027_0",
+        "V7_StoneFloor_028_0",
+        "V7_StoneFloor_029_0",
+        "V7_StoneFloor_030_0",
+        "V7_StoneFloor_031_0",
+        "V7_StoneFloor_032_0",
+        "V7_StoneFloor_033_0",
+        "V7_StoneFloor_034_0",
+        "V7_StoneFloor_035_0",
+        "V7_StoneFloor_036_0",
+        "V7_StoneFloor_037_0",
+        "V7_StoneFloor_038_0",
+        "V7_StoneFloor_039_0",
+        "V7_StoneFloor_040_0",
+        "V7_StoneFloor_041_0",
+        "V7_StoneFloor_042_0",
+        "V7_StoneFloor_043_0",
+        "V7_StoneFloor_044_0",
+        "V7_StoneFloor_045_0",
+        "V7_StoneFloor_047_0",
+        "V7_StoneFloor_048_0",
+        "V7_StoneFloor_049_0",
+        "V7_StoneFloor_050_0",
+        "V7_StoneFloor_051_0",
+        "V7_StoneFloor_052_0",
+        "V7_StoneFloor_053_0",
+        "V7_StoneFloor_054_0",
+        "V7_StoneFloor_055_0",
+        "V7_StoneFloor_056_0",
+        "V7_StoneFloor_057_0",
+        "V7_StoneFloor_058_0",
+        "V7_StoneFloor_059_0",
+        "V7_StoneFloor_060_0",
+        "V7_StoneFloor_061_0",
+        "V7_StoneFloor_062_0",
+        "V7_StoneFloor_063_0",
+        "V7_StoneFloor_064_0",
+        "V7_StoneFloor_065_0",
+        "V7_StoneFloor_066_0",
+        "V7_StoneFloor_067_0",
+        "V7_StoneFloor_070_0",
+        "V7_StoneFloor_071_0",
+        "V7_StoneFloor_072_0",
+        "V7_StoneFloor_073_0",
+        "V7_StoneFloor_074_0",
+        "V7_StoneFloor_075_0",
+        "V7_StoneFloor_076_0",
+        "V7_StoneFloor_077_0",
+        "V7_StoneFloor_078_0",
+        "V7_StoneFloor_081_0",
+        "V7_StoneFloor_082_0",
+        "V7_StoneFloor_083_0",
+        "V7_StoneFloor_084_0",
+        "V7_StoneFloor_085_0",
+        "V7_StoneFloor_086_0",
+        "V7_StoneFloor_087_0",
+        "V7_StoneFloor_088_0",
+        "V7_StoneFloor_089_0",
+        "V7_StoneFloor_091_0",
+        "V7_StoneFloor_092_0",
+        "V7_StoneFloor_093_0",
+        "V7_StoneFloor_094_0",
+        "V7_StoneFloor_095_0",
+        "V7_StoneFloor_096_0",
+        "V7_StoneFloor_097_0",
+        "V7_StoneFloor_099_0",
+        "V7_StoneFloor_100_0",
+        "V7_StoneFloor_101_0",
+        "V7_StoneFloor_102_0",
+        "V7_StoneFloor_103_0",
+        "V7_Entrance_Mat",
+        "V7_Entrance_Mat_Inset"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_Sofa",
+      "reference_ids": [
+        "TV007",
+        "TV008"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV007": "01:24.00",
+        "TV008": "01:34.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Brown curved-back sofa with rounded arms, restrained source-visible upholstery wave; no extra pillows/blanket.",
+      "objects": [
+        "V7_Sofa_Foot_00",
+        "V7_Sofa_Foot_01",
+        "V7_Sofa_Foot_02",
+        "V7_Sofa_Foot_03",
+        "V7_Sofa_LowerBody",
+        "V7_Sofa_ContinuousSeat",
+        "V7_Sofa_CurvedBack",
+        "V7_Sofa_RolledArm_-1",
+        "V7_Sofa_ArmEnd_-1",
+        "V7_Sofa_RolledArm_1",
+        "V7_Sofa_ArmEnd_1",
+        "V7_Sofa_SourceWave",
+        "V7_Sofa_SourceDot_00",
+        "V7_Sofa_SourceDot_01",
+        "V7_Sofa_SourceDot_02",
+        "V7_Sofa_SourceDot_03",
+        "V7_Sofa_SourceDot_04",
+        "V7_Sofa_SourceDot_05",
+        "V7_Sofa_SourceDot_06"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_CentralDesk",
+      "reference_ids": [
+        "TV008",
+        "TV009"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV008": "01:34.00",
+        "TV009": "01:39.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Thick wooden desk, one open book and one rolled paper; page marks are original abstract strokes.",
+      "objects": [
+        "V7_CentralDesk_Top",
+        "V7_CentralDesk_Leg_00",
+        "V7_CentralDesk_Leg_01",
+        "V7_CentralDesk_Leg_02",
+        "V7_CentralDesk_Leg_03",
+        "V7_CentralDesk_FrontPanel",
+        "V7_CentralDesk_SideApron_-1",
+        "V7_CentralDesk_SideApron_1",
+        "V7_CentralDesk_PanelInset",
+        "V7_Desk_OpenBook_Cover",
+        "V7_Desk_OpenBook_Pages_-1",
+        "V7_Desk_BookInk_-1_00",
+        "V7_Desk_BookInk_-1_01",
+        "V7_Desk_BookInk_-1_02",
+        "V7_Desk_BookInk_-1_03",
+        "V7_Desk_BookInk_-1_04",
+        "V7_Desk_BookInk_-1_05",
+        "V7_Desk_OpenBook_Pages_1",
+        "V7_Desk_BookInk_1_00",
+        "V7_Desk_BookInk_1_01",
+        "V7_Desk_BookInk_1_02",
+        "V7_Desk_BookInk_1_03",
+        "V7_Desk_BookInk_1_04",
+        "V7_Desk_BookInk_1_05",
+        "V7_Desk_Scroll"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_GreenChair",
+      "reference_ids": [
+        "TV008",
+        "TV009"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV008": "01:34.00",
+        "TV009": "01:39.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "One green highback chair behind the desk.",
+      "objects": [
+        "V7_GreenChair_Seat",
+        "V7_GreenChair_FrontLeg_-1",
+        "V7_GreenChair_BackPost_-1",
+        "V7_GreenChair_FrontLeg_1",
+        "V7_GreenChair_BackPost_1",
+        "V7_GreenChair_BackPanel",
+        "V7_GreenChair_TopRail",
+        "V7_GreenChair_BackInset"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_LeftDisplay",
+      "reference_ids": [
+        "TV007"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV007": "01:24.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Open wood cabinet with six simplified source-visible small collectible silhouettes, no invented book wall.",
+      "objects": [
+        "V7_LeftDisplay_Back",
+        "V7_LeftDisplay_Stile_-1",
+        "V7_LeftDisplay_Stile_1",
+        "V7_LeftDisplay_Shelf_00",
+        "V7_LeftDisplay_Shelf_01",
+        "V7_LeftDisplay_Shelf_02",
+        "V7_LeftDisplay_Shelf_03",
+        "V7_LeftDisplay_ThickCrown",
+        "V7_Display_Collectible_00",
+        "V7_Display_Collectible_01",
+        "V7_Display_Collectible_02",
+        "V7_Display_Collectible_03",
+        "V7_Display_Collectible_04",
+        "V7_Display_Collectible_05"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_RightCabinet",
+      "reference_ids": [
+        "TV008"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV008": "01:34.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Low side cabinet and one small green plant; arrangement fitted to retained cavity.",
+      "objects": [
+        "V7_RightCabinet_Side_-1",
+        "V7_RightCabinet_Side_1",
+        "V7_RightCabinet_Back",
+        "V7_RightCabinet_Base",
+        "V7_RightCabinet_Top",
+        "V7_RightCabinet_Front_-1",
+        "V7_RightCabinet_Knob_-1",
+        "V7_RightCabinet_Front_1",
+        "V7_RightCabinet_Knob_1",
+        "V7_RightCabinet_Plant_Pot",
+        "V7_RightCabinet_Plant_Soil",
+        "V7_RightCabinet_Plant_Stem_00",
+        "V7_RightCabinet_Plant_Leaf_00",
+        "V7_RightCabinet_Plant_Stem_01",
+        "V7_RightCabinet_Plant_Leaf_01",
+        "V7_RightCabinet_Plant_Stem_02",
+        "V7_RightCabinet_Plant_Leaf_02",
+        "V7_RightCabinet_Plant_Stem_03",
+        "V7_RightCabinet_Plant_Leaf_03",
+        "V7_RightCabinet_Plant_Stem_04",
+        "V7_RightCabinet_Plant_Leaf_04",
+        "V7_RightCabinet_Plant_Stem_05",
+        "V7_RightCabinet_Plant_Leaf_05",
+        "V7_RightCabinet_Plant_Stem_06",
+        "V7_RightCabinet_Plant_Leaf_06",
+        "V7_RightCabinet_Plant_Stem_07",
+        "V7_RightCabinet_Plant_Leaf_07",
+        "V7_RightCabinet_Plant_Stem_08",
+        "V7_RightCabinet_Plant_Leaf_08",
+        "V7_RightCabinet_Plant_Stem_09",
+        "V7_RightCabinet_Plant_Leaf_09"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_ScrollPots",
+      "reference_ids": [
+        "TV007",
+        "TV008"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV007": "01:24.00",
+        "TV008": "01:34.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Two source-visible sparse scroll pots, with three rolled papers in each; no new decorative contents.",
+      "objects": [
+        "V7_ScrollPot_00",
+        "V7_ScrollPot_00_Paper_00",
+        "V7_ScrollPot_00_Paper_01",
+        "V7_ScrollPot_00_Paper_02",
+        "V7_ScrollPot_01",
+        "V7_ScrollPot_01_Paper_00",
+        "V7_ScrollPot_01_Paper_01",
+        "V7_ScrollPot_01_Paper_02"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    },
+    {
+      "group": "V7_INT_WallProps",
+      "reference_ids": [
+        "TV007",
+        "TV009"
+      ],
+      "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "timestamps": {
+        "TV007": "01:24.00",
+        "TV009": "01:39.00"
+      },
+      "evidence_level": "画面直接可见 / 空间推定",
+      "observation": "Dark low teal-framed panel of uncertain function, four authored schematic portraits, one source-visible oval wall object and two pinned papers.",
+      "objects": [
+        "V7_TealWallPanel_Frame",
+        "V7_TealWallPanel_DarkInset",
+        "V7_WallPortrait_00_Frame",
+        "V7_WallPortrait_00_AuthoredCanvas",
+        "V7_WallPortrait_01_Frame",
+        "V7_WallPortrait_01_AuthoredCanvas",
+        "V7_WallPortrait_02_Frame",
+        "V7_WallPortrait_02_AuthoredCanvas",
+        "V7_WallPortrait_03_Frame",
+        "V7_WallPortrait_03_AuthoredCanvas",
+        "V7_OvalWallObject_Frame",
+        "V7_OvalWallObject_DarkInset",
+        "V7_PinnedPaper_00",
+        "V7_PinnedPaper_00_Pin",
+        "V7_PinnedPaper_00_Stroke_00",
+        "V7_PinnedPaper_00_Stroke_01",
+        "V7_PinnedPaper_00_Stroke_02",
+        "V7_PinnedPaper_00_Stroke_03",
+        "V7_PinnedPaper_01",
+        "V7_PinnedPaper_01_Pin",
+        "V7_PinnedPaper_01_Stroke_00",
+        "V7_PinnedPaper_01_Stroke_01",
+        "V7_PinnedPaper_01_Stroke_02",
+        "V7_PinnedPaper_01_Stroke_03"
+      ],
+      "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+    }
+  ],
+  "navigation_contract": {
+    "proposed_route_xy": [
+      [
+        0,
+        -2.8
+      ],
+      [
+        1.55,
+        -1.6
+      ],
+      [
+        1.55,
+        0.15
+      ]
+    ],
+    "floor_z_m": 0.625,
+    "walkable_names_prefix": [
+      "V7_StoneFloor_",
+      "V7_Entrance_Mat"
+    ],
+    "walkable_flag": "v7_walkable",
+    "obstacle_flag": "v7_obstacle",
+    "note": "Root integrator authors the actual camera route. This is a layout contract, not a collision-controller or whole-scene no-intersection claim."
+  },
+  "materials": [
+    {
+      "name": "V7I_Wood_Warm",
+      "family": "wood",
+      "roughness": 0.6800000071525574,
+      "surface_finish": "directional low-contrast wood grain; roughness +/-0.045; shallow relief <=0.0018m before strength; original base hue"
+    },
+    {
+      "name": "V7I_Wood_Edge",
+      "family": "wood",
+      "roughness": 0.7400000095367432,
+      "surface_finish": "directional low-contrast wood grain; roughness +/-0.045; shallow relief <=0.0018m before strength; original base hue"
+    },
+    {
+      "name": "V7I_Wood_Light",
+      "family": "wood",
+      "roughness": 0.6899999976158142,
+      "surface_finish": "directional low-contrast wood grain; roughness +/-0.045; shallow relief <=0.0018m before strength; original base hue"
+    },
+    {
+      "name": "V7I_Plaster_YellowBeige",
+      "family": "plaster",
+      "roughness": 0.8799999952316284,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Sofa_Brown",
+      "family": "linen",
+      "roughness": 0.8399999737739563,
+      "surface_finish": "fine model-space cloth weave (~8.4mm repeat); 0.0006m relief before strength .16; roughness +/-0.025; gentle fabric sheen; unchanged brown palette"
+    },
+    {
+      "name": "V7I_Sofa_ShadowBrown",
+      "family": "linen",
+      "roughness": 0.8600000143051147,
+      "surface_finish": "fine model-space cloth weave (~8.4mm repeat); 0.0006m relief before strength .16; roughness +/-0.025; gentle fabric sheen; unchanged brown palette"
+    },
+    {
+      "name": "V7I_Sofa_SourceGoldPattern",
+      "family": "linen",
+      "roughness": 0.8700000047683716,
+      "surface_finish": "fine model-space cloth weave (~8.4mm repeat); 0.0006m relief before strength .16; roughness +/-0.025; gentle fabric sheen; unchanged brown palette"
+    },
+    {
+      "name": "V7I_Chair_Green",
+      "family": "wood",
+      "roughness": 0.7599999904632568,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Chair_GreenEdge",
+      "family": "wood",
+      "roughness": 0.7799999713897705,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Chair_GreenLight",
+      "family": "wood",
+      "roughness": 0.7599999904632568,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Panel_TealFrame",
+      "family": "wood",
+      "roughness": 0.7799999713897705,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Panel_Dark",
+      "family": "plaster",
+      "roughness": 0.9200000166893005,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Frame_Ochre",
+      "family": "wood",
+      "roughness": 0.6899999976158142,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Paper_Book",
+      "family": "paper",
+      "roughness": 0.8999999761581421,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Paper_Scroll",
+      "family": "paper",
+      "roughness": 0.8999999761581421,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Paper_Pinned",
+      "family": "paper",
+      "roughness": 0.9200000166893005,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Book_Cover",
+      "family": "linen",
+      "roughness": 0.8299999833106995,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_AuthoredInk",
+      "family": "paper",
+      "roughness": 0.9599999785423279,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Collectible_Blue",
+      "family": "ceramic",
+      "roughness": 0.550000011920929,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Collectible_Cream",
+      "family": "ceramic",
+      "roughness": 0.6100000143051147,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Collectible_Rust",
+      "family": "ceramic",
+      "roughness": 0.5899999737739563,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Pot_Sage",
+      "family": "ceramic",
+      "roughness": 0.6700000166893005,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Plant_Soil",
+      "family": "stone",
+      "roughness": 0.9800000190734863,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Plant_Green",
+      "family": "linen",
+      "roughness": 0.8399999737739563,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Plant_Stem",
+      "family": "wood",
+      "roughness": 0.8999999761581421,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Plant_Light",
+      "family": "linen",
+      "roughness": 0.8500000238418579,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Stone_Grout",
+      "family": "stone",
+      "roughness": 0.9200000166893005,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Stone_00",
+      "family": "stone",
+      "roughness": 0.8600000143051147,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Stone_01",
+      "family": "stone",
+      "roughness": 0.8600000143051147,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Stone_02",
+      "family": "stone",
+      "roughness": 0.8600000143051147,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Stone_03",
+      "family": "stone",
+      "roughness": 0.8600000143051147,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Stone_04",
+      "family": "stone",
+      "roughness": 0.8600000143051147,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_EntryMat_Ochre",
+      "family": "linen",
+      "roughness": 0.9200000166893005,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_EntryMat_Inset",
+      "family": "linen",
+      "roughness": 0.9200000166893005,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Portrait_00",
+      "family": "paper",
+      "roughness": 0.8799999952316284,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Portrait_01",
+      "family": "paper",
+      "roughness": 0.8799999952316284,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Portrait_02",
+      "family": "paper",
+      "roughness": 0.8799999952316284,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    },
+    {
+      "name": "V7I_Portrait_03",
+      "family": "paper",
+      "roughness": 0.8799999952316284,
+      "surface_finish": "restrained procedural surface; unchanged base palette"
+    }
+  ],
+  "quality_contract": {
+    "detail_tier_property": "v7_detail_tier",
+    "family_property": "v7_material_family",
+    "tier_0": "Full floor, furniture volumes, main source-visible sofa wave, cabinet contents, wall panel, portrait shapes and green plant leaves.",
+    "tier_1": "Arm inset faces, source mat inset and plant stems.",
+    "tier_2": "Fine book/paper marks, cabinet handles, chair/desk insets and small upholstery dots.",
+    "tier_3": "No additional invented contents; renderer can use higher material texture resolution."
+  },
+  "lights": [
+    {
+      "name": "Interior_Ceiling_Light",
+      "type": "AREA",
+      "location_m": [
+        0.0,
+        0.0,
+        4.300000190734863
+      ],
+      "energy_w": 300,
+      "size_m": 2.2,
+      "source_visible_fixture": false
+    },
+    {
+      "name": "Interior_Window_Fill",
+      "type": "AREA",
+      "location_m": [
+        0.0,
+        -2.0999999046325684,
+        3.4000000953674316
+      ],
+      "energy_w": 110,
+      "size_m": 2.0,
+      "source_visible_fixture": false
+    }
+  ],
+  "limitations": [
+    "TV interiors are adapted into the retained V5 round room and existing four windows; not a film-accurate official floor plan.",
+    "Exact furniture dimensions, backside construction and connections are engineering reconstruction.",
+    "Small framed portraits are original editable procedural shapes, not film screenshots; source identities are not asserted.",
+    "TV007-TV009 do not establish a complete ceiling-lamp design, so previous invented pendant geometry is removed and illumination is explicitly engineering fill.",
+    "No complete-scene intersection test, device FPS benchmark, or reopened-master acceptance claim is made by this module."
+  ],
+  "existing_glazing": {
+    "material": "Window_Blue",
+    "transmission": 0.98,
+    "roughness": 0.13,
+    "ior": 1.45,
+    "scope": "Existing panes only; no added decorations. Runtime transparent approximation is not native refraction."
+  }
+}

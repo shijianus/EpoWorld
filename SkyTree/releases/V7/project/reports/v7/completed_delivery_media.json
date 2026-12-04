@@ -1,0 +1,94 @@
+{
+  "release_version": "V7",
+  "date": "2026-12-01",
+  "timezone": "America/Los_Angeles",
+  "source_report": "render_production_v7.json",
+  "source_blend_sha256": "51012ceac975e0b68e5d86ea7f2b72097ada7c9ee8d301c5cf8a1d6970bea2cf",
+  "native_scene_sha256": "911a13a16a78a90995c17650b5d5f90cc3a7397e97b34bad6baedbb39f558936",
+  "completed_media_count": 28,
+  "main_1080p_keys": [
+    "previews_v7/01_FirstPerson_Approach.png",
+    "previews_v7/02_Entrance_Warm.png",
+    "previews_v7/03_Main_Interior.png",
+    "previews_v7/04_Environment_Overview.png",
+    "previews_v7/05_Lower_Canopy.png",
+    "previews_v7/06_Golden_Canopy.png"
+  ],
+  "preset_comparisons": [
+    "previews_v7/preset_Film_Base.png",
+    "previews_v7/preset_Spring_Morning.png",
+    "previews_v7/preset_Summer_Day.png",
+    "previews_v7/preset_Autumn_Sunset.png",
+    "previews_v7/preset_Winter_Snow.png",
+    "previews_v7/preset_Clear_Night.png",
+    "previews_v7/preset_Cloudy_Day.png",
+    "previews_v7/preset_Mist_Morning.png",
+    "previews_v7/preset_Rain_After.png",
+    "previews_v7/preset_Film_LightsOn.png"
+  ],
+  "videos": [
+    {
+      "file": "previews_v7/SkyTree_V7_FirstPerson_Walk.mp4",
+      "engine": "BLENDER_WORKBENCH",
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 20,
+      "fps": 12,
+      "rendered_frames": 240,
+      "sourceframe_range": [
+        5001,
+        7400
+      ],
+      "playback_source_phase_speed": 1.999167
+    },
+    {
+      "file": "previews_v7/SkyTree_V7_DayNight.mp4",
+      "engine": "CYCLES",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 4,
+      "fps": 12,
+      "rendered_frames": 48,
+      "sourceframe_range": [
+        2501,
+        3101
+      ],
+      "playback_source_phase_speed": 2.5
+    },
+    {
+      "file": "previews_v7/SkyTree_V7_Seasons.mp4",
+      "engine": "CYCLES",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 4,
+      "fps": 12,
+      "rendered_frames": 48,
+      "sourceframe_range": [
+        3251,
+        3851
+      ],
+      "playback_source_phase_speed": 2.5
+    },
+    {
+      "file": "previews_v7/SkyTree_V7_SpecialLights.mp4",
+      "engine": "CYCLES",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 4,
+      "fps": 12,
+      "rendered_frames": 48,
+      "sourceframe_range": [
+        4001,
+        4601
+      ],
+      "playback_source_phase_speed": 2.5
+    }
+  ],
+  "native_8k_stills": [
+    "previews_v7/SkyTree_V7_8K_Structure.png",
+    "previews_v7/SkyTree_V7_8K_Beauty.png"
+  ],
+  "highest_recorded_process_rss_mib": 1560.55,
+  "excluded_media_records": [],
+  "production_scope": "Only completed existing V7 files matching both final Master and native report hashes; production records, not acceptance or device FPS tests."
+}

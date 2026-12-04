@@ -1,0 +1,973 @@
+{
+  "version": "V7",
+  "source_blend_sha256": "51012ceac975e0b68e5d86ea7f2b72097ada7c9ee8d301c5cf8a1d6970bea2cf",
+  "native_scene_sha256": "911a13a16a78a90995c17650b5d5f90cc3a7397e97b34bad6baedbb39f558936",
+  "purpose": "指定 V5 葉型回復、同集原作室內收斂與使用者指定全冠金光的本版實作映射。",
+  "evidence_levels": [
+    "画面直接可见",
+    "空间推定",
+    "设计扩展"
+  ],
+  "original_reference_images": 52,
+  "new_film_frames_added": 0,
+  "original_sources_preserved": true,
+  "original_game_evidence_images": 0,
+  "reference_research": "references/REFERENCE_RESEARCH_V7.md",
+  "original_reference_subset": "references/original_reference_subset_v7.json",
+  "selected_interior": {
+    "work": "摩尔庄园（电视动画）",
+    "episode": "谁动了神奇笔",
+    "source": "CCTV-14 2013-11-14",
+    "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+    "reference_ids": [
+      "TV007",
+      "TV008",
+      "TV009"
+    ],
+    "timestamps": [
+      "01:24.00",
+      "01:34.00",
+      "01:39.00"
+    ],
+    "primary_frames_available": true,
+    "images_inspected": true,
+    "film_equivalence_claimed": false,
+    "placement_reference": "以TV009面向後牆的畫面為左右基準；TV008用作俯視關係。"
+  },
+  "version_separation": [
+    {
+      "ids": [
+        "TV010",
+        "TV011",
+        "TV012"
+      ],
+      "episode": "菩提大伯的一天",
+      "decision": "可作同系列交叉比較；不把其未顯示於主選圖的爐灶／茶壺或吊燈新增進主活動室。"
+    },
+    {
+      "ids": [
+        "A16",
+        "A02",
+        "A06"
+      ],
+      "episode": "具體季集未核實",
+      "decision": "另組室內圖；不得把A16木地板／廚房拱門和TV007–009石板客廳硬拼成同一證實戶型。"
+    },
+    {
+      "ids": [
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "episode": "圖冊標籤：對父母的思念；具體季集未核實",
+      "decision": "另組圖；藍拱門、木牆、綠窗簾、綠白格牆裙保持版本區別。"
+    },
+    {
+      "ids": [
+        "FM010"
+      ],
+      "episode": "電影3；地點未確定",
+      "decision": "不把木質臥房搬成天空樹已確認房間。"
+    }
+  ],
+  "special_state_evidence": {
+    "implementation_authority": "使用者明確指示全葉金色發光",
+    "primary_before_during_after_frames_obtained": false,
+    "full_movie_timestamp": null,
+    "clip_timestamp": null,
+    "label": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+    "secondary_locator": {
+      "url": "https://moegirl.uk/生命中的光",
+      "role": "只定位片末天空樹開花／點亮情節；不是燈具、葉色或點亮節奏的畫面證據。"
+    },
+    "candidate_clip": {
+      "url": "https://www.bilibili.com/video/BV1QQ4y1a7Ri/?p=7",
+      "collection_url": "https://www.bilibili.com/video/BV1QQ4y1a7Ri/",
+      "search_metadata": "音樂選集第7段：3-1.生命中的光 - 二毛；顯示03:36；上傳者是否官方未確認。",
+      "status": "頁面及公開影片metadata請求返回HTTP412；未下載、未觀看、未取幀。"
+    },
+    "other_locator": "Bilibili搜尋可見冰的薄荷 2018-02-21 07:30片段、Air_Wings 2018-10-09 07:08片段；直接影片地址未能可靠取得，不列為已用畫面證據。",
+    "not_assumed": [
+      "不預設一定是深夜",
+      "不預設實體花瓣／花苞",
+      "不以散點燈模式為定論",
+      "不把樂樂變身的金光當作樹冠金色幀"
+    ]
+  },
+  "mappings": [
+    {
+      "id": "V7_INT_01",
+      "part": "主活動室佈局",
+      "references": [
+        "TV007",
+        "TV008",
+        "TV009"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "同集三視角可見棕褐色沙發、中央木桌、桌後綠色椅背、後牆深青框暗色板面、左側高展示櫃、右側入口及邊櫃。",
+      "reconstruction_note": "三維室內深度、背面牆、通行尺寸與電影外部樹幹內的接合屬空間推定；不稱官方電影戶型。",
+      "sources": [
+        {
+          "id": "TV007",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:24.00",
+          "timestamp_seconds": 84.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV007.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV008",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:34.00",
+          "timestamp_seconds": 94.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV008.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV009",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:39.00",
+          "timestamp_seconds": 99.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV009.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_INT_02",
+      "part": "地面",
+      "references": [
+        "TV007",
+        "TV008",
+        "TV009"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "地面是暖灰褐色、不規則多邊形拼接的石板及淺色接縫。",
+      "reconstruction_note": "以厚度適中的可編輯石板幾何／程序材質轉譯；不要混入A16、A19的木地板版本，也不添加鋪滿房間的編織地毯。",
+      "sources": [
+        {
+          "id": "TV007",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:24.00",
+          "timestamp_seconds": 84.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV007.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV008",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:34.00",
+          "timestamp_seconds": 94.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV008.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV009",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:39.00",
+          "timestamp_seconds": 99.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV009.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_INT_03",
+      "part": "沙發",
+      "references": [
+        "TV007",
+        "TV008"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "沙發在左牆一側，暖棕褐色、圓滾扶手、起伏靠背與金褐波紋裝飾；畫面未能確定現實布料或皮革種類。",
+      "reconstruction_note": "保持兩至三人座的簡單整體、寬圓扶手、低座面與柔和反光；不加V6拼布毯與額外枕頭群。材質選擇是三維轉譯。",
+      "sources": [
+        {
+          "id": "TV007",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:24.00",
+          "timestamp_seconds": 84.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV007.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV008",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:34.00",
+          "timestamp_seconds": 94.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV008.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_INT_04",
+      "part": "木桌與椅子",
+      "references": [
+        "TV008",
+        "TV009"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "中央是厚木桌；綠色椅背在桌後、接近後牆。桌面可見一本打開的書與一件黃褐色筒狀道具，後者可視為望遠鏡形狀但具體結構有限。",
+      "reconstruction_note": "保留一張桌、一把綠椅、一本開書；筒狀道具若製作，以簡單形狀實現且標明部件細節推定，不補入成套茶具或大量書本。",
+      "sources": [
+        {
+          "id": "TV008",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:34.00",
+          "timestamp_seconds": 94.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV008.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV009",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:39.00",
+          "timestamp_seconds": 99.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV009.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_INT_05",
+      "part": "牆、木構與暗色板面",
+      "references": [
+        "TV007",
+        "TV009"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "米黃／暖灰綠牆面有柔和斑駁，棕色立柱與橫梁分隔；深青色圓角框包圍暗色板面；牆上有小矩形肖像框與較大的橢圓掛飾。",
+      "reconstruction_note": "板面在本組圖上可判斷暗色、圓角框；以黑板處理屬與同系列TV010相容的推定。肖像框可保留幾何和色塊，不把低清角色、節目台標或字幕烘入材質。",
+      "sources": [
+        {
+          "id": "TV007",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:24.00",
+          "timestamp_seconds": 84.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV007.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        },
+        {
+          "id": "TV009",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:39.00",
+          "timestamp_seconds": 99.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV009.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_INT_06",
+      "part": "左側展示櫃",
+      "references": [
+        "TV007"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "高木展示櫃帶厚頂板／弧度外輪廓與數層開放架板；可見少量瓶罐／杯狀小物。",
+      "reconstruction_note": "只放畫面支持的小量物件輪廓，不擴充成V6多列書堆、籐籃與民宿式雜貨牆。不可把其背後厚度或櫃門結構稱為原作尺寸。",
+      "sources": [
+        {
+          "id": "TV007",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:24.00",
+          "timestamp_seconds": 84.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV007.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_INT_07",
+      "part": "右側邊櫃與入口",
+      "references": [
+        "TV008"
+      ],
+      "evidence_level": "画面直接可见",
+      "observation": "右牆有低邊櫃、綠植盆、細長小擺物；入口在右下畫面，門前有暖黃橙色小墊。",
+      "reconstruction_note": "俯視影像不能證明門洞背面與電影外觀的精確連接；入口到桌子、沙發的通行距離由工程佈置決定。保留小門墊，不延伸成大塊花毯。",
+      "sources": [
+        {
+          "id": "TV008",
+          "work": "摩尔庄园（电视动画）",
+          "episode": "谁动了神奇笔",
+          "timestamp": "01:34.00",
+          "timestamp_seconds": 94.0,
+          "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+          "package_path": "images/02_verified_tv_frames/TV008.png",
+          "width": 480,
+          "height": 360,
+          "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7",
+          "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。"
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/interior_v7.json"
+    },
+    {
+      "id": "V7_TREE_01",
+      "part": "V5葉片外觀回復",
+      "references": [
+        "FM001"
+      ],
+      "evidence_level": "设计扩展",
+      "observation": "FM001支持藍綠巨樹的整體體量、輪廓與環境關係；不足以讀取每片葉子的具體模型。",
+      "reconstruction_note": "葉型、摺面、厚度與材質回復到使用者指名的本專案V5資產。這是專案版本回復，不能寫成V5葉片等同官方原作葉片設計。",
+      "sources": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": "",
+          "timestamp": "",
+          "timestamp_seconds": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_video_url": "",
+          "package_path": "images/03_film_stills/FM001.jpg",
+          "width": 550,
+          "height": 327,
+          "sha256": "c7a055f3b1b7974b3823fdaa5fb5ec7b62d5eaea70072cda0a9a07ed20b0cf93",
+          "timestamp_method": ""
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/canopy_v7.json",
+      "actual_preserved_v5_leaves": 10528
+    },
+    {
+      "id": "V7_TREE_02",
+      "part": "向主分叉以下延伸的密集葉層",
+      "references": [
+        "FM001"
+      ],
+      "evidence_level": "设计扩展",
+      "observation": "參考圖用於維持主冠整體身份；新增下延葉簇的位置與密度依使用者本次指示決定。",
+      "reconstruction_note": "在同一V5葉型上連續補密至主分叉以下與主幹上段，避免只覆蓋枝端；門、窗、主通道仍需保留空間。具體下緣高度由最終幾何報告記錄，不在研究階段虛構數值。",
+      "sources": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": "",
+          "timestamp": "",
+          "timestamp_seconds": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_video_url": "",
+          "package_path": "images/03_film_stills/FM001.jpg",
+          "width": 550,
+          "height": 327,
+          "sha256": "c7a055f3b1b7974b3823fdaa5fb5ec7b62d5eaea70072cda0a9a07ed20b0cf93",
+          "timestamp_method": ""
+        }
+      ],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/canopy_v7.json",
+      "actual_added_foliage": {
+        "added_foliage_world_bounds_m": [
+          [
+            -13.118283,
+            -12.964234,
+            8.342155
+          ],
+          [
+            13.016441,
+            14.104757,
+            25.665287
+          ]
+        ],
+        "layers": {
+          "fork_cover": {
+            "patches": 11,
+            "leaves": 6720,
+            "bounds_m": [
+              [
+                -11.714142,
+                -12.24184,
+                12.599339
+              ],
+              [
+                11.88426,
+                11.631293,
+                22.217421
+              ]
+            ]
+          },
+          "inner_fork_bridge": {
+            "patches": 9,
+            "leaves": 6160,
+            "bounds_m": [
+              [
+                -8.862347,
+                -8.889619,
+                18.986557
+              ],
+              [
+                8.901752,
+                8.927907,
+                25.665287
+              ]
+            ]
+          },
+          "primary_surface_lower": {
+            "patches": 66,
+            "leaves": 904,
+            "bounds_m": [
+              [
+                -9.08669,
+                -9.805589,
+                11.432483
+              ],
+              [
+                9.78297,
+                9.010036,
+                18.922108
+              ]
+            ]
+          },
+          "primary_surface_upper": {
+            "patches": 66,
+            "leaves": 924,
+            "bounds_m": [
+              [
+                -13.118283,
+                -12.964234,
+                15.362119
+              ],
+              [
+                13.016441,
+                14.104757,
+                23.369926
+              ]
+            ]
+          },
+          "trunk_collar": {
+            "patches": 8,
+            "leaves": 3781,
+            "bounds_m": [
+              [
+                -7.409694,
+                -7.777138,
+                8.342155
+              ],
+              [
+                7.641371,
+                7.481524,
+                15.198061
+              ]
+            ]
+          },
+          "trunk_fork_transition": {
+            "patches": 7,
+            "leaves": 4772,
+            "bounds_m": [
+              [
+                -6.905506,
+                -7.201887,
+                12.204587
+              ],
+              [
+                7.391517,
+                7.28508,
+                18.533796
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "V7_LIGHT_01",
+      "part": "全冠金色發光特殊狀態",
+      "references": [],
+      "evidence_level": "设计扩展",
+      "requested_by_user": true,
+      "observation": "使用者明確要求全體葉片變金色並發光，而不是零散燈點。",
+      "reconstruction_note": "依使用者指示重建；目前尚未取得可核對的亮燈前／過程／完全亮起三組原片幀。不得以二手文字否定該視覺目標，也不得聲稱已逐幀證實全葉金色。葉片色相與發光、周圍受光及鏡頭輝光各自控制；主幹、家具與建築不因此變成金屬金色。",
+      "sources": [],
+      "implemented_mapping_scope": "current_v7",
+      "build_report": "reports/v7/canopy_v7.json",
+      "implemented_effect": {
+        "materials": [
+          {
+            "source": "Leaf_Main",
+            "material": "V7_Golden_Leaf_Main",
+            "baseline_diffuse_rgba": [
+              0.10999999940395355,
+              0.36000001430511475,
+              0.24500000476837158,
+              1.0
+            ],
+            "base_state_original_output_preserved": true,
+            "gold_base_linear_rgb": [
+              0.68,
+              0.31,
+              0.025
+            ],
+            "gold_emission_linear_rgb": [
+              1.0,
+              0.46,
+              0.035
+            ],
+            "emission_strength_at_special_strength1": 0.75,
+            "controls": [
+              "special_light_mix",
+              "special_light_strength"
+            ]
+          },
+          {
+            "source": "Leaf_Light",
+            "material": "V7_Golden_Leaf_Light",
+            "baseline_diffuse_rgba": [
+              0.18000000715255737,
+              0.4300000071525574,
+              0.28999999165534973,
+              1.0
+            ],
+            "base_state_original_output_preserved": true,
+            "gold_base_linear_rgb": [
+              0.83,
+              0.46,
+              0.065
+            ],
+            "gold_emission_linear_rgb": [
+              1.0,
+              0.58,
+              0.07
+            ],
+            "emission_strength_at_special_strength1": 0.75,
+            "controls": [
+              "special_light_mix",
+              "special_light_strength"
+            ]
+          },
+          {
+            "source": "Leaf_Shade",
+            "material": "V7_Golden_Leaf_Shade",
+            "baseline_diffuse_rgba": [
+              0.07500000298023224,
+              0.27000001072883606,
+              0.20000000298023224,
+              1.0
+            ],
+            "base_state_original_output_preserved": true,
+            "gold_base_linear_rgb": [
+              0.49,
+              0.19,
+              0.012
+            ],
+            "gold_emission_linear_rgb": [
+              0.86,
+              0.32,
+              0.022
+            ],
+            "emission_strength_at_special_strength1": 0.75,
+            "controls": [
+              "special_light_mix",
+              "special_light_strength"
+            ]
+          }
+        ],
+        "main_tree_leaf_objects": 186,
+        "all_main_tree_leaves_included": 33789,
+        "new_synchronized_area_lights": [
+          {
+            "object": "V7_Golden_Response_Branch_00",
+            "location_m": [
+              7.305482,
+              1.178955,
+              13.6
+            ],
+            "target_m": [
+              2.369345,
+              0.382364,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_01",
+            "location_m": [
+              5.508371,
+              4.941442,
+              13.972816
+            ],
+            "target_m": [
+              1.786499,
+              1.60263,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_02",
+            "location_m": [
+              1.962392,
+              7.135056,
+              13.870185
+            ],
+            "target_m": [
+              0.636451,
+              2.314072,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_03",
+            "location_m": [
+              -2.206633,
+              7.06334,
+              13.422992
+            ],
+            "target_m": [
+              -0.715665,
+              2.290813,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_04",
+            "location_m": [
+              -5.675068,
+              4.749063,
+              13.201534
+            ],
+            "target_m": [
+              -1.840562,
+              1.540237,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_05",
+            "location_m": [
+              -7.341709,
+              0.926993,
+              13.488234
+            ],
+            "target_m": [
+              -2.381095,
+              0.300646,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_06",
+            "location_m": [
+              -6.677409,
+              -3.189391,
+              13.917467
+            ],
+            "target_m": [
+              -2.165646,
+              -1.034397,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_07",
+            "location_m": [
+              -3.893079,
+              -6.293166,
+              13.941839
+            ],
+            "target_m": [
+              -1.26262,
+              -2.041027,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_08",
+            "location_m": [
+              0.127276,
+              -7.398905,
+              13.53027
+            ],
+            "target_m": [
+              0.041279,
+              -2.399645,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_09",
+            "location_m": [
+              4.107222,
+              -6.155545,
+              13.207625
+            ],
+            "target_m": [
+              1.332072,
+              -1.996393,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Branch_10",
+            "location_m": [
+              6.783154,
+              -2.957842,
+              13.385371
+            ],
+            "target_m": [
+              2.199942,
+              -0.9593,
+              7.4
+            ],
+            "watts_at_mix1_strength1": 125.0,
+            "size_m": 3.6
+          },
+          {
+            "object": "V7_Golden_Response_Ground_00",
+            "location_m": [
+              4.711633,
+              -6.588665,
+              6.5
+            ],
+            "target_m": [
+              5.816831,
+              -8.134155,
+              0.4
+            ],
+            "watts_at_mix1_strength1": 95.0,
+            "size_m": 3.8
+          },
+          {
+            "object": "V7_Golden_Response_Ground_01",
+            "location_m": [
+              0.00645,
+              -8.099998,
+              6.5
+            ],
+            "target_m": [
+              0.007963,
+              -9.999997,
+              0.4
+            ],
+            "watts_at_mix1_strength1": 95.0,
+            "size_m": 3.8
+          },
+          {
+            "object": "V7_Golden_Response_Ground_02",
+            "location_m": [
+              -5.088206,
+              -6.302393,
+              6.5
+            ],
+            "target_m": [
+              -6.281736,
+              -7.780732,
+              0.4
+            ],
+            "watts_at_mix1_strength1": 95.0,
+            "size_m": 3.8
+          },
+          {
+            "object": "V7_Golden_Response_Ground_03",
+            "location_m": [
+              6.905448,
+              4.233767,
+              6.5
+            ],
+            "target_m": [
+              8.525246,
+              5.226872,
+              0.4
+            ],
+            "watts_at_mix1_strength1": 95.0,
+            "size_m": 3.8
+          },
+          {
+            "object": "V7_Golden_Response_Ground_04",
+            "location_m": [
+              -5.396836,
+              6.040212,
+              6.5
+            ],
+            "target_m": [
+              -6.66276,
+              7.457052,
+              0.4
+            ],
+            "watts_at_mix1_strength1": 95.0,
+            "size_m": 3.8
+          }
+        ],
+        "old_fixture_light_multiplier": 0.12,
+        "old_light_objects": [
+          "SPECIAL_Crown_Light_0_00",
+          "SPECIAL_Crown_Light_0_06",
+          "SPECIAL_Crown_Light_0_12",
+          "SPECIAL_Crown_Light_1_00",
+          "SPECIAL_Crown_Light_1_06",
+          "SPECIAL_Crown_Light_1_12",
+          "SPECIAL_Crown_Light_2_00",
+          "SPECIAL_Crown_Light_2_06",
+          "SPECIAL_Crown_Light_2_12",
+          "SPECIAL_Crown_Light_3_00",
+          "SPECIAL_Crown_Light_3_06",
+          "SPECIAL_Crown_Light_3_12",
+          "SPECIAL_Ground_Response_00",
+          "SPECIAL_Ground_Response_01",
+          "SPECIAL_Ground_Response_02",
+          "SPECIAL_Ground_Response_03",
+          "SPECIAL_Ground_Response_04"
+        ],
+        "normal_state_geometry_or_color_shift": false,
+        "native_glare": {
+          "node": "SPECIAL_Optical_Glow",
+          "type": "FOG_GLOW",
+          "quality": "MEDIUM",
+          "mix_unchanged": -0.8500000238418579,
+          "size_unchanged": 7,
+          "threshold_at_mix0": 1.4,
+          "threshold_at_mix1": 0.7,
+          "expression": "1.4-.70*max(0,min(1,m))",
+          "purpose": "Allow the whole golden leaf surface a restrained optical halo without raising emission until leaf contours disappear; normal V5 threshold unchanged at mix0."
+        },
+        "film_evidence": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+        "authorisation": "V7 user explicitly requests all-leaf golden state; appearance is an original extension, not a verified film-frame claim."
+      },
+      "notice": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。"
+    },
+    {
+      "id": "V7_ENGINEERING",
+      "part": "V5 圓形樹腔、門窗、三維背面與室內接合",
+      "evidence_level": "空间推定",
+      "implemented_mapping_scope": "current_v7",
+      "sources": [],
+      "build_report": "reports/v7/interior_v7.json",
+      "reconstruction_note": "保留 V5 可行走樹腔與現有外部門窗；用同集室內主體適配圓形空間，並非官方電影精確戶型。"
+    },
+    {
+      "id": "V7_ENVIRONMENT",
+      "part": "共用晝夜、四季、天氣和演示時段",
+      "evidence_level": "设计扩展",
+      "implemented_mapping_scope": "current_v7",
+      "sources": [],
+      "build_report": "native_scene_v7.json",
+      "reconstruction_note": "沿用原生控制與預設；狀態名稱 Film_Base / Film_LightsOn 為相容名稱，不證明原片時段或天氣。"
+    }
+  ],
+  "known_boundaries": [
+    "V7 使用本專案 V5 葉型及使用者指定的低冠／金光效果；不宣稱 V5 每片葉就是官方電影設計。",
+    "TV007–TV009 直接支持室內可見物件與相對關係；V5 圓形樹腔、門窗接口、背面、米制尺寸和行走空間仍是工程適配，並非官方電影完整戶型。",
+    "手機 30 fps、電腦 60 fps 是查看器目標；沒有使用者手機或顯卡的實測，不承諾任意裝置即時 8K60。",
+    "GLB 保存基準狀態；Web 另外提供全冠金色材質與暖光近似。完整晝夜、四季、天氣、風動、體積與合成器以 .blend 為準。",
+    "四幅程序肖像另有對應圖樣的內嵌貼圖；其他程序字畫、布料或色塊圖樣沒有逐項完整烘焙，GLB 以相容基色、粗糙度和本專案通用表面紋理呈現，完整原生圖樣以 .blend 為準。",
+    "第一人稱網頁導航使用單層高度場與固定障礙；沒有跳躍、蹲伏、動態剛體或上下疊層交通，也不是全場景任意移動零穿模保證。",
+    "四組上部樹屋保持完整殼體，但沒有連續可走的上層路線。",
+    "葉冠覆霜是表面效果；部分屋頂、根部和地面另有雪層。降水使用既有建築排除區，改建後須同步更新，不是通用降水碰撞。",
+    "查看器使用視錐／距離裁剪及分區載入，沒有宣稱完整的門戶或 GPU 遮擋系統。",
+    "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+    "獨立 HTML 只內嵌手機四區和相同金冠控制；普通、高、超高畫質使用完整本地網站或公開網站。"
+  ]
+}

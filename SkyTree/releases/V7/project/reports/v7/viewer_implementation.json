@@ -1,0 +1,87 @@
+{
+  "version": "V7",
+  "status": "source_and_actual_runtime_assets_produced",
+  "owned_scope": "runtime exporter, WebGL viewer and Site source; native Master and production rendering are managed separately",
+  "actual_geometry_generated_by_this_step": true,
+  "leaf_style": "No new leaf bitmap in any tier. Original V5 base colours, geometry and evaluated corner normals are preserved.",
+  "leaf_selection": {
+    "method": "Whole V5 leaves retained per botanical group, with stable rank or stable source-ID ordering",
+    "fractions": {
+      "mobile": 0.54,
+      "standard": 0.72,
+      "high": 0.88,
+      "ultra": 1
+    },
+    "scale": {
+      "mobile": 1.18,
+      "standard": 1.08,
+      "high": 1.025,
+      "ultra": 1
+    },
+    "collar_minimum": {
+      "mobile": 0.68,
+      "standard": 0.84,
+      "high": 0.95,
+      "ultra": 1
+    },
+    "closed_triangles_per_blade": {
+      "mobile": 12,
+      "standard": 12,
+      "high": 12,
+      "ultra": 12
+    },
+    "growth_constraint": "Measured V7 architecture_exclusions cap enlargement as a whole leaf. If this report is absent, no extra enlargement is applied. Native Master is unchanged."
+  },
+  "golden_crown": {
+    "default_mix": 0,
+    "transition_seconds": 3,
+    "scope_flag": "glTF material.extras.main_tree_leaf=true",
+    "native_source_flag": "v7_main_tree_leaf on main-crown objects/materials",
+    "baseline": "V5 source palette/shape/normals; original tree and copied lower foliage",
+    "golden_state": "Golden base colour and restrained emission on all main-crown leaf primitives; nearby outdoor surfaces receive bounded analytical warm fill. Shrubs do not become golden.",
+    "limitations": [
+      "Web lighting is an artistic direct approximation, not native area lights, GI, volumetric glow, full day/night or weather.",
+      "Default GLB import is the saved original-colour base state; the browser toggle lives in supplied runtime code, native golden controls remain in .blend.",
+      "Golden crown is a user-authorised design extension, not verified official film appearance."
+    ],
+    "reduced_motion": "Transition becomes immediate when browser prefers-reduced-motion is reduce."
+  },
+  "quality_detail": "v7_detail_tier 0/1/2/3; v7_material_family first, source material name fallback; family roughness reads actual native Principled value in 0.05 increments",
+  "streaming": "Shared navigation, four spatial zones, per-frame frustum/distance selection, distance-based zone unload, refcounted embedded textures; no broad GPU occlusion or device FPS claim",
+  "verification_scope": "Necessary Python/JavaScript syntax compilation only. No new broad acceptance, reopen, reimport, browser/device/performance suite performed.",
+  "native_portraits": {
+    "source_materials": [
+      "V7I_Portrait_00",
+      "V7I_Portrait_01",
+      "V7I_Portrait_02",
+      "V7I_Portrait_03"
+    ],
+    "source_recipe": "scripts/v7/rebuild_interior_v7.py:_portrait_material",
+    "texture_sizes": {
+      "mobile": 256,
+      "standard": 512,
+      "high": 512,
+      "ultra": 512
+    },
+    "encoding": "Original linear palette and ordered ellipse masks, 2x2 subpixel integration, standard sRGB PNG",
+    "uv_mapping": "Original object-local mesh bounds normalized X/Z; glTF UV=(X,1-Z), clamp-to-edge",
+    "base_color_factor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "vertex_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "roughness": "Exact native paper Principled value, .88 in this source",
+    "all_qualities": "All four canvas meshes and art images are included; no canvas decimation",
+    "source_images_used": false,
+    "scope": "First-party abstract coloured shapes, not screenshots or asserted exact character portraits"
+  },
+  "runtime_report": "reports/v7/runtime_asset_report.json",
+  "runtime_manifest_sha256": "69eb29f91f58feee3214b5c585ce56cafda1a8cf6b6e6e81c158f761cd4fdc80"
+}

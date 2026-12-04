@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "consumer": "SkyTree WebGL V7",
+  "contract_only": true,
+  "coordinate_system": {
+    "units": "meters",
+    "up_axis": "Y",
+    "horizontal_plane": "XZ",
+    "angle_units": "radians unless field ends _degrees"
+  },
+  "manifest_path": "runtime/runtime_manifest.json",
+  "required_manifest_fields": {
+    "version": "V7",
+    "units": "meters",
+    "up_axis": "Y",
+    "qualities": "object with mobile, standard, high, ultra keys",
+    "navigation": "see navigation_example; same skeleton for all qualities"
+  },
+  "quality_example": {
+    "label": "手机低档",
+    "zones": {
+      "core": {
+        "url": "/runtime/mobile/core.glb",
+        "bytes": 0,
+        "triangles": 0,
+        "bounds": {
+          "min": [
+            -150,
+            -4,
+            -150
+          ],
+          "max": [
+            150,
+            42,
+            150
+          ]
+        }
+      },
+      "interior": {
+        "url": "/runtime/mobile/interior.glb",
+        "bytes": 0,
+        "triangles": 0,
+        "bounds": {
+          "min": [
+            -4,
+            0,
+            -4
+          ],
+          "max": [
+            4,
+            6,
+            4
+          ]
+        }
+      },
+      "courtyard": {
+        "url": "/runtime/mobile/courtyard.glb",
+        "bytes": 0,
+        "triangles": 0,
+        "bounds": {
+          "min": [
+            -35,
+            0,
+            -35
+          ],
+          "max": [
+            35,
+            8,
+            35
+          ]
+        }
+      },
+      "distant": {
+        "url": "/runtime/mobile/distant.glb",
+        "bytes": 0,
+        "triangles": 0,
+        "bounds": {
+          "min": [
+            -150,
+            -4,
+            -150
+          ],
+          "max": [
+            150,
+            35,
+            150
+          ]
+        }
+      }
+    },
+    "note": "Zero values here are contract examples only; actual manifest must use actual byte/triangle counts.",
+    "complete_glb": "/exports/SkyTree_Mobile.glb"
+  },
+  "navigation_example": {
+    "enabled": true,
+    "eye_height": 1.6,
+    "body_height": 1.8,
+    "radius": 0.26,
+    "walk_speed": 2.2,
+    "run_multiplier": 1.45,
+    "step_height": 0.3,
+    "max_slope_degrees": 42,
+    "start_camera": {
+      "position": [
+        0,
+        1.6,
+        28
+      ],
+      "target": [
+        0,
+        1.6,
+        0
+      ]
+    },
+    "world_bounds": {
+      "min": [
+        -115,
+        -10,
+        -115
+      ],
+      "max": [
+        115,
+        60,
+        115
+      ]
+    },
+    "ground": {
+      "origin": [
+        -120,
+        -120
+      ],
+      "cell_size": [
+        2,
+        2
+      ],
+      "width": 121,
+      "depth": 121,
+      "heights": "flat array of 14641 finite height numbers, row-major index=z_index*width+x_index; null means not walkable",
+      "default_height": null
+    },
+    "floors": [
+      {
+        "id": "Main_Interior_Floor",
+        "polygon": [
+          [
+            -3,
+            -3
+          ],
+          [
+            3,
+            -3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "height": 0.32,
+        "priority": 10,
+        "note": "Use the real level and polygon; floor polygons use [x,z]. Individual steps may be separate floor polygons."
+      }
+    ],
+    "colliders": [
+      {
+        "id": "wall_piece",
+        "type": "aabb",
+        "min": [
+          -3,
+          0,
+          -3
+        ],
+        "max": [
+          -2.8,
+          5,
+          3
+        ]
+      },
+      {
+        "id": "angled_wall",
+        "type": "obb",
+        "center": [
+          1,
+          2,
+          1
+        ],
+        "half_extents": [
+          0.15,
+          2,
+          1.5
+        ],
+        "yaw": 0.4
+      },
+      {
+        "id": "pillar",
+        "type": "cylinder",
+        "center": [
+          3,
+          1,
+          3
+        ],
+        "radius": 0.25,
+        "min_y": 0,
+        "max_y": 2
+      },
+      {
+        "id": "wall_segment",
+        "type": "segment",
+        "a": [
+          -2,
+          0
+        ],
+        "b": [
+          2,
+          0
+        ],
+        "thickness": 0.2,
+        "min_y": 0,
+        "max_y": 4
+      }
+    ],
+    "interior": {
+      "bounds": {
+        "min": [
+          -4,
+          0,
+          -4
+        ],
+        "max": [
+          4,
+          6,
+          4
+        ]
+      },
+      "load_distance": 18,
+      "unload_distance": 34,
+      "portals": [
+        {
+          "id": "entry",
+          "kind": "door",
+          "center": [
+            0,
+            1.6,
+            4
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "width": 2,
+          "height": 3.2
+        },
+        {
+          "id": "round_window",
+          "kind": "window",
+          "center": [
+            4,
+            2.5,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 1.8
+        }
+      ],
+      "occlusion_enabled": false
+    },
+    "viewpoints": {
+      "overview": {
+        "target": [
+          0,
+          16,
+          0
+        ],
+        "distance": 78,
+        "yaw": 0,
+        "pitch": 0.2
+      },
+      "entry": {
+        "target": [
+          0,
+          2,
+          5
+        ],
+        "distance": 12,
+        "yaw": 0,
+        "pitch": 0.05
+      },
+      "courtyard": {
+        "target": [
+          -4,
+          1.5,
+          14
+        ],
+        "distance": 13,
+        "yaw": -0.6,
+        "pitch": 0.18
+      }
+    },
+    "scope_note": "Simplified runtime navigation boundaries; not a claim of globally exact Blender mesh collision.",
+    "height_grid": {
+      "origin": [
+        -85,
+        -85
+      ],
+      "cell_size": 0.25,
+      "width": 681,
+      "depth": 681,
+      "height_scale": 0.01,
+      "invalid_height": -32768,
+      "heights_i16_base64": "little-endian Int16, row-major z*width+x",
+      "blocked_u8_base64": "one UInt8 per grid sample; 0 walkable, 1 blocked; already expanded for capsule",
+      "blocked_expansion_radius": 0.26,
+      "cell_coverage_margin": 0.1767767,
+      "clearance_query_distance": 0.4367767
+    },
+    "tour": {
+      "duration_seconds": 40,
+      "points": [
+        {
+          "t": 0,
+          "position": [
+            0,
+            1.6,
+            28
+          ],
+          "target": [
+            0,
+            1.6,
+            0
+          ]
+        },
+        {
+          "t": 40,
+          "position": [
+            0,
+            1.6,
+            28
+          ],
+          "target": [
+            0,
+            1.6,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "navigation_rules": [
+    "All positions, bounds and portal normals are already in glTF Y-up world coordinates.",
+    "Colliders are solid barriers; do not encode the hollow main interior as one solid cylinder/AABB. Segment its walls and leave the real entrance gap.",
+    "Collider vertical overlap is tested against the character body. Floor height is evaluated independently from visible LOD.",
+    "Floor polygons override the bilinear ground height only inside their polygon; use priorities for steps/platforms.",
+    "Interior portal culling is conservative and disabled if no complete portal list is provided. Include all windows through which the room may be visible.",
+    "Ground outside its sampled extent or null samples blocks walking unless a real floor polygon supplies the height.",
+    "No navigation fields are inferred from the presentation filename. If navigation.enabled is absent/false or ground/floors are absent, only orbit mode is enabled.",
+    "height_grid takes priority over ground; its blocked mask is already expanded and is NOT dilated again. Four valid height samples interpolate height; the nearest grid sample supplies blocking."
+  ],
+  "asset_rules": [
+    "Uncompressed glTF2 GLB; no Draco or Meshopt external decoder; embedded textures only.",
+    "All tiers and zones share the same origin and coordinate axes; geometry is already intended for Film_Base.",
+    "Core contains continuous walkable visible ground and main structure. Interior is separately streamed near a portal.",
+    "Every quality must include core, interior, courtyard and distant; bytes and triangle counts are actual export values."
+  ],
+  "offline_policy": {
+    "embedded_quality": "mobile",
+    "embedded_zones": [
+      "core",
+      "interior",
+      "courtyard",
+      "distant"
+    ],
+    "decode": "one zone when requested; no startup decode of all four",
+    "higher_quality": "unavailable in the standalone HTML; use the complete local site for all four actual tiers"
+  },
+  "preferred_navigation": "height_grid; dimensions and cell size are always read from the actual runtime data",
+  "bounds_accepted_formats": [
+    {
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1,
+        1
+      ]
+    },
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "source_statistics_note": "draw_primitives before browser batching is static GLB content, not a measured per-frame draw call count.",
+  "version": "V7",
+  "material_families": [
+    "opaque",
+    "wood",
+    "bark",
+    "linen",
+    "wicker",
+    "ceramic",
+    "paper",
+    "leaf",
+    "plaster",
+    "metal",
+    "glass",
+    "light",
+    "ground",
+    "stone"
+  ],
+  "surface_textures": {
+    "source": "Original procedural material-scale tiles embedded in every relevant GLB",
+    "size_by_tier": {
+      "mobile": 256,
+      "standard": 512,
+      "high": 1024,
+      "ultra": 1024
+    },
+    "external_dependencies": [],
+    "gpu_reuse": "Content-addressed shared texture pool; reference counted when streaming zones are unloaded.",
+    "leaf_policy": "No new leaf bitmap in any tier. Original V5 base colours, geometry and evaluated corner normals are preserved.",
+    "native_portraits": {
+      "source_materials": [
+        "V7I_Portrait_00",
+        "V7I_Portrait_01",
+        "V7I_Portrait_02",
+        "V7I_Portrait_03"
+      ],
+      "source_recipe": "scripts/v7/rebuild_interior_v7.py:_portrait_material",
+      "texture_sizes": {
+        "mobile": 256,
+        "standard": 512,
+        "high": 512,
+        "ultra": 512
+      },
+      "encoding": "Original linear palette and ordered ellipse masks, 2x2 subpixel integration, standard sRGB PNG",
+      "uv_mapping": "Original object-local mesh bounds normalized X/Z; glTF UV=(X,1-Z), clamp-to-edge",
+      "base_color_factor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vertex_color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "roughness": "Exact native paper Principled value, .88 in this source",
+      "all_qualities": "All four canvas meshes and art images are included; no canvas decimation",
+      "source_images_used": false,
+      "scope": "First-party abstract coloured shapes, not screenshots or asserted exact character portraits"
+    }
+  },
+  "leaf_selection": {
+    "method": "Whole V5 leaves retained per botanical group, with stable rank or stable source-ID ordering",
+    "fractions": {
+      "mobile": 0.54,
+      "standard": 0.72,
+      "high": 0.88,
+      "ultra": 1
+    },
+    "scale": {
+      "mobile": 1.18,
+      "standard": 1.08,
+      "high": 1.025,
+      "ultra": 1
+    },
+    "collar_minimum": {
+      "mobile": 0.68,
+      "standard": 0.84,
+      "high": 0.95,
+      "ultra": 1
+    },
+    "closed_triangles_per_blade": {
+      "mobile": 12,
+      "standard": 12,
+      "high": 12,
+      "ultra": 12
+    },
+    "growth_constraint": "Measured V7 architecture_exclusions cap enlargement as a whole leaf. If this report is absent, no extra enlargement is applied. Native Master is unchanged."
+  },
+  "detail_tier_attribute": "v7_detail_tier:0 mobile,1 standard,2 high,3 ultra",
+  "runtime_lighting": {
+    "sources": "Native explicitly marked v7_runtime_light objects at saved base state",
+    "quality_limit": {
+      "mobile": 1,
+      "standard": 2,
+      "high": 4,
+      "ultra": 4
+    },
+    "scope": "Local unshadowed point approximation of fixed actual fixture locations; no outdoor draws, no claim of native area/GI fidelity"
+  },
+  "leaf_normals": "Preserve original evaluated V5 corner normals for existing leaves and source copies. Do not apply V6 thin-blade reshaping.",
+  "runtime_cost_note": "Only actual generated GLB counts are reported. Whole-leaf selection, prop-detail tiers, pixel budgets, frustum/distance culling and zone unloading are implemented; they are not device FPS benchmarks or universal 8K/60 guarantees.",
+  "golden_crown": {
+    "default_mix": 0,
+    "transition_seconds": 3,
+    "scope_flag": "glTF material.extras.main_tree_leaf=true",
+    "native_source_flag": "v7_main_tree_leaf on main-crown objects/materials",
+    "baseline": "V5 source palette/shape/normals; original tree and copied lower foliage",
+    "golden_state": "Golden base colour and restrained emission on all main-crown leaf primitives; nearby outdoor surfaces receive bounded analytical warm fill. Shrubs do not become golden.",
+    "limitations": [
+      "Web lighting is an artistic direct approximation, not native area lights, GI, volumetric glow, full day/night or weather.",
+      "Default GLB import is the saved original-colour base state; the browser toggle lives in supplied runtime code, native golden controls remain in .blend.",
+      "Golden crown is a user-authorised design extension, not verified official film appearance."
+    ],
+    "reduced_motion": "Transition becomes immediate when browser prefers-reduced-motion is reduce."
+  }
+}

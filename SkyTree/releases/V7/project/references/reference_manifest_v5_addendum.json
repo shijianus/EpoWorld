@@ -1,0 +1,807 @@
+{
+  "schema_version": "1.0",
+  "release_version": "V5",
+  "date": "2026-12-01",
+  "project": "SkyTree Blender Complete",
+  "document_role": "V5 的來源用途、設計授權、當前物件映射與實作邊界補充；不覆寫原始影視 manifest。",
+  "base_manifest": "reference_manifest.json",
+  "method_research": [
+    "references/METHOD_RESEARCH_V5.md",
+    "references/method_research_v5.json"
+  ],
+  "performance_document": "docs/V5_RENDERING_AND_PERFORMANCE.md",
+  "authorization_scope": {
+    "source": "使用者本輪 V5 指示",
+    "summary": "使用者明確要求減少雜亂枝條、降低卡頓、手機最低與 PC 普通／高／超高檔，並授權擺脫動畫外觀，自創溫暖漫畫氣氛及朝可玩場景發展。",
+    "evidence_class": "设计扩展",
+    "film_base_name_policy": "Film_Base 為相容既有預設和時間線保留的名稱，不表示 V5 造型與配色已按電影逐畫面還原。",
+    "third_party_asset_policy": "外部文章只提供方法；本輪沒有複製第三方場景、下載付費模型、貼圖或會員工程。"
+  },
+  "evidence_policy": {
+    "画面直接可见": "原片或已保留影視圖中實際可見的內容；沿用 base manifest 的編號、URL、時間碼和限制，不增加未取得的證據。",
+    "空间推定": "為三維背面、厚度、尺度、連接、地面和室內通行所作的工程重建。",
+    "设计扩展": "V5 原創漫畫枝葉、配色、分級資產、簡單導航及其他經授權的展示／互動實作。",
+    "technical_method_sources_are_film_evidence": false,
+    "new_film_frames_acquired_for_v5": false,
+    "official_dimensions_claimed": false,
+    "official_floorplan_claimed": false
+  },
+  "historical_film_evidence": {
+    "identity_status": "FM001 的電影報導歸屬已確認，具體樹名和正片時間碼未確認；天空樹為原任務用途判斷。",
+    "main_film_article": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+    "entrance_scope": "A18 的相容構件用於跨版本空間推定，並非已核實的電影 3 入口。",
+    "interior_scope": "A19—A21 提供家具／木作語彙；室內連接和完整戶型由本專案推定。",
+    "original_source_data": "原始圖片與 source_images 等來源欄位完整沿用 reference_manifest.json 及 references 內既有資料。",
+    "special_lights": {
+      "label": "依据剧情线索重建，具体灯光细节待原片核验。",
+      "secondary_story_url": "https://moegirl.uk/生命中的光",
+      "before_during_after_frames_verified": false,
+      "unknowns": [
+        "燈具外形",
+        "光色",
+        "數量",
+        "點亮次序",
+        "發生時段",
+        "實體花朵或樹形變化"
+      ],
+      "policy": "V5 美術授權不補足缺失的原片證據，也不改寫歷史未核實標籤。"
+    }
+  },
+  "native_production_evidence": {
+    "status": "applied_final_native_refinement_and_compositor",
+    "reports": [
+      "native_scene_v5.json",
+      "reports/v5/art_structure_v5.json",
+      "reports/v5/native_batches_v5.json",
+      "reports/v5/canopy_fullness_v5.json",
+      "reports/v5/native_presentation_v5.json"
+    ],
+    "blender_version": "4.3.2",
+    "scene_objects": 3691,
+    "mesh_objects": 2542,
+    "mesh_instance_polygons": 603324,
+    "unique_mesh_polygons": 414840,
+    "count_scope": "原生 Blender 物件／多邊形計數；不是匯出三角形、當幀 draw calls 或裝置 FPS。",
+    "production_seconds": 22.283,
+    "production_peak_rss_mib": 696.5,
+    "resource_scope": "該次原生建置程序的耗時與峰值 RSS；不是手機用量、顯存、開檔固定用量或即時幀率。",
+    "restored_input_inventory": "reports/v5/source_geometry_inventory.json",
+    "input_inventory_scope": "恢復的 V4 輸入盤點，不能拿來當 V5 最終物件清單。",
+    "production_stage_scope": "production_seconds / production_peak_rss_mib 描述初次整合程序；最後冠層／燈具修整為 final_refinement 的獨立程序，非同一次總耗時或裝置 FPS。",
+    "intermediate_v5_before_fullness": {
+      "objects": 3618,
+      "mesh_objects": 2470,
+      "mesh_instance_polygons": 602748,
+      "unique_mesh_polygons": 414264
+    },
+    "final_refinement": {
+      "fullness_report": "reports/v5/canopy_fullness_v5.json",
+      "presentation_report": "reports/v5/native_presentation_v5.json",
+      "production_seconds": 2.635,
+      "production_peak_rss_mib": 592.5
+    },
+    "compositor_finish": {
+      "node": "V5_Comic_Edge_Finish",
+      "method": "ANISOTROPIC_KUWAHARA",
+      "size_pixels": 3,
+      "mix": 1,
+      "before_glare": true,
+      "ai_generated": false,
+      "scope": "Native finishing only; GLB and WebGL remain unfiltered real geometry."
+    }
+  },
+  "current_object_mappings": [
+    {
+      "id": "V5-CROWN",
+      "component": "有主次的原創漫畫冠層",
+      "evidence_class": "设计扩展",
+      "collections": [
+        "TREE_STRUCTURE",
+        "TREE_FOLIAGE"
+      ],
+      "objects_or_patterns": [
+        "V5_Canopy_Assembly",
+        "V5_CrownSupport_*",
+        "V5_CrownWind_*",
+        "V5_CrownBranches_*",
+        "V5_CrownLeaves_*",
+        "V5_TerminalLeaves"
+      ],
+      "actual_counts": {
+        "lobes": 18,
+        "lower_lobes": 11,
+        "middle_lobes": 4,
+        "top_lobes": 3,
+        "closed_leaves": 10528,
+        "crown_objects_including_guides": 85,
+        "crown_mesh_objects": 66,
+        "wind_guides": 18,
+        "assembly_parent": 1,
+        "controlled_medium_branches": 73,
+        "short_leaf_bearing_stems": 752,
+        "leaf_vertices_each": 8,
+        "leaf_triangles_each": 12,
+        "leaf_triangle_total": 126336
+      },
+      "construction": "每冠瓣從有嵌入接點的支撐連到有限的中枝和短葉梗；葉基部附著於真實梗體，明確減少同尺度細枝噪聲。",
+      "stable_attributes": [
+        "v5_leaf_id",
+        "v5_leaf_group",
+        "v5_leaf_role",
+        "v5_leaf_center",
+        "v5_leaf_base"
+      ],
+      "lod_rule": "以穩定 ID 保留／刪除整片葉；不拆掉留下葉片的個別三角面。",
+      "reports": [
+        "reports/v5/art_structure_v5.json",
+        "reports/v5/canopy_fullness_v5.json"
+      ],
+      "method_source_ids": [
+        "V5M01",
+        "V5M02",
+        "V5M05",
+        "V5M06",
+        "V5M07"
+      ],
+      "film_identity_claim": false,
+      "final_position_policy": "初次冠瓣配方保留來源身份；最終葉片／短梗位置以當前 Master 及 canopy_fullness_v5.json 為準。"
+    },
+    {
+      "id": "V5-PRIMARY-TERMINALS",
+      "component": "11 處既有粗枝末端的漸細收束",
+      "evidence_class": "设计扩展",
+      "collections": [
+        "TREE_STRUCTURE",
+        "TREE_FOLIAGE"
+      ],
+      "objects_or_patterns": [
+        "V5_PrimaryTip_*",
+        "V5_TerminalLeaves"
+      ],
+      "existing_main_wood": "SkyTree_MainTrunk_Hollow",
+      "primary_endpoint_count": 11,
+      "paired_continuations_per_endpoint": 2,
+      "attached_terminal_leaves_per_endpoint": 28,
+      "attached_terminal_leaves_total": 308,
+      "construction": "新短分叉從原端蓋內嵌接出並漸細；原主幹、根和 11 條主枝木體幾何未修改。木接點和葉基部接觸是刻意的生長連接。",
+      "current_source_mapping": "reports/v5/art_structure_v5.json 的 primary_terminal_connections 包含逐端點、實際端蓋、嵌入根點、終點及葉數。",
+      "history_policy": "V4 的 20 條末梢紀錄屬歷史版本；V5 已替換為本欄所列 11 處成對連接，不混用兩版計數。",
+      "global_zero_intersection_claim": false
+    },
+    {
+      "id": "V5-PALETTE-SEASONS",
+      "component": "暖木與青綠葉層的原創色彩、季節及局部風動",
+      "evidence_class": "设计扩展",
+      "control": "ENV_Control",
+      "materials_or_nodes": [
+        "V5_Crown_Wood",
+        "V5_Authored_Palette",
+        "Leaf_Main",
+        "Leaf_Light",
+        "Leaf_Shade",
+        "Ground_Grass",
+        "Grass_Blade",
+        "Grass_Tip"
+      ],
+      "native_connections": [
+        "season_phase 驅動季節 RGB",
+        "葉基部局部季節尺寸 Shape Keys",
+        "18 個冠層風動支點",
+        "wind_strength 與 wind_direction 驅動葉尖微動",
+        "既有 snow_cover 與向上法線霜色網路"
+      ],
+      "winter_boundary": "葉冠霜色是表面著色，不是物理厚積雪；保留的屋頂／根／地面雪幾何另屬原有場景。",
+      "method_source_ids": [
+        "V5M07",
+        "V5M08"
+      ],
+      "report": "reports/v5/art_structure_v5.json",
+      "reports": [
+        "reports/v5/art_structure_v5.json",
+        "reports/v5/canopy_fullness_v5.json"
+      ],
+      "final_palette_policy": "最後葉色以 canopy_fullness_v5.json 的 material_changes 及實際原生驅動為準；覆霜網路保留。"
+    },
+    {
+      "id": "V5-INHERITED-SPACE",
+      "component": "主木體、樹屋、入口與主要室內",
+      "evidence_class": "空间推定",
+      "collections": [
+        "TREE_STRUCTURE",
+        "TREEHOUSE",
+        "INTERIOR",
+        "TERRAIN_PATHS"
+      ],
+      "objects_or_patterns": [
+        "SkyTree_MainTrunk_Hollow",
+        "V4_Shared_Entry_Window00_Joinery",
+        "V4_Entry_Finish_Threshold",
+        "V4_Floor_Plank_*",
+        "V3_Entry_Step_*",
+        "V3_Entry_Connected_Landing",
+        "Road_Ring_Continuous"
+      ],
+      "scope": "V5 美術模組保留主幹／根、建築與室內幾何位置、共享門窗接點、家具、相機及路線。部分屋面／平台物件在獨立批次步驟改為同位置的可編輯網格島。",
+      "historical_sources": [
+        "A18",
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "source_policy": "這些編號提供歷史構件語彙，完整三維戶型和連接仍是工程推定。",
+      "upper_circulation": "既有高處樹屋凹室不等於已建立完整可步行的上層連通路線。",
+      "reports": [
+        "reports/v5/art_structure_v5.json",
+        "reports/v5/native_batches_v5.json",
+        "reports/v4/interior_refinement_v4.json"
+      ]
+    },
+    {
+      "id": "V5-NATIVE-BATCHES",
+      "component": "可編輯屋面／平台與草叢合批",
+      "evidence_class": "设计扩展",
+      "objects_or_patterns": [
+        "V5_Batch_*"
+      ],
+      "metadata": [
+        "v5_source_island",
+        "v5_batch_kind",
+        "v5_semantics"
+      ],
+      "batches_created": 79,
+      "donor_objects_consolidated": 1567,
+      "retained_live_near_grass": 80,
+      "grass_cell_size_m": 12.0,
+      "editing_policy": "保留原分離網格島、來源名稱和可相容的 Bevel；不是焊成不可拆的整棵樹。",
+      "animation_tradeoff": "其餘被合批的普通草使用實際第 1 幀姿態以減少原生依賴；季節材質仍連接。",
+      "report": "reports/v5/native_batches_v5.json",
+      "method_source_ids": [
+        "V5M05",
+        "V5M06"
+      ]
+    },
+    {
+      "id": "V5-CROWN-FULLNESS",
+      "component": "同葉數的冠層厚度與立體折面修整",
+      "evidence_class": "设计扩展",
+      "status": "applied",
+      "module": "scripts/v5/refine_canopy_fullness.py",
+      "report": "reports/v5/canopy_fullness_v5.json",
+      "collections": [
+        "TREE_FOLIAGE"
+      ],
+      "objects_or_patterns": [
+        "V5_CrownLeaves_*",
+        "V5_CrownBranches_*",
+        "V5_TerminalLeaves"
+      ],
+      "leaf_count_before": 10528,
+      "leaf_count_after": 10528,
+      "new_leaves": 0,
+      "new_objects": 0,
+      "new_core_shells_or_spheres": 0,
+      "unchanged_leaf_triangles": 126336,
+      "short_stems_vertically_spread": 730,
+      "construction": "加寬並強化實體葉的三維折面，將冠瓣短梗向上下展開以連接中上層輪廓；葉基部與其實際短梗使用相同分段位移，不把葉移離梗體。",
+      "preserved": "穩定葉ID/group/role、葉拓撲、材質索引、風動父級、季節／微風Shape Keys、覆霜網路；主幹、樹屋、開口和室內位置不變。",
+      "lod_metadata": "已重算最終本地座標的 v5_leaf_center 與 v5_leaf_base，分檔可沿用穩定身份。",
+      "film_evidence": false
+    },
+    {
+      "id": "V5-FIXTURE-PRESENTATION",
+      "component": "實際木體上的特殊燈具支撐與日間補光",
+      "evidence_class": "设计扩展",
+      "status": "applied",
+      "module": "scripts/v5/refine_native_presentation.py",
+      "report": "reports/v5/native_presentation_v5.json",
+      "collections": [
+        "SPECIAL_LIGHTS",
+        "ENV_SKY_WEATHER"
+      ],
+      "objects_or_patterns": [
+        "SPECIAL_Lamp_*",
+        "SPECIAL_Crown_Light_*",
+        "V5_Lamp_Hanger_*",
+        "V5_Daylight_Readability_Fill"
+      ],
+      "existing_lamps_reanchored": 72,
+      "new_hangers": 72,
+      "new_direct_daylight_fill": 1,
+      "real_lights_follow_existing_animation": true,
+      "daylight_controls": [
+        "ENV_Control.time_of_day",
+        "ENV_Control.cloud_amount"
+      ],
+      "scope": "原生特殊燈光系統；低強度補光是實際直接光，不是烘焙GI或完整動態間接照明。",
+      "special_state_evidence": "依据剧情线索重建，具体灯光细节待原片核验。",
+      "film_evidence": false
+    },
+    {
+      "id": "V5-NATIVE-COMIC-FINISH",
+      "component": "原生可切換漫畫合成收尾",
+      "evidence_class": "设计扩展",
+      "status": "saved_in_native_source",
+      "module": "scripts/v5/install_comic_finish.py",
+      "report": "native_scene_v5.json:compositor_finish",
+      "nodes": [
+        "V5_Comic_Edge_Finish",
+        "V5_Comic_Finish_Mix"
+      ],
+      "node_type": "CompositorNodeKuwahara",
+      "variation": "ANISOTROPIC",
+      "size_pixels": 3,
+      "uniformity": 2,
+      "sharpness": 0.72,
+      "eccentricity": 0.65,
+      "use_high_precision": true,
+      "control": {
+        "name": "ENV_Control.illustration_finish",
+        "min": 0,
+        "max": 1,
+        "default": 1
+      },
+      "placement": "實際Render Layers影像 → 原像素／Kuwahara混合 → 原有Glare等下游節點。",
+      "zero_behavior": "0繞過本濾鏡，原有下游Glare仍保留；不代表關閉全部合成器。",
+      "scope": "只處理使用合成器的原生成圖；幾何不變，GLB／WebGL不套用，Workbench結構生產停用合成器。",
+      "ai_generated_assets": false,
+      "oidn_used": false,
+      "optix_used": false,
+      "method_source_ids": [
+        "V5M09",
+        "V5M10"
+      ],
+      "boundary": "確定性影像處理不增加物理採樣，不承諾完全無損細節；成本依畫幅與設定而變。"
+    }
+  ],
+  "retired_object_mapping_policy": {
+    "retired_v4_patterns": [
+      "V4_LeafShoot_*",
+      "V4_BranchHierarchy_*",
+      "V4_Crown_Bough_*",
+      "V4_Primary_Tip_Fork_*"
+    ],
+    "current_mapping": "以本 addendum 的 current_object_mappings 及 V5 實際生產報告為準。",
+    "notice": "原 base manifest 的 components 與 V4 addendum 留作來源沿革，不能據其舊前綴聲稱那些物件仍存在於 V5；不改動其原始影視證據。"
+  },
+  "runtime_and_navigation_scope": {
+    "evidence_class": "设计扩展",
+    "quality_keys": [
+      "mobile",
+      "standard",
+      "high",
+      "ultra"
+    ],
+    "zones": [
+      "core",
+      "interior",
+      "courtyard",
+      "distant"
+    ],
+    "geometry_export_module": "scripts/v5/export_runtime.py",
+    "actual_export_counts_source": "reports/v5/runtime_asset_report.json",
+    "actual_manifest_source": "runtime/runtime_manifest.json",
+    "runtime_counts": {
+      "mobile": {
+        "complete_glb": "exports/SkyTree_Mobile.glb",
+        "whole_model": {
+          "bytes": 6625500,
+          "triangles": 164594,
+          "vertices": 194637,
+          "draw_primitives": 174,
+          "mesh_nodes": 169,
+          "sha256": "e3288aa1313eedbf44c3b542f25503c137e3f8f7968107a11c48044e515bde01"
+        },
+        "retained_leaves": 2319,
+        "zones": {
+          "core": {
+            "url": "/runtime/mobile/core.glb",
+            "bytes": 3215276,
+            "triangles": 89643,
+            "vertices": 94387,
+            "draw_primitives": 32,
+            "mesh_nodes": 32,
+            "sha256": "77f83ceb0e189f5c1f18da5dbca7add1eb0ce30ace960c680f45ab40b7820e7e"
+          },
+          "interior": {
+            "url": "/runtime/mobile/interior.glb",
+            "bytes": 1573848,
+            "triangles": 25567,
+            "vertices": 50529,
+            "draw_primitives": 5,
+            "mesh_nodes": 4,
+            "sha256": "8b208ca19b56fb7467c38793b01361fc9cb89eaae6fe9c0731b57ec015eb2a04"
+          },
+          "courtyard": {
+            "url": "/runtime/mobile/courtyard.glb",
+            "bytes": 1684508,
+            "triangles": 44638,
+            "vertices": 46925,
+            "draw_primitives": 95,
+            "mesh_nodes": 91,
+            "sha256": "21656730a655af9679a2ce21639ef8d261d7c9c67062dedef1df25ba578cb92b"
+          },
+          "distant": {
+            "url": "/runtime/mobile/distant.glb",
+            "bytes": 151916,
+            "triangles": 4746,
+            "vertices": 2796,
+            "draw_primitives": 42,
+            "mesh_nodes": 42,
+            "sha256": "c442cffe6cad64819bece226d0767d1731366f74e6ca7e45989ba569ff77bdae"
+          }
+        },
+        "production_seconds": 9.056
+      },
+      "standard": {
+        "complete_glb": "exports/SkyTree_Standard.glb",
+        "whole_model": {
+          "bytes": 13392792,
+          "triangles": 376060,
+          "vertices": 389579,
+          "draw_primitives": 213,
+          "mesh_nodes": 197,
+          "sha256": "7a0076f5748701c070a49b1031261dfbaa88de97359638bd3e9fc6bf9c27fa6d"
+        },
+        "retained_leaves": 5267,
+        "zones": {
+          "core": {
+            "url": "/runtime/standard/core.glb",
+            "bytes": 6853180,
+            "triangles": 206644,
+            "vertices": 199093,
+            "draw_primitives": 37,
+            "mesh_nodes": 32,
+            "sha256": "95ad53f48a432ada7df40cc10e6c52faab32bc02dc9bbaf7fdd9776d4c2a9d2e"
+          },
+          "interior": {
+            "url": "/runtime/standard/interior.glb",
+            "bytes": 2105012,
+            "triangles": 33436,
+            "vertices": 67752,
+            "draw_primitives": 7,
+            "mesh_nodes": 4,
+            "sha256": "1eb95c2c266c6de1c18698f401da998fe0833b40980cc0d8b6e97236a777187a"
+          },
+          "courtyard": {
+            "url": "/runtime/standard/courtyard.glb",
+            "bytes": 4038976,
+            "triangles": 119902,
+            "vertices": 113700,
+            "draw_primitives": 126,
+            "mesh_nodes": 118,
+            "sha256": "928767dc4065f91e358f8c3f323e25d3176ea7a74e673babb0f2ea0c5f588085"
+          },
+          "distant": {
+            "url": "/runtime/standard/distant.glb",
+            "bytes": 396012,
+            "triangles": 16078,
+            "vertices": 9034,
+            "draw_primitives": 43,
+            "mesh_nodes": 43,
+            "sha256": "2f83798f89666599714407ffc033a21a43fe437a4d4cab76d336a77561494b13"
+          }
+        },
+        "production_seconds": 9.771
+      },
+      "high": {
+        "complete_glb": "exports/SkyTree_High.glb",
+        "whole_model": {
+          "bytes": 23470472,
+          "triangles": 677566,
+          "vertices": 670904,
+          "draw_primitives": 214,
+          "mesh_nodes": 198,
+          "sha256": "746253ca8740d533ef41dea114c352bfff217713ed24aee14f7b5d7e0a343646"
+        },
+        "retained_leaves": 8007,
+        "zones": {
+          "core": {
+            "url": "/runtime/high/core.glb",
+            "bytes": 11411412,
+            "triangles": 351672,
+            "vertices": 324500,
+            "draw_primitives": 37,
+            "mesh_nodes": 32,
+            "sha256": "a84361d88fac198033aa6642277ebf2d2bb8d5c890693f472d55cb8b00f78db3"
+          },
+          "interior": {
+            "url": "/runtime/high/interior.glb",
+            "bytes": 4202100,
+            "triangles": 60970,
+            "vertices": 129139,
+            "draw_primitives": 7,
+            "mesh_nodes": 4,
+            "sha256": "314c1c9636552900f53b2454d6b2a4ca690554ce9dc37a825ee7bb87bb78eaf3"
+          },
+          "courtyard": {
+            "url": "/runtime/high/courtyard.glb",
+            "bytes": 6846144,
+            "triangles": 220009,
+            "vertices": 192454,
+            "draw_primitives": 127,
+            "mesh_nodes": 119,
+            "sha256": "9d40685347dc78bc83203c3e2029fcb841850b56442e86ea649ea43912e6f1db"
+          },
+          "distant": {
+            "url": "/runtime/high/distant.glb",
+            "bytes": 1010836,
+            "triangles": 44915,
+            "vertices": 24811,
+            "draw_primitives": 43,
+            "mesh_nodes": 43,
+            "sha256": "44ce00734231f7d9ed703e34dab0fcb58d4541344fae98ef972ac40b0b7e75c4"
+          }
+        },
+        "production_seconds": 13.266
+      },
+      "ultra": {
+        "complete_glb": "exports/SkyTree_Ultra.glb",
+        "whole_model": {
+          "bytes": 39945416,
+          "triangles": 1176270,
+          "vertices": 1105635,
+          "draw_primitives": 214,
+          "mesh_nodes": 198,
+          "sha256": "6a0ade6a853c9f8e98cec27b3e6e31fe83cee6c4708168209c7ba1083d64b66a"
+        },
+        "retained_leaves": 10528,
+        "zones": {
+          "core": {
+            "url": "/runtime/ultra/core.glb",
+            "bytes": 17977312,
+            "triangles": 533917,
+            "vertices": 476806,
+            "draw_primitives": 37,
+            "mesh_nodes": 32,
+            "sha256": "1500daf7746d3520305ba3a478414fa5f0578cdbda74c8c43a127cbd9fa7c1ea"
+          },
+          "interior": {
+            "url": "/runtime/ultra/interior.glb",
+            "bytes": 7013152,
+            "triangles": 98346,
+            "vertices": 217880,
+            "draw_primitives": 7,
+            "mesh_nodes": 4,
+            "sha256": "208caecf2f8b4bb7ef59a85caa815781ae98127446ab28223dcdb705067e0812"
+          },
+          "courtyard": {
+            "url": "/runtime/ultra/courtyard.glb",
+            "bytes": 12802920,
+            "triangles": 444447,
+            "vertices": 357085,
+            "draw_primitives": 127,
+            "mesh_nodes": 119,
+            "sha256": "29ff132517c0144bb705b9bfa8cfcfc7da9a94f1ae40950d6ea4ef3ee14bf908"
+          },
+          "distant": {
+            "url": "/runtime/ultra/distant.glb",
+            "bytes": 2152380,
+            "triangles": 99560,
+            "vertices": 53864,
+            "draw_primitives": 43,
+            "mesh_nodes": 43,
+            "sha256": "58d2f7d55ec93fa222b2351300c1c8eeee7eadb3f05f95d2abb19a2d4853e6de"
+          }
+        },
+        "production_seconds": 15.578
+      }
+    },
+    "runtime_counts_policy": "四檔均已實際生成；whole_model 為完整 GLB 內容統計，zones 為分區檔案統計，primitive 不等於當幀 draw calls。",
+    "fps_targets": {
+      "mobile": 30,
+      "standard": 60,
+      "high": 60,
+      "ultra": 60
+    },
+    "measured_device_fps": null,
+    "fps_policy": "target_fps 是設計預算。沒有對任意手機／PC、即時 8K 60 fps 或全場景穩定幀率作保證。",
+    "rendering": "自製 WebGL 2、空間批次／實例、視錐及距離剔除、分區載入、有限陰影與明暗近似。沒有通用遮擋或連續幾何誤差 LOD 的完成聲明。",
+    "native_features_boundary": "原生季節、風動、天氣、世界、體積、合成器及全部材質動畫以 .blend 為準；目前 GLB／WebGL 為未套原生合成濾鏡的靜態基準三維幾何，不執行原生風動。",
+    "navigation": {
+      "module": "scripts/v5/build_navigation.py",
+      "generated_data": "runtime/navigation.json",
+      "production_report": "reports/v5/navigation_build.json",
+      "execution_evidence_policy": "共用導航已從實際載入場景完成採樣；下列數據來自 reports/v5/navigation_build.json，不是全場景通行或碰撞驗收。",
+      "coordinate_transform": "Blender(x,y,z)->glTF(x,z,-y)",
+      "origin": [
+        -85.0,
+        -85.0
+      ],
+      "cell_size_m": 0.25,
+      "width": 681,
+      "depth": 681,
+      "height_scale_m": 0.01,
+      "height_encoding": "little-endian int16 base64",
+      "invalid_height": -32768,
+      "body_height_m": 1.8,
+      "eye_height_m": 1.6,
+      "radius_m": 0.26,
+      "step_height_m": 0.3,
+      "walk_speed_m_s": 2.2,
+      "cell_coverage_margin_m": 0.1767766953,
+      "effective_surface_query_distance_m": 0.4367766953,
+      "blocked_mask_policy": "已含半徑及格覆蓋餘量；前端最近格查詢不再重複膨脹。",
+      "ground_policy": "只採實際地形、道路、入口台階／平台／門檻及室內地板；不用桌面或屋頂當地面。",
+      "solid_policy": "採實際障礙表面距離與逐物件水平射線奇偶判定，不用實心圓柱封住中空房間。草葉和小裝飾排除。",
+      "interior_load_distance_m": 18,
+      "interior_unload_distance_m": 28,
+      "portal_occlusion_enabled": false,
+      "tour": {
+        "source_camera": "FP_Start",
+        "source_frames": [
+          5001,
+          7400
+        ],
+        "sample_stride_frames": 15,
+        "duration_seconds": 40,
+        "target_distance_m": 12
+      },
+      "limitations": [
+        "單高度場而非完整物理引擎",
+        "保守餘量可能縮窄入口或室內窄通道",
+        "有限身體高度採樣與開放網格內外判定有近似",
+        "不提供堆疊樓層、跳躍、蹲伏或剛體推動",
+        "相機導覽與玩家行走模式分開",
+        "移動家具或建築後須重建導航"
+      ],
+      "production_status": "built_from_loaded_scene",
+      "actual_production": {
+        "ground_source_objects": 33,
+        "obstacle_source_objects": 416,
+        "finite_height_cells": 463761,
+        "blocked_cells": 7109,
+        "walkable_cells": 456652,
+        "tour_sample_count": 161,
+        "portal_count": 5,
+        "portal_list_complete": true,
+        "navigation_file_bytes": 1874785,
+        "production_seconds": 10.457
+      }
+    },
+    "runtime_production_seconds": 48.72,
+    "native_master_modified_by_export": false,
+    "runtime_counts_status": "produced_actual_assets",
+    "browser_native_wind_enabled": false,
+    "native_compositor_applied_in_browser": false,
+    "media_production_configuration": {
+      "status": "production_configuration_not_completion_claim",
+      "completion_source": "render_production_v5.json:items",
+      "keys": {
+        "engine": "CYCLES",
+        "samples": 48,
+        "native_illustration_finish": true
+      },
+      "presets": {
+        "engine": "CYCLES",
+        "samples": 12,
+        "native_illustration_finish": true
+      },
+      "states": {
+        "engine": "CYCLES",
+        "samples": 8,
+        "native_illustration_finish": true
+      },
+      "walk": {
+        "engine": "BLENDER_WORKBENCH",
+        "duration_seconds": 20,
+        "width": 1280,
+        "height": 720,
+        "output_fps": 12,
+        "native_route_seconds": 40,
+        "speed_ratio": 2,
+        "native_compositor": false
+      },
+      "structure8k": {
+        "engine": "BLENDER_WORKBENCH",
+        "width": 7680,
+        "height": 4320,
+        "native_compositor": false
+      },
+      "oidn_used": false,
+      "optix_used": false
+    }
+  },
+  "method_sources": [
+    {
+      "id": "V5M01",
+      "author": "Godot Engine contributors",
+      "title": "Mesh level of detail (LOD)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html",
+      "role": "螢幕尺度、離散 LOD 與誤差界限的分工",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M02",
+      "author": "Godot Engine contributors",
+      "title": "Visibility ranges (HLOD)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html",
+      "role": "整組遠景替換、遲滯與批次成本",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M03",
+      "author": "Godot Engine contributors",
+      "title": "Optimizing 3D performance",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/optimizing_3d_performance.html",
+      "role": "視錐、遮擋、材質與提交工作分開計算",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M04",
+      "author": "Godot Engine contributors",
+      "title": "Occlusion culling",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html",
+      "role": "保守遮擋體與真門窗／葉縫的界線",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M05",
+      "author": "Godot Engine contributors",
+      "title": "MultiMesh",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_multimesh.html",
+      "role": "GPU instancing 及空間批次的可見性取捨",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M06",
+      "author": "Godot Engine contributors",
+      "title": "GPU optimization",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "role": "頂點、片元、狀態切換、透明重疊和陰影成本",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M07",
+      "author": "Rick Hoppmann / Tiny Worlds",
+      "title": "My Stylized Foliage Workflow",
+      "url": "https://tinyworlds.artstation.com/blog/VY13/my-stylized-foliage-workflow",
+      "role": "輪廓、寬面明暗與材質可讀性；本案原創轉譯",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M08",
+      "author": "Andy Goralczyk / Blender Studio",
+      "title": "Sprite Fright Master Class: Lighting & Rendering",
+      "url": "https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/",
+      "role": "暖主光、偏冷填色、局部對比與背景層次；本案原創轉譯",
+      "access_note": "直接開頁在研究時回傳 HTTP 402；使用官方搜尋索引返回的文章本文，未取得會員資產。",
+      "film_evidence": false
+    },
+    {
+      "id": "V5M09",
+      "author": "Blender Foundation / Blender documentation contributors",
+      "title": "Kuwahara Node — Blender 4.3 Manual",
+      "url": "https://docs.blender.org/manual/en/4.3/compositing/types/filter/kuwahara.html",
+      "role": "原生保留邊緣的影像平滑／方向性筆觸方法；本案3px等數值來自實際安裝腳本。",
+      "film_evidence": false,
+      "access_note": "直接開頁HTTP402；官方搜尋索引返回本文，版本4.3。"
+    },
+    {
+      "id": "V5M10",
+      "author": "Blender Foundation / Blender documentation contributors",
+      "title": "CompositorNodeKuwahara — Blender Python API 4.3",
+      "url": "https://docs.blender.org/api/4.3/bpy.types.CompositorNodeKuwahara.html",
+      "role": "4.3的variation、uniformity、sharpness、eccentricity與use_high_precision介面參考。",
+      "film_evidence": false,
+      "access_note": "直接開頁HTTP402；官方搜尋索引返回本文，版本4.3。"
+    }
+  ],
+  "known_boundaries": [
+    "V5 的新造型與配色是獲授權的原創漫畫改編，不是電影逐畫面還原。",
+    "原片樹名、完整戶型、背面、官方尺度及點燈細節的歷史缺項仍存在。",
+    "枝根嵌接與葉基部接合是刻意的連接，不作整場零交叉保證。",
+    "上層凹室不是完整上層通行系統；簡單地面導航也不是通用遊戲物理。",
+    "冬季葉冠霜色不等於物理厚積雪；原降水排除區也不是通用屋頂碰撞。",
+    "建置計數與程序用量不能換算成通用裝置 FPS；沒有即時 8K 60 fps 的實測聲明。",
+    "本文只新增文檔，不執行環境檢查、獨立驗收、重新開啟或效能測試。",
+    "原生漫畫收尾是可關閉的確定性合成濾鏡；不改原始幾何，不套到GLB／WebGL，不使用OIDN／OptiX，也不生成AI圖像資產。"
+  ],
+  "reproduction_order": [
+    "scripts/v5/integrate_v5.py (checkpoints/09_V4_Before_V5.blend)",
+    "scripts/v5/finalize_native_v5.py",
+    "scripts/v5/install_comic_finish.py",
+    "scripts/v5/produce_navigation.py",
+    "scripts/v5/export_runtime.py",
+    "scripts/v5/produce_media.py"
+  ]
+}

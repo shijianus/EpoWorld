@@ -1,0 +1,45 @@
+{
+  "release_version": "V7",
+  "source": "../SkyTree_Local_Viewer.html",
+  "method": "Exact byte-for-byte copy of the final self-contained viewer",
+  "html_size_bytes": 27467583,
+  "html_sha256": "d21544b0e296d6054d68feb55397854148e04abe60d0c009546f2136be8191e2",
+  "external_dependencies": [],
+  "embedded_quality": "mobile",
+  "embedded_zones": [
+    {
+      "zone": "core",
+      "path": "runtime/mobile/core.glb",
+      "url": "/runtime/mobile/core.glb",
+      "size_bytes": 13327460,
+      "sha256": "8973110f2fb40d1e73b6d93aff15b2636d4b1ce7c3045540dfabd7eac44bcb77",
+      "triangles": 350193
+    },
+    {
+      "zone": "interior",
+      "path": "runtime/mobile/interior.glb",
+      "url": "/runtime/mobile/interior.glb",
+      "size_bytes": 2085624,
+      "sha256": "9d103717e91128a479d8e1a221e376f9cead287352d1bb0549949fb747b24d74",
+      "triangles": 23626
+    },
+    {
+      "zone": "courtyard",
+      "path": "runtime/mobile/courtyard.glb",
+      "url": "/runtime/mobile/courtyard.glb",
+      "size_bytes": 3437956,
+      "sha256": "864911a6df4108d1f44a018ef1ff08668c8efd5d55a27cad3a621f607a58eaf9",
+      "triangles": 44638
+    },
+    {
+      "zone": "distant",
+      "path": "runtime/mobile/distant.glb",
+      "url": "/runtime/mobile/distant.glb",
+      "size_bytes": 275212,
+      "sha256": "8df9f2ca997b297f0e9a9948424bc6b3ed94a2f7603e758c4bf7f3aac99e2589",
+      "triangles": 4746
+    }
+  ],
+  "embedded_glb_bytes": 19126252,
+  "runtime_manifest_sha256": "69eb29f91f58feee3214b5c585ce56cafda1a8cf6b6e6e81c158f761cd4fdc80"
+}

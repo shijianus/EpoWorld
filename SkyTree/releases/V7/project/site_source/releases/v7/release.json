@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "version": "V7",
+  "title": "天空樹 V7 · 繁冠金葉・原作室內",
+  "released_date": "2026-12-01",
+  "release_timezone": "America/Los_Angeles",
+  "status": "prepared",
+  "summary": "回復指定的 V5 葉片形狀與常態材質，補足主分叉以下的連續低冠；室內依《誰動了神奇筆》同集三張原圖重建，全部主樹葉片可切換金色發光。",
+  "changes": [
+    "從真正 V5 工程開始，保留 10,528 片原葉；複用原葉和短枝增加 23,261 片，分為 35 個完整枝群及 132 個貼近實際主枝外表面的完整短梢，合計 33,789 片。",
+    "以《誰動了神奇筆》TV007–TV009 的棕褐沙發、展示櫃、厚木桌、綠椅、牆板、低邊櫃與石板地面建立主活動室；保持來源版本區分。",
+    "全部原冠與新增低冠連接金黃材質與 Emission；同步原生 Area Light 照亮周邊，合成器 Glare 另行控制。",
+    "每檔輸出實際幾何，按穩定短枝分組保留整片閉合 V5 葉；低冠提高保留比例，家具細節和非葉材質紋理分檔。",
+    "本版媒體只列入同時匹配最終 Master 與 native_scene_v7.json 哈希的完成項目；目前為 28 個紀錄。ZIP 收入完整工程、四檔匯出、離線 HTML 與完整網站源碼。",
+    "完成媒體：6 張 1920×1080 主視角、10 張預設對比、4 段影片、2 張原生 8K 靜圖；下表只列本版實際完成項目。"
+  ],
+  "issues": [
+    {
+      "id": "LEAF-07",
+      "title": "回復指定 V5 葉型並把覆蓋下延",
+      "status": "implemented",
+      "problem": "上一版葉型偏離使用者指定外觀，主分叉附近仍顯得露空。",
+      "cause": "變更葉片造型、只以數量或枝端密度衡量完成度；部分補葉位於可見大木枝後方，沒有覆到它的外表面。",
+      "fix": "從真正 V5 工程開始，保留 10,528 片原葉；複用原葉和短枝增加 23,261 片，分為 35 個完整枝群及 132 個貼近實際主枝外表面的完整短梢，合計 33,789 片。",
+      "prevention": "指定回復版本時使用其實際資產；可見枝槽從主枝軸線定位後投射到當前木面，保留附著短梢與來源記錄，避免在木枝背後盲目加葉。低畫質逐短枝保持最低覆蓋。",
+      "evidence": [
+        {
+          "label": "V7 冠層構建",
+          "path": "/releases/v7/evidence/reports/v7/canopy_v7.json",
+          "package_path": "reports/v7/canopy_v7.json",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "ROOM-07",
+      "title": "主活動室依同集原片三視角重建",
+      "status": "implemented",
+      "problem": "室內陳列偏離原作，額外裝飾沒有同一組畫面依據。",
+      "cause": "把不同版本和外部場景的裝飾語言混成一間屋子，掩蓋了原片家具關係。",
+      "fix": "以《誰動了神奇筆》TV007–TV009 的棕褐沙發、展示櫃、厚木桌、綠椅、牆板、低邊櫃與石板地面建立主活動室；保持來源版本區分。",
+      "prevention": "新增可見家具先列出原圖編號與用途；看不見的背面、尺寸及與 V5 圓形樹腔的接合標為工程推定。",
+      "evidence": [
+        {
+          "label": "室內構建",
+          "path": "/releases/v7/evidence/reports/v7/interior_v7.json",
+          "package_path": "reports/v7/interior_v7.json",
+          "available": true
+        },
+        {
+          "label": "原片映射",
+          "path": "/releases/v7/evidence/references/reference_mapping_v7.json",
+          "package_path": "references/reference_mapping_v7.json",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "GOLD-07",
+      "title": "全部主樹葉片參與金色發光",
+      "status": "implemented",
+      "problem": "以分散的小燈點表示特殊狀態，未符合全冠金色發光的明確要求。",
+      "cause": "把不完整的二手情節線索當成視覺限制，沒有把使用者要求接到全部葉片。",
+      "fix": "全部原冠與新增低冠連接金黃材質與 Emission；同步原生 Area Light 照亮周邊，合成器 Glare 另行控制。",
+      "prevention": "區分使用者指定效果與電影畫面證據；逐項列明葉色、自發光、實際照明和輝光的實作，不以少數燈具替代全冠。",
+      "evidence": [
+        {
+          "label": "全冠材質與照明",
+          "path": "/releases/v7/evidence/reports/v7/canopy_v7.json",
+          "package_path": "reports/v7/canopy_v7.json",
+          "available": true
+        },
+        {
+          "label": "完成媒體",
+          "path": "/releases/v7/evidence/reports/v7/completed_delivery_media.json",
+          "package_path": "reports/v7/completed_delivery_media.json",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "QUALITY-07",
+      "title": "四檔保留同一葉型與完整室內",
+      "status": "implemented",
+      "problem": "補密需要照顧手機負荷，同時維持指定葉形和下層輪廓。",
+      "cause": "直接套用最高檔、任意刪除葉片三角面或整群隨機抽空都會損害使用體驗。",
+      "fix": "每檔輸出實際幾何，按穩定短枝分組保留整片閉合 V5 葉；低冠提高保留比例，家具細節和非葉材質紋理分檔。",
+      "prevention": "發布實際三角面和檔案大小；裝置 FPS 與像素目標分開，不宣稱普遍達到即時 8K60。",
+      "evidence": [
+        {
+          "label": "四檔實際輸出",
+          "path": "/releases/v7/evidence/reports/v7/runtime_asset_report.json",
+          "package_path": "reports/v7/runtime_asset_report.json",
+          "available": true
+        },
+        {
+          "label": "查看器實作",
+          "path": "/releases/v7/evidence/reports/v7/viewer_implementation.json",
+          "package_path": "reports/v7/viewer_implementation.json",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "RELEASE-07",
+      "title": "原生工程、媒體與網站完整同版交付",
+      "status": "implemented",
+      "problem": "使用者需要可下載的成品和整站源碼，並能追溯每版修改。",
+      "cause": "模型、預覽及下載目錄分開生產，版本身份需要清楚綁定。",
+      "fix": "本版媒體只列入同時匹配最終 Master 與 native_scene_v7.json 哈希的完成項目；目前為 28 個紀錄。ZIP 收入完整工程、四檔匯出、離線 HTML 與完整網站源碼。",
+      "prevention": "保存固定版本 Release 路徑及來源映射；壓縮包哈希由封包完成後記於包外，不覆寫歷史下載。",
+      "evidence": [
+        {
+          "label": "完成媒體身份",
+          "path": "/releases/v7/evidence/reports/v7/completed_delivery_media.json",
+          "package_path": "reports/v7/completed_delivery_media.json",
+          "available": true
+        },
+        {
+          "label": "整站源碼清單",
+          "available": false
+        }
+      ]
+    }
+  ],
+  "known_limitations": [
+    "V7 使用本專案 V5 葉型及使用者指定的低冠／金光效果；不宣稱 V5 每片葉就是官方電影設計。",
+    "TV007–TV009 直接支持室內可見物件與相對關係；V5 圓形樹腔、門窗接口、背面、米制尺寸和行走空間仍是工程適配，並非官方電影完整戶型。",
+    "手機 30 fps、電腦 60 fps 是查看器目標；沒有使用者手機或顯卡的實測，不承諾任意裝置即時 8K60。",
+    "GLB 保存基準狀態；Web 另外提供全冠金色材質與暖光近似。完整晝夜、四季、天氣、風動、體積與合成器以 .blend 為準。",
+    "四幅程序肖像另有對應圖樣的內嵌貼圖；其他程序字畫、布料或色塊圖樣沒有逐項完整烘焙，GLB 以相容基色、粗糙度和本專案通用表面紋理呈現，完整原生圖樣以 .blend 為準。",
+    "第一人稱網頁導航使用單層高度場與固定障礙；沒有跳躍、蹲伏、動態剛體或上下疊層交通，也不是全場景任意移動零穿模保證。",
+    "四組上部樹屋保持完整殼體，但沒有連續可走的上層路線。",
+    "葉冠覆霜是表面效果；部分屋頂、根部和地面另有雪層。降水使用既有建築排除區，改建後須同步更新，不是通用降水碰撞。",
+    "查看器使用視錐／距離裁剪及分區載入，沒有宣稱完整的門戶或 GPU 遮擋系統。",
+    "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+    "獨立 HTML 只內嵌手機四區和相同金冠控制；普通、高、超高畫質使用完整本地網站或公開網站。"
+  ],
+  "completed_delivery_media": "reports/v7/completed_delivery_media.json",
+  "method_research": "references/REFERENCE_RESEARCH_V7.md",
+  "source_blend_sha256": "51012ceac975e0b68e5d86ea7f2b72097ada7c9ee8d301c5cf8a1d6970bea2cf",
+  "native_scene_sha256": "911a13a16a78a90995c17650b5d5f90cc3a7397e97b34bad6baedbb39f558936",
+  "evidence_policy": "Actual construction/export/media records; no new film golden-state frames, universal FPS, whole-scene zero-intersection or official floor-plan claim.",
+  "artifact": {
+    "url": "/releases/v7/SkyTree_Blender_Complete.zip",
+    "latest_url": "/downloads/SkyTree_Blender_Complete.zip",
+    "available": false,
+    "status": "pending",
+    "filename": "SkyTree_Blender_Complete.zip"
+  },
+  "media_count": 22,
+  "video_count": 4,
+  "source_included": true,
+  "source_file_count": 40,
+  "source_model_version": "V7",
+  "release_manifest_url": "/releases/v7/release.json",
+  "local_reconstruction": true
+}

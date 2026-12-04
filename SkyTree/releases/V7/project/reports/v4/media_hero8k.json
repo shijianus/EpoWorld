@@ -1,0 +1,56 @@
+{
+  "version": "V4",
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "items": [
+    {
+      "file": "previews_v4/SkyTree_V4_8K_Structure.png",
+      "path": "previews_v4/SkyTree_V4_8K_Structure.png",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "label": "原生8K材質與結構展示；16個實際渲染視錐拼接",
+      "kind": "8k_structure",
+      "camera": "V4_Overview",
+      "frame": 1,
+      "width": 7680,
+      "height": 4320,
+      "engine": "BLENDER_WORKBENCH",
+      "media_type": "image",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "file_bytes": 31334525,
+      "production_seconds": 68.985,
+      "native_resolution": true,
+      "upscaled": false,
+      "tile_count": 16,
+      "notes": "Studio material-color rendering. Full scene environment stays in native Blender. Pixel rectangles are pasted without interpolation."
+    },
+    {
+      "file": "previews_v4/SkyTree_V4_8K_Structure_Thumbnail.png",
+      "path": "previews_v4/SkyTree_V4_8K_Structure_Thumbnail.png",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "label": "Workbench結構預覽縮圖，縮小自實際8K渲染",
+      "kind": "preview_thumbnail",
+      "camera": "V4_Overview",
+      "frame": 1,
+      "width": 1920,
+      "height": 1080,
+      "engine": "BLENDER_WORKBENCH",
+      "media_type": "image",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "source_image": "previews_v4/SkyTree_V4_8K_Structure.png",
+      "file_bytes": 2002935,
+      "production_seconds": 0.736,
+      "native_resolution": false,
+      "upscaled": false,
+      "downscaled_thumbnail": true,
+      "notes": "Display-only 1920x1080 thumbnail downsampled from the actual native 7680x4320 structure image. It is not presented as an 8K file or a full environment render."
+    }
+  ],
+  "notes": [
+    "8K image is built from native-resolution rendered frustum tiles, without upscaling.",
+    "A separate clearly labelled downscaled thumbnail is provided for the website."
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "release_version": "V7",
+  "status": "complete",
+  "file_count": 40,
+  "file_count_excludes_manifest": true,
+  "total_bytes_excluding_manifest": 28847321,
+  "hash_algorithm": "SHA-256",
+  "self_hash_exclusions": [
+    "source_manifest.json"
+  ],
+  "files": [
+    {
+      "path": ".openai/hosting.json",
+      "size_bytes": 95,
+      "sha256": "6c2339f9cd2170f527fef657372b9dfb7c4307ca985e311b76ac6238fb4c34c2"
+    },
+    {
+      "path": "HOSTING.md",
+      "size_bytes": 9550,
+      "sha256": "fbab66fa4fc6025d1e4000c9b531ba60e354c487c77f5d0938c87394fa81f15d"
+    },
+    {
+      "path": "README_RECONSTRUCTION.md",
+      "size_bytes": 7058,
+      "sha256": "8f905ac5c0ac2ee64c5e019c123b4ebaff510a6c32012a43fe97a2bf31c865d5"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 179641,
+      "sha256": "23cdb9f28cb46369b5216508306ca842090785480e7a211de379b1cb5267c025"
+    },
+    {
+      "path": "demo.html",
+      "size_bytes": 27467583,
+      "sha256": "d21544b0e296d6054d68feb55397854148e04abe60d0c009546f2136be8191e2"
+    },
+    {
+      "path": "demo_model.json",
+      "size_bytes": 1541,
+      "sha256": "dec178720bccb2c8ee508b9892d6210eb715ed5f2f7274f37544e22cecbe4902"
+    },
+    {
+      "path": "dist/.openai/hosting.json",
+      "size_bytes": 95,
+      "sha256": "6c2339f9cd2170f527fef657372b9dfb7c4307ca985e311b76ac6238fb4c34c2"
+    },
+    {
+      "path": "dist/server/index.js",
+      "size_bytes": 261243,
+      "sha256": "429745dc451e99989e0f4c02626f618b91f4cc87ba62a95590410b684cbd1bab"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 47044,
+      "sha256": "73a177d87d67597a25bd1534ac126ae26050a41e2a7a633d423f1db79cbc16c0"
+    },
+    {
+      "path": "release_fallback/index_v6.html",
+      "size_bytes": 46703,
+      "sha256": "e1f5c501b0a0a3f2e0baa02157daf07221f14f87f9f00e59787a67cff55d1019"
+    },
+    {
+      "path": "release_fallback/viewer_v6.html",
+      "size_bytes": 76783,
+      "sha256": "389455518aad8595951f710576e22b74eebb305ad7aead3b4a1b3a58c63febde"
+    },
+    {
+      "path": "release_router.json",
+      "size_bytes": 425,
+      "sha256": "c154ae094a4d497ecb194b74e83d9a6c571118dfed8ade09af27f5629c937b71"
+    },
+    {
+      "path": "releases/SCHEMA.md",
+      "size_bytes": 3223,
+      "sha256": "fdfeb2807189f55ce4daa1124d190b01e93d34192f957cee7f4d4abbb844864a"
+    },
+    {
+      "path": "releases/catalog.json",
+      "size_bytes": 63398,
+      "sha256": "3454852452a30169a6595db06fd1e7df31e72f2495fb2398e6f5d5248fe41fc3"
+    },
+    {
+      "path": "releases/history/v3.json",
+      "size_bytes": 2147,
+      "sha256": "9ddbf6073ee1f1e5f2846b5f7354fa59cf04710a1a77844898bad39467b524f5"
+    },
+    {
+      "path": "releases/history/v4.json",
+      "size_bytes": 22954,
+      "sha256": "a493ab0769cee5439d3ef01d9839aaeaa62d9bd0f37fca2ffec800133ef53f37"
+    },
+    {
+      "path": "releases/history/v5.json",
+      "size_bytes": 10581,
+      "sha256": "5fed587f562c457c8358cea3bcb1b2699a00c14fa1f55449063fd30c867d679f"
+    },
+    {
+      "path": "releases/history/v6.json",
+      "size_bytes": 13831,
+      "sha256": "84b3efa3fb5dcb48e85fbd4f1c26c74fd5d2f825217a69c02482dc3d531b0f80"
+    },
+    {
+      "path": "releases/notes/v4.json",
+      "size_bytes": 18183,
+      "sha256": "f2393c7ea3a8d0805bd203da4b08c3c0e23c90db78c3971c17baf2b1ee82759a"
+    },
+    {
+      "path": "releases/notes/v5.json",
+      "size_bytes": 2213,
+      "sha256": "0a97efde7e904a5b28a0a49d1f58803d6544f3f924c2a9c5c1ee2f868c85214c"
+    },
+    {
+      "path": "releases/notes/v7.json",
+      "size_bytes": 8326,
+      "sha256": "f8a468bb9145585fe2dc30b5a67cb0541717549e4a494d1c138e15b146b7cd69"
+    },
+    {
+      "path": "releases/schema.json",
+      "size_bytes": 4226,
+      "sha256": "eb195506ae1e6326894406867dbfc6501c6ed7593cdee7021b2b06d098c2a625"
+    },
+    {
+      "path": "releases/v7/release.json",
+      "size_bytes": 9661,
+      "sha256": "bcd4e6cdbbbe681901ae130f5e810e5012dc96e4bfa2cfb9df29b92d640dd2b8"
+    },
+    {
+      "path": "scripts/build_worker.py",
+      "size_bytes": 2040,
+      "sha256": "0aeab3a2a794f65558614b1dfa3535c3679560c6cc6209fc80aa7480a5dbe23c"
+    },
+    {
+      "path": "scripts/bundle_site_source.py",
+      "size_bytes": 12037,
+      "sha256": "08aeef09a283ab3a79e339d3ba2a52ca3c8a5cd8ea7084054a5e7d8460455ab9"
+    },
+    {
+      "path": "scripts/create_local_viewer.py",
+      "size_bytes": 6406,
+      "sha256": "13640f1ca2a86b235e671498dac07248eb8703b01661d42db81fab79b42f35fe"
+    },
+    {
+      "path": "scripts/rebuild_local_metadata.py",
+      "size_bytes": 781,
+      "sha256": "6f1429d9e89b8fe6b9e3f42b8619e27c9eafc5008ccb0bdf03b8e420410f8d39"
+    },
+    {
+      "path": "scripts/release_metadata.py",
+      "size_bytes": 22017,
+      "sha256": "6e17c6cd154e54988419b22f28a33786dc81b8438266baa0d016782bd85e226c"
+    },
+    {
+      "path": "scripts/serve_local.py",
+      "size_bytes": 9178,
+      "sha256": "0f4eb41e8ecafe8896b82b53a2641789cec360b9ec461d496d7f8e9a2816a2b1"
+    },
+    {
+      "path": "scripts/sync_release_metadata.py",
+      "size_bytes": 8931,
+      "sha256": "692ead8731132b9b7f4a71810f5649300ef8dd969e1bac954cd1bec2ef9105f6"
+    },
+    {
+      "path": "scripts/upload_release.py",
+      "size_bytes": 5896,
+      "sha256": "0e3b715b9789d530b6e7cf8f3a1c0cb6bd54057e0e93fed8d3e3faf612dea315"
+    },
+    {
+      "path": "source_bundle.json",
+      "size_bytes": 1344,
+      "sha256": "363d18b21ca2e541c2f87a248a650ca84028a5df229deac2bce8a0685eccdb86"
+    },
+    {
+      "path": "viewer.html",
+      "size_bytes": 79576,
+      "sha256": "a9fb565dd293e265c22ebd0b3d336a4b35bc42aa4964fda9eb58a0d3ca15c3a8"
+    },
+    {
+      "path": "viewer_source/contract_v7.json",
+      "size_bytes": 13733,
+      "sha256": "00b5fd472473efe0e7e1995201f14433ead6d38021022bcf61b379f3a69cc0ca"
+    },
+    {
+      "path": "viewer_source/geometry_v7.js",
+      "size_bytes": 16005,
+      "sha256": "305f5c94ca7e06d8ca7460789e2b12802dfc6bd54a5c56a1ed02bb9953ea8b5e"
+    },
+    {
+      "path": "viewer_source/runtime_v7.js",
+      "size_bytes": 50400,
+      "sha256": "543f987540aa6ab57053f02e8e1d6bf239eed43f48801e5b662ebbdee35dba71"
+    },
+    {
+      "path": "viewer_source/viewer_shell.html",
+      "size_bytes": 13196,
+      "sha256": "cd722b5393bb5ba3fb9da40776e315fa028740d822d4d1e67f35f9c484c5c55d"
+    },
+    {
+      "path": "viewer_source/viewer_template.html",
+      "size_bytes": 79576,
+      "sha256": "a9fb565dd293e265c22ebd0b3d336a4b35bc42aa4964fda9eb58a0d3ca15c3a8"
+    },
+    {
+      "path": "worker/index.js",
+      "size_bytes": 261243,
+      "sha256": "429745dc451e99989e0f4c02626f618b91f4cc87ba62a95590410b684cbd1bab"
+    },
+    {
+      "path": "worker/index.template.js",
+      "size_bytes": 8458,
+      "sha256": "8c8b29de4207a2e87a97361be71b9959e95972403acb8674e8822dc271efc08a"
+    }
+  ],
+  "note": "This source manifest does not hash itself. It never contains the enclosing ZIP hash."
+}

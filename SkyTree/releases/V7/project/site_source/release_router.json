@@ -1,0 +1,8 @@
+{
+  "current_version": "V7",
+  "fallback_version": "V6",
+  "activation_key": "data.json",
+  "fallback_site_html": "release_fallback/index_v6.html",
+  "fallback_viewer_html": "release_fallback/viewer_v6.html",
+  "policy": "Keep the published V6 pages and version-resolved current asset aliases until data.json selects V7. Upload every fixed artifact, runtime manifest and release record before this final activation write."
+}

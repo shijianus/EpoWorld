@@ -1,0 +1,12 @@
+{
+  "version": "V5",
+  "state": "Film_Base frame1, V5 original art direction",
+  "base_glb_quality": "standard",
+  "file_size_bytes": 13392792,
+  "exported_objects": 197,
+  "unique_export_meshes": 197,
+  "unique_export_materials": 3,
+  "triangles": 376060,
+  "quality_report": "reports/v5/runtime_asset_report.json",
+  "note": "Actual standard-GLB content counts; no device frame-rate inference."
+}

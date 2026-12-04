@@ -1,0 +1,316 @@
+{
+  "first_person_walk": {
+    "camera": "FP_Start",
+    "frames": [
+      5001,
+      7400
+    ],
+    "duration_seconds": 40.0,
+    "fps": 60,
+    "horizontal_path_length_m": 69.5241,
+    "moving_duration_seconds": 38.383333,
+    "average_moving_speed_m_per_second": 1.81131,
+    "stops": [
+      {
+        "waypoint": 1,
+        "label": "树冠观景停留",
+        "frames": [
+          5664,
+          5712
+        ],
+        "seconds": 0.8
+      },
+      {
+        "waypoint": 11,
+        "label": "室内停留与转身",
+        "frames": [
+          7051,
+          7099
+        ],
+        "seconds": 0.8
+      }
+    ],
+    "segments": [
+      {
+        "segment": 0,
+        "from_xy_m": [
+          0.0,
+          -44.0
+        ],
+        "to_xy_m": [
+          0,
+          -24
+        ],
+        "frames": [
+          5001,
+          5664
+        ],
+        "distance_m": 20.0,
+        "average_m_per_second": 1.81
+      },
+      {
+        "segment": 1,
+        "from_xy_m": [
+          0,
+          -24
+        ],
+        "to_xy_m": [
+          0,
+          -15
+        ],
+        "frames": [
+          5712,
+          6010
+        ],
+        "distance_m": 9.0,
+        "average_m_per_second": 1.8121
+      },
+      {
+        "segment": 2,
+        "from_xy_m": [
+          0,
+          -15
+        ],
+        "to_xy_m": [
+          0,
+          -11.1
+        ],
+        "frames": [
+          6010,
+          6139
+        ],
+        "distance_m": 3.9,
+        "average_m_per_second": 1.814
+      },
+      {
+        "segment": 3,
+        "from_xy_m": [
+          0,
+          -11.1
+        ],
+        "to_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "frames": [
+          6139,
+          6283
+        ],
+        "distance_m": 4.33123,
+        "average_m_per_second": 1.8047
+      },
+      {
+        "segment": 4,
+        "from_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "to_xy_m": [
+          7.849,
+          -7.849
+        ],
+        "frames": [
+          6283,
+          6427
+        ],
+        "distance_m": 4.33082,
+        "average_m_per_second": 1.8045
+      },
+      {
+        "segment": 5,
+        "from_xy_m": [
+          7.849,
+          -7.849
+        ],
+        "to_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "frames": [
+          6427,
+          6570
+        ],
+        "distance_m": 4.33082,
+        "average_m_per_second": 1.8171
+      },
+      {
+        "segment": 6,
+        "from_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "to_xy_m": [
+          0,
+          -11.1
+        ],
+        "frames": [
+          6570,
+          6714
+        ],
+        "distance_m": 4.33123,
+        "average_m_per_second": 1.8047
+      },
+      {
+        "segment": 7,
+        "from_xy_m": [
+          0,
+          -11.1
+        ],
+        "to_xy_m": [
+          0,
+          -7.8
+        ],
+        "frames": [
+          6714,
+          6823
+        ],
+        "distance_m": 3.3,
+        "average_m_per_second": 1.8165
+      },
+      {
+        "segment": 8,
+        "from_xy_m": [
+          0,
+          -7.8
+        ],
+        "to_xy_m": [
+          0,
+          -5.5
+        ],
+        "frames": [
+          6823,
+          6899
+        ],
+        "distance_m": 2.3,
+        "average_m_per_second": 1.8158
+      },
+      {
+        "segment": 9,
+        "from_xy_m": [
+          0,
+          -5.5
+        ],
+        "to_xy_m": [
+          0,
+          -2.8
+        ],
+        "frames": [
+          6899,
+          6988
+        ],
+        "distance_m": 2.7,
+        "average_m_per_second": 1.8202
+      },
+      {
+        "segment": 10,
+        "from_xy_m": [
+          0,
+          -2.8
+        ],
+        "to_xy_m": [
+          0,
+          -0.9
+        ],
+        "frames": [
+          6988,
+          7051
+        ],
+        "distance_m": 1.9,
+        "average_m_per_second": 1.8095
+      },
+      {
+        "segment": 11,
+        "from_xy_m": [
+          0,
+          -0.9
+        ],
+        "to_xy_m": [
+          0,
+          -2.6
+        ],
+        "frames": [
+          7099,
+          7155
+        ],
+        "distance_m": 1.7,
+        "average_m_per_second": 1.8214
+      },
+      {
+        "segment": 12,
+        "from_xy_m": [
+          0,
+          -2.6
+        ],
+        "to_xy_m": [
+          0,
+          -5.5
+        ],
+        "frames": [
+          7155,
+          7251
+        ],
+        "distance_m": 2.9,
+        "average_m_per_second": 1.8125
+      },
+      {
+        "segment": 13,
+        "from_xy_m": [
+          0,
+          -5.5
+        ],
+        "to_xy_m": [
+          0,
+          -10
+        ],
+        "frames": [
+          7251,
+          7400
+        ],
+        "distance_m": 4.5,
+        "average_m_per_second": 1.8121
+      }
+    ],
+    "eye_height_default_m": 1.6,
+    "eye_offset_object": "FP_Rig",
+    "eye_offset_property": "eye_height_offset",
+    "rotation_method": "continuous shortest-arc yaw plus pitch; Euler Y = 0; no animated look-at target",
+    "note": "40秒路线按各段水平距离分配移动时长；树冠与室内各停留0.8秒。沿已清出的环路到入口，经四级台阶进入中央净通道并返回。视向采用最短角yaw与pitch插值，Euler Y固定0。Walk/Fly不是游戏角色碰撞控制器。",
+    "source_script": "scripts/v3/integrate_spatial_repair.py",
+    "height_transition_count_authored": 0,
+    "inside_eye_z_m": 2.225,
+    "clear_interior_lane_width_m": 1.2,
+    "route_change": "Uses the cleared courtyard ring instead of the old diagonal shortcut across raised roots. Four new steps and the connected threshold guide the approach height."
+  },
+  "day_night": [
+    2501,
+    3101
+  ],
+  "seasons": [
+    3251,
+    3851
+  ],
+  "special_lights": [
+    4001,
+    4601
+  ],
+  "rain_to_after": [
+    7501,
+    8101
+  ],
+  "release_version": "V3",
+  "fps": 60.0,
+  "source_report": "native_scene_v3.json",
+  "preset_frames": {
+    "Film_Base": 1,
+    "Spring_Morning": 101,
+    "Summer_Day": 201,
+    "Autumn_Sunset": 301,
+    "Winter_Snow": 401,
+    "Clear_Night": 501,
+    "Cloudy_Day": 601,
+    "Mist_Morning": 701,
+    "Rain_After": 801,
+    "Film_LightsOn": 901
+  },
+  "note": "从本次原生场景报告读取；没有按旧版帧数自行推测。"
+}

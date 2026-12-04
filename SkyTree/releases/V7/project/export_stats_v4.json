@@ -1,0 +1,29 @@
+{
+  "source_core_collections": [
+    "TREE_STRUCTURE",
+    "TREE_FOLIAGE",
+    "TREEHOUSE",
+    "INTERIOR",
+    "TERRAIN_PATHS",
+    "PROPS",
+    "PROPS_V2"
+  ],
+  "exported_objects": 8232,
+  "converted_curve_objects": 886,
+  "unique_export_meshes": 3270,
+  "unique_export_materials": 65,
+  "unique_export_mesh_polygons": 428266,
+  "object_instance_mesh_polygons": 3165076,
+  "geometry_method": "Ordinary mesh nodes, shared mesh data where applicable, evaluated curves/modifiers; no GPU instancing extension.",
+  "material_method": "Simple Principled PBR, original diffuse_color, roughness and metallic; procedural texture detail and native environment are not exported.",
+  "version": "V4",
+  "file": "exports/SkyTree_Base.glb",
+  "file_size_bytes": 26197484,
+  "state": "Film_Base",
+  "state_frame": 1,
+  "blender_version": "4.3.2",
+  "export_seconds": 39.868,
+  "source_native_fps": 60,
+  "source": "SkyTree_Master.blend",
+  "performance_scope": "Actual export production; no GLB reimport or reopen acceptance stage."
+}

@@ -1,0 +1,1414 @@
+{
+  "version": "V7",
+  "basis": "Actual saved V5 scene, restored V5 leaves; reference interior TV007–TV009.",
+  "canopy_report": "reports/v7/canopy_v7.json",
+  "interior_report": "reports/v7/interior_v7.json",
+  "route_report": "reports/v7/camera_route_v7.json",
+  "navigation_report": "reports/v7/navigation_build.json",
+  "preserved_original_leaves": 10528,
+  "added_leaves": 23261,
+  "added_patches": 167,
+  "canopy_changes": {
+    "basis": "Targeted correction from the actual first and connected V7 base/golden production-study images.",
+    "observed_issue": "Brown inner-fork slots remained prominent; two nearly horizontal added foliage bands appeared disconnected.",
+    "changes": [
+      "Staggered complete V5 copied branch heights and gentle whole-branch pitch.",
+      "Smaller overlapping V5 branches bridge inner forks inside the existing upper outline.",
+      "Additional smaller branches connect the lower trunk cover diagonally into the fork cover from all sides.",
+      "Exact V5 individual short-shoot subsets overlap actual outward/underside primary-wood faces; original axis stations are resolved onto current geometry by BVH ray casting."
+    ],
+    "unchanged": [
+      "All original 10528 V5 leaf coordinates and their shape style",
+      "V5 original complete baseline leaf shaders",
+      "Whole-gold material values, physical light powers and Glare threshold transition"
+    ],
+    "geometry_claim": "Actual retained geometry/counts/bounds are listed per patch after architecture exclusions; proposed centres alone are not claimed as finished coverage."
+  },
+  "architecture_exclusions": [
+    {
+      "name": "Treehouse_Bay_00",
+      "source": "evaluated V5 architecture vertices transformed into the actual house frame",
+      "raw_local_bounds_m": [
+        [
+          -1.674903,
+          -1.96,
+          -0.32
+        ],
+        [
+          1.674903,
+          1.2125,
+          3.84
+        ]
+      ],
+      "exclusion_local_bounds_m": [
+        [
+          -2.094903,
+          -2.91,
+          -0.67
+        ],
+        [
+          2.094903,
+          1.6325,
+          4.32
+        ]
+      ],
+      "world_matrix_rows": [
+        [
+          0.3681245446205139,
+          -0.9297764897346497,
+          0.0,
+          5.346214771270752
+        ],
+        [
+          0.9297764897346497,
+          0.3681245446205139,
+          0.0,
+          -2.116716146469116
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          6.599999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_world_matrix_rows": [
+        [
+          0.3681245446205139,
+          0.9297764897346497,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.9297764897346497,
+          0.3681245446205139,
+          -0.0,
+          5.75
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -6.599999904632568
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0
+        ]
+      ],
+      "geometry_objects": [
+        "V4_Bay_00_Rim_-1.58",
+        "V4_Bay_00_Rim_1.58",
+        "V4_Bay_00_CrossRim_-1.88",
+        "V4_Bay_00_CrossRim_1.02",
+        "V4_Bay_00_CornerPost_-1.23_-0.86",
+        "V4_Bay_00_CornerPost_-1.23_0.86",
+        "V4_Bay_00_SideWall_-1.23",
+        "V4_Bay_00_SideStile_-1.23_-0.56",
+        "V4_Bay_00_SideStile_-1.23_0",
+        "V4_Bay_00_SideStile_-1.23_0.56",
+        "V4_Bay_00_SideRail_-1.23_0.22",
+        "V4_Bay_00_SideRail_-1.23_0.87",
+        "V4_Bay_00_SideRail_-1.23_2.38",
+        "V4_Bay_00_CornerPost_1.23_-0.86",
+        "V4_Bay_00_CornerPost_1.23_0.86",
+        "V4_Bay_00_SideWall_1.23",
+        "V4_Bay_00_SideStile_1.23_-0.56",
+        "V4_Bay_00_SideStile_1.23_0",
+        "V4_Bay_00_SideStile_1.23_0.56",
+        "V4_Bay_00_SideRail_1.23_0.22",
+        "V4_Bay_00_SideRail_1.23_0.87",
+        "V4_Bay_00_SideRail_1.23_2.38",
+        "V4_Bay_00_FrontPier_-1",
+        "V4_Bay_00_FrontPier_1",
+        "V4_Bay_00_FrontApron",
+        "V4_Bay_00_FrontLintel",
+        "V4_Bay_00_WindowStile_-0.8",
+        "V4_Bay_00_WindowStile_0",
+        "V4_Bay_00_WindowStile_0.8",
+        "V4_Bay_00_WindowRail_0.6",
+        "V4_Bay_00_WindowRail_1.4",
+        "V4_Bay_00_WindowRail_2.16",
+        "V4_Bay_00_RebatedPane_-0.4_1.0",
+        "V4_Bay_00_RebatedPane_-0.4_1.78",
+        "V4_Bay_00_RebatedPane_0.4_1.0",
+        "V4_Bay_00_RebatedPane_0.4_1.78",
+        "V4_Bay_00_WindowSill",
+        "V4_Bay_00_BackInfill",
+        "V4_Bay_00_ServiceDoor",
+        "V4_Bay_00_ServiceJamb_-0.57",
+        "V4_Bay_00_ServiceJamb_0.57",
+        "V4_Bay_00_ServiceHead",
+        "V4_Bay_00_ServiceLatch",
+        "V4_Bay_00_Rafter_-1_0",
+        "V4_Bay_00_Rafter_-1_1",
+        "V4_Bay_00_Rafter_-1_2",
+        "V4_Bay_00_Rafter_-1_3",
+        "V4_Bay_00_Rafter_-1_4",
+        "V4_Bay_00_EaveBeam_-1",
+        "V4_Bay_00_Bargeboard_-1_-1.285",
+        "V4_Bay_00_Bargeboard_-1_1.165",
+        "V4_Bay_00_Rafter_1_0",
+        "V4_Bay_00_Rafter_1_1",
+        "V4_Bay_00_Rafter_1_2",
+        "V4_Bay_00_Rafter_1_3",
+        "V4_Bay_00_Rafter_1_4",
+        "V4_Bay_00_EaveBeam_1",
+        "V4_Bay_00_Bargeboard_1_-1.285",
+        "V4_Bay_00_Bargeboard_1_1.165",
+        "V4_Bay_00_RidgeBeam",
+        "V4_Bay_00_RidgeCap",
+        "V4_Bay_00_Gable_-0.88",
+        "V4_Bay_00_GableStud_-0.88_-0.54",
+        "V4_Bay_00_GableStud_-0.88_0",
+        "V4_Bay_00_GableStud_-0.88_0.54",
+        "V4_Bay_00_Gable_0.88",
+        "V4_Bay_00_GableStud_0.88_-0.54",
+        "V4_Bay_00_GableStud_0.88_0",
+        "V4_Bay_00_GableStud_0.88_0.54",
+        "V4_Bay_00_RailPost_-1.52",
+        "V4_Bay_00_PostCap_-1.52",
+        "V4_Bay_00_RailPost_-0.76",
+        "V4_Bay_00_PostCap_-0.76",
+        "V4_Bay_00_RailPost_0",
+        "V4_Bay_00_PostCap_0",
+        "V4_Bay_00_RailPost_0.76",
+        "V4_Bay_00_PostCap_0.76",
+        "V4_Bay_00_RailPost_1.52",
+        "V4_Bay_00_PostCap_1.52",
+        "V4_Bay_00_FrontRail_0.28",
+        "V4_Bay_00_FrontRail_1.0",
+        "V4_Bay_00_SidePost_-1.52",
+        "V4_Bay_00_SideRail_-1.52_0.28",
+        "V4_Bay_00_SideRail_-1.52_1.0",
+        "V4_Bay_00_SidePost_1.52",
+        "V4_Bay_00_SideRail_1.52_0.28",
+        "V4_Bay_00_SideRail_1.52_1.0",
+        "V4_Bay_00_Shutter_-1",
+        "V4_Bay_00_ShutterHinge_-1_0.84",
+        "V4_Bay_00_ShutterHinge_-1_1.92",
+        "V4_Bay_00_Shutter_1",
+        "V4_Bay_00_ShutterHinge_1_0.84",
+        "V4_Bay_00_ShutterHinge_1_1.92",
+        "V4_Bay_00_ChimeCord",
+        "V4_Bay_00_ChimeDisk",
+        "V4_Bay_00_ChimeTube_0",
+        "V4_Bay_00_ChimeTube_1",
+        "V4_Bay_00_ChimeTube_2",
+        "V4_Bay_00_ChimeTube_3",
+        "V4_Bay_00_ChimeTube_4",
+        "V5_Batch_Bay00_Shingle_38c19358",
+        "V5_Batch_Bay00_DeckBoard_0bcc43fd",
+        "V5_Batch_Bay00_DeckBoard_ebe6992c",
+        "V5_Batch_Bay00_RoofShell_c9f7c256"
+      ]
+    },
+    {
+      "name": "Treehouse_Bay_01",
+      "source": "evaluated V5 architecture vertices transformed into the actual house frame",
+      "raw_local_bounds_m": [
+        [
+          -1.674903,
+          -1.96,
+          -0.320002
+        ],
+        [
+          1.674903,
+          1.2125,
+          3.839999
+        ]
+      ],
+      "exclusion_local_bounds_m": [
+        [
+          -2.094903,
+          -2.91,
+          -0.670002
+        ],
+        [
+          2.094903,
+          1.6325,
+          4.319999
+        ]
+      ],
+      "world_matrix_rows": [
+        [
+          -0.8910064697265625,
+          -0.4539905786514282,
+          0.0,
+          2.610445499420166
+        ],
+        [
+          0.4539905786514282,
+          -0.8910064697265625,
+          0.0,
+          5.123287677764893
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          8.600000381469727
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_world_matrix_rows": [
+        [
+          -0.8910065293312073,
+          0.4539906084537506,
+          0.0,
+          -4.768372150465439e-07
+        ],
+        [
+          -0.4539906084537506,
+          -0.8910065293312073,
+          -0.0,
+          5.750000476837158
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -8.600001335144043
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0
+        ]
+      ],
+      "geometry_objects": [
+        "V4_Bay_01_Rim_-1.58",
+        "V4_Bay_01_Rim_1.58",
+        "V4_Bay_01_CrossRim_-1.88",
+        "V4_Bay_01_CrossRim_1.02",
+        "V4_Bay_01_CornerPost_-1.23_-0.86",
+        "V4_Bay_01_CornerPost_-1.23_0.86",
+        "V4_Bay_01_SideWall_-1.23",
+        "V4_Bay_01_SideStile_-1.23_-0.56",
+        "V4_Bay_01_SideStile_-1.23_0",
+        "V4_Bay_01_SideStile_-1.23_0.56",
+        "V4_Bay_01_SideRail_-1.23_0.22",
+        "V4_Bay_01_SideRail_-1.23_0.87",
+        "V4_Bay_01_SideRail_-1.23_2.38",
+        "V4_Bay_01_CornerPost_1.23_-0.86",
+        "V4_Bay_01_CornerPost_1.23_0.86",
+        "V4_Bay_01_SideWall_1.23",
+        "V4_Bay_01_SideStile_1.23_-0.56",
+        "V4_Bay_01_SideStile_1.23_0",
+        "V4_Bay_01_SideStile_1.23_0.56",
+        "V4_Bay_01_SideRail_1.23_0.22",
+        "V4_Bay_01_SideRail_1.23_0.87",
+        "V4_Bay_01_SideRail_1.23_2.38",
+        "V4_Bay_01_FrontPier_-1",
+        "V4_Bay_01_FrontPier_1",
+        "V4_Bay_01_FrontApron",
+        "V4_Bay_01_FrontLintel",
+        "V4_Bay_01_WindowStile_-0.8",
+        "V4_Bay_01_WindowStile_0",
+        "V4_Bay_01_WindowStile_0.8",
+        "V4_Bay_01_WindowRail_0.6",
+        "V4_Bay_01_WindowRail_1.4",
+        "V4_Bay_01_WindowRail_2.16",
+        "V4_Bay_01_RebatedPane_-0.4_1.0",
+        "V4_Bay_01_RebatedPane_-0.4_1.78",
+        "V4_Bay_01_RebatedPane_0.4_1.0",
+        "V4_Bay_01_RebatedPane_0.4_1.78",
+        "V4_Bay_01_WindowSill",
+        "V4_Bay_01_BackInfill",
+        "V4_Bay_01_ServiceDoor",
+        "V4_Bay_01_ServiceJamb_-0.57",
+        "V4_Bay_01_ServiceJamb_0.57",
+        "V4_Bay_01_ServiceHead",
+        "V4_Bay_01_ServiceLatch",
+        "V4_Bay_01_Rafter_-1_0",
+        "V4_Bay_01_Rafter_-1_1",
+        "V4_Bay_01_Rafter_-1_2",
+        "V4_Bay_01_Rafter_-1_3",
+        "V4_Bay_01_Rafter_-1_4",
+        "V4_Bay_01_EaveBeam_-1",
+        "V4_Bay_01_Bargeboard_-1_-1.285",
+        "V4_Bay_01_Bargeboard_-1_1.165",
+        "V4_Bay_01_Rafter_1_0",
+        "V4_Bay_01_Rafter_1_1",
+        "V4_Bay_01_Rafter_1_2",
+        "V4_Bay_01_Rafter_1_3",
+        "V4_Bay_01_Rafter_1_4",
+        "V4_Bay_01_EaveBeam_1",
+        "V4_Bay_01_Bargeboard_1_-1.285",
+        "V4_Bay_01_Bargeboard_1_1.165",
+        "V4_Bay_01_RidgeBeam",
+        "V4_Bay_01_RidgeCap",
+        "V4_Bay_01_Gable_-0.88",
+        "V4_Bay_01_GableStud_-0.88_-0.54",
+        "V4_Bay_01_GableStud_-0.88_0",
+        "V4_Bay_01_GableStud_-0.88_0.54",
+        "V4_Bay_01_Gable_0.88",
+        "V4_Bay_01_GableStud_0.88_-0.54",
+        "V4_Bay_01_GableStud_0.88_0",
+        "V4_Bay_01_GableStud_0.88_0.54",
+        "V4_Bay_01_RailPost_-1.52",
+        "V4_Bay_01_PostCap_-1.52",
+        "V4_Bay_01_RailPost_-0.76",
+        "V4_Bay_01_PostCap_-0.76",
+        "V4_Bay_01_RailPost_0",
+        "V4_Bay_01_PostCap_0",
+        "V4_Bay_01_RailPost_0.76",
+        "V4_Bay_01_PostCap_0.76",
+        "V4_Bay_01_RailPost_1.52",
+        "V4_Bay_01_PostCap_1.52",
+        "V4_Bay_01_FrontRail_0.28",
+        "V4_Bay_01_FrontRail_1.0",
+        "V4_Bay_01_SidePost_-1.52",
+        "V4_Bay_01_SideRail_-1.52_0.28",
+        "V4_Bay_01_SideRail_-1.52_1.0",
+        "V4_Bay_01_SidePost_1.52",
+        "V4_Bay_01_SideRail_1.52_0.28",
+        "V4_Bay_01_SideRail_1.52_1.0",
+        "V4_Bay_01_Shutter_-1",
+        "V4_Bay_01_ShutterHinge_-1_0.84",
+        "V4_Bay_01_ShutterHinge_-1_1.92",
+        "V4_Bay_01_Shutter_1",
+        "V4_Bay_01_ShutterHinge_1_0.84",
+        "V4_Bay_01_ShutterHinge_1_1.92",
+        "V4_Bay_01_ChimeCord",
+        "V4_Bay_01_ChimeDisk",
+        "V4_Bay_01_ChimeTube_0",
+        "V4_Bay_01_ChimeTube_1",
+        "V4_Bay_01_ChimeTube_2",
+        "V4_Bay_01_ChimeTube_3",
+        "V4_Bay_01_ChimeTube_4",
+        "V5_Batch_Bay01_Shingle_855a829a",
+        "V5_Batch_Bay01_DeckBoard_9fca0c45",
+        "V5_Batch_Bay01_DeckBoard_2ca80d95",
+        "V5_Batch_Bay01_RoofShell_59d04289"
+      ]
+    },
+    {
+      "name": "Treehouse_Bay_02",
+      "source": "evaluated V5 architecture vertices transformed into the actual house frame",
+      "raw_local_bounds_m": [
+        [
+          -1.674903,
+          -1.96,
+          -0.32
+        ],
+        [
+          1.674903,
+          1.2125,
+          3.84
+        ]
+      ],
+      "exclusion_local_bounds_m": [
+        [
+          -2.094903,
+          -2.91,
+          -0.67
+        ],
+        [
+          2.094903,
+          1.6325,
+          4.32
+        ]
+      ],
+      "world_matrix_rows": [
+        [
+          -0.2181433141231537,
+          0.9759167432785034,
+          0.0,
+          -5.611521244049072
+        ],
+        [
+          -0.9759167432785034,
+          -0.2181433141231537,
+          0.0,
+          1.2543236017227173
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          6.099999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_world_matrix_rows": [
+        [
+          -0.2181433141231537,
+          -0.9759167432785034,
+          0.0,
+          -4.76837158203125e-07
+        ],
+        [
+          0.9759167432785034,
+          -0.2181433141231537,
+          -0.0,
+          5.75
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -6.099999904632568
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0
+        ]
+      ],
+      "geometry_objects": [
+        "V4_Bay_02_Rim_-1.58",
+        "V4_Bay_02_Rim_1.58",
+        "V4_Bay_02_CrossRim_-1.88",
+        "V4_Bay_02_CrossRim_1.02",
+        "V4_Bay_02_CornerPost_-1.23_-0.86",
+        "V4_Bay_02_CornerPost_-1.23_0.86",
+        "V4_Bay_02_SideWall_-1.23",
+        "V4_Bay_02_SideStile_-1.23_-0.56",
+        "V4_Bay_02_SideStile_-1.23_0",
+        "V4_Bay_02_SideStile_-1.23_0.56",
+        "V4_Bay_02_SideRail_-1.23_0.22",
+        "V4_Bay_02_SideRail_-1.23_0.87",
+        "V4_Bay_02_SideRail_-1.23_2.38",
+        "V4_Bay_02_CornerPost_1.23_-0.86",
+        "V4_Bay_02_CornerPost_1.23_0.86",
+        "V4_Bay_02_SideWall_1.23",
+        "V4_Bay_02_SideStile_1.23_-0.56",
+        "V4_Bay_02_SideStile_1.23_0",
+        "V4_Bay_02_SideStile_1.23_0.56",
+        "V4_Bay_02_SideRail_1.23_0.22",
+        "V4_Bay_02_SideRail_1.23_0.87",
+        "V4_Bay_02_SideRail_1.23_2.38",
+        "V4_Bay_02_FrontPier_-1",
+        "V4_Bay_02_FrontPier_1",
+        "V4_Bay_02_FrontApron",
+        "V4_Bay_02_FrontLintel",
+        "V4_Bay_02_WindowStile_-0.8",
+        "V4_Bay_02_WindowStile_0",
+        "V4_Bay_02_WindowStile_0.8",
+        "V4_Bay_02_WindowRail_0.6",
+        "V4_Bay_02_WindowRail_1.4",
+        "V4_Bay_02_WindowRail_2.16",
+        "V4_Bay_02_RebatedPane_-0.4_1.0",
+        "V4_Bay_02_RebatedPane_-0.4_1.78",
+        "V4_Bay_02_RebatedPane_0.4_1.0",
+        "V4_Bay_02_RebatedPane_0.4_1.78",
+        "V4_Bay_02_WindowSill",
+        "V4_Bay_02_BackInfill",
+        "V4_Bay_02_ServiceDoor",
+        "V4_Bay_02_ServiceJamb_-0.57",
+        "V4_Bay_02_ServiceJamb_0.57",
+        "V4_Bay_02_ServiceHead",
+        "V4_Bay_02_ServiceLatch",
+        "V4_Bay_02_Rafter_-1_0",
+        "V4_Bay_02_Rafter_-1_1",
+        "V4_Bay_02_Rafter_-1_2",
+        "V4_Bay_02_Rafter_-1_3",
+        "V4_Bay_02_Rafter_-1_4",
+        "V4_Bay_02_EaveBeam_-1",
+        "V4_Bay_02_Bargeboard_-1_-1.285",
+        "V4_Bay_02_Bargeboard_-1_1.165",
+        "V4_Bay_02_Rafter_1_0",
+        "V4_Bay_02_Rafter_1_1",
+        "V4_Bay_02_Rafter_1_2",
+        "V4_Bay_02_Rafter_1_3",
+        "V4_Bay_02_Rafter_1_4",
+        "V4_Bay_02_EaveBeam_1",
+        "V4_Bay_02_Bargeboard_1_-1.285",
+        "V4_Bay_02_Bargeboard_1_1.165",
+        "V4_Bay_02_RidgeBeam",
+        "V4_Bay_02_RidgeCap",
+        "V4_Bay_02_Gable_-0.88",
+        "V4_Bay_02_GableStud_-0.88_-0.54",
+        "V4_Bay_02_GableStud_-0.88_0",
+        "V4_Bay_02_GableStud_-0.88_0.54",
+        "V4_Bay_02_Gable_0.88",
+        "V4_Bay_02_GableStud_0.88_-0.54",
+        "V4_Bay_02_GableStud_0.88_0",
+        "V4_Bay_02_GableStud_0.88_0.54",
+        "V4_Bay_02_RailPost_-1.52",
+        "V4_Bay_02_PostCap_-1.52",
+        "V4_Bay_02_RailPost_-0.76",
+        "V4_Bay_02_PostCap_-0.76",
+        "V4_Bay_02_RailPost_0",
+        "V4_Bay_02_PostCap_0",
+        "V4_Bay_02_RailPost_0.76",
+        "V4_Bay_02_PostCap_0.76",
+        "V4_Bay_02_RailPost_1.52",
+        "V4_Bay_02_PostCap_1.52",
+        "V4_Bay_02_FrontRail_0.28",
+        "V4_Bay_02_FrontRail_1.0",
+        "V4_Bay_02_SidePost_-1.52",
+        "V4_Bay_02_SideRail_-1.52_0.28",
+        "V4_Bay_02_SideRail_-1.52_1.0",
+        "V4_Bay_02_SidePost_1.52",
+        "V4_Bay_02_SideRail_1.52_0.28",
+        "V4_Bay_02_SideRail_1.52_1.0",
+        "V4_Bay_02_Shutter_-1",
+        "V4_Bay_02_ShutterHinge_-1_0.84",
+        "V4_Bay_02_ShutterHinge_-1_1.92",
+        "V4_Bay_02_Shutter_1",
+        "V4_Bay_02_ShutterHinge_1_0.84",
+        "V4_Bay_02_ShutterHinge_1_1.92",
+        "V4_Bay_02_ChimeCord",
+        "V4_Bay_02_ChimeDisk",
+        "V4_Bay_02_ChimeTube_0",
+        "V4_Bay_02_ChimeTube_1",
+        "V4_Bay_02_ChimeTube_2",
+        "V4_Bay_02_ChimeTube_3",
+        "V4_Bay_02_ChimeTube_4",
+        "V5_Batch_Bay02_Shingle_5cd2c3e8",
+        "V5_Batch_Bay02_DeckBoard_37977bbd",
+        "V5_Batch_Bay02_DeckBoard_8dab94cd",
+        "V5_Batch_Bay02_RoofShell_143e1e02"
+      ]
+    },
+    {
+      "name": "Treehouse_Bay_03",
+      "source": "evaluated V5 architecture vertices transformed into the actual house frame",
+      "raw_local_bounds_m": [
+        [
+          -1.674903,
+          -1.960001,
+          -0.320001
+        ],
+        [
+          1.674903,
+          1.2125,
+          3.84
+        ]
+      ],
+      "exclusion_local_bounds_m": [
+        [
+          -2.094903,
+          -2.910001,
+          -0.670001
+        ],
+        [
+          2.094903,
+          1.6325,
+          4.32
+        ]
+      ],
+      "world_matrix_rows": [
+        [
+          0.7705132365226746,
+          0.6374239921569824,
+          0.0,
+          -4.206998348236084
+        ],
+        [
+          -0.6374239921569824,
+          0.7705132365226746,
+          0.0,
+          -5.085387229919434
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          9.399999618530273
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_world_matrix_rows": [
+        [
+          0.7705132365226746,
+          -0.6374239921569824,
+          0.0,
+          -0.0
+        ],
+        [
+          0.6374239921569824,
+          0.7705132365226746,
+          -0.0,
+          6.59999942779541
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -9.399999618530273
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0,
+          1.0
+        ]
+      ],
+      "geometry_objects": [
+        "V4_Bay_03_Rim_-1.58",
+        "V4_Bay_03_Rim_1.58",
+        "V4_Bay_03_CrossRim_-1.88",
+        "V4_Bay_03_CrossRim_1.02",
+        "V4_Bay_03_CornerPost_-1.23_-0.86",
+        "V4_Bay_03_CornerPost_-1.23_0.86",
+        "V4_Bay_03_SideWall_-1.23",
+        "V4_Bay_03_SideStile_-1.23_-0.56",
+        "V4_Bay_03_SideStile_-1.23_0",
+        "V4_Bay_03_SideStile_-1.23_0.56",
+        "V4_Bay_03_SideRail_-1.23_0.22",
+        "V4_Bay_03_SideRail_-1.23_0.87",
+        "V4_Bay_03_SideRail_-1.23_2.38",
+        "V4_Bay_03_CornerPost_1.23_-0.86",
+        "V4_Bay_03_CornerPost_1.23_0.86",
+        "V4_Bay_03_SideWall_1.23",
+        "V4_Bay_03_SideStile_1.23_-0.56",
+        "V4_Bay_03_SideStile_1.23_0",
+        "V4_Bay_03_SideStile_1.23_0.56",
+        "V4_Bay_03_SideRail_1.23_0.22",
+        "V4_Bay_03_SideRail_1.23_0.87",
+        "V4_Bay_03_SideRail_1.23_2.38",
+        "V4_Bay_03_FrontPier_-1",
+        "V4_Bay_03_FrontPier_1",
+        "V4_Bay_03_FrontApron",
+        "V4_Bay_03_FrontLintel",
+        "V4_Bay_03_WindowStile_-0.8",
+        "V4_Bay_03_WindowStile_0",
+        "V4_Bay_03_WindowStile_0.8",
+        "V4_Bay_03_WindowRail_0.6",
+        "V4_Bay_03_WindowRail_1.4",
+        "V4_Bay_03_WindowRail_2.16",
+        "V4_Bay_03_RebatedPane_-0.4_1.0",
+        "V4_Bay_03_RebatedPane_-0.4_1.78",
+        "V4_Bay_03_RebatedPane_0.4_1.0",
+        "V4_Bay_03_RebatedPane_0.4_1.78",
+        "V4_Bay_03_WindowSill",
+        "V4_Bay_03_BackInfill",
+        "V4_Bay_03_ServiceDoor",
+        "V4_Bay_03_ServiceJamb_-0.57",
+        "V4_Bay_03_ServiceJamb_0.57",
+        "V4_Bay_03_ServiceHead",
+        "V4_Bay_03_ServiceLatch",
+        "V4_Bay_03_Rafter_-1_0",
+        "V4_Bay_03_Rafter_-1_1",
+        "V4_Bay_03_Rafter_-1_2",
+        "V4_Bay_03_Rafter_-1_3",
+        "V4_Bay_03_Rafter_-1_4",
+        "V4_Bay_03_EaveBeam_-1",
+        "V4_Bay_03_Bargeboard_-1_-1.285",
+        "V4_Bay_03_Bargeboard_-1_1.165",
+        "V4_Bay_03_Rafter_1_0",
+        "V4_Bay_03_Rafter_1_1",
+        "V4_Bay_03_Rafter_1_2",
+        "V4_Bay_03_Rafter_1_3",
+        "V4_Bay_03_Rafter_1_4",
+        "V4_Bay_03_EaveBeam_1",
+        "V4_Bay_03_Bargeboard_1_-1.285",
+        "V4_Bay_03_Bargeboard_1_1.165",
+        "V4_Bay_03_RidgeBeam",
+        "V4_Bay_03_RidgeCap",
+        "V4_Bay_03_Gable_-0.88",
+        "V4_Bay_03_GableStud_-0.88_-0.54",
+        "V4_Bay_03_GableStud_-0.88_0",
+        "V4_Bay_03_GableStud_-0.88_0.54",
+        "V4_Bay_03_Gable_0.88",
+        "V4_Bay_03_GableStud_0.88_-0.54",
+        "V4_Bay_03_GableStud_0.88_0",
+        "V4_Bay_03_GableStud_0.88_0.54",
+        "V4_Bay_03_RailPost_-1.52",
+        "V4_Bay_03_PostCap_-1.52",
+        "V4_Bay_03_RailPost_-0.76",
+        "V4_Bay_03_PostCap_-0.76",
+        "V4_Bay_03_RailPost_0",
+        "V4_Bay_03_PostCap_0",
+        "V4_Bay_03_RailPost_0.76",
+        "V4_Bay_03_PostCap_0.76",
+        "V4_Bay_03_RailPost_1.52",
+        "V4_Bay_03_PostCap_1.52",
+        "V4_Bay_03_FrontRail_0.28",
+        "V4_Bay_03_FrontRail_1.0",
+        "V4_Bay_03_SidePost_-1.52",
+        "V4_Bay_03_SideRail_-1.52_0.28",
+        "V4_Bay_03_SideRail_-1.52_1.0",
+        "V4_Bay_03_SidePost_1.52",
+        "V4_Bay_03_SideRail_1.52_0.28",
+        "V4_Bay_03_SideRail_1.52_1.0",
+        "V4_Bay_03_Shutter_-1",
+        "V4_Bay_03_ShutterHinge_-1_0.84",
+        "V4_Bay_03_ShutterHinge_-1_1.92",
+        "V4_Bay_03_Shutter_1",
+        "V4_Bay_03_ShutterHinge_1_0.84",
+        "V4_Bay_03_ShutterHinge_1_1.92",
+        "V4_Bay_03_ChimeCord",
+        "V4_Bay_03_ChimeDisk",
+        "V4_Bay_03_ChimeTube_0",
+        "V4_Bay_03_ChimeTube_1",
+        "V4_Bay_03_ChimeTube_2",
+        "V4_Bay_03_ChimeTube_3",
+        "V4_Bay_03_ChimeTube_4",
+        "V5_Batch_Bay03_Shingle_ae147a3b",
+        "V5_Batch_Bay03_DeckBoard_4f6bae91",
+        "V5_Batch_Bay03_DeckBoard_ba8532e3",
+        "V5_Batch_Bay03_RoofShell_6b143bd6"
+      ]
+    },
+    {
+      "name": "actual_ground_entry",
+      "source": "evaluated V5 architecture vertices transformed into the actual house frame",
+      "raw_local_bounds_m": [
+        [
+          -1.937769,
+          -8.312993,
+          0.66
+        ],
+        [
+          1.937769,
+          -4.56,
+          5.125868
+        ]
+      ],
+      "exclusion_local_bounds_m": [
+        [
+          -2.387769,
+          -8.962993,
+          0.56
+        ],
+        [
+          2.387769,
+          -4.11,
+          5.775868
+        ]
+      ],
+      "world_matrix_rows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_world_matrix_rows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry_objects": [
+        "Door_Blue_Open",
+        "Door_Raised_Outline",
+        "Door_Upper_Window",
+        "Door_Window_Trim",
+        "Door_Window_Vertical",
+        "Door_Window_Horizontal",
+        "Door_Brass_Handle",
+        "Entrance_Tiled_Awning",
+        "Entrance_Tiled_Awning_Tile_00_00",
+        "Entrance_Tiled_Awning_Tile_00_01",
+        "Entrance_Tiled_Awning_Tile_00_02",
+        "Entrance_Tiled_Awning_Tile_00_03",
+        "Entrance_Tiled_Awning_Tile_00_04",
+        "Entrance_Tiled_Awning_Tile_00_05",
+        "Entrance_Tiled_Awning_Tile_00_06",
+        "Entrance_Tiled_Awning_Tile_00_07",
+        "Entrance_Tiled_Awning_Tile_00_08",
+        "Entrance_Tiled_Awning_Tile_00_09",
+        "Entrance_Tiled_Awning_Tile_00_10",
+        "Entrance_Tiled_Awning_Tile_00_11",
+        "Entrance_Tiled_Awning_Tile_01_00",
+        "Entrance_Tiled_Awning_Tile_01_01",
+        "Entrance_Tiled_Awning_Tile_01_02",
+        "Entrance_Tiled_Awning_Tile_01_03",
+        "Entrance_Tiled_Awning_Tile_01_04",
+        "Entrance_Tiled_Awning_Tile_01_05",
+        "Entrance_Tiled_Awning_Tile_01_06",
+        "Entrance_Tiled_Awning_Tile_01_07",
+        "Entrance_Tiled_Awning_Tile_01_08",
+        "Entrance_Tiled_Awning_Tile_01_09",
+        "Entrance_Tiled_Awning_Tile_01_10",
+        "Entrance_Tiled_Awning_Tile_01_11",
+        "Entrance_Tiled_Awning_Tile_02_00",
+        "Entrance_Tiled_Awning_Tile_02_01",
+        "Entrance_Tiled_Awning_Tile_02_02",
+        "Entrance_Tiled_Awning_Tile_02_03",
+        "Entrance_Tiled_Awning_Tile_02_04",
+        "Entrance_Tiled_Awning_Tile_02_05",
+        "Entrance_Tiled_Awning_Tile_02_06",
+        "Entrance_Tiled_Awning_Tile_02_07",
+        "Entrance_Tiled_Awning_Tile_02_08",
+        "Entrance_Tiled_Awning_Tile_02_09",
+        "Entrance_Tiled_Awning_Tile_02_10",
+        "Entrance_Tiled_Awning_Tile_02_11",
+        "Entrance_Tiled_Awning_Tile_03_00",
+        "Entrance_Tiled_Awning_Tile_03_01",
+        "Entrance_Tiled_Awning_Tile_03_02",
+        "Entrance_Tiled_Awning_Tile_03_03",
+        "Entrance_Tiled_Awning_Tile_03_04",
+        "Entrance_Tiled_Awning_Tile_03_05",
+        "Entrance_Tiled_Awning_Tile_03_06",
+        "Entrance_Tiled_Awning_Tile_03_07",
+        "Entrance_Tiled_Awning_Tile_03_08",
+        "Entrance_Tiled_Awning_Tile_03_09",
+        "Entrance_Tiled_Awning_Tile_03_10",
+        "Entrance_Tiled_Awning_Tile_03_11",
+        "Entrance_Tiled_Awning_Tile_04_00",
+        "Entrance_Tiled_Awning_Tile_04_01",
+        "Entrance_Tiled_Awning_Tile_04_02",
+        "Entrance_Tiled_Awning_Tile_04_03",
+        "Entrance_Tiled_Awning_Tile_04_04",
+        "Entrance_Tiled_Awning_Tile_04_05",
+        "Entrance_Tiled_Awning_Tile_04_06",
+        "Entrance_Tiled_Awning_Tile_04_07",
+        "Entrance_Tiled_Awning_Tile_04_08",
+        "Entrance_Tiled_Awning_Tile_04_09",
+        "Entrance_Tiled_Awning_Tile_04_10",
+        "Entrance_Tiled_Awning_Tile_04_11",
+        "Entrance_Tiled_Awning_Tile_05_00",
+        "Entrance_Tiled_Awning_Tile_05_01",
+        "Entrance_Tiled_Awning_Tile_05_02",
+        "Entrance_Tiled_Awning_Tile_05_03",
+        "Entrance_Tiled_Awning_Tile_05_04",
+        "Entrance_Tiled_Awning_Tile_05_05",
+        "Entrance_Tiled_Awning_Tile_05_06",
+        "Entrance_Tiled_Awning_Tile_05_07",
+        "Entrance_Tiled_Awning_Tile_05_08",
+        "Entrance_Tiled_Awning_Tile_05_09",
+        "Entrance_Tiled_Awning_Tile_05_10",
+        "Entrance_Tiled_Awning_Tile_05_11"
+      ]
+    }
+  ],
+  "reference_interior": {
+    "source_prop_map": [
+      {
+        "group": "V7_INT_StoneFloor",
+        "reference_ids": [
+          "TV007",
+          "TV008",
+          "TV009"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV007": "01:24.00",
+          "TV008": "01:34.00",
+          "TV009": "01:39.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Irregular warm-gray stone floor and source-visible small entrance mat.",
+        "objects": [
+          "V7_StoneFloor_ContinuousBed_00",
+          "V7_StoneFloor_ContinuousBed_01",
+          "V7_StoneFloor_ContinuousBed_02",
+          "V7_StoneFloor_000_0",
+          "V7_StoneFloor_000_1",
+          "V7_StoneFloor_001_0",
+          "V7_StoneFloor_007_0",
+          "V7_StoneFloor_008_0",
+          "V7_StoneFloor_008_1",
+          "V7_StoneFloor_009_0",
+          "V7_StoneFloor_010_0",
+          "V7_StoneFloor_011_0",
+          "V7_StoneFloor_012_0",
+          "V7_StoneFloor_012_1",
+          "V7_StoneFloor_013_0",
+          "V7_StoneFloor_013_1",
+          "V7_StoneFloor_014_0",
+          "V7_StoneFloor_015_0",
+          "V7_StoneFloor_016_0",
+          "V7_StoneFloor_017_0",
+          "V7_StoneFloor_018_0",
+          "V7_StoneFloor_019_0",
+          "V7_StoneFloor_020_0",
+          "V7_StoneFloor_021_0",
+          "V7_StoneFloor_022_0",
+          "V7_StoneFloor_023_0",
+          "V7_StoneFloor_024_0",
+          "V7_StoneFloor_025_0",
+          "V7_StoneFloor_026_0",
+          "V7_StoneFloor_027_0",
+          "V7_StoneFloor_028_0",
+          "V7_StoneFloor_029_0",
+          "V7_StoneFloor_030_0",
+          "V7_StoneFloor_031_0",
+          "V7_StoneFloor_032_0",
+          "V7_StoneFloor_033_0",
+          "V7_StoneFloor_034_0",
+          "V7_StoneFloor_035_0",
+          "V7_StoneFloor_036_0",
+          "V7_StoneFloor_037_0",
+          "V7_StoneFloor_038_0",
+          "V7_StoneFloor_039_0",
+          "V7_StoneFloor_040_0",
+          "V7_StoneFloor_041_0",
+          "V7_StoneFloor_042_0",
+          "V7_StoneFloor_043_0",
+          "V7_StoneFloor_044_0",
+          "V7_StoneFloor_045_0",
+          "V7_StoneFloor_047_0",
+          "V7_StoneFloor_048_0",
+          "V7_StoneFloor_049_0",
+          "V7_StoneFloor_050_0",
+          "V7_StoneFloor_051_0",
+          "V7_StoneFloor_052_0",
+          "V7_StoneFloor_053_0",
+          "V7_StoneFloor_054_0",
+          "V7_StoneFloor_055_0",
+          "V7_StoneFloor_056_0",
+          "V7_StoneFloor_057_0",
+          "V7_StoneFloor_058_0",
+          "V7_StoneFloor_059_0",
+          "V7_StoneFloor_060_0",
+          "V7_StoneFloor_061_0",
+          "V7_StoneFloor_062_0",
+          "V7_StoneFloor_063_0",
+          "V7_StoneFloor_064_0",
+          "V7_StoneFloor_065_0",
+          "V7_StoneFloor_066_0",
+          "V7_StoneFloor_067_0",
+          "V7_StoneFloor_070_0",
+          "V7_StoneFloor_071_0",
+          "V7_StoneFloor_072_0",
+          "V7_StoneFloor_073_0",
+          "V7_StoneFloor_074_0",
+          "V7_StoneFloor_075_0",
+          "V7_StoneFloor_076_0",
+          "V7_StoneFloor_077_0",
+          "V7_StoneFloor_078_0",
+          "V7_StoneFloor_081_0",
+          "V7_StoneFloor_082_0",
+          "V7_StoneFloor_083_0",
+          "V7_StoneFloor_084_0",
+          "V7_StoneFloor_085_0",
+          "V7_StoneFloor_086_0",
+          "V7_StoneFloor_087_0",
+          "V7_StoneFloor_088_0",
+          "V7_StoneFloor_089_0",
+          "V7_StoneFloor_091_0",
+          "V7_StoneFloor_092_0",
+          "V7_StoneFloor_093_0",
+          "V7_StoneFloor_094_0",
+          "V7_StoneFloor_095_0",
+          "V7_StoneFloor_096_0",
+          "V7_StoneFloor_097_0",
+          "V7_StoneFloor_099_0",
+          "V7_StoneFloor_100_0",
+          "V7_StoneFloor_101_0",
+          "V7_StoneFloor_102_0",
+          "V7_StoneFloor_103_0",
+          "V7_Entrance_Mat",
+          "V7_Entrance_Mat_Inset"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_Sofa",
+        "reference_ids": [
+          "TV007",
+          "TV008"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV007": "01:24.00",
+          "TV008": "01:34.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Brown curved-back sofa with rounded arms, restrained source-visible upholstery wave; no extra pillows/blanket.",
+        "objects": [
+          "V7_Sofa_Foot_00",
+          "V7_Sofa_Foot_01",
+          "V7_Sofa_Foot_02",
+          "V7_Sofa_Foot_03",
+          "V7_Sofa_LowerBody",
+          "V7_Sofa_ContinuousSeat",
+          "V7_Sofa_CurvedBack",
+          "V7_Sofa_RolledArm_-1",
+          "V7_Sofa_ArmEnd_-1",
+          "V7_Sofa_RolledArm_1",
+          "V7_Sofa_ArmEnd_1",
+          "V7_Sofa_SourceWave",
+          "V7_Sofa_SourceDot_00",
+          "V7_Sofa_SourceDot_01",
+          "V7_Sofa_SourceDot_02",
+          "V7_Sofa_SourceDot_03",
+          "V7_Sofa_SourceDot_04",
+          "V7_Sofa_SourceDot_05",
+          "V7_Sofa_SourceDot_06"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_CentralDesk",
+        "reference_ids": [
+          "TV008",
+          "TV009"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV008": "01:34.00",
+          "TV009": "01:39.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Thick wooden desk, one open book and one rolled paper; page marks are original abstract strokes.",
+        "objects": [
+          "V7_CentralDesk_Top",
+          "V7_CentralDesk_Leg_00",
+          "V7_CentralDesk_Leg_01",
+          "V7_CentralDesk_Leg_02",
+          "V7_CentralDesk_Leg_03",
+          "V7_CentralDesk_FrontPanel",
+          "V7_CentralDesk_SideApron_-1",
+          "V7_CentralDesk_SideApron_1",
+          "V7_CentralDesk_PanelInset",
+          "V7_Desk_OpenBook_Cover",
+          "V7_Desk_OpenBook_Pages_-1",
+          "V7_Desk_BookInk_-1_00",
+          "V7_Desk_BookInk_-1_01",
+          "V7_Desk_BookInk_-1_02",
+          "V7_Desk_BookInk_-1_03",
+          "V7_Desk_BookInk_-1_04",
+          "V7_Desk_BookInk_-1_05",
+          "V7_Desk_OpenBook_Pages_1",
+          "V7_Desk_BookInk_1_00",
+          "V7_Desk_BookInk_1_01",
+          "V7_Desk_BookInk_1_02",
+          "V7_Desk_BookInk_1_03",
+          "V7_Desk_BookInk_1_04",
+          "V7_Desk_BookInk_1_05",
+          "V7_Desk_Scroll"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_GreenChair",
+        "reference_ids": [
+          "TV008",
+          "TV009"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV008": "01:34.00",
+          "TV009": "01:39.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "One green highback chair behind the desk.",
+        "objects": [
+          "V7_GreenChair_Seat",
+          "V7_GreenChair_FrontLeg_-1",
+          "V7_GreenChair_BackPost_-1",
+          "V7_GreenChair_FrontLeg_1",
+          "V7_GreenChair_BackPost_1",
+          "V7_GreenChair_BackPanel",
+          "V7_GreenChair_TopRail",
+          "V7_GreenChair_BackInset"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_LeftDisplay",
+        "reference_ids": [
+          "TV007"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV007": "01:24.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Open wood cabinet with six simplified source-visible small collectible silhouettes, no invented book wall.",
+        "objects": [
+          "V7_LeftDisplay_Back",
+          "V7_LeftDisplay_Stile_-1",
+          "V7_LeftDisplay_Stile_1",
+          "V7_LeftDisplay_Shelf_00",
+          "V7_LeftDisplay_Shelf_01",
+          "V7_LeftDisplay_Shelf_02",
+          "V7_LeftDisplay_Shelf_03",
+          "V7_LeftDisplay_ThickCrown",
+          "V7_Display_Collectible_00",
+          "V7_Display_Collectible_01",
+          "V7_Display_Collectible_02",
+          "V7_Display_Collectible_03",
+          "V7_Display_Collectible_04",
+          "V7_Display_Collectible_05"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_RightCabinet",
+        "reference_ids": [
+          "TV008"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV008": "01:34.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Low side cabinet and one small green plant; arrangement fitted to retained cavity.",
+        "objects": [
+          "V7_RightCabinet_Side_-1",
+          "V7_RightCabinet_Side_1",
+          "V7_RightCabinet_Back",
+          "V7_RightCabinet_Base",
+          "V7_RightCabinet_Top",
+          "V7_RightCabinet_Front_-1",
+          "V7_RightCabinet_Knob_-1",
+          "V7_RightCabinet_Front_1",
+          "V7_RightCabinet_Knob_1",
+          "V7_RightCabinet_Plant_Pot",
+          "V7_RightCabinet_Plant_Soil",
+          "V7_RightCabinet_Plant_Stem_00",
+          "V7_RightCabinet_Plant_Leaf_00",
+          "V7_RightCabinet_Plant_Stem_01",
+          "V7_RightCabinet_Plant_Leaf_01",
+          "V7_RightCabinet_Plant_Stem_02",
+          "V7_RightCabinet_Plant_Leaf_02",
+          "V7_RightCabinet_Plant_Stem_03",
+          "V7_RightCabinet_Plant_Leaf_03",
+          "V7_RightCabinet_Plant_Stem_04",
+          "V7_RightCabinet_Plant_Leaf_04",
+          "V7_RightCabinet_Plant_Stem_05",
+          "V7_RightCabinet_Plant_Leaf_05",
+          "V7_RightCabinet_Plant_Stem_06",
+          "V7_RightCabinet_Plant_Leaf_06",
+          "V7_RightCabinet_Plant_Stem_07",
+          "V7_RightCabinet_Plant_Leaf_07",
+          "V7_RightCabinet_Plant_Stem_08",
+          "V7_RightCabinet_Plant_Leaf_08",
+          "V7_RightCabinet_Plant_Stem_09",
+          "V7_RightCabinet_Plant_Leaf_09"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_ScrollPots",
+        "reference_ids": [
+          "TV007",
+          "TV008"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV007": "01:24.00",
+          "TV008": "01:34.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Two source-visible sparse scroll pots, with three rolled papers in each; no new decorative contents.",
+        "objects": [
+          "V7_ScrollPot_00",
+          "V7_ScrollPot_00_Paper_00",
+          "V7_ScrollPot_00_Paper_01",
+          "V7_ScrollPot_00_Paper_02",
+          "V7_ScrollPot_01",
+          "V7_ScrollPot_01_Paper_00",
+          "V7_ScrollPot_01_Paper_01",
+          "V7_ScrollPot_01_Paper_02"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      },
+      {
+        "group": "V7_INT_WallProps",
+        "reference_ids": [
+          "TV007",
+          "TV009"
+        ],
+        "source_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+        "timestamps": {
+          "TV007": "01:24.00",
+          "TV009": "01:39.00"
+        },
+        "evidence_level": "画面直接可见 / 空间推定",
+        "observation": "Dark low teal-framed panel of uncertain function, four authored schematic portraits, one source-visible oval wall object and two pinned papers.",
+        "objects": [
+          "V7_TealWallPanel_Frame",
+          "V7_TealWallPanel_DarkInset",
+          "V7_WallPortrait_00_Frame",
+          "V7_WallPortrait_00_AuthoredCanvas",
+          "V7_WallPortrait_01_Frame",
+          "V7_WallPortrait_01_AuthoredCanvas",
+          "V7_WallPortrait_02_Frame",
+          "V7_WallPortrait_02_AuthoredCanvas",
+          "V7_WallPortrait_03_Frame",
+          "V7_WallPortrait_03_AuthoredCanvas",
+          "V7_OvalWallObject_Frame",
+          "V7_OvalWallObject_DarkInset",
+          "V7_PinnedPaper_00",
+          "V7_PinnedPaper_00_Pin",
+          "V7_PinnedPaper_00_Stroke_00",
+          "V7_PinnedPaper_00_Stroke_01",
+          "V7_PinnedPaper_00_Stroke_02",
+          "V7_PinnedPaper_00_Stroke_03",
+          "V7_PinnedPaper_01",
+          "V7_PinnedPaper_01_Pin",
+          "V7_PinnedPaper_01_Stroke_00",
+          "V7_PinnedPaper_01_Stroke_01",
+          "V7_PinnedPaper_01_Stroke_02",
+          "V7_PinnedPaper_01_Stroke_03"
+        ],
+        "inferred": "Dimensions, exact 3D back surfaces, counts of indistinct small contents, wall mounting and placement in V5 round cavity are engineering reconstruction."
+      }
+    ],
+    "floor": {
+      "stone_count": 96,
+      "top_z_m": 0.625,
+      "seam_bed_z_m": 0.617,
+      "seed": 7309,
+      "threshold_exclusion": {
+        "half_width_x_m": 1.35,
+        "back_y_m": -3.02
+      },
+      "note": "All stone tops stay at .625m; continuous bed is .617m. Mat is a source-visible thin traversable finish."
+    },
+    "furniture_bounds_m": {
+      "Sofa": [
+        [
+          -2.75,
+          -1.625,
+          0.625
+        ],
+        [
+          -1.585,
+          1.125,
+          1.92
+        ]
+      ],
+      "CentralDesk": [
+        [
+          -1.35,
+          0.075,
+          0.625
+        ],
+        [
+          0.65,
+          1.125,
+          1.553
+        ]
+      ],
+      "GreenChair": [
+        [
+          -0.745,
+          1.28,
+          0.625
+        ],
+        [
+          0.045,
+          1.96,
+          2.205
+        ]
+      ],
+      "LeftDisplay": [
+        [
+          -2.1,
+          1.95,
+          0.625
+        ],
+        [
+          -0.86,
+          2.55,
+          2.995
+        ]
+      ],
+      "RightCabinet": [
+        [
+          2.410599,
+          0.212713,
+          0.625
+        ],
+        [
+          3.163523,
+          1.39015,
+          2.007149
+        ]
+      ]
+    },
+    "navigation_contract": {
+      "proposed_route_xy": [
+        [
+          0,
+          -2.8
+        ],
+        [
+          1.55,
+          -1.6
+        ],
+        [
+          1.55,
+          0.15
+        ]
+      ],
+      "floor_z_m": 0.625,
+      "walkable_names_prefix": [
+        "V7_StoneFloor_",
+        "V7_Entrance_Mat"
+      ],
+      "walkable_flag": "v7_walkable",
+      "obstacle_flag": "v7_obstacle",
+      "note": "Root integrator authors the actual camera route. This is a layout contract, not a collision-controller or whole-scene no-intersection claim."
+    },
+    "quality_contract": {
+      "detail_tier_property": "v7_detail_tier",
+      "family_property": "v7_material_family",
+      "tier_0": "Full floor, furniture volumes, main source-visible sofa wave, cabinet contents, wall panel, portrait shapes and green plant leaves.",
+      "tier_1": "Arm inset faces, source mat inset and plant stems.",
+      "tier_2": "Fine book/paper marks, cabinet handles, chair/desk insets and small upholstery dots.",
+      "tier_3": "No additional invented contents; renderer can use higher material texture resolution."
+    }
+  },
+  "native_route_frames": [
+    5001,
+    7400
+  ],
+  "native_route_seconds": 40,
+  "scope": "Construction changes and actual asset records. Not a general zero-intersection or full-physics certification."
+}

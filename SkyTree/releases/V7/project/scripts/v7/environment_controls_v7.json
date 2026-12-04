@@ -1,0 +1,1591 @@
+{
+  "blender_target": "4.3.2",
+  "seed": 260113,
+  "parameters": {
+    "time_of_day": {
+      "min": 0.0,
+      "max": 24.0,
+      "default": 13.4,
+      "description": "小时；太阳/月亮、世界天空、主光、环境光、星光"
+    },
+    "season_phase": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.25,
+      "description": "四季循环：0/1春；0.25夏；0.5秋；0.75冬，区间线性混合"
+    },
+    "cloud_amount": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.2,
+      "description": "云体、全天空阴云混合与直射光衰减"
+    },
+    "fog_density": {
+      "min": 0.0,
+      "max": 0.035,
+      "default": 0.0007,
+      "description": "体积散射密度，单位约为米的倒数"
+    },
+    "rain_amount": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "室外降雨可见度；主树屋和三个农舍采用固定屋顶排除区。"
+    },
+    "snowfall_amount": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "室外雪花可见度；独立于积雪厚度，采用四处固定屋顶排除区。"
+    },
+    "snow_cover": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "独立 Snow_* 上向雪层厚度与可见性"
+    },
+    "wind_strength": {
+      "min": 0.0,
+      "max": 2.0,
+      "default": 0.24,
+      "description": "叶簇/草轻摆，云移动及雨雪倾斜"
+    },
+    "wind_direction": {
+      "min": 0.0,
+      "max": 360.0,
+      "default": 35.0,
+      "description": "度，世界XY平面内风的移动方向"
+    },
+    "special_light_mix": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "全部主樹原冠與新增低冠的金色材質／發光漸變，並同步實體燈光與 Glare 閾值。"
+    },
+    "special_light_strength": {
+      "min": 0.0,
+      "max": 5.0,
+      "default": 1.0,
+      "description": "金色葉面 Emission 及同步實體燈光的共同強度；0 可以保留金色但不發光。"
+    },
+    "preview_quality": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 1.0,
+      "description": "0预览/1完整；增加云体、雨雪细节层；渲染采样另由渲染配置控制"
+    },
+    "wetness": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0,
+      "description": "雨后地表湿润度，可独立于降雨量保留"
+    },
+    "illustration_finish": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.35,
+      "description": "Actual native compositor blend; 0 bypasses this layer, with no geometry or GLB change."
+    },
+    "surface_noise_filter": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 1.0,
+      "description": "Actual native compositor blend; 0 bypasses this layer, with no geometry or GLB change."
+    }
+  },
+  "presets": [
+    {
+      "name": "Film_Base",
+      "frame": 1,
+      "parameters": {
+        "time_of_day": 13.4,
+        "season_phase": 0.25,
+        "cloud_amount": 0.2,
+        "fog_density": 0.0007,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.24,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "电影主参考启发的基准；绝对尺度、背面及空间连接为工程推定",
+      "native_action": "ENV_PRESET__Film_Base"
+    },
+    {
+      "name": "Spring_Morning",
+      "frame": 101,
+      "parameters": {
+        "time_of_day": 7.6,
+        "season_phase": 0.0,
+        "cloud_amount": 0.18,
+        "fog_density": 0.0013,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.15,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展",
+      "native_action": "ENV_PRESET__Spring_Morning"
+    },
+    {
+      "name": "Summer_Day",
+      "frame": 201,
+      "parameters": {
+        "time_of_day": 12.8,
+        "season_phase": 0.25,
+        "cloud_amount": 0.12,
+        "fog_density": 0.0004,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.3,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展，保留电影主参考蓝绿色冠层身份",
+      "native_action": "ENV_PRESET__Summer_Day"
+    },
+    {
+      "name": "Autumn_Sunset",
+      "frame": 301,
+      "parameters": {
+        "time_of_day": 17.6,
+        "season_phase": 0.5,
+        "cloud_amount": 0.28,
+        "fog_density": 0.0012,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.32,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展；仅部分暖色变化，不替换为红枫",
+      "native_action": "ENV_PRESET__Autumn_Sunset"
+    },
+    {
+      "name": "Winter_Snow",
+      "frame": 401,
+      "parameters": {
+        "time_of_day": 10.2,
+        "season_phase": 0.75,
+        "cloud_amount": 0.62,
+        "fog_density": 0.0022,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.62,
+        "snow_cover": 0.8,
+        "wind_strength": 0.22,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展；保留常绿主冠，独立上向积雪层",
+      "native_action": "ENV_PRESET__Winter_Snow"
+    },
+    {
+      "name": "Clear_Night",
+      "frame": 501,
+      "parameters": {
+        "time_of_day": 22.3,
+        "season_phase": 0.25,
+        "cloud_amount": 0.04,
+        "fog_density": 0.0006,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.12,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展",
+      "native_action": "ENV_PRESET__Clear_Night"
+    },
+    {
+      "name": "Cloudy_Day",
+      "frame": 601,
+      "parameters": {
+        "time_of_day": 13.0,
+        "season_phase": 0.25,
+        "cloud_amount": 0.88,
+        "fog_density": 0.0013,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.42,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展；云量可继续调至1成为阴天",
+      "native_action": "ENV_PRESET__Cloudy_Day"
+    },
+    {
+      "name": "Mist_Morning",
+      "frame": 701,
+      "parameters": {
+        "time_of_day": 7.9,
+        "season_phase": 0.12,
+        "cloud_amount": 0.4,
+        "fog_density": 0.008,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.08,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展",
+      "native_action": "ENV_PRESET__Mist_Morning"
+    },
+    {
+      "name": "Rain_After",
+      "frame": 801,
+      "parameters": {
+        "time_of_day": 14.5,
+        "season_phase": 0.25,
+        "cloud_amount": 0.74,
+        "fog_density": 0.003,
+        "rain_amount": 0.22,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.5,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.8
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "设计扩展；小雨与雨后湿润可独立控制",
+      "native_action": "ENV_PRESET__Rain_After"
+    },
+    {
+      "name": "Film_LightsOn",
+      "frame": 901,
+      "parameters": {
+        "time_of_day": 18.25,
+        "season_phase": 0.25,
+        "cloud_amount": 0.2,
+        "fog_density": 0.0016,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.14,
+        "wind_direction": 35.0,
+        "special_light_mix": 1.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "Retained native preset parameters; frame position from native_scene_v7.json.",
+      "evidence": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。 展示黃昏時段為工程選擇。",
+      "native_action": "ENV_PRESET__Film_LightsOn"
+    }
+  ],
+  "demos": {
+    "day_night": [
+      2501,
+      3101
+    ],
+    "seasons": [
+      3251,
+      3851
+    ],
+    "special_lights": [
+      4001,
+      4601
+    ],
+    "first_person_walk": {
+      "version": "V7",
+      "camera": "FP_Start",
+      "frames": [
+        5001,
+        7400
+      ],
+      "fps": 60,
+      "duration_seconds": 40,
+      "eye_height_m": 1.6,
+      "interior_eye_z_m": 2.225,
+      "indoor_lane_x_m": 1.55,
+      "horizontal_distance_m": 73.14456165445668,
+      "segments": [
+        {
+          "from_xy_m": [
+            0.0,
+            -44.0
+          ],
+          "to_xy_m": [
+            0,
+            -24
+          ],
+          "frames": [
+            5001,
+            5616
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -24
+          ],
+          "to_xy_m": [
+            0,
+            -15
+          ],
+          "frames": [
+            5676,
+            5953
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -15
+          ],
+          "to_xy_m": [
+            0,
+            -11.1
+          ],
+          "frames": [
+            5953,
+            6073
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -11.1
+          ],
+          "to_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "frames": [
+            6073,
+            6206
+          ]
+        },
+        {
+          "from_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "to_xy_m": [
+            7.849,
+            -7.849
+          ],
+          "frames": [
+            6206,
+            6339
+          ]
+        },
+        {
+          "from_xy_m": [
+            7.849,
+            -7.849
+          ],
+          "to_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "frames": [
+            6339,
+            6472
+          ]
+        },
+        {
+          "from_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "to_xy_m": [
+            0,
+            -11.1
+          ],
+          "frames": [
+            6472,
+            6605
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -11.1
+          ],
+          "to_xy_m": [
+            0,
+            -7.8
+          ],
+          "frames": [
+            6605,
+            6707
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -7.8
+          ],
+          "to_xy_m": [
+            0,
+            -5.5
+          ],
+          "frames": [
+            6707,
+            6778
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -5.5
+          ],
+          "to_xy_m": [
+            0,
+            -2.8
+          ],
+          "frames": [
+            6778,
+            6861
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -2.8
+          ],
+          "to_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "frames": [
+            6861,
+            6921
+          ]
+        },
+        {
+          "from_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "to_xy_m": [
+            1.55,
+            0.15
+          ],
+          "frames": [
+            6921,
+            6975
+          ]
+        },
+        {
+          "from_xy_m": [
+            1.55,
+            0.15
+          ],
+          "to_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "frames": [
+            7065,
+            7119
+          ]
+        },
+        {
+          "from_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "to_xy_m": [
+            0,
+            -2.8
+          ],
+          "frames": [
+            7119,
+            7179
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -2.8
+          ],
+          "to_xy_m": [
+            0,
+            -5.5
+          ],
+          "frames": [
+            7179,
+            7262
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -5.5
+          ],
+          "to_xy_m": [
+            0,
+            -10
+          ],
+          "frames": [
+            7262,
+            7400
+          ]
+        }
+      ],
+      "stops": [
+        {
+          "waypoint": 1,
+          "frames": [
+            5616,
+            5676
+          ],
+          "seconds": 1.0
+        },
+        {
+          "waypoint": 12,
+          "frames": [
+            6975,
+            7065
+          ],
+          "seconds": 1.5
+        }
+      ],
+      "route_basis": "Existing V5 cleared ring/entry route; new interior route passes right of the TV-reference central desk and returns along the same lane.",
+      "scope": "Authored animation; fixed navigation mesh is regenerated separately. No claim of a general game physics controller or arbitrary zero collisions."
+    },
+    "rain_to_after": [
+      7501,
+      8101
+    ]
+  },
+  "special_notice": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+  "native_driver_method": "simple expressions; no Python namespace or frame handler",
+  "precipitation_shelter_exclusion_radius_m": 17,
+  "camera_rig": {
+    "version": "V7",
+    "camera": "FP_Start",
+    "frames": [
+      5001,
+      7400
+    ],
+    "fps": 60,
+    "duration_seconds": 40,
+    "eye_height_m": 1.6,
+    "interior_eye_z_m": 2.225,
+    "indoor_lane_x_m": 1.55,
+    "horizontal_distance_m": 73.14456165445668,
+    "segments": [
+      {
+        "from_xy_m": [
+          0.0,
+          -44.0
+        ],
+        "to_xy_m": [
+          0,
+          -24
+        ],
+        "frames": [
+          5001,
+          5616
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -24
+        ],
+        "to_xy_m": [
+          0,
+          -15
+        ],
+        "frames": [
+          5676,
+          5953
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -15
+        ],
+        "to_xy_m": [
+          0,
+          -11.1
+        ],
+        "frames": [
+          5953,
+          6073
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -11.1
+        ],
+        "to_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "frames": [
+          6073,
+          6206
+        ]
+      },
+      {
+        "from_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "to_xy_m": [
+          7.849,
+          -7.849
+        ],
+        "frames": [
+          6206,
+          6339
+        ]
+      },
+      {
+        "from_xy_m": [
+          7.849,
+          -7.849
+        ],
+        "to_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "frames": [
+          6339,
+          6472
+        ]
+      },
+      {
+        "from_xy_m": [
+          4.248,
+          -10.255
+        ],
+        "to_xy_m": [
+          0,
+          -11.1
+        ],
+        "frames": [
+          6472,
+          6605
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -11.1
+        ],
+        "to_xy_m": [
+          0,
+          -7.8
+        ],
+        "frames": [
+          6605,
+          6707
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -7.8
+        ],
+        "to_xy_m": [
+          0,
+          -5.5
+        ],
+        "frames": [
+          6707,
+          6778
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -5.5
+        ],
+        "to_xy_m": [
+          0,
+          -2.8
+        ],
+        "frames": [
+          6778,
+          6861
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -2.8
+        ],
+        "to_xy_m": [
+          1.55,
+          -1.6
+        ],
+        "frames": [
+          6861,
+          6921
+        ]
+      },
+      {
+        "from_xy_m": [
+          1.55,
+          -1.6
+        ],
+        "to_xy_m": [
+          1.55,
+          0.15
+        ],
+        "frames": [
+          6921,
+          6975
+        ]
+      },
+      {
+        "from_xy_m": [
+          1.55,
+          0.15
+        ],
+        "to_xy_m": [
+          1.55,
+          -1.6
+        ],
+        "frames": [
+          7065,
+          7119
+        ]
+      },
+      {
+        "from_xy_m": [
+          1.55,
+          -1.6
+        ],
+        "to_xy_m": [
+          0,
+          -2.8
+        ],
+        "frames": [
+          7119,
+          7179
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -2.8
+        ],
+        "to_xy_m": [
+          0,
+          -5.5
+        ],
+        "frames": [
+          7179,
+          7262
+        ]
+      },
+      {
+        "from_xy_m": [
+          0,
+          -5.5
+        ],
+        "to_xy_m": [
+          0,
+          -10
+        ],
+        "frames": [
+          7262,
+          7400
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "waypoint": 1,
+        "frames": [
+          5616,
+          5676
+        ],
+        "seconds": 1.0
+      },
+      {
+        "waypoint": 12,
+        "frames": [
+          6975,
+          7065
+        ],
+        "seconds": 1.5
+      }
+    ],
+    "route_basis": "Existing V5 cleared ring/entry route; new interior route passes right of the TV-reference central desk and returns along the same lane.",
+    "scope": "Authored animation; fixed navigation mesh is regenerated separately. No claim of a general game physics controller or arbitrary zero collisions."
+  },
+  "additional_seasonal_materials": "Grass_Blade, Grass_Tip, Field_*",
+  "stable_partial_leaf_density": "Actual V5 native per-leaf shape keys retained; added complete V5 leaf/shoot copies inherit the same season/wind expressions. No rerandomization or main-tree regeneration.",
+  "precipitation_shelter_exclusion_zones": [
+    {
+      "name": "主树屋",
+      "center_xy_m": [
+        0,
+        0
+      ],
+      "radius_m": 17
+    },
+    {
+      "name": "西侧农舍",
+      "center_xy_m": [
+        -48,
+        -12
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东南农舍",
+      "center_xy_m": [
+        42,
+        -48
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东北农舍",
+      "center_xy_m": [
+        36,
+        36
+      ],
+      "radius_m": 15
+    }
+  ],
+  "precipitation_shelter_method": "降水采用固定基准XY排除区：主树屋(0,0)半径17m；三个农舍(-48,-12)、(42,-48)、(36,36)各半径15m，包含保守的风漂移余量。这是按现有屋顶布置制作的排除范围，不是通用屋顶碰撞；新增或移动建筑需同步修改排除区。",
+  "environment_timeline_action": "ENV_Timeline_All_States",
+  "native_preset_actions": {
+    "Film_Base": "ENV_PRESET__Film_Base",
+    "Spring_Morning": "ENV_PRESET__Spring_Morning",
+    "Summer_Day": "ENV_PRESET__Summer_Day",
+    "Autumn_Sunset": "ENV_PRESET__Autumn_Sunset",
+    "Winter_Snow": "ENV_PRESET__Winter_Snow",
+    "Clear_Night": "ENV_PRESET__Clear_Night",
+    "Cloudy_Day": "ENV_PRESET__Cloudy_Day",
+    "Mist_Morning": "ENV_PRESET__Mist_Morning",
+    "Rain_After": "ENV_PRESET__Rain_After",
+    "Film_LightsOn": "ENV_PRESET__Film_LightsOn"
+  },
+  "native_preset_action_keyframes": null,
+  "precipitation_wind_method": "云与雨雪均沿+cos/+sin的风向移动；雨丝上端向上风倾斜，降水横向漂移复用既有竖向下落fmod相位。这是统一方向的展示近似，不是流体模拟。",
+  "release_version": "V7",
+  "native_timeline": {
+    "release_version": "V7",
+    "fps": 60,
+    "source_report": "native_scene_v7.json",
+    "preset_frames": {
+      "Film_Base": 1,
+      "Spring_Morning": 101,
+      "Summer_Day": 201,
+      "Autumn_Sunset": 301,
+      "Winter_Snow": 401,
+      "Clear_Night": 501,
+      "Cloudy_Day": 601,
+      "Mist_Morning": 701,
+      "Rain_After": 801,
+      "Film_LightsOn": 901
+    },
+    "day_night": [
+      2501,
+      3101
+    ],
+    "seasons": [
+      3251,
+      3851
+    ],
+    "special_lights": [
+      4001,
+      4601
+    ],
+    "rain_to_after": [
+      7501,
+      8101
+    ],
+    "first_person_walk": {
+      "version": "V7",
+      "camera": "FP_Start",
+      "frames": [
+        5001,
+        7400
+      ],
+      "fps": 60,
+      "duration_seconds": 40,
+      "eye_height_m": 1.6,
+      "interior_eye_z_m": 2.225,
+      "indoor_lane_x_m": 1.55,
+      "horizontal_distance_m": 73.14456165445668,
+      "segments": [
+        {
+          "from_xy_m": [
+            0.0,
+            -44.0
+          ],
+          "to_xy_m": [
+            0,
+            -24
+          ],
+          "frames": [
+            5001,
+            5616
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -24
+          ],
+          "to_xy_m": [
+            0,
+            -15
+          ],
+          "frames": [
+            5676,
+            5953
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -15
+          ],
+          "to_xy_m": [
+            0,
+            -11.1
+          ],
+          "frames": [
+            5953,
+            6073
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -11.1
+          ],
+          "to_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "frames": [
+            6073,
+            6206
+          ]
+        },
+        {
+          "from_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "to_xy_m": [
+            7.849,
+            -7.849
+          ],
+          "frames": [
+            6206,
+            6339
+          ]
+        },
+        {
+          "from_xy_m": [
+            7.849,
+            -7.849
+          ],
+          "to_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "frames": [
+            6339,
+            6472
+          ]
+        },
+        {
+          "from_xy_m": [
+            4.248,
+            -10.255
+          ],
+          "to_xy_m": [
+            0,
+            -11.1
+          ],
+          "frames": [
+            6472,
+            6605
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -11.1
+          ],
+          "to_xy_m": [
+            0,
+            -7.8
+          ],
+          "frames": [
+            6605,
+            6707
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -7.8
+          ],
+          "to_xy_m": [
+            0,
+            -5.5
+          ],
+          "frames": [
+            6707,
+            6778
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -5.5
+          ],
+          "to_xy_m": [
+            0,
+            -2.8
+          ],
+          "frames": [
+            6778,
+            6861
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -2.8
+          ],
+          "to_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "frames": [
+            6861,
+            6921
+          ]
+        },
+        {
+          "from_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "to_xy_m": [
+            1.55,
+            0.15
+          ],
+          "frames": [
+            6921,
+            6975
+          ]
+        },
+        {
+          "from_xy_m": [
+            1.55,
+            0.15
+          ],
+          "to_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "frames": [
+            7065,
+            7119
+          ]
+        },
+        {
+          "from_xy_m": [
+            1.55,
+            -1.6
+          ],
+          "to_xy_m": [
+            0,
+            -2.8
+          ],
+          "frames": [
+            7119,
+            7179
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -2.8
+          ],
+          "to_xy_m": [
+            0,
+            -5.5
+          ],
+          "frames": [
+            7179,
+            7262
+          ]
+        },
+        {
+          "from_xy_m": [
+            0,
+            -5.5
+          ],
+          "to_xy_m": [
+            0,
+            -10
+          ],
+          "frames": [
+            7262,
+            7400
+          ]
+        }
+      ],
+      "stops": [
+        {
+          "waypoint": 1,
+          "frames": [
+            5616,
+            5676
+          ],
+          "seconds": 1.0
+        },
+        {
+          "waypoint": 12,
+          "frames": [
+            6975,
+            7065
+          ],
+          "seconds": 1.5
+        }
+      ],
+      "route_basis": "Existing V5 cleared ring/entry route; new interior route passes right of the TV-reference central desk and returns along the same lane.",
+      "scope": "Authored animation; fixed navigation mesh is regenerated separately. No claim of a general game physics controller or arbitrary zero collisions."
+    }
+  },
+  "timeline_authority": "native_scene_v7.json",
+  "parameter_schema_provenance": "Inherited native parameter ranges/preset values; V7 meanings, saved defaults and route below use actual V7 construction records.",
+  "actual_native_values": {
+    "README": "在对象自定义属性编辑；跳到时间线标记可恢复预设。原生驱动，无需自动执行脚本。",
+    "special_state_evidence": "依据剧情线索重建，具体灯光细节待原片核验。",
+    "time_of_day": 13.399999618530273,
+    "season_phase": 0.25,
+    "cloud_amount": 0.20000000298023224,
+    "fog_density": 0.000699999975040555,
+    "rain_amount": 0,
+    "snowfall_amount": 0.0,
+    "snow_cover": 0.0,
+    "wind_strength": 0.23999999463558197,
+    "wind_direction": 35.0,
+    "special_light_mix": 0.0,
+    "special_light_strength": 1.0,
+    "preview_quality": 1.0,
+    "wetness": 0.0,
+    "precipitation_shelter_note": "降水采用固定基准XY排除区：主树屋(0,0)半径17m；三个农舍(-48,-12)、(42,-48)、(36,36)各半径15m，包含保守的风漂移余量。这是按现有屋顶布置制作的排除范围，不是通用屋顶碰撞；新增或移动建筑需同步修改排除区。",
+    "native_preset_usage": "选择ENV_Control，在Action Editor下拉框选择ENV_PRESET__状态名，播放5001–7400；返回ENV_Timeline_All_States并跳到帧1恢复默认。",
+    "v5_art_direction": "原創溫暖漫畫風；Film_Base 保留為相容預設名稱，V5造型與配色不再聲稱電影逐畫面還原。",
+    "v5_runtime_quality": "Mobile / Standard / High / Ultra assets are independent exports; native controls remain editable.",
+    "illustration_finish": 0.35,
+    "surface_noise_filter": 1.0,
+    "v7_special_notice": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。"
+  },
+  "v7_all_leaf_gold": {
+    "materials": [
+      {
+        "source": "Leaf_Main",
+        "material": "V7_Golden_Leaf_Main",
+        "baseline_diffuse_rgba": [
+          0.10999999940395355,
+          0.36000001430511475,
+          0.24500000476837158,
+          1.0
+        ],
+        "base_state_original_output_preserved": true,
+        "gold_base_linear_rgb": [
+          0.68,
+          0.31,
+          0.025
+        ],
+        "gold_emission_linear_rgb": [
+          1.0,
+          0.46,
+          0.035
+        ],
+        "emission_strength_at_special_strength1": 0.75,
+        "controls": [
+          "special_light_mix",
+          "special_light_strength"
+        ]
+      },
+      {
+        "source": "Leaf_Light",
+        "material": "V7_Golden_Leaf_Light",
+        "baseline_diffuse_rgba": [
+          0.18000000715255737,
+          0.4300000071525574,
+          0.28999999165534973,
+          1.0
+        ],
+        "base_state_original_output_preserved": true,
+        "gold_base_linear_rgb": [
+          0.83,
+          0.46,
+          0.065
+        ],
+        "gold_emission_linear_rgb": [
+          1.0,
+          0.58,
+          0.07
+        ],
+        "emission_strength_at_special_strength1": 0.75,
+        "controls": [
+          "special_light_mix",
+          "special_light_strength"
+        ]
+      },
+      {
+        "source": "Leaf_Shade",
+        "material": "V7_Golden_Leaf_Shade",
+        "baseline_diffuse_rgba": [
+          0.07500000298023224,
+          0.27000001072883606,
+          0.20000000298023224,
+          1.0
+        ],
+        "base_state_original_output_preserved": true,
+        "gold_base_linear_rgb": [
+          0.49,
+          0.19,
+          0.012
+        ],
+        "gold_emission_linear_rgb": [
+          0.86,
+          0.32,
+          0.022
+        ],
+        "emission_strength_at_special_strength1": 0.75,
+        "controls": [
+          "special_light_mix",
+          "special_light_strength"
+        ]
+      }
+    ],
+    "main_tree_leaf_objects": 186,
+    "all_main_tree_leaves_included": 33789,
+    "new_synchronized_area_lights": [
+      {
+        "object": "V7_Golden_Response_Branch_00",
+        "location_m": [
+          7.305482,
+          1.178955,
+          13.6
+        ],
+        "target_m": [
+          2.369345,
+          0.382364,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_01",
+        "location_m": [
+          5.508371,
+          4.941442,
+          13.972816
+        ],
+        "target_m": [
+          1.786499,
+          1.60263,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_02",
+        "location_m": [
+          1.962392,
+          7.135056,
+          13.870185
+        ],
+        "target_m": [
+          0.636451,
+          2.314072,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_03",
+        "location_m": [
+          -2.206633,
+          7.06334,
+          13.422992
+        ],
+        "target_m": [
+          -0.715665,
+          2.290813,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_04",
+        "location_m": [
+          -5.675068,
+          4.749063,
+          13.201534
+        ],
+        "target_m": [
+          -1.840562,
+          1.540237,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_05",
+        "location_m": [
+          -7.341709,
+          0.926993,
+          13.488234
+        ],
+        "target_m": [
+          -2.381095,
+          0.300646,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_06",
+        "location_m": [
+          -6.677409,
+          -3.189391,
+          13.917467
+        ],
+        "target_m": [
+          -2.165646,
+          -1.034397,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_07",
+        "location_m": [
+          -3.893079,
+          -6.293166,
+          13.941839
+        ],
+        "target_m": [
+          -1.26262,
+          -2.041027,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_08",
+        "location_m": [
+          0.127276,
+          -7.398905,
+          13.53027
+        ],
+        "target_m": [
+          0.041279,
+          -2.399645,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_09",
+        "location_m": [
+          4.107222,
+          -6.155545,
+          13.207625
+        ],
+        "target_m": [
+          1.332072,
+          -1.996393,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Branch_10",
+        "location_m": [
+          6.783154,
+          -2.957842,
+          13.385371
+        ],
+        "target_m": [
+          2.199942,
+          -0.9593,
+          7.4
+        ],
+        "watts_at_mix1_strength1": 125.0,
+        "size_m": 3.6
+      },
+      {
+        "object": "V7_Golden_Response_Ground_00",
+        "location_m": [
+          4.711633,
+          -6.588665,
+          6.5
+        ],
+        "target_m": [
+          5.816831,
+          -8.134155,
+          0.4
+        ],
+        "watts_at_mix1_strength1": 95.0,
+        "size_m": 3.8
+      },
+      {
+        "object": "V7_Golden_Response_Ground_01",
+        "location_m": [
+          0.00645,
+          -8.099998,
+          6.5
+        ],
+        "target_m": [
+          0.007963,
+          -9.999997,
+          0.4
+        ],
+        "watts_at_mix1_strength1": 95.0,
+        "size_m": 3.8
+      },
+      {
+        "object": "V7_Golden_Response_Ground_02",
+        "location_m": [
+          -5.088206,
+          -6.302393,
+          6.5
+        ],
+        "target_m": [
+          -6.281736,
+          -7.780732,
+          0.4
+        ],
+        "watts_at_mix1_strength1": 95.0,
+        "size_m": 3.8
+      },
+      {
+        "object": "V7_Golden_Response_Ground_03",
+        "location_m": [
+          6.905448,
+          4.233767,
+          6.5
+        ],
+        "target_m": [
+          8.525246,
+          5.226872,
+          0.4
+        ],
+        "watts_at_mix1_strength1": 95.0,
+        "size_m": 3.8
+      },
+      {
+        "object": "V7_Golden_Response_Ground_04",
+        "location_m": [
+          -5.396836,
+          6.040212,
+          6.5
+        ],
+        "target_m": [
+          -6.66276,
+          7.457052,
+          0.4
+        ],
+        "watts_at_mix1_strength1": 95.0,
+        "size_m": 3.8
+      }
+    ],
+    "old_fixture_light_multiplier": 0.12,
+    "old_light_objects": [
+      "SPECIAL_Crown_Light_0_00",
+      "SPECIAL_Crown_Light_0_06",
+      "SPECIAL_Crown_Light_0_12",
+      "SPECIAL_Crown_Light_1_00",
+      "SPECIAL_Crown_Light_1_06",
+      "SPECIAL_Crown_Light_1_12",
+      "SPECIAL_Crown_Light_2_00",
+      "SPECIAL_Crown_Light_2_06",
+      "SPECIAL_Crown_Light_2_12",
+      "SPECIAL_Crown_Light_3_00",
+      "SPECIAL_Crown_Light_3_06",
+      "SPECIAL_Crown_Light_3_12",
+      "SPECIAL_Ground_Response_00",
+      "SPECIAL_Ground_Response_01",
+      "SPECIAL_Ground_Response_02",
+      "SPECIAL_Ground_Response_03",
+      "SPECIAL_Ground_Response_04"
+    ],
+    "normal_state_geometry_or_color_shift": false,
+    "native_glare": {
+      "node": "SPECIAL_Optical_Glow",
+      "type": "FOG_GLOW",
+      "quality": "MEDIUM",
+      "mix_unchanged": -0.8500000238418579,
+      "size_unchanged": 7,
+      "threshold_at_mix0": 1.4,
+      "threshold_at_mix1": 0.7,
+      "expression": "1.4-.70*max(0,min(1,m))",
+      "purpose": "Allow the whole golden leaf surface a restrained optical halo without raising emission until leaf contours disappear; normal V5 threshold unchanged at mix0."
+    },
+    "film_evidence": "依使用者指定的全冠金色發光重建，具體原片幀與點亮節奏待核驗。",
+    "authorisation": "V7 user explicitly requests all-leaf golden state; appearance is an original extension, not a verified film-frame claim."
+  }
+}

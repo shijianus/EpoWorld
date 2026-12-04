@@ -1,0 +1,1206 @@
+{
+  "version": "V5_Canopy_Fullness_2026_12_01_A",
+  "status": "applied",
+  "module_source": "scripts/v5/refine_canopy_fullness.py",
+  "observed_image": "First V5 working-stage render; superseded during production and not delivered as a final preview.",
+  "observed_problem": "Thin horizontal fans and isolated top pads left excessive primary wood exposed; the wide crown lacked continuous volumetric layering.",
+  "method": "Broaden and fold the same solid leaves, fan their rooted short stems vertically, raise middle foliage and lower top fringes into a continuous layered silhouette.",
+  "leaf_count_before": 10528,
+  "leaf_count_after": 10528,
+  "objects_before": 3618,
+  "objects_after": 3618,
+  "new_objects": 0,
+  "new_leaves": 0,
+  "new_core_shells_or_spheres": 0,
+  "leaf_triangle_count_unchanged": 126336,
+  "leaf_records": [
+    {
+      "object": "V5_CrownLeaves_00",
+      "crown_index": 0,
+      "leaves": 700,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -2.58126,
+          -3.44696,
+          -0.22793
+        ],
+        [
+          5.95959,
+          4.36958,
+          4.35632
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -3.24116,
+          -4.11007,
+          -2.25325
+        ],
+        [
+          6.55345,
+          4.96851,
+          6.35347
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_01",
+      "crown_index": 1,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -2.95512,
+          -2.95526,
+          -0.12029
+        ],
+        [
+          5.37578,
+          5.21575,
+          2.39627
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -3.70383,
+          -3.53558,
+          -1.91712
+        ],
+        [
+          5.98497,
+          5.88932,
+          4.52058
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_02",
+      "crown_index": 2,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -3.67487,
+          -2.69531,
+          -0.0609
+        ],
+        [
+          4.51358,
+          5.67948,
+          2.70672
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -4.37647,
+          -3.31785,
+          -2.04227
+        ],
+        [
+          5.17018,
+          6.42339,
+          4.45088
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_03",
+      "crown_index": 3,
+      "leaves": 700,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -4.79643,
+          -2.85927,
+          -0.20307
+        ],
+        [
+          4.00388,
+          6.17156,
+          4.19382
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -5.40391,
+          -3.62685,
+          -2.57596
+        ],
+        [
+          4.80531,
+          6.9121,
+          6.11285
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_04",
+      "crown_index": 4,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -5.44868,
+          -3.07744,
+          -0.1597
+        ],
+        [
+          2.68813,
+          5.48015,
+          2.61228
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -6.15381,
+          -3.72113,
+          -2.32775
+        ],
+        [
+          3.41758,
+          6.11245,
+          4.5709
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_05",
+      "crown_index": 5,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -5.49833,
+          -3.18158,
+          -0.07813
+        ],
+        [
+          1.8805,
+          3.98597,
+          2.483
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -6.03285,
+          -3.74917,
+          -2.21642
+        ],
+        [
+          2.55246,
+          4.78656,
+          4.57548
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_06",
+      "crown_index": 6,
+      "leaves": 700,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -5.95161,
+          -4.81476,
+          -0.24385
+        ],
+        [
+          2.3261,
+          3.37092,
+          4.2408
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -6.70078,
+          -5.49864,
+          -1.65497
+        ],
+        [
+          3.04192,
+          3.93236,
+          6.20465
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_07",
+      "crown_index": 7,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -4.86696,
+          -5.40248,
+          -0.04717
+        ],
+        [
+          3.34367,
+          2.14745,
+          2.50925
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -5.51055,
+          -6.26035,
+          -2.26124
+        ],
+        [
+          3.85423,
+          2.85672,
+          4.62965
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_08",
+      "crown_index": 8,
+      "leaves": 700,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -3.74405,
+          -6.15815,
+          -0.16715
+        ],
+        [
+          4.4541,
+          2.60512,
+          4.32444
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -4.4401,
+          -6.91764,
+          -1.9692
+        ],
+        [
+          5.0697,
+          3.35792,
+          6.46774
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_09",
+      "crown_index": 9,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -3.31418,
+          -5.5689,
+          -0.1135
+        ],
+        [
+          5.17119,
+          2.56048,
+          2.58182
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -4.24403,
+          -6.19375,
+          -2.3447
+        ],
+        [
+          5.81236,
+          3.5173,
+          4.4544
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_10",
+      "crown_index": 10,
+      "leaves": 560,
+      "length_multiplier": 1.92,
+      "width_multiplier": 2.2,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.011,
+        1.13737
+      ],
+      "before_local_bounds": [
+        [
+          -2.72204,
+          -4.77995,
+          -0.09027
+        ],
+        [
+          5.54711,
+          3.33088,
+          2.59418
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -3.40124,
+          -5.44208,
+          -1.84821
+        ],
+        [
+          6.4234,
+          4.00644,
+          4.52396
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_11",
+      "crown_index": 11,
+      "leaves": 560,
+      "length_multiplier": 2.0,
+      "width_multiplier": 2.25,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -0.65715,
+        1.49123
+      ],
+      "before_local_bounds": [
+        [
+          -3.12978,
+          -4.24326,
+          -0.10435
+        ],
+        [
+          6.3633,
+          5.41787,
+          2.53699
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -3.94415,
+          -5.11538,
+          -1.81314
+        ],
+        [
+          7.08669,
+          6.06151,
+          5.32066
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_12",
+      "crown_index": 12,
+      "leaves": 560,
+      "length_multiplier": 2.0,
+      "width_multiplier": 2.25,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -0.65715,
+        1.49123
+      ],
+      "before_local_bounds": [
+        [
+          -5.11906,
+          -2.49857,
+          -0.10452
+        ],
+        [
+          3.47287,
+          6.22131,
+          2.64107
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -5.67162,
+          -3.16659,
+          -1.62079
+        ],
+        [
+          4.00443,
+          7.16951,
+          5.03301
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_13",
+      "crown_index": 13,
+      "leaves": 560,
+      "length_multiplier": 2.0,
+      "width_multiplier": 2.25,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -0.65715,
+        1.49123
+      ],
+      "before_local_bounds": [
+        [
+          -6.27367,
+          -5.30578,
+          -0.22838
+        ],
+        [
+          3.00504,
+          4.09275,
+          2.49958
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -7.10699,
+          -5.95448,
+          -1.83674
+        ],
+        [
+          3.91911,
+          4.76528,
+          5.06655
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_14",
+      "crown_index": 14,
+      "leaves": 560,
+      "length_multiplier": 2.0,
+      "width_multiplier": 2.25,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -0.65715,
+        1.49123
+      ],
+      "before_local_bounds": [
+        [
+          -3.4908,
+          -6.10526,
+          -0.13539
+        ],
+        [
+          5.22074,
+          2.81946,
+          2.59515
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -4.118,
+          -7.08072,
+          -1.59746
+        ],
+        [
+          5.79953,
+          3.31465,
+          4.74326
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_15",
+      "crown_index": 15,
+      "leaves": 420,
+      "length_multiplier": 2.05,
+      "width_multiplier": 2.3,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.26375,
+        0.66979
+      ],
+      "before_local_bounds": [
+        [
+          -5.1817,
+          -1.97329,
+          -0.05592
+        ],
+        [
+          2.35772,
+          4.73695,
+          3.06963
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -6.1505,
+          -2.71076,
+          -2.55353
+        ],
+        [
+          3.21199,
+          5.60131,
+          4.67751
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_16",
+      "crown_index": 16,
+      "leaves": 420,
+      "length_multiplier": 2.05,
+      "width_multiplier": 2.3,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.26375,
+        0.66979
+      ],
+      "before_local_bounds": [
+        [
+          -1.9637,
+          -2.02193,
+          0.02551
+        ],
+        [
+          5.15137,
+          4.35896,
+          3.14859
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -2.66572,
+          -2.76764,
+          -1.96596
+        ],
+        [
+          6.09424,
+          5.19152,
+          4.99388
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_CrownLeaves_17",
+      "crown_index": 17,
+      "leaves": 420,
+      "length_multiplier": 2.05,
+      "width_multiplier": 2.3,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        -1.26375,
+        0.66979
+      ],
+      "before_local_bounds": [
+        [
+          -3.39901,
+          -5.11162,
+          0.00363
+        ],
+        [
+          3.22166,
+          1.9279,
+          3.03389
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -4.22283,
+          -5.87783,
+          -2.44649
+        ],
+        [
+          3.76817,
+          2.86403,
+          4.98501
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    },
+    {
+      "object": "V5_TerminalLeaves",
+      "crown_index": -1,
+      "leaves": 308,
+      "length_multiplier": 1.88,
+      "width_multiplier": 2.1,
+      "midrib_thickness_multiplier": 1.55,
+      "leaf_pitch_radians_range": [
+        -0.88,
+        0.9
+      ],
+      "attached_base_vertical_shift_range_m": [
+        0,
+        0
+      ],
+      "before_local_bounds": [
+        [
+          -15.64662,
+          -15.72239,
+          23.37631
+        ],
+        [
+          15.73021,
+          17.41688,
+          26.90284
+        ]
+      ],
+      "after_local_bounds": [
+        [
+          -16.29437,
+          -16.42547,
+          22.34751
+        ],
+        [
+          16.48362,
+          18.04724,
+          28.23685
+        ]
+      ],
+      "ids_groups_roles_topology_preserved": true,
+      "native_shape_key_names_preserved": [
+        "Basis",
+        "V5_Autumn_Local_Leaf_Size",
+        "V5_Winter_Local_Leaf_Size",
+        "V5_Leaf_Breeze_X",
+        "V5_Leaf_Breeze_Y"
+      ]
+    }
+  ],
+  "short_stem_records": [
+    {
+      "object": "V5_CrownBranches_00",
+      "short_stems": 50,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_01",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_02",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_03",
+      "short_stems": 50,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_04",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_05",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_06",
+      "short_stems": 50,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_07",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_08",
+      "short_stems": 50,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_09",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_10",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -1.2,
+        1.35
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_11",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -0.78,
+        1.77
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_12",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -0.78,
+        1.77
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_13",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -0.78,
+        1.77
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_14",
+      "short_stems": 40,
+      "terminal_vertical_shift_range_m": [
+        -0.78,
+        1.77
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_15",
+      "short_stems": 30,
+      "terminal_vertical_shift_range_m": [
+        -1.5,
+        0.795
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_16",
+      "short_stems": 30,
+      "terminal_vertical_shift_range_m": [
+        -1.5,
+        0.795
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    },
+    {
+      "object": "V5_CrownBranches_17",
+      "short_stems": 30,
+      "terminal_vertical_shift_range_m": [
+        -1.5,
+        0.795
+      ],
+      "medium_arms_and_attachment_origins_changed": false
+    }
+  ],
+  "material_changes": [
+    {
+      "material": "Leaf_Main",
+      "before_viewport_rgba": [
+        0.07500000298023224,
+        0.28999999165534973,
+        0.24500000476837158,
+        1.0
+      ],
+      "season_linear_rgb": [
+        [
+          0.15,
+          0.39,
+          0.235
+        ],
+        [
+          0.11,
+          0.36,
+          0.245
+        ],
+        [
+          0.2,
+          0.345,
+          0.23
+        ],
+        [
+          0.1,
+          0.28,
+          0.235
+        ]
+      ],
+      "actual_shader_driver_updated": true,
+      "downstream_frost_unchanged": true
+    },
+    {
+      "material": "Leaf_Light",
+      "before_viewport_rgba": [
+        0.11500000208616257,
+        0.36500000953674316,
+        0.3050000071525574,
+        1.0
+      ],
+      "season_linear_rgb": [
+        [
+          0.21,
+          0.46,
+          0.29
+        ],
+        [
+          0.18,
+          0.43,
+          0.29
+        ],
+        [
+          0.28,
+          0.41,
+          0.275
+        ],
+        [
+          0.16,
+          0.35,
+          0.29
+        ]
+      ],
+      "actual_shader_driver_updated": true,
+      "downstream_frost_unchanged": true
+    },
+    {
+      "material": "Leaf_Shade",
+      "before_viewport_rgba": [
+        0.052000001072883606,
+        0.22499999403953552,
+        0.20499999821186066,
+        1.0
+      ],
+      "season_linear_rgb": [
+        [
+          0.09,
+          0.29,
+          0.195
+        ],
+        [
+          0.075,
+          0.27,
+          0.2
+        ],
+        [
+          0.135,
+          0.27,
+          0.185
+        ],
+        [
+          0.075,
+          0.22,
+          0.2
+        ]
+      ],
+      "actual_shader_driver_updated": true,
+      "downstream_frost_unchanged": true
+    }
+  ],
+  "preserved": [
+    "All FACE leaf IDs, groups and role attributes",
+    "All leaf topology, material indices and wind parents",
+    "Native seasonal and breeze Shape Key names/drivers; winter frost output network",
+    "Main trunk, primary branches, house, shared openings, complete interior, navigation and weather"
+  ],
+  "attachment_method": "Leaf-base displacements use the same five-ring piecewise-linear vertical displacement as their actual short-stem mesh; no foliage is moved off its stem.",
+  "lod_metadata": "v5_leaf_center and v5_leaf_base were recomputed in native local coordinates for every vertex; ID/group/role remain unchanged.",
+  "evidence_level": "Authorised original warm-comic design extension; not film-certified botanical anatomy.",
+  "master_saved_by_module": false,
+  "rendered_by_module": false
+}

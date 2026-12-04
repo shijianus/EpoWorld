@@ -1,0 +1,260 @@
+{
+  "version": "V7",
+  "camera": "FP_Start",
+  "frames": [
+    5001,
+    7400
+  ],
+  "fps": 60,
+  "duration_seconds": 40,
+  "eye_height_m": 1.6,
+  "interior_eye_z_m": 2.225,
+  "indoor_lane_x_m": 1.55,
+  "horizontal_distance_m": 73.14456165445668,
+  "segments": [
+    {
+      "from_xy_m": [
+        0.0,
+        -44.0
+      ],
+      "to_xy_m": [
+        0,
+        -24
+      ],
+      "frames": [
+        5001,
+        5616
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -24
+      ],
+      "to_xy_m": [
+        0,
+        -15
+      ],
+      "frames": [
+        5676,
+        5953
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -15
+      ],
+      "to_xy_m": [
+        0,
+        -11.1
+      ],
+      "frames": [
+        5953,
+        6073
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -11.1
+      ],
+      "to_xy_m": [
+        4.248,
+        -10.255
+      ],
+      "frames": [
+        6073,
+        6206
+      ]
+    },
+    {
+      "from_xy_m": [
+        4.248,
+        -10.255
+      ],
+      "to_xy_m": [
+        7.849,
+        -7.849
+      ],
+      "frames": [
+        6206,
+        6339
+      ]
+    },
+    {
+      "from_xy_m": [
+        7.849,
+        -7.849
+      ],
+      "to_xy_m": [
+        4.248,
+        -10.255
+      ],
+      "frames": [
+        6339,
+        6472
+      ]
+    },
+    {
+      "from_xy_m": [
+        4.248,
+        -10.255
+      ],
+      "to_xy_m": [
+        0,
+        -11.1
+      ],
+      "frames": [
+        6472,
+        6605
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -11.1
+      ],
+      "to_xy_m": [
+        0,
+        -7.8
+      ],
+      "frames": [
+        6605,
+        6707
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -7.8
+      ],
+      "to_xy_m": [
+        0,
+        -5.5
+      ],
+      "frames": [
+        6707,
+        6778
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -5.5
+      ],
+      "to_xy_m": [
+        0,
+        -2.8
+      ],
+      "frames": [
+        6778,
+        6861
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -2.8
+      ],
+      "to_xy_m": [
+        1.55,
+        -1.6
+      ],
+      "frames": [
+        6861,
+        6921
+      ]
+    },
+    {
+      "from_xy_m": [
+        1.55,
+        -1.6
+      ],
+      "to_xy_m": [
+        1.55,
+        0.15
+      ],
+      "frames": [
+        6921,
+        6975
+      ]
+    },
+    {
+      "from_xy_m": [
+        1.55,
+        0.15
+      ],
+      "to_xy_m": [
+        1.55,
+        -1.6
+      ],
+      "frames": [
+        7065,
+        7119
+      ]
+    },
+    {
+      "from_xy_m": [
+        1.55,
+        -1.6
+      ],
+      "to_xy_m": [
+        0,
+        -2.8
+      ],
+      "frames": [
+        7119,
+        7179
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -2.8
+      ],
+      "to_xy_m": [
+        0,
+        -5.5
+      ],
+      "frames": [
+        7179,
+        7262
+      ]
+    },
+    {
+      "from_xy_m": [
+        0,
+        -5.5
+      ],
+      "to_xy_m": [
+        0,
+        -10
+      ],
+      "frames": [
+        7262,
+        7400
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "waypoint": 1,
+      "frames": [
+        5616,
+        5676
+      ],
+      "seconds": 1.0
+    },
+    {
+      "waypoint": 12,
+      "frames": [
+        6975,
+        7065
+      ],
+      "seconds": 1.5
+    }
+  ],
+  "route_basis": "Existing V5 cleared ring/entry route; new interior route passes right of the TV-reference central desk and returns along the same lane.",
+  "scope": "Authored animation; fixed navigation mesh is regenerated separately. No claim of a general game physics controller or arbitrary zero collisions."
+}

@@ -1,0 +1,462 @@
+{
+  "version": "V7",
+  "state": "Film_Base, frame 1",
+  "source": "SkyTree_Master.blend",
+  "base_export": "exports/SkyTree_Base.glb",
+  "base_quality": "standard",
+  "report": "reports/v7/runtime_asset_report.json",
+  "qualities": {
+    "mobile": {
+      "bytes": 19024544,
+      "triangles": 423203,
+      "vertices": 443114,
+      "draw_primitives": 359,
+      "mesh_nodes": 228,
+      "material_families": [
+        "ceramic",
+        "glass",
+        "metal",
+        "opaque",
+        "stone",
+        "wood",
+        "wood",
+        "wood",
+        "bark",
+        "wood",
+        "opaque",
+        "wicker",
+        "ceramic",
+        "ceramic",
+        "glass",
+        "ground",
+        "linen",
+        "metal",
+        "opaque",
+        "opaque",
+        "opaque",
+        "opaque",
+        "stone",
+        "paper",
+        "paper",
+        "wicker",
+        "wood",
+        "wood",
+        "opaque",
+        "ground",
+        "ground",
+        "ceramic",
+        "paper",
+        "plaster",
+        "stone",
+        "stone",
+        "wood",
+        "leaf",
+        "ground",
+        "leaf",
+        "leaf",
+        "opaque",
+        "leaf",
+        "ceramic",
+        "ceramic",
+        "linen",
+        "paper",
+        "paper",
+        "paper",
+        "paper"
+      ],
+      "main_tree_leaf_materials": 1,
+      "embedded_textures": 12,
+      "texture_resolution": 256,
+      "embedded_portrait_textures": 4,
+      "portrait_texture_resolution": 256,
+      "sha256": "96f442ba07b6fd3833c8e51782c51720268745804a465d9782162f9052ba9dcd"
+    },
+    "standard": {
+      "bytes": 31719208,
+      "triangles": 693151,
+      "vertices": 745013,
+      "draw_primitives": 388,
+      "mesh_nodes": 256,
+      "material_families": [
+        "ceramic",
+        "glass",
+        "metal",
+        "opaque",
+        "stone",
+        "wood",
+        "wood",
+        "wood",
+        "bark",
+        "wood",
+        "opaque",
+        "wicker",
+        "ceramic",
+        "ceramic",
+        "glass",
+        "ground",
+        "linen",
+        "metal",
+        "opaque",
+        "opaque",
+        "opaque",
+        "opaque",
+        "stone",
+        "paper",
+        "paper",
+        "wicker",
+        "wood",
+        "wood",
+        "opaque",
+        "ground",
+        "ground",
+        "ceramic",
+        "paper",
+        "plaster",
+        "stone",
+        "stone",
+        "wood",
+        "wood",
+        "leaf",
+        "ground",
+        "leaf",
+        "leaf",
+        "opaque",
+        "leaf",
+        "ceramic",
+        "ceramic",
+        "linen",
+        "paper",
+        "paper",
+        "paper",
+        "paper"
+      ],
+      "main_tree_leaf_materials": 1,
+      "embedded_textures": 12,
+      "texture_resolution": 512,
+      "embedded_portrait_textures": 4,
+      "portrait_texture_resolution": 512,
+      "sha256": "1dd4dd880aba8a342b9d5eb3d9fd293370599c61b170ed3229b389fdcddbfca0"
+    },
+    "high": {
+      "bytes": 47130288,
+      "triangles": 1038001,
+      "vertices": 1102598,
+      "draw_primitives": 390,
+      "mesh_nodes": 257,
+      "material_families": [
+        "ceramic",
+        "glass",
+        "metal",
+        "opaque",
+        "stone",
+        "wood",
+        "wood",
+        "wood",
+        "bark",
+        "wood",
+        "opaque",
+        "wicker",
+        "ceramic",
+        "ceramic",
+        "glass",
+        "ground",
+        "linen",
+        "metal",
+        "opaque",
+        "opaque",
+        "opaque",
+        "opaque",
+        "stone",
+        "paper",
+        "paper",
+        "wicker",
+        "wood",
+        "wood",
+        "opaque",
+        "ground",
+        "ground",
+        "ceramic",
+        "paper",
+        "paper",
+        "plaster",
+        "stone",
+        "stone",
+        "wood",
+        "wood",
+        "leaf",
+        "ground",
+        "leaf",
+        "leaf",
+        "opaque",
+        "leaf",
+        "ceramic",
+        "ceramic",
+        "linen",
+        "paper",
+        "paper",
+        "paper",
+        "paper"
+      ],
+      "main_tree_leaf_materials": 1,
+      "embedded_textures": 12,
+      "texture_resolution": 1024,
+      "embedded_portrait_textures": 4,
+      "portrait_texture_resolution": 512,
+      "sha256": "c5fe0629d7efb83f968feba25f0eaead118ca5725c661643e93e2f3c8c7762ff"
+    },
+    "ultra": {
+      "bytes": 68620588,
+      "triangles": 1528792,
+      "vertices": 1585053,
+      "draw_primitives": 390,
+      "mesh_nodes": 257,
+      "material_families": [
+        "ceramic",
+        "glass",
+        "metal",
+        "opaque",
+        "stone",
+        "wood",
+        "wood",
+        "wood",
+        "bark",
+        "wood",
+        "opaque",
+        "wicker",
+        "ceramic",
+        "ceramic",
+        "glass",
+        "ground",
+        "linen",
+        "metal",
+        "opaque",
+        "opaque",
+        "opaque",
+        "opaque",
+        "stone",
+        "paper",
+        "paper",
+        "wicker",
+        "wood",
+        "wood",
+        "opaque",
+        "ground",
+        "ground",
+        "ceramic",
+        "paper",
+        "paper",
+        "plaster",
+        "stone",
+        "stone",
+        "wood",
+        "wood",
+        "leaf",
+        "ground",
+        "leaf",
+        "leaf",
+        "opaque",
+        "leaf",
+        "ceramic",
+        "ceramic",
+        "linen",
+        "paper",
+        "paper",
+        "paper",
+        "paper"
+      ],
+      "main_tree_leaf_materials": 1,
+      "embedded_textures": 12,
+      "texture_resolution": 1024,
+      "embedded_portrait_textures": 4,
+      "portrait_texture_resolution": 512,
+      "sha256": "53547c556123ead1488b191595318eab6c01d7a8db0219ee7b225e630b88bff3"
+    }
+  },
+  "material_implementation": {
+    "families": {
+      "opaque": {
+        "roughness": 0.83,
+        "metallic": 0.0,
+        "code": 0
+      },
+      "wood": {
+        "roughness": 0.76,
+        "metallic": 0.0,
+        "code": 1
+      },
+      "bark": {
+        "roughness": 0.92,
+        "metallic": 0.0,
+        "code": 2
+      },
+      "linen": {
+        "roughness": 0.96,
+        "metallic": 0.0,
+        "code": 3
+      },
+      "wicker": {
+        "roughness": 0.88,
+        "metallic": 0.0,
+        "code": 4
+      },
+      "ceramic": {
+        "roughness": 0.43,
+        "metallic": 0.0,
+        "code": 5
+      },
+      "paper": {
+        "roughness": 0.92,
+        "metallic": 0.0,
+        "code": 6
+      },
+      "leaf": {
+        "roughness": 0.78,
+        "metallic": 0.0,
+        "code": 7
+      },
+      "plaster": {
+        "roughness": 0.94,
+        "metallic": 0.0,
+        "code": 8
+      },
+      "metal": {
+        "roughness": 0.49,
+        "metallic": 0.68,
+        "code": 9
+      },
+      "glass": {
+        "roughness": 0.16,
+        "metallic": 0.0,
+        "code": 10
+      },
+      "light": {
+        "roughness": 0.62,
+        "metallic": 0.0,
+        "code": 11
+      },
+      "ground": {
+        "roughness": 0.96,
+        "metallic": 0.0,
+        "code": 12
+      },
+      "stone": {
+        "roughness": 0.89,
+        "metallic": 0.0,
+        "code": 13
+      }
+    },
+    "texture_resolution_by_tier": {
+      "mobile": 256,
+      "standard": 512,
+      "high": 1024,
+      "ultra": 1024
+    },
+    "portrait_implementation": {
+      "source_recipe": "scripts/v7/rebuild_interior_v7.py:_portrait_material",
+      "source_materials": [
+        "V7I_Portrait_00",
+        "V7I_Portrait_01",
+        "V7I_Portrait_02",
+        "V7I_Portrait_03"
+      ],
+      "texture_resolution_by_tier": {
+        "mobile": 256,
+        "standard": 512,
+        "high": 512,
+        "ultra": 512
+      },
+      "palette_space": "Original native linear colours rasterized then encoded sRGB",
+      "uv": "(Generated X, 1-Generated Z), normalized by each original local mesh bounding box",
+      "geometry": "All four tiny canvas meshes preserved without decimation in every tier",
+      "tint": "White baseColorFactor and vertex colour; portrait colours are carried once by the texture",
+      "sampling": "Deterministic 2x2 subpixel integration, clamp-to-edge and mipmap filtering",
+      "paper_roughness": "Read exact native portrait Principled roughness, without family binning"
+    },
+    "provenance": "Original procedural texture tiles embedded in GLB and saved in textures/runtime_v7; no external runtime dependencies.",
+    "limitations": "Most surfaces use projected modulation and family PBR factors, not a full bake of every Blender node. The four schematic portrait canvases are an explicit exception: their complete native ellipse/palette recipe is retained."
+  },
+  "geometry_bounds": {
+    "mobile": {
+      "bounds_gltf_xyz_m": [
+        [
+          -17.64203643798828,
+          -0.19982244074344635,
+          -18.381114959716797
+        ],
+        [
+          16.810718536376953,
+          34.970542907714844,
+          17.010372161865234
+        ]
+      ],
+      "width_x_m": 34.45275,
+      "depth_z_m": 35.39149,
+      "vertical_extent_y_m": 35.17037,
+      "lowest_elevation_y_m": -0.19982,
+      "highest_elevation_y_m": 34.97054
+    },
+    "standard": {
+      "bounds_gltf_xyz_m": [
+        [
+          -17.45114517211914,
+          -0.19240409135818481,
+          -18.184606552124023
+        ],
+        [
+          16.63324737548828,
+          34.75773239135742,
+          16.815664291381836
+        ]
+      ],
+      "width_x_m": 34.08439,
+      "depth_z_m": 35.00027,
+      "vertical_extent_y_m": 34.95014,
+      "lowest_elevation_y_m": -0.1924,
+      "highest_elevation_y_m": 34.75773
+    },
+    "high": {
+      "bounds_gltf_xyz_m": [
+        [
+          -17.346153259277344,
+          -0.1895412653684616,
+          -18.08966636657715
+        ],
+        [
+          16.53563690185547,
+          34.64068603515625,
+          16.708574295043945
+        ]
+      ],
+      "width_x_m": 33.88179,
+      "depth_z_m": 34.79824,
+      "vertical_extent_y_m": 34.83023,
+      "lowest_elevation_y_m": -0.18954,
+      "highest_elevation_y_m": 34.64069
+    },
+    "ultra": {
+      "bounds_gltf_xyz_m": [
+        [
+          -17.298431396484375,
+          -0.19069528579711914,
+          -18.050045013427734
+        ],
+        [
+          16.491268157958984,
+          34.58748245239258,
+          16.659896850585938
+        ]
+      ],
+      "width_x_m": 33.7897,
+      "depth_z_m": 34.70994,
+      "vertical_extent_y_m": 34.77818,
+      "lowest_elevation_y_m": -0.1907,
+      "highest_elevation_y_m": 34.58748
+    }
+  },
+  "native_only": [
+    "world and procedural environment",
+    "full weather and seasons",
+    "native lighting animation and compositor"
+  ],
+  "web_extension": "Viewer adds a simplified all-main-tree-leaves gold transition; this is not a full native environment simulation."
+}

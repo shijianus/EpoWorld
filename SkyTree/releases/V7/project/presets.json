@@ -1,0 +1,227 @@
+{
+  "release_version": "V3",
+  "source_report": "native_scene_v3.json",
+  "presets": [
+    {
+      "name": "Film_Base",
+      "frame": 1,
+      "parameters": {
+        "time_of_day": 13.4,
+        "season_phase": 0.25,
+        "cloud_amount": 0.2,
+        "fog_density": 0.0007,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.24,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "电影主参考启发的基准；绝对尺度、背面及空间连接为工程推定",
+      "native_action": "ENV_PRESET__Film_Base"
+    },
+    {
+      "name": "Spring_Morning",
+      "frame": 101,
+      "parameters": {
+        "time_of_day": 7.6,
+        "season_phase": 0.0,
+        "cloud_amount": 0.18,
+        "fog_density": 0.0013,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.15,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展",
+      "native_action": "ENV_PRESET__Spring_Morning"
+    },
+    {
+      "name": "Summer_Day",
+      "frame": 201,
+      "parameters": {
+        "time_of_day": 12.8,
+        "season_phase": 0.25,
+        "cloud_amount": 0.12,
+        "fog_density": 0.0004,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.3,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展，保留电影主参考蓝绿色冠层身份",
+      "native_action": "ENV_PRESET__Summer_Day"
+    },
+    {
+      "name": "Autumn_Sunset",
+      "frame": 301,
+      "parameters": {
+        "time_of_day": 17.6,
+        "season_phase": 0.5,
+        "cloud_amount": 0.28,
+        "fog_density": 0.0012,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.32,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展；仅部分暖色变化，不替换为红枫",
+      "native_action": "ENV_PRESET__Autumn_Sunset"
+    },
+    {
+      "name": "Winter_Snow",
+      "frame": 401,
+      "parameters": {
+        "time_of_day": 10.2,
+        "season_phase": 0.75,
+        "cloud_amount": 0.62,
+        "fog_density": 0.0022,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.62,
+        "snow_cover": 0.8,
+        "wind_strength": 0.22,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展；保留常绿主冠，独立上向积雪层",
+      "native_action": "ENV_PRESET__Winter_Snow"
+    },
+    {
+      "name": "Clear_Night",
+      "frame": 501,
+      "parameters": {
+        "time_of_day": 22.3,
+        "season_phase": 0.25,
+        "cloud_amount": 0.04,
+        "fog_density": 0.0006,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.12,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展",
+      "native_action": "ENV_PRESET__Clear_Night"
+    },
+    {
+      "name": "Cloudy_Day",
+      "frame": 601,
+      "parameters": {
+        "time_of_day": 13.0,
+        "season_phase": 0.25,
+        "cloud_amount": 0.88,
+        "fog_density": 0.0013,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.42,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展；云量可继续调至1成为阴天",
+      "native_action": "ENV_PRESET__Cloudy_Day"
+    },
+    {
+      "name": "Mist_Morning",
+      "frame": 701,
+      "parameters": {
+        "time_of_day": 7.9,
+        "season_phase": 0.12,
+        "cloud_amount": 0.4,
+        "fog_density": 0.008,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.08,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展",
+      "native_action": "ENV_PRESET__Mist_Morning"
+    },
+    {
+      "name": "Rain_After",
+      "frame": 801,
+      "parameters": {
+        "time_of_day": 14.5,
+        "season_phase": 0.25,
+        "cloud_amount": 0.74,
+        "fog_density": 0.003,
+        "rain_amount": 0.22,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.5,
+        "wind_direction": 35.0,
+        "special_light_mix": 0.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.8
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "设计扩展；小雨与雨后湿润可独立控制",
+      "native_action": "ENV_PRESET__Rain_After"
+    },
+    {
+      "name": "Film_LightsOn",
+      "frame": 901,
+      "parameters": {
+        "time_of_day": 18.25,
+        "season_phase": 0.25,
+        "cloud_amount": 0.2,
+        "fog_density": 0.0016,
+        "rain_amount": 0.0,
+        "snowfall_amount": 0.0,
+        "snow_cover": 0.0,
+        "wind_strength": 0.14,
+        "wind_direction": 35.0,
+        "special_light_mix": 1.0,
+        "special_light_strength": 1.0,
+        "preview_quality": 1.0,
+        "wetness": 0.0
+      },
+      "parameter_source": "原版预设参数；本次保留环境系统，帧位置从原生场景报告读取",
+      "evidence": "依据剧情线索重建，具体灯光细节待原片核验。 黄昏是本项目展示选择，未认定为原片时段。",
+      "native_action": "ENV_PRESET__Film_LightsOn"
+    }
+  ],
+  "note": "frame=null 表示报告未提供位置；不能从 V1 帧号推定。参数可在 ENV_Control 和原生动作中编辑。"
+}

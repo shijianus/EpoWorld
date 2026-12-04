@@ -1,0 +1,2723 @@
+{
+  "schema_version": 7,
+  "release": "V7",
+  "file_count_excluding_hash_manifests": 542,
+  "size_bytes_excluding_hash_manifests": 742243116,
+  "self_hash_exclusion": [
+    "file_manifest.json",
+    "SHA256SUMS.txt"
+  ],
+  "note": "兩個頂層清單不計算自身或彼此的哈希；完整ZIP的最終SHA-256另外放在ZIP外。歷史清單保留原樣。",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 27616,
+      "sha256": "6625c615c25f36dac8ae8e00c9c91da29309fd584edbd3d3e0df4dd0f7efd798"
+    },
+    {
+      "path": "PROGRESS.md",
+      "size_bytes": 7196,
+      "sha256": "d60b79b8c0f978874c11ffe50f2d558ae5cc951df0dc3d56732ef32a61a3c546"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 29592,
+      "sha256": "a866c02ca024be3a6b39623873319d4bb7e15ab010bd364d9aa0e7b13af26c50"
+    },
+    {
+      "path": "SkyTree_Local_Viewer.html",
+      "size_bytes": 27467583,
+      "sha256": "d21544b0e296d6054d68feb55397854148e04abe60d0c009546f2136be8191e2"
+    },
+    {
+      "path": "SkyTree_Master.blend",
+      "size_bytes": 27290976,
+      "sha256": "51012ceac975e0b68e5d86ea7f2b72097ada7c9ee8d301c5cf8a1d6970bea2cf"
+    },
+    {
+      "path": "build_stats.json",
+      "size_bytes": 11080,
+      "sha256": "1bce03b7caf7eea08705b48f1e85b4d03dee876dc6d9f46ca576e1890e0f803e"
+    },
+    {
+      "path": "checkpoints/00_V5_Original.blend",
+      "size_bytes": 18899002,
+      "sha256": "40602e02d1010dee6b03ffa9d4ceebc04ffcc5cd8ea6640581613352b5029b5c"
+    },
+    {
+      "path": "checkpoints/01_V7_Canopy.blend",
+      "size_bytes": 27187538,
+      "sha256": "2078bbde255d5e054dd7f13f709be59932d30d947f8fd68f168642ed2c0f9f36"
+    },
+    {
+      "path": "delivery_inventory.json",
+      "size_bytes": 165748,
+      "sha256": "a14f4d2ad681230948ded5766131137a0f5431ed4738cea69ffb025abcea2d91"
+    },
+    {
+      "path": "docs/V5_RENDERING_AND_PERFORMANCE.md",
+      "size_bytes": 22016,
+      "sha256": "e322f70eb7bfe62b35c47eed2213908c1d52859badd776b0bd1238a55f960b08"
+    },
+    {
+      "path": "export_stats.json",
+      "size_bytes": 1016,
+      "sha256": "76c0a3ab337d5266af84f0a1e14afdbbaec5d38af5408505be39249f5a93d018"
+    },
+    {
+      "path": "export_stats_v3.json",
+      "size_bytes": 946,
+      "sha256": "e539ee08c04093c619e44008b22ce981effe7affea549dc3313540042443fb39"
+    },
+    {
+      "path": "export_stats_v4.json",
+      "size_bytes": 1023,
+      "sha256": "bd5d49ab8cb1f7bf7f363adb07f4151612ac8957c228b72d8058738723778034"
+    },
+    {
+      "path": "export_stats_v5.json",
+      "size_bytes": 399,
+      "sha256": "7c40389fd5730ac7323d536c92373c6ec1f4e3836fc62ca8f6b0d3af7c9042e6"
+    },
+    {
+      "path": "export_stats_v6.json",
+      "size_bytes": 567,
+      "sha256": "9f847b35aadf45c09ea8a790bdc73dc27d29793b925a2c5fbe6dab38b3caea64"
+    },
+    {
+      "path": "export_stats_v7.json",
+      "size_bytes": 10659,
+      "sha256": "0c02f2846001c26b22ffa59423461434f840567b32476cac1d51c1148314d012"
+    },
+    {
+      "path": "exports/SkyTree_Base.glb",
+      "size_bytes": 31719208,
+      "sha256": "1dd4dd880aba8a342b9d5eb3d9fd293370599c61b170ed3229b389fdcddbfca0"
+    },
+    {
+      "path": "exports/SkyTree_High.glb",
+      "size_bytes": 47130288,
+      "sha256": "c5fe0629d7efb83f968feba25f0eaead118ca5725c661643e93e2f3c8c7762ff"
+    },
+    {
+      "path": "exports/SkyTree_Mobile.glb",
+      "size_bytes": 19024544,
+      "sha256": "96f442ba07b6fd3833c8e51782c51720268745804a465d9782162f9052ba9dcd"
+    },
+    {
+      "path": "exports/SkyTree_Standard.glb",
+      "size_bytes": 31719208,
+      "sha256": "1dd4dd880aba8a342b9d5eb3d9fd293370599c61b170ed3229b389fdcddbfca0"
+    },
+    {
+      "path": "exports/SkyTree_Ultra.glb",
+      "size_bytes": 68620588,
+      "sha256": "53547c556123ead1488b191595318eab6c01d7a8db0219ee7b225e630b88bff3"
+    },
+    {
+      "path": "final_scene_stats.json",
+      "size_bytes": 11086,
+      "sha256": "a1b4f60fc0dec1ae2e194923f4782b13d2e27e76d9e911c26576b563aa943bf6"
+    },
+    {
+      "path": "geometry_preview_production_v3.json",
+      "size_bytes": 2835,
+      "sha256": "c8caf749f2cad69a0544d7ac2ff2629c656408804714e95b94d491e338dccbbe"
+    },
+    {
+      "path": "history/README.md",
+      "size_bytes": 311,
+      "sha256": "7ca7a271ba616921f22d08bde04721f8d219becd6393b8f128a6ec94a4db6fad"
+    },
+    {
+      "path": "history/recovered_v1/PROGRESS.md",
+      "size_bytes": 4350,
+      "sha256": "8acbfb0afdd7583d50523d44176bd2509f708c281d1805930469e71ead1a7937"
+    },
+    {
+      "path": "history/recovered_v1/README.md",
+      "size_bytes": 35244,
+      "sha256": "7a1bbce3c123cf2df3cd929c5cb35fe8a10b0aaa2e75c94b6a2ccd66e2ffe088"
+    },
+    {
+      "path": "history/recovered_v1/README_HISTORY.md",
+      "size_bytes": 455,
+      "sha256": "6e5da4c059d3cc400d9002b20d300a72b6a931f4e9dc45840164c642583730e7"
+    },
+    {
+      "path": "history/recovered_v1/SHA256SUMS.txt",
+      "size_bytes": 14871,
+      "sha256": "1c8b0c57e4945477b719ffc094bfe27ede8f167602542df1456b9b5075b4f98f"
+    },
+    {
+      "path": "history/recovered_v1/build_stats.json",
+      "size_bytes": 519,
+      "sha256": "2f28de021b346ad39028e52e991dc2660d458f90de6d4a5b3cccb84ebd305d54"
+    },
+    {
+      "path": "history/recovered_v1/delivery_inventory.json",
+      "size_bytes": 6634,
+      "sha256": "9f070bc1bb4551e58d59d61e2ef3314320e67dfeb35a01c6c636a158ed0f7c0c"
+    },
+    {
+      "path": "history/recovered_v1/environment_controls.json",
+      "size_bytes": 10649,
+      "sha256": "eadcafd26f8fb3ffd65c4adc64e010f768f087296e1ce09e745e9566d5d7af4c"
+    },
+    {
+      "path": "history/recovered_v1/export_stats.json",
+      "size_bytes": 2036,
+      "sha256": "bb08c83c898360a55ba44129294cf7340e58e8954819d541f57a804b25155a97"
+    },
+    {
+      "path": "history/recovered_v1/file_manifest.json",
+      "size_bytes": 24889,
+      "sha256": "283a0d3ff4d4c0a44651da25d9cd7ec638caf41449f22c4d262d348078fe9599"
+    },
+    {
+      "path": "history/recovered_v1/final_scene_stats.json",
+      "size_bytes": 6509,
+      "sha256": "8c315d07eb71f240e6daee094b89b9213171a45ee615b93a18818315db528662"
+    },
+    {
+      "path": "history/recovered_v1/preset_actions_manifest.json",
+      "size_bytes": 3755,
+      "sha256": "d32ae6195d38e725eb53493983c14c206f1dd5f9ab13a2851411c5ceef5ebea4"
+    },
+    {
+      "path": "history/recovered_v1/presets.json",
+      "size_bytes": 14356,
+      "sha256": "0908d0de47867f76df47fd67bf61f1027ee826beae34aec1ceab7a087b81f83c"
+    },
+    {
+      "path": "history/recovered_v1/production_conditions.json",
+      "size_bytes": 1253,
+      "sha256": "bdf6fe9b0d63a2aa85f2a2603bded45704fd4b94d0da078af5339b8b61d44b1d"
+    },
+    {
+      "path": "history/recovered_v1/recovery_archive.json",
+      "size_bytes": 529,
+      "sha256": "58758af062567870202d7a3f474da64d0b15a08b6f55620bd6c48af5e6093137"
+    },
+    {
+      "path": "history/recovered_v1/reference_manifest.json",
+      "size_bytes": 134493,
+      "sha256": "57617bb0bf7e20eac3cb16a69a14f7f65ecf307ac1dc96230ab97badcacf3f3b"
+    },
+    {
+      "path": "history/recovered_v1/release_info.json",
+      "size_bytes": 781,
+      "sha256": "d88467953f852c9735e51700e3d798594d1639a15a1cadc147f642c1f07e47a6"
+    },
+    {
+      "path": "history/recovered_v1/timeline_manifest.json",
+      "size_bytes": 6262,
+      "sha256": "92189dbc4e9f4a81f65c31f6fe220a2d77c9d40cfc73effdf9a10df32930e695"
+    },
+    {
+      "path": "history/releases/v3/SkyTree_Blender_Complete.zip",
+      "size_bytes": 80153726,
+      "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2"
+    },
+    {
+      "path": "history/v3/README.md",
+      "size_bytes": 16312,
+      "sha256": "f45d565773e6063e8164d8d9bcd985b9a92490df255d265f52c0a15be3ab526c"
+    },
+    {
+      "path": "history/v3/production_conditions.json",
+      "size_bytes": 5685,
+      "sha256": "1d9867d75cef32af6b5e0590733cc8efe7b0e5734f59f863593dad909a9b837a"
+    },
+    {
+      "path": "history/v4/CHANGELOG.md",
+      "size_bytes": 5895,
+      "sha256": "3080ffa1cda863427d31c4035098f09dba019ee6629442000371528972422256"
+    },
+    {
+      "path": "history/v4/README.md",
+      "size_bytes": 28300,
+      "sha256": "49a8574a1885f5e616306f5f3b93d0d78126ca0b08333872e127454d7052ebdf"
+    },
+    {
+      "path": "history/v4/file_manifest.json",
+      "size_bytes": 50642,
+      "sha256": "10f52929118dca2961278fc9df6cd4121d11f24af2448213b3d8ebbde8cd180a"
+    },
+    {
+      "path": "history/v4/native_scene_v4.json",
+      "size_bytes": 1974,
+      "sha256": "86fbac7295d71ee77b4af55268461dfc5c434a8a5d888836c51abd0177b1d308"
+    },
+    {
+      "path": "history/v4/release_info.json",
+      "size_bytes": 464,
+      "sha256": "16bbcc6d676c8a663fdaa4a234b08989bbfd88b307b35cf4074bd486e0109411"
+    },
+    {
+      "path": "history/v4/release_notes_v4.json",
+      "size_bytes": 18183,
+      "sha256": "f2393c7ea3a8d0805bd203da4b08c3c0e23c90db78c3971c17baf2b1ee82759a"
+    },
+    {
+      "path": "history/v4/render_production_v4.json",
+      "size_bytes": 21058,
+      "sha256": "9490a1df5c9a2307618ceeaa74faaaf08c1e5a8bcb554e3318626dceb79d2c94"
+    },
+    {
+      "path": "history/v5/CHANGELOG.md",
+      "size_bytes": 12141,
+      "sha256": "28122f3f33819ebf9048b08542a402a210f0e051e0927b4fab5b3dcf2b450774"
+    },
+    {
+      "path": "history/v5/PROGRESS.md",
+      "size_bytes": 1040,
+      "sha256": "ac9fe6cd22b233d302f040cf770d986c527a76ffa5c2f3c78884fc2e1dbadee4"
+    },
+    {
+      "path": "history/v5/README.md",
+      "size_bytes": 42575,
+      "sha256": "48d5eaf3996a1eaabdba7c71f23cb0c6b291c0529de2b44b7e53e4bb347bc50c"
+    },
+    {
+      "path": "history/v5/native_scene_v5.json",
+      "size_bytes": 3206,
+      "sha256": "2e59bd1e9fd910248ade20121d75e9347ada9563b9e04941d6e1a4e98df047bc"
+    },
+    {
+      "path": "history/v5/release_info.json",
+      "size_bytes": 672,
+      "sha256": "2f2c1398b55be2e4269b19e28fd769d7e59d336c9e8d4cb4ee607fbabf6af87b"
+    },
+    {
+      "path": "history/v5/release_notes_v5.json",
+      "size_bytes": 8502,
+      "sha256": "d9f4eefd5afb05ef4a0425ef1b3f4d5aa0aff526983f16484e793b608e18f3f6"
+    },
+    {
+      "path": "history/v6/CHANGELOG.md",
+      "size_bytes": 21596,
+      "sha256": "3cbd2c874f6692bfa9e096ca1867fbe8bbdb4b5859b3d8b33543e1651db44d50"
+    },
+    {
+      "path": "history/v6/README.md",
+      "size_bytes": 33119,
+      "sha256": "8acd107a8969d84b9d4066ad5369e54581df3cdd61df532daacfac7980c93ba7"
+    },
+    {
+      "path": "history/v6/native_scene_v6.json",
+      "size_bytes": 3585,
+      "sha256": "416dcc6cc5adac001cbe5e2138c669effd7c5a98bf56ecd751ab8225eb0b5d73"
+    },
+    {
+      "path": "history/v6/release_notes_v6.json",
+      "size_bytes": 11776,
+      "sha256": "07cb3d3ad1ef30ff7acab3eae7654eb076a2884f7380170d64aa5c23949a8bce"
+    },
+    {
+      "path": "native_scene_v3.json",
+      "size_bytes": 9894,
+      "sha256": "c1df1b74f8fb5dffbe3ae5464bc5e3603d1cab96ab7e5ee62b62bc75c29ae342"
+    },
+    {
+      "path": "native_scene_v4.json",
+      "size_bytes": 1974,
+      "sha256": "86fbac7295d71ee77b4af55268461dfc5c434a8a5d888836c51abd0177b1d308"
+    },
+    {
+      "path": "native_scene_v5.json",
+      "size_bytes": 3206,
+      "sha256": "2e59bd1e9fd910248ade20121d75e9347ada9563b9e04941d6e1a4e98df047bc"
+    },
+    {
+      "path": "native_scene_v6.json",
+      "size_bytes": 3585,
+      "sha256": "416dcc6cc5adac001cbe5e2138c669effd7c5a98bf56ecd751ab8225eb0b5d73"
+    },
+    {
+      "path": "native_scene_v7.json",
+      "size_bytes": 11906,
+      "sha256": "911a13a16a78a90995c17650b5d5f90cc3a7397e97b34bad6baedbb39f558936"
+    },
+    {
+      "path": "preset_actions_manifest.json",
+      "size_bytes": 1729,
+      "sha256": "fa5231deeb66f174ac327b058f525e7ca2d4c900301152ef886ec62d22692983"
+    },
+    {
+      "path": "presets.json",
+      "size_bytes": 7498,
+      "sha256": "0a4c00b1871362a3a67a9905ae89b42349e35220ae64709d19611bd40913ae90"
+    },
+    {
+      "path": "previews_v7/01_FirstPerson_Approach.png",
+      "size_bytes": 2384406,
+      "sha256": "88c1ac6e46763a412bf4f8f900fe5ee07830ed72f77ffd0d1ab5d822f8b1199d"
+    },
+    {
+      "path": "previews_v7/02_Entrance_Warm.png",
+      "size_bytes": 1987594,
+      "sha256": "b305c3652c54fbacdc1ec74cb09a3fe9e1532d6ab53f405badd7ed1709ba37ff"
+    },
+    {
+      "path": "previews_v7/03_Main_Interior.png",
+      "size_bytes": 2050830,
+      "sha256": "d62b5245be5aea91f08f0ac0dff704417f93ff8c180a8cd8387a0de98ceb49da"
+    },
+    {
+      "path": "previews_v7/04_Environment_Overview.png",
+      "size_bytes": 2416636,
+      "sha256": "362a77660bd0f2537207084c23cff69bfbfff06698429a855daaad78c143e926"
+    },
+    {
+      "path": "previews_v7/05_Lower_Canopy.png",
+      "size_bytes": 2481196,
+      "sha256": "4b5a11b2beb303f1ddb0aa58741ddcfed82d12cb74bced903f075c8d8858ddc5"
+    },
+    {
+      "path": "previews_v7/06_Golden_Canopy.png",
+      "size_bytes": 2342464,
+      "sha256": "09da44e5130ccad1486297258f6ea6248faff34d349b056abc106b9fba84ea6a"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Beauty.png",
+      "size_bytes": 29145271,
+      "sha256": "3b7797e9ed44ae1fa1e16a86fd0d1e8c33ab7b93fcf64cfa494232f508a340a3"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Beauty_Thumbnail.png",
+      "size_bytes": 2211521,
+      "sha256": "37001b51fa3186debc4817106991fdaf46ee3ba736bb816f3176fe96624305f4"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Structure.png",
+      "size_bytes": 31389778,
+      "sha256": "018e2a768633ae618e721f2a93abfa5990f53766abcdb5b8bb06e32aab051c09"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Structure_Thumbnail.png",
+      "size_bytes": 2033086,
+      "sha256": "f224dcaaf434c265e3fcd6069d0acfdb64f654dba1cbce567289b85167fe2f1e"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_DayNight.mp4",
+      "size_bytes": 427094,
+      "sha256": "14c6bca1eccd644c2b8522b8269307ae0fa33c258cb3e170b382785a6bc66b0b"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_FirstPerson_Walk.mp4",
+      "size_bytes": 5659824,
+      "sha256": "32e8fe1cf2e7c7c9ea6e4486ab8dabcfceec11e2348579a5a4e1c726d31af154"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_Seasons.mp4",
+      "size_bytes": 384417,
+      "sha256": "8c3878a4bed7bd4d883047638b2ea0bcdb08a30701e1f89c884e8f8ca87cbe8b"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_SpecialLights.mp4",
+      "size_bytes": 230465,
+      "sha256": "5de637120eb00d52abe4ba4aaede71641fed1e4dece3c338d86159b74759f387"
+    },
+    {
+      "path": "previews_v7/preset_Autumn_Sunset.png",
+      "size_bytes": 287252,
+      "sha256": "e677cafed1cd8e1cdde4347f310ae69569148e8a49029d64e6cb9cc3473d29ef"
+    },
+    {
+      "path": "previews_v7/preset_Clear_Night.png",
+      "size_bytes": 270769,
+      "sha256": "f20d1c8c255d1beeafa07e6c34403988741f388618688d7c20f40a4e1a650d05"
+    },
+    {
+      "path": "previews_v7/preset_Cloudy_Day.png",
+      "size_bytes": 318207,
+      "sha256": "e35a085a33ca2eb2df78e170799ec336918867bd8ede18c14884c12165b14a3c"
+    },
+    {
+      "path": "previews_v7/preset_Film_Base.png",
+      "size_bytes": 318964,
+      "sha256": "29f039a15fc67f47011f5bf45dee9a1d2dafde0b0055b245856562a5ebb8876b"
+    },
+    {
+      "path": "previews_v7/preset_Film_LightsOn.png",
+      "size_bytes": 311351,
+      "sha256": "cc89c9340353c6384a4ba1c23a0cc8b76fb395d52ee2be25c0aec029c77f38de"
+    },
+    {
+      "path": "previews_v7/preset_Mist_Morning.png",
+      "size_bytes": 287858,
+      "sha256": "c1ace20d8758b0610963fff3021e70f1d7616245791721169a6c9653cdb218e8"
+    },
+    {
+      "path": "previews_v7/preset_Rain_After.png",
+      "size_bytes": 321344,
+      "sha256": "164747e2a1bf97558a9d349233cf9dd4c4fffaf562777d258935410631cfa29a"
+    },
+    {
+      "path": "previews_v7/preset_Spring_Morning.png",
+      "size_bytes": 328068,
+      "sha256": "5d43feb50ad6915608b2f462affa46dc4f7e232f28fe28c48574dcf92659108f"
+    },
+    {
+      "path": "previews_v7/preset_Summer_Day.png",
+      "size_bytes": 321355,
+      "sha256": "30ec070bbde124f975f61311ca6efbbc818ad185d456104b1f6763162994adc1"
+    },
+    {
+      "path": "previews_v7/preset_Winter_Snow.png",
+      "size_bytes": 358629,
+      "sha256": "b9f228f4ea7f58be6d5f4097ec32f145efb8cb2ebb43a73f345f9992ff91fde8"
+    },
+    {
+      "path": "previews_v7/structure_Back.png",
+      "size_bytes": 1331260,
+      "sha256": "1e5cb609e8b0740b95938b86f9b95b7e6c02ea3cd18f9e3d057388d64b76eebb"
+    },
+    {
+      "path": "previews_v7/structure_Front.png",
+      "size_bytes": 1250631,
+      "sha256": "54011f3211c94d82ed0871c7eac59a7d188a5a7239a3153c8a406fe05e207741"
+    },
+    {
+      "path": "previews_v7/structure_Side.png",
+      "size_bytes": 1215159,
+      "sha256": "0834758280b7578a819032a8593268af845b6c69c2552f28a382dbbd2fdc95d9"
+    },
+    {
+      "path": "previews_v7/structure_Top.png",
+      "size_bytes": 1302940,
+      "sha256": "a0004c3672f7c33e7dcc6b7c0f25b9b33bb04c806d03a65dc9d7c696ccf976be"
+    },
+    {
+      "path": "previews_v7/web/01_FirstPerson_Approach.webp",
+      "size_bytes": 68480,
+      "sha256": "4843f2cfd993f14ab51b1a722cd1ec40868ff9b37004825f41b382c4c3ca8f57"
+    },
+    {
+      "path": "previews_v7/web/02_Entrance_Warm.webp",
+      "size_bytes": 32440,
+      "sha256": "3524f2fed5267fafb0b9b618b835fe47a670bacbcd05edd960c42c441d1f1039"
+    },
+    {
+      "path": "previews_v7/web/03_Main_Interior.webp",
+      "size_bytes": 41484,
+      "sha256": "4e231c62a8f5c86d60f2fc663d9e89d806c7210f90043723c6955c76d79fbb58"
+    },
+    {
+      "path": "previews_v7/web/04_Environment_Overview.webp",
+      "size_bytes": 69880,
+      "sha256": "286b0b8348e58811a2563c108833af28c473fbc2ddeaa318824dda4a7603c3cd"
+    },
+    {
+      "path": "previews_v7/web/05_Lower_Canopy.webp",
+      "size_bytes": 89734,
+      "sha256": "a2ca3a26ea385349db58ac290fc2a41372c78950e0d6a6e13f17f81e4a644916"
+    },
+    {
+      "path": "previews_v7/web/06_Golden_Canopy.webp",
+      "size_bytes": 59642,
+      "sha256": "91f55c770ee0e8a1bfe4451068ce7a2ced85aa6a01c019d8ca999058efb7f24c"
+    },
+    {
+      "path": "previews_v7/web/SkyTree_V7_8K_Beauty.webp",
+      "size_bytes": 88784,
+      "sha256": "edb7eec7dcdc55ff8d72adacfdb0bfa02e5341738b9f0bde162f63d8162eda70"
+    },
+    {
+      "path": "previews_v7/web/SkyTree_V7_8K_Structure.webp",
+      "size_bytes": 97988,
+      "sha256": "b5b98e39e8479574df4a1f8a8087b703868911b587098c2ff8e3b84197c934a4"
+    },
+    {
+      "path": "previews_v7/web/preset_Autumn_Sunset.webp",
+      "size_bytes": 11998,
+      "sha256": "ec75645235968b97d4cf92ff38652271d53d79bdfda5719732babf0a3d0af61b"
+    },
+    {
+      "path": "previews_v7/web/preset_Clear_Night.webp",
+      "size_bytes": 10826,
+      "sha256": "9b0df50f4f8b5ce81d0d3d13a2f31e5c9d6c01fa92249389c569fcd4c97f1f0a"
+    },
+    {
+      "path": "previews_v7/web/preset_Cloudy_Day.webp",
+      "size_bytes": 21298,
+      "sha256": "152b3c9577a10e08195bffa3d3a94d70a161d20714cdeedd965fc56346744981"
+    },
+    {
+      "path": "previews_v7/web/preset_Film_Base.webp",
+      "size_bytes": 23316,
+      "sha256": "b9882199c5e226f48922a16195019445ccc89732067e8863c256cdcfe61c6f65"
+    },
+    {
+      "path": "previews_v7/web/preset_Film_LightsOn.webp",
+      "size_bytes": 15312,
+      "sha256": "3e1bd8b80f0b41985797790fb90ca305f709321024d709f00a062a6bded9df24"
+    },
+    {
+      "path": "previews_v7/web/preset_Mist_Morning.webp",
+      "size_bytes": 8148,
+      "sha256": "fe535a925b1e6b8e8c936f901c1f0497d8d9aada9cac95a93ee2356ee3a7ef95"
+    },
+    {
+      "path": "previews_v7/web/preset_Rain_After.webp",
+      "size_bytes": 17048,
+      "sha256": "43d5cb3240fb3bbd60aa63ef5bc90c5815f662ccc365b1e7a2751c72bdc2388a"
+    },
+    {
+      "path": "previews_v7/web/preset_Spring_Morning.webp",
+      "size_bytes": 22642,
+      "sha256": "d7c57a64f28f9d3cfcef09c49b27f38b1b5ea4ffab6b6b400016b8e8bf02eb82"
+    },
+    {
+      "path": "previews_v7/web/preset_Summer_Day.webp",
+      "size_bytes": 25290,
+      "sha256": "f8e3b7b8383ed21f9c19dc280219875b3ed87e019b8caa8ca46d43dbf3883615"
+    },
+    {
+      "path": "previews_v7/web/preset_Winter_Snow.webp",
+      "size_bytes": 31836,
+      "sha256": "1d71e2110d3ed3e186dd74a00ee5ec63ad01ae0fb3ce9bc29b06ccab82c1ac25"
+    },
+    {
+      "path": "previews_v7/web/structure_Back.webp",
+      "size_bytes": 98732,
+      "sha256": "61ace4165879170f7d8fbb6686bcebbf5712c34fa70567d798e8b6ddac67f657"
+    },
+    {
+      "path": "previews_v7/web/structure_Front.webp",
+      "size_bytes": 95412,
+      "sha256": "55eb786bbe56163f643358c27dfd5510e4efc97952d12e9d0d7a2fefe061ace6"
+    },
+    {
+      "path": "previews_v7/web/structure_Side.webp",
+      "size_bytes": 96590,
+      "sha256": "69f7e85769206d8e1dc934c1cfaaff9448d256a47436b54e5e0139be0afb7f02"
+    },
+    {
+      "path": "previews_v7/web/structure_Top.webp",
+      "size_bytes": 71458,
+      "sha256": "72a75148f3ce4391f789b6bbe21c810d43b8de36c3bfb18604fe5c0e36846c3a"
+    },
+    {
+      "path": "production_conditions.json",
+      "size_bytes": 22298,
+      "sha256": "baf7ac32590c8b86a19196968a974029b697d3dc3f34cb8575c9c9f4b8f173ef"
+    },
+    {
+      "path": "proportions.csv",
+      "size_bytes": 644,
+      "sha256": "0f337750854324943c6995562dcd09523c4d60049a724f2a9a4e314abb95aba0"
+    },
+    {
+      "path": "proportions.json",
+      "size_bytes": 1893,
+      "sha256": "2b513677bee9de7a9c1937f3ceda6007cf07ff89ca22b516b9b248504382fa80"
+    },
+    {
+      "path": "proportions_v5.json",
+      "size_bytes": 695,
+      "sha256": "bfcdb8ac0ed7509751192993ef2bd75b38d80114d643c8c8744241546141c25c"
+    },
+    {
+      "path": "proportions_v6.json",
+      "size_bytes": 18056,
+      "sha256": "2961f2930d1ec945d6f2623f5fb2a79c1f040f8255380072db9e6615fa43d9d5"
+    },
+    {
+      "path": "proportions_v7.json",
+      "size_bytes": 12622,
+      "sha256": "ed1333b4c0d35ad4d2085aee04fa2a1d1355186bb30eab7ad9da8489c10fd6ef"
+    },
+    {
+      "path": "reference_manifest.json",
+      "size_bytes": 274905,
+      "sha256": "c03ff5c97a86be0b5ff6805c5a79af7e698a941e58b443ba3742ec019a701a85"
+    },
+    {
+      "path": "references/METHOD_RESEARCH_V4.md",
+      "size_bytes": 9968,
+      "sha256": "c1971c63d11e2acdaad4a2016dd7e5606acc7a770aac546e96ea1def302b2476"
+    },
+    {
+      "path": "references/METHOD_RESEARCH_V5.md",
+      "size_bytes": 14456,
+      "sha256": "078e2b33b1b91ddb16fc35815d00d5e29a61c6adcabb7e56fa27898ca851811a"
+    },
+    {
+      "path": "references/METHOD_RESEARCH_V6.md",
+      "size_bytes": 7673,
+      "sha256": "43471deb1d7b72689daa76e7b23c0b0ef04732a594e67a0887d803779dcc0006"
+    },
+    {
+      "path": "references/REFERENCE_ANALYSIS.md",
+      "size_bytes": 9174,
+      "sha256": "ea982fe62795d02257bc08661a1f2e0ae55a54ec040387adf2cfc4120be9ea33"
+    },
+    {
+      "path": "references/REFERENCE_RESEARCH_V7.md",
+      "size_bytes": 8102,
+      "sha256": "853ede0638f780b87dd779fd5979fdb232b0e5a74073058dbcdce95d62dcb970"
+    },
+    {
+      "path": "references/contact_all.jpg",
+      "size_bytes": 1307728,
+      "sha256": "784272ce45381a722e50f848d9a488507e0dbad01a995e01b34fe5a01fc9cc2b"
+    },
+    {
+      "path": "references/contact_interiors.jpg",
+      "size_bytes": 283234,
+      "sha256": "3f9577348ca2dd633678ae542fc59ca87508bec9005508377a34a8348a35a3fe"
+    },
+    {
+      "path": "references/contact_structure.jpg",
+      "size_bytes": 247341,
+      "sha256": "20d2ca4fb7cd8ed7dc5a709e9bc69a3f66b0887d22abe3f8b71971aa97ffaa9c"
+    },
+    {
+      "path": "references/download_README.md",
+      "size_bytes": 69648,
+      "sha256": "78f41f3a7e0a252950e459b8ee8e4fb491a8353e79b78785e409b0de7cbeea8c"
+    },
+    {
+      "path": "references/method_research_v4.json",
+      "size_bytes": 11243,
+      "sha256": "4ddd8e1396df0c4fd3c64190ce13eded0f8e1dfc056432a37cc470e5319a4f19"
+    },
+    {
+      "path": "references/method_research_v5.json",
+      "size_bytes": 17723,
+      "sha256": "49237b353cf27fc2866af085c4d4f6845583f5b1960239cc204dc8f198e61c47"
+    },
+    {
+      "path": "references/method_research_v6.json",
+      "size_bytes": 6513,
+      "sha256": "11e23de62c6618f12f4164c2a871e6c422b4753a613156881952e5400a9b10e2"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/README.md",
+      "size_bytes": 69648,
+      "sha256": "78f41f3a7e0a252950e459b8ee8e4fb491a8353e79b78785e409b0de7cbeea8c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/SHA256SUMS.txt",
+      "size_bytes": 5706,
+      "sha256": "4d7bac85e15f1952d00fe8ff6dccb15a972ba1683d367a2c7ad9d86dcba9843d"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/hosted_image_urls.txt",
+      "size_bytes": 4918,
+      "sha256": "ea6ae433963bb7c7f0f0417c6d5f3c2f97011bf2acc3699929903527506063ff"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A02.png",
+      "size_bytes": 1032511,
+      "sha256": "4a1e187b5c09dd66b89b032c592759481d19291cec1dcbfb8aca8b93566ab2a2"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A06.png",
+      "size_bytes": 1288891,
+      "sha256": "9190e8d7e7fd7b7a76ce78b3b1e577bfd0d8249483e36fd5b828fed15b3485a9"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A07.png",
+      "size_bytes": 2039028,
+      "sha256": "374a7f220e198b7bfcc683f52a85ccb44fd6834f379e248b45c075e2f2be2511"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A08.png",
+      "size_bytes": 1479897,
+      "sha256": "3980126c609e6a394d1d8dbea08c1adf40594804cdb6fafd13be61f957c8ed52"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A15.png",
+      "size_bytes": 1547705,
+      "sha256": "70179b551d649dfb69b0e0912064e947cd0fd5429f7966ff6a225ec8d463847e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A16.png",
+      "size_bytes": 2014887,
+      "sha256": "444e24db8fdd1eeb1a6b2205e660d4a2eafde77d88fed51bb9324561ffb5ede4"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A18.png",
+      "size_bytes": 1330406,
+      "sha256": "ee968d22bd0237a387eefe1bad803c3ced98462ffa0fbc3a2f420a8e8a3419f1"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A19.png",
+      "size_bytes": 1293901,
+      "sha256": "fcdb16eb7af6db9f96e776dfe081826b225ff0d447ec1eb1dcf9266f3ef22bcf"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A20.png",
+      "size_bytes": 1172301,
+      "sha256": "be9a661c7c7eed9793a0f8b7a772990d3ddd1fe81628792e72629d6b889e129b"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A21.png",
+      "size_bytes": 1303066,
+      "sha256": "20478a94a89b4d869760926a11cea5ae6a089036deac695184a6e106e5eee905"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A22.png",
+      "size_bytes": 1427192,
+      "sha256": "e4e42de6cc1cabefe9b1e50f8f184ba12eb9cdbe0ae53c887e6e4009c682d629"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV001.png",
+      "size_bytes": 234934,
+      "sha256": "5656ee7851dab89d7321126e1c8909be37e117b519815415ad548028b87c9d2a"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV002.png",
+      "size_bytes": 266669,
+      "sha256": "d77c6d6685545dda32a1c704e9703d8178bfa061fce8414ec7491fe9af6470e7"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV003.png",
+      "size_bytes": 172841,
+      "sha256": "1a1d4e17a8879c0053ff131bbabf12739963b6a58615c77665ade1c1c7bbfbbf"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV004.png",
+      "size_bytes": 264361,
+      "sha256": "48e12325ae1a895e0ba5a0e6017882ae523d26f9b267223b4fe959c2547e7190"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV005.png",
+      "size_bytes": 193070,
+      "sha256": "f5edb146c77b98aef8b70634787ea72e84b9c0567d32d33a057327f945142068"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV006.png",
+      "size_bytes": 169080,
+      "sha256": "0de4a56834c98da2ad1e0432a0af72be7c646d3b76b96186a6e2714ac69647d5"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV007.png",
+      "size_bytes": 160476,
+      "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV008.png",
+      "size_bytes": 205214,
+      "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV009.png",
+      "size_bytes": 180048,
+      "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV010.png",
+      "size_bytes": 291619,
+      "sha256": "7c0c293d9f160a9e3285f805310fe05b5aa684f8a39b853417537475f9394ad5"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV011.png",
+      "size_bytes": 204756,
+      "sha256": "c708e33c934866b7e3b8a2591ffaf2de1009428bc652c60db4c3c6da5b576525"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV012.png",
+      "size_bytes": 191684,
+      "sha256": "d9cb27fafe488011e2901e372dcab63282b52b584762955524bace178e259f2e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV013.png",
+      "size_bytes": 187914,
+      "sha256": "1b3f499f9a86d2e5953b45fdf6c8283dd1786ed9ca76255d5b3b4dbb48072b75"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV014.png",
+      "size_bytes": 223897,
+      "sha256": "5891def38050c730639f222bf381db958eafbe9c8dc8a63f2abd64e329112859"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV015.png",
+      "size_bytes": 205071,
+      "sha256": "f63f26ab60c795d023e04a6e0d057e6674aceb7a3d4297987dacdb1eedec9f7e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV016.png",
+      "size_bytes": 190196,
+      "sha256": "d9287913a76382948923a4e2ac1c268ac332b5bc210e92fbab2d396f4e0f6c23"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV017.png",
+      "size_bytes": 150249,
+      "sha256": "b1a52dd69fb0781260ff6f408f9f1b5b8d5535cbe00c64d6bf46a2bce3f1af98"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV018.png",
+      "size_bytes": 299043,
+      "sha256": "510f480ccbf03c1955e138057bb1841994853dc95d05d3446ee79992364d0680"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV019.png",
+      "size_bytes": 320600,
+      "sha256": "fcdcdab1c4bffaa1df4a80aa2cf609673b7c695ee239312e552a263d3170ec7a"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV020.png",
+      "size_bytes": 249430,
+      "sha256": "a9eed418a0ebdeb3058ab597226a60081c6f55b11bdd79e30b33459ebb0c3d60"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV021.png",
+      "size_bytes": 181874,
+      "sha256": "12c564941d785e1184a13671e6b90cf429ae996a45d15171fb5bab5ea1de2139"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV022.png",
+      "size_bytes": 164271,
+      "sha256": "174904ac868be4b842499368082a36c1216a62fab15bc53edb698aaf660f6bd8"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV023.png",
+      "size_bytes": 233482,
+      "sha256": "061a5f74d6c43a06643abdb58078caa8dd48e58b4aa968945d392c1da13e5c5d"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV024.png",
+      "size_bytes": 266230,
+      "sha256": "1cfa28e6a1d88bd2f56efae348401d1f2e01267753c99082ef8cef15eee35363"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV025.png",
+      "size_bytes": 304170,
+      "sha256": "b14880e38ddd4929f1153687cde289f68b2ef77b566c5e2bdd2737bfe620713e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM001.jpg",
+      "size_bytes": 31783,
+      "sha256": "c7a055f3b1b7974b3823fdaa5fb5ec7b62d5eaea70072cda0a9a07ed20b0cf93"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM002.jpg",
+      "size_bytes": 132937,
+      "sha256": "de5440d8ce7b3cdbba970746de2751a32eb64e1acc19d90e690a303cf999841c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM003.jpg",
+      "size_bytes": 104209,
+      "sha256": "fb7c24536fe40d044f29918af547920bfe5c1a4848dacab348c890c8e81828cc"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM004.jpg",
+      "size_bytes": 15921,
+      "sha256": "042ab086476cda5105e65436b2ca042d744c9ff195304a65f2b5d53648de1bfb"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM005.jpg",
+      "size_bytes": 60750,
+      "sha256": "d606737c3cb6482637499f1a3c65e3b5d8d135f2e12ca2419363ce10527a91e1"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM006.png",
+      "size_bytes": 330518,
+      "sha256": "6cbb4aa6be07d074bdd99a37becddbddb3886d962dbd7a7310c45338bd9d70fa"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM007.png",
+      "size_bytes": 381752,
+      "sha256": "dd16636dc40ea1526ba53558831ed71cb12699a589a83ead0a5f0b2fc801ad7a"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM008.jpg",
+      "size_bytes": 41345,
+      "sha256": "e1d62abf7d60cd4b36708e2e0450b2d14156aeedf3ccfc1c21b5bc8ab2bb626c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM009.jpg",
+      "size_bytes": 41884,
+      "sha256": "b6cd5c473d733b665dcdc986195508c1e2074f577481874ae6ed16c2cdd46dbe"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM010.jpg",
+      "size_bytes": 84496,
+      "sha256": "29eb3a715b3a05f1cfbc1bb51c6a75107978d7b5aa00c71a8bd82800f08c47ce"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM011.jpg",
+      "size_bytes": 403923,
+      "sha256": "1cd4021720d934083641355168727cd891e9cd408e3fae7b3565a123874a5ce4"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM012.gif",
+      "size_bytes": 128922,
+      "sha256": "114ec5cf108979d469a845ef49e648e15b890712fa38a8ed159b3a2d1ef84d6e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM013.jpg",
+      "size_bytes": 243361,
+      "sha256": "93b694ffccc69a20b862b247c977d44fa0155c266de431ffca714a3aaf996d96"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM014.jpg",
+      "size_bytes": 24975,
+      "sha256": "c9707d76d770adf2bb99b973c910b42bfc0434311613ef22101ca74256574e86"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM015.jpg",
+      "size_bytes": 53972,
+      "sha256": "31de81ba6b17994b132f003d65eeb3f3aa05be75f666820e6e1f8bafe76a1dff"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM016.jpg",
+      "size_bytes": 72776,
+      "sha256": "4c4958b3dfd4d15a60e5a04df176d81627aa7ddd5c7a3f738a032f99cec8ac06"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/index.html",
+      "size_bytes": 101222,
+      "sha256": "09dde2c3acaee4a7261d0c3f2732926cd6ba621cbd52e749b1fbf919813b8918"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/source_urls.txt",
+      "size_bytes": 2663,
+      "sha256": "6fb00b5d165fc60f990aaf8ea366552bf04829b7b2af12f9198101bf1760f700"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/sources.json",
+      "size_bytes": 110622,
+      "sha256": "10a3c81f8ce283864aac165bce5636ac20434d13dcb530404c1e42a18512bc41"
+    },
+    {
+      "path": "references/original_reference_subset_v7.json",
+      "size_bytes": 33651,
+      "sha256": "8840275b1a223af0087f9c48a12c97e629778ed89865df776d7a3fac0e77ed41"
+    },
+    {
+      "path": "references/reference_manifest.draft.json",
+      "size_bytes": 131013,
+      "sha256": "961894e1bd6ac571ef222b33ee1614b6792066a8990aa731d7f7849bfe1d8eec"
+    },
+    {
+      "path": "references/reference_manifest_v5_addendum.json",
+      "size_bytes": 32360,
+      "sha256": "c04509b9be32a48d7b541e166c27b6a992d7639309ed27d6fc77da8b09cd9d73"
+    },
+    {
+      "path": "references/reference_manifest_v6_addendum.json",
+      "size_bytes": 8202,
+      "sha256": "58bf5eb7f10abd3ad9be0b514cecb1436ba237621c49c7b8a6a7630f8230fcf6"
+    },
+    {
+      "path": "references/reference_manifest_v7_addendum.json",
+      "size_bytes": 39921,
+      "sha256": "eda2c4b14c2778cc7dcb4041593e631a5ecf7a23c2b2af7b102009347f1fdafc"
+    },
+    {
+      "path": "references/reference_mapping_v7.json",
+      "size_bytes": 23752,
+      "sha256": "0bf27160d04498541291742dec04fa4c997dc48939d9bf8db2530814cd85aee2"
+    },
+    {
+      "path": "release_info.json",
+      "size_bytes": 2586,
+      "sha256": "bbadba143080a8e593b5c455a9e47cd9bc8cbd2bfb09980890f214e75feb0034"
+    },
+    {
+      "path": "release_notes_v4.json",
+      "size_bytes": 18183,
+      "sha256": "f2393c7ea3a8d0805bd203da4b08c3c0e23c90db78c3971c17baf2b1ee82759a"
+    },
+    {
+      "path": "release_notes_v5.json",
+      "size_bytes": 8502,
+      "sha256": "d9f4eefd5afb05ef4a0425ef1b3f4d5aa0aff526983f16484e793b608e18f3f6"
+    },
+    {
+      "path": "release_notes_v6.json",
+      "size_bytes": 11776,
+      "sha256": "07cb3d3ad1ef30ff7acab3eae7654eb076a2884f7380170d64aa5c23949a8bce"
+    },
+    {
+      "path": "release_notes_v7.json",
+      "size_bytes": 8326,
+      "sha256": "f8a468bb9145585fe2dc30b5a67cb0541717549e4a494d1c138e15b146b7cd69"
+    },
+    {
+      "path": "render_production_v4.json",
+      "size_bytes": 21058,
+      "sha256": "9490a1df5c9a2307618ceeaa74faaaf08c1e5a8bcb554e3318626dceb79d2c94"
+    },
+    {
+      "path": "render_production_v5.json",
+      "size_bytes": 82681,
+      "sha256": "a2095db63481f6bd10d031fb94f5b69c6d0fcb82ccfff303e3fa9c5f92e576d6"
+    },
+    {
+      "path": "render_production_v6.json",
+      "size_bytes": 99395,
+      "sha256": "f3df086903fddb711e3bd8a1a7f86220c815b2a582821548234c4350b79d692c"
+    },
+    {
+      "path": "render_production_v7.json",
+      "size_bytes": 109324,
+      "sha256": "1b8a23cc1ef5ade4885236ca48eae22f90a32d09307f92d005c100d095c00e94"
+    },
+    {
+      "path": "reports/v3/README_DIAGNOSTICS.md",
+      "size_bytes": 765,
+      "sha256": "5555825b4c2a199399d76dce72de40f81eaa551bc237ce640faa36b488cc6240"
+    },
+    {
+      "path": "reports/v3/bay_shadow_diagnostic.json",
+      "size_bytes": 3975,
+      "sha256": "bd0e0f83270bcb2b8e1b75be704c6d2296beb8feaa69b9ac1003c4c242934c07"
+    },
+    {
+      "path": "reports/v3/bay_shadow_off.png",
+      "size_bytes": 292063,
+      "sha256": "0c32adf818c4566bd775ee8db05ebab36c0af21dcb80ed9f906425365b9e7b65"
+    },
+    {
+      "path": "reports/v3/interior_after_layout_neutral.png",
+      "size_bytes": 948234,
+      "sha256": "7ccb2c3885f3566f197c29c9c32cecdabd1063bd7c4dd2e87706ebd718de0620"
+    },
+    {
+      "path": "reports/v3/interior_before_layout_neutral.png",
+      "size_bytes": 947695,
+      "sha256": "f70792c666d9bf7929210dd3bd5ef09001e688131dbc6e65afddb42416e85306"
+    },
+    {
+      "path": "reports/v3/interior_layout_before.json",
+      "size_bytes": 196329,
+      "sha256": "8826889052c9e5ddc869ec70366e91364e2be56b02a6632701c26b0e6d3f06bf"
+    },
+    {
+      "path": "reports/v3/interior_layout_repair.json",
+      "size_bytes": 272823,
+      "sha256": "b8cc92538b367125a5df347f93e75bdbb07ffa58d33a4bcb6c56ef559f44f2a6"
+    },
+    {
+      "path": "reports/v4/Interior_Refinement_Diagnostic.blend",
+      "size_bytes": 14934087,
+      "sha256": "a214855328ee5ea4676cf50cff9b111d2fe57ac632df665817d64904bc8fc417"
+    },
+    {
+      "path": "reports/v4/branch_tips_refinement_v4.json",
+      "size_bytes": 20275,
+      "sha256": "7b5ae007ff14f604e34a599c60df0a0caa2e9f1980cef71d207584e57b04467b"
+    },
+    {
+      "path": "reports/v4/canopy_refinement_v4.json",
+      "size_bytes": 11437,
+      "sha256": "38c0a2ab3115bbdcccd0ec49b9bcd494d3e8188aa60b3d5fe8aad425a92680c1"
+    },
+    {
+      "path": "reports/v4/canopy_stage_V3_Crown_Underside.png",
+      "size_bytes": 1346715,
+      "sha256": "ce91df50c41118b25f454a0c3132ad3f2e99384d8e7767249104faca8a537908"
+    },
+    {
+      "path": "reports/v4/canopy_stage_V3_Structure_Front.png",
+      "size_bytes": 1161019,
+      "sha256": "3923ea79296002e69ab8940294e6f7b68d3f635739aa37ef087800f8955c608f"
+    },
+    {
+      "path": "reports/v4/crown_house_before.json",
+      "size_bytes": 256235,
+      "sha256": "160cca6c6f608174993aee1acd15a57caef3177eb8d2bb98fe6060fd89e3f896"
+    },
+    {
+      "path": "reports/v4/entry_floor_fragment_diagnosis.json",
+      "size_bytes": 31656,
+      "sha256": "82b0d4627b381998e3156a63c668208eff7d7f4e90deab63de7da733f10537a4"
+    },
+    {
+      "path": "reports/v4/entry_window_joint_before_fix.json",
+      "size_bytes": 684,
+      "sha256": "9261fc2acf206e964cbe5bd00e19c790e4dae501e0f8a17d1dc7a9a486ebdd30"
+    },
+    {
+      "path": "reports/v4/house_stage_V3_Bay_Connections.png",
+      "size_bytes": 1105868,
+      "sha256": "1c028e2839fbd7dd7d75986654ce4ae55ebfd746348e79af21aa66c13b543db1"
+    },
+    {
+      "path": "reports/v4/house_stage_V3_Crown_Underside.png",
+      "size_bytes": 1214653,
+      "sha256": "b32090effca91d22a9ee39aeaa1e9d5d505c89cd2c5243ec2eed5a8e0bcbf32b"
+    },
+    {
+      "path": "reports/v4/interior_ceiling_after.png",
+      "size_bytes": 824940,
+      "sha256": "08f11da684db7b3914725d35604072c1b75000e3c1ab1d93ffd5f49d3f6c4a6a"
+    },
+    {
+      "path": "reports/v4/interior_diagnostic_views.json",
+      "size_bytes": 756,
+      "sha256": "4ceab492f070f916890a34eba5e67796d02b598917f3755d68a3786069df5dc2"
+    },
+    {
+      "path": "reports/v4/interior_entry_after.png",
+      "size_bytes": 785066,
+      "sha256": "8e0399bf24bcc48c29018e4a8166de8592032ccfe64817cbc9bf6f292719e787"
+    },
+    {
+      "path": "reports/v4/interior_layers_before.json",
+      "size_bytes": 251270,
+      "sha256": "6a38992013fa70c478bed74193e8ecd444dbcf05de879e1c7eba99b00e9a94ea"
+    },
+    {
+      "path": "reports/v4/interior_living_after.png",
+      "size_bytes": 868128,
+      "sha256": "cc41c7de0ad41b7dddccfca412faac0762db085e2f385450271d89887e5044c6"
+    },
+    {
+      "path": "reports/v4/interior_refinement.json",
+      "size_bytes": 247449,
+      "sha256": "bbd4a2d03b554fcbc373bfc3b1efe52c84e78df3cd517bd7760bad7ff27cda2e"
+    },
+    {
+      "path": "reports/v4/interior_refinement_v4.json",
+      "size_bytes": 247481,
+      "sha256": "fb6386db240f376c375e2d8eac89c8cadabd0128fe37e310414b377a4e1c3bc1"
+    },
+    {
+      "path": "reports/v4/media_contactsheet.json",
+      "size_bytes": 1718,
+      "sha256": "2f0f66cee0d9f00de149afe539c3258c4509eeeeb786d89378c02435eaea372a"
+    },
+    {
+      "path": "reports/v4/media_hero8k.json",
+      "size_bytes": 2109,
+      "sha256": "2b7179735815560097a430ef73a20c46d5cad72d8ffd34e2c340447dfbaaa64a"
+    },
+    {
+      "path": "reports/v4/media_keys.json",
+      "size_bytes": 4412,
+      "sha256": "b59894e95f8afc917c5442331eb4bb4809a88d55e355086ba799e92cc370be81"
+    },
+    {
+      "path": "reports/v4/media_neutral.json",
+      "size_bytes": 3639,
+      "sha256": "a21bc90f847bf4a2fcbb663aefa6caddbfecc334402e4652d44d61f3aa8884d6"
+    },
+    {
+      "path": "reports/v4/media_presets.json",
+      "size_bytes": 6738,
+      "sha256": "f14d3fc675e94a8f907eb18679abcec483643f728bd36f3d576f8c3dc9423fdc"
+    },
+    {
+      "path": "reports/v4/media_transitions.json",
+      "size_bytes": 3002,
+      "sha256": "1217be27c3c480a15e80c237dd7eeffa08b3cc7bf809830bbb498f7035cc9671"
+    },
+    {
+      "path": "reports/v4/media_walk.json",
+      "size_bytes": 1347,
+      "sha256": "660b2a386a6bf2433d880ee828741a385445df262c54399d21911d94861d2d91"
+    },
+    {
+      "path": "reports/v4/render_8k_tiles.json",
+      "size_bytes": 4854,
+      "sha256": "8eba3adef2724c4d406a6cfd9cd23c479412f4a1b22dea87ca7f26f0b26221d1"
+    },
+    {
+      "path": "reports/v4/treehouse_refinement_v4.json",
+      "size_bytes": 4712,
+      "sha256": "ceb22313e450571a07d7df1dec6fcedecf4fd7a4b2a943d4c94229ca4a48f4a0"
+    },
+    {
+      "path": "reports/v5/art_structure_v5.json",
+      "size_bytes": 153754,
+      "sha256": "086f1236956cb470630c19c94d3ba4818c41d8c5ee8bccb1073ab15b59d79958"
+    },
+    {
+      "path": "reports/v5/baseline_runtime_v4.json",
+      "size_bytes": 254,
+      "sha256": "79435f611279c32ad6ee2433d0048f7b9df461f332c3b2d94234bc9ecc007b9f"
+    },
+    {
+      "path": "reports/v5/canopy_fullness_v5.json",
+      "size_bytes": 26376,
+      "sha256": "1ed37e67147d441e77693706e389f25ecfc9b4d5e1a7bef39a9a5e543f3a69c9"
+    },
+    {
+      "path": "reports/v5/completed_delivery_media.json",
+      "size_bytes": 2523,
+      "sha256": "880ab8606f7e30f9245c7aa94fa30845355a75027d7bfc2a86501ff983691fae"
+    },
+    {
+      "path": "reports/v5/media_queue.json",
+      "size_bytes": 2793,
+      "sha256": "af0903b4077f9050535def600918e607a3ba24f3d5c32746a913850c4aada2e6"
+    },
+    {
+      "path": "reports/v5/native_batches_v5.json",
+      "size_bytes": 1335498,
+      "sha256": "16683473a83c6207697213c188d3b0823efdf0b440d71cf894709915a6f42b8c"
+    },
+    {
+      "path": "reports/v5/native_presentation_v5.json",
+      "size_bytes": 34948,
+      "sha256": "ca21ed4766dcd28cab19ecaecd662f093f84caf529be29b4cc13b1702d830298"
+    },
+    {
+      "path": "reports/v5/navigation_build.json",
+      "size_bytes": 183280,
+      "sha256": "17d3f6efe33110708c751b0858ae04f1975e58dd8195578a0be8eb33792f0188"
+    },
+    {
+      "path": "reports/v5/runtime_asset_report.json",
+      "size_bytes": 13480,
+      "sha256": "b2b310123b42d4dd1d59b66ee25cc5f8f68b79c4983892efae940b8034d3308f"
+    },
+    {
+      "path": "reports/v5/source_geometry_inventory.json",
+      "size_bytes": 4706147,
+      "sha256": "85dc134159ea9e48709cd1aab89c120ed13f44aaccf6e6d5a3d758d059895607"
+    },
+    {
+      "path": "reports/v6/baseline_runtime_v5.json",
+      "size_bytes": 235,
+      "sha256": "5ed20db9a7c7029a7d418f4ba101a69ad84e2ac02efb290af81596d5c4bbba4f"
+    },
+    {
+      "path": "reports/v6/completed_delivery_media.json",
+      "size_bytes": 2597,
+      "sha256": "cf201308b2f3019fe163086bdedb334d05c2b29b8f4c48aade87508edd603109"
+    },
+    {
+      "path": "reports/v6/foliage_v6.json",
+      "size_bytes": 73275,
+      "sha256": "53309d0d1b062048fcf71dfe7468cd0590739978da45342ae1e545e7d3377a4a"
+    },
+    {
+      "path": "reports/v6/interior_v6.json",
+      "size_bytes": 37833,
+      "sha256": "1be5052cd471e61bfd2587c6d44b42a81d5c7a643461b8246e0fdf65525b9e3f"
+    },
+    {
+      "path": "reports/v6/media_queue.json",
+      "size_bytes": 2792,
+      "sha256": "1a3b3405435e7162c998704e81abe88c5aac558ed7f4795401f2463d129082ee"
+    },
+    {
+      "path": "reports/v6/navigation_build.json",
+      "size_bytes": 200525,
+      "sha256": "a0bd213183fcc53d4c835fd269bc9c1f2354ba0c8c3e6b3eddde2ca47920b3cd"
+    },
+    {
+      "path": "reports/v6/runtime_asset_report.json",
+      "size_bytes": 24835,
+      "sha256": "f63cfe42055356c6e81e2cf78cd08c5bc092c6972db164ca606e5506b429b328"
+    },
+    {
+      "path": "reports/v6/viewer_implementation.json",
+      "size_bytes": 3355,
+      "sha256": "92b7deb02cf7a7072eec921bcc2a3920b6154a57c2e68ef0e44715146c3c24cc"
+    },
+    {
+      "path": "reports/v7/baseline_runtime_v5.json",
+      "size_bytes": 235,
+      "sha256": "5ed20db9a7c7029a7d418f4ba101a69ad84e2ac02efb290af81596d5c4bbba4f"
+    },
+    {
+      "path": "reports/v7/camera_route_v7.json",
+      "size_bytes": 3631,
+      "sha256": "7b25a056afa329f7e53f99755c38a3f7d5b1692a98fab1489adc75b2c1a0f883"
+    },
+    {
+      "path": "reports/v7/canopy_v7.json",
+      "size_bytes": 350217,
+      "sha256": "501dfcc9baf78b0ba6dddfa7f5b514a93e9f6a4b747e903d4bf2cc342ce3e67d"
+    },
+    {
+      "path": "reports/v7/completed_delivery_media.json",
+      "size_bytes": 2759,
+      "sha256": "fa837d3c3e1e45a6c02b3745098becb20c31d707eacbc14e8d92bced124fba9e"
+    },
+    {
+      "path": "reports/v7/interior_v7.json",
+      "size_bytes": 64668,
+      "sha256": "a478fd1993acf8db100039c8719af5ba7c62fe6043c4cefc1d10b9956668824a"
+    },
+    {
+      "path": "reports/v7/media_queue.json",
+      "size_bytes": 2794,
+      "sha256": "e64559dbb79e13ce8c1debcf92d060626618ad8959b72c6ae03cce2787cf1fa5"
+    },
+    {
+      "path": "reports/v7/navigation_build.json",
+      "size_bytes": 253716,
+      "sha256": "e75df833948fd2af3b9876eb6ce56075a66e15b333520bb020c595f597f30dc8"
+    },
+    {
+      "path": "reports/v7/runtime_asset_report.json",
+      "size_bytes": 37973,
+      "sha256": "4796b0872da54495710c85f954968a872f229770e4710e38eb6dfe3d1a11a066"
+    },
+    {
+      "path": "reports/v7/v5_room_source.json",
+      "size_bytes": 211101,
+      "sha256": "34077c9b9698824894cc3831e31c84b603c64c872006d6d57efdd3ce3d79dbfa"
+    },
+    {
+      "path": "reports/v7/viewer_implementation.json",
+      "size_bytes": 3886,
+      "sha256": "303d7c1120421a2624aa04486a729b67d4831ed650b04c84516042bb790ff920"
+    },
+    {
+      "path": "runtime/high/core.glb",
+      "size_bytes": 28062176,
+      "sha256": "756f3b5b42d94ac7a2d228cfe7f4d20b8b2f58fd1fce380a8a01b083aa5673d7"
+    },
+    {
+      "path": "runtime/high/courtyard.glb",
+      "size_bytes": 13026740,
+      "sha256": "997d9573a1a1fdc321bad7a6d0093d9e293ea623275d39e918f28ee2fe4f4a39"
+    },
+    {
+      "path": "runtime/high/distant.glb",
+      "size_bytes": 1478724,
+      "sha256": "bf8c6894b8ea42d9da82d0e7fc56d6f0838eaa6ab825abeefb3796b3ce4769d6"
+    },
+    {
+      "path": "runtime/high/interior.glb",
+      "size_bytes": 5321236,
+      "sha256": "4661e30620d35b95985cc928da2ca4a7b2430099dc9c02b5d4c6393ca0054727"
+    },
+    {
+      "path": "runtime/mobile/core.glb",
+      "size_bytes": 13327460,
+      "sha256": "8973110f2fb40d1e73b6d93aff15b2636d4b1ce7c3045540dfabd7eac44bcb77"
+    },
+    {
+      "path": "runtime/mobile/courtyard.glb",
+      "size_bytes": 3437956,
+      "sha256": "864911a6df4108d1f44a018ef1ff08668c8efd5d55a27cad3a621f607a58eaf9"
+    },
+    {
+      "path": "runtime/mobile/distant.glb",
+      "size_bytes": 275212,
+      "sha256": "8df9f2ca997b297f0e9a9948424bc6b3ed94a2f7603e758c4bf7f3aac99e2589"
+    },
+    {
+      "path": "runtime/mobile/interior.glb",
+      "size_bytes": 2085624,
+      "sha256": "9d103717e91128a479d8e1a221e376f9cead287352d1bb0549949fb747b24d74"
+    },
+    {
+      "path": "runtime/navigation.json",
+      "size_bytes": 1878724,
+      "sha256": "2a2af191511e8cf84efcae4b9caa8c76aa8b09bf46162e7399fbc3b35d55955d"
+    },
+    {
+      "path": "runtime/runtime_manifest.json",
+      "size_bytes": 1899482,
+      "sha256": "69eb29f91f58feee3214b5c585ce56cafda1a8cf6b6e6e81c158f761cd4fdc80"
+    },
+    {
+      "path": "runtime/standard/core.glb",
+      "size_bytes": 20106440,
+      "sha256": "dea41063f505610e2f1c04dd0234f031c424b2ac669ec6f07b83647c2aa9cf86"
+    },
+    {
+      "path": "runtime/standard/courtyard.glb",
+      "size_bytes": 7718992,
+      "sha256": "10ff99e8072edc171fc1c25e2801b6bf9355150a9166d714d0719b36723e7a2e"
+    },
+    {
+      "path": "runtime/standard/distant.glb",
+      "size_bytes": 629924,
+      "sha256": "4d884edce88d62125a4608182254eb6dcd0e6f0fa9fd04dd483176edd1e6a5b4"
+    },
+    {
+      "path": "runtime/standard/interior.glb",
+      "size_bytes": 3528136,
+      "sha256": "4987cc2f5a5f53c461cda714ca89d6d580aac8b949705b4d738ee44078c1bbe9"
+    },
+    {
+      "path": "runtime/ultra/core.glb",
+      "size_bytes": 37048920,
+      "sha256": "7d93d03aee76869f89188aa1f9cdf907747935200a1792354b30ed1bdbdbfcf2"
+    },
+    {
+      "path": "runtime/ultra/courtyard.glb",
+      "size_bytes": 23098540,
+      "sha256": "f528d189c2e54ac9d3f4577b20923be73a8eb0da9288cb8c3f59055600976193"
+    },
+    {
+      "path": "runtime/ultra/distant.glb",
+      "size_bytes": 2899568,
+      "sha256": "9ebe5035241c0f1819ef873bb881cbc810500910fa97b9cee601aa76fbc094a3"
+    },
+    {
+      "path": "runtime/ultra/interior.glb",
+      "size_bytes": 6331968,
+      "sha256": "fbe691f008a4d8dba2259c3cf4399d98e965b232e8bd3c42f6a5389e8927428a"
+    },
+    {
+      "path": "scripts/V3_DELIVERY_PREPARATION.md",
+      "size_bytes": 5625,
+      "sha256": "75c2558d55cc09bc5018c3603305156e2ef080ad05bd180b170681eef503e473"
+    },
+    {
+      "path": "scripts/apply_preset.py",
+      "size_bytes": 748,
+      "sha256": "8ab02ec1b05dc78b8a9ccf031e38ee999040c1979c1493632970ca4d85a9eed9"
+    },
+    {
+      "path": "scripts/build_scene.py",
+      "size_bytes": 42388,
+      "sha256": "00ab4df976761e032e934a5567cb12484943aa6d952a23b21ec8c6a36d53179a"
+    },
+    {
+      "path": "scripts/create_local_viewer.py",
+      "size_bytes": 6406,
+      "sha256": "13640f1ca2a86b235e671498dac07248eb8703b01661d42db81fab79b42f35fe"
+    },
+    {
+      "path": "scripts/create_native_preset_actions.py",
+      "size_bytes": 7049,
+      "sha256": "93910b9ecc76f5b4f79d010ffbcc1165d5f7144aed092172f0a6bd0b07b1af4b"
+    },
+    {
+      "path": "scripts/embed_delivery_notes.py",
+      "size_bytes": 3228,
+      "sha256": "c9528de73f64f772fa300675213bd929b8083be1918285bb6fb4d6ee2c9ce68f"
+    },
+    {
+      "path": "scripts/environment_controls.json",
+      "size_bytes": 31996,
+      "sha256": "9194967b95517e6f634e9e8a00e3700c5460d08cab0b585d926bd42431b2473e"
+    },
+    {
+      "path": "scripts/environment_system.py",
+      "size_bytes": 28589,
+      "sha256": "0bf89359bbaf21492c1ec1687b620c56e38ca8f7efc4c5a1258de1b42b261c17"
+    },
+    {
+      "path": "scripts/final_camera_route.py",
+      "size_bytes": 12182,
+      "sha256": "153b73c0836a4353e48913429ac262bdff497920ac874143ca78590626417dca"
+    },
+    {
+      "path": "scripts/final_weather_roofs.py",
+      "size_bytes": 7916,
+      "sha256": "630f81e78bef5fb038c63cf0f89deeda80f78ce5f60c0844decfdb6662284dfa"
+    },
+    {
+      "path": "scripts/finalize_delivery_metadata.py",
+      "size_bytes": 5970,
+      "sha256": "b3cd154553e5354e19fc260d6d64b11328c8be37caf0ea4b3e110568bcb1b1ee"
+    },
+    {
+      "path": "scripts/finalize_export.py",
+      "size_bytes": 13515,
+      "sha256": "72b959bc4394cbbabbb4e0bfa11acd5da4ff1c0307e8db89b88b71314311dee9"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "size_bytes": 2610,
+      "sha256": "10453166a17e6444f2900b0f39328003596c780845ee78e5ee4eec29f370d551"
+    },
+    {
+      "path": "scripts/package_v4_release.py",
+      "size_bytes": 4400,
+      "sha256": "1f31df0626015a10a8ada6ad62eabf6536e424f8703fe1df07ce8bf3cc71e73a"
+    },
+    {
+      "path": "scripts/package_v5_release.py",
+      "size_bytes": 5427,
+      "sha256": "79ec2c33b03ed29e253d6372480c43229248fe6c9d29cf97aef82bf216c18085"
+    },
+    {
+      "path": "scripts/package_v6_release.py",
+      "size_bytes": 5679,
+      "sha256": "a39aed7162913e620538a9b7e9e14225a493f1d7fd0a8d5f0442486a3ef473a5"
+    },
+    {
+      "path": "scripts/package_v7_release.py",
+      "size_bytes": 5727,
+      "sha256": "ede926677328b6a21666adbc812f48dfd6bc974fefe2099a10c7ad346fb8a569"
+    },
+    {
+      "path": "scripts/prepare_v3_delivery.py",
+      "size_bytes": 47552,
+      "sha256": "0d1fb93385a028e9cf67996a1687874d9275a73a64f0a3f931391964a509200d"
+    },
+    {
+      "path": "scripts/recover_optimized_viewer_source.py",
+      "size_bytes": 4141,
+      "sha256": "9ea7e8f0f9b159b84ec20e0c7b5133903316d283d57203de9cdf097601f7929a"
+    },
+    {
+      "path": "scripts/render_frames.py",
+      "size_bytes": 12494,
+      "sha256": "35f39bf1fec2c77e438eb6265c1d4679ffcd1f7fdf111136ba64b66d58408308"
+    },
+    {
+      "path": "scripts/render_neutral.py",
+      "size_bytes": 1080,
+      "sha256": "9e460902acd35775fba9b121be7d963d259d9e5c109b49f675a8896af98804cd"
+    },
+    {
+      "path": "scripts/v3/apply_final_road_patch.py",
+      "size_bytes": 3932,
+      "sha256": "9a83713268a4ebd2ca55e9977bde9d081f1a92fcc69fc2c0bec183c895a40de7"
+    },
+    {
+      "path": "scripts/v3/apply_final_window_patch.py",
+      "size_bytes": 2523,
+      "sha256": "47046f1be26c59a0efd970dbab033f65180833eeb9ea1ebf341493cb1db89340"
+    },
+    {
+      "path": "scripts/v3/diagnose_bay_shadow.py",
+      "size_bytes": 3561,
+      "sha256": "1ed7e9e5f3210b362667f9ca0c3465fe218638acbd360b3fcaa47e35cbb4f021"
+    },
+    {
+      "path": "scripts/v3/finalize_delivery_docs.py",
+      "size_bytes": 2295,
+      "sha256": "0029a4d40a9e01f62a9673bd63600483deb2108c5057a18d5199423a13c3a984"
+    },
+    {
+      "path": "scripts/v3/inspect_interior_layout.py",
+      "size_bytes": 2786,
+      "sha256": "ca24b7091893a1cc883a0f18e322f7a6a8a50f6c670d7929f1501c051a78893f"
+    },
+    {
+      "path": "scripts/v3/inspect_structure.py",
+      "size_bytes": 4849,
+      "sha256": "3da132651d1f269f43c98e58827d80ecbb48e29ab89b46959893e7a9a97b2d76"
+    },
+    {
+      "path": "scripts/v3/integrate_spatial_repair.py",
+      "size_bytes": 12167,
+      "sha256": "1772c2cdd51e8dcbf212fe40901aca0442685e85c7a1d5ade67966b02db7f4d2"
+    },
+    {
+      "path": "scripts/v3/render_geometry_views.py",
+      "size_bytes": 2828,
+      "sha256": "663e3bd3a453de0a52d923cd4842b2f16bc9a2eb7014d8226baecbceaec2a7a2"
+    },
+    {
+      "path": "scripts/v3/render_interior_layout_diagnostic.py",
+      "size_bytes": 3282,
+      "sha256": "211c6828f1bd3b55cfe69162d2d8876129bef9684bb4e146c3befb86a4e03e87"
+    },
+    {
+      "path": "scripts/v3/repair_foliage_layout.py",
+      "size_bytes": 8853,
+      "sha256": "9ca66e5473d36165cf66c982ba697340bb92526dc93f0c8a1868a701de0c0604"
+    },
+    {
+      "path": "scripts/v3/repair_ground_layout.py",
+      "size_bytes": 23907,
+      "sha256": "3e87452ffddd57e4b4b022ed58d27192810fc2c8dfed02f5206e0b3571297cf6"
+    },
+    {
+      "path": "scripts/v3/repair_interior_layout.py",
+      "size_bytes": 26007,
+      "sha256": "ce3790179154f29aca29debb1e489d5543c4638dfbae2e103ad69a4d78b88f53"
+    },
+    {
+      "path": "scripts/v3/repair_road_junction.py",
+      "size_bytes": 16963,
+      "sha256": "a63d91fd200572df32d839fac304b9ffa39513fa977cfb2e0e188c47aded10e1"
+    },
+    {
+      "path": "scripts/v3/repair_road_surface_normals.py",
+      "size_bytes": 5706,
+      "sha256": "fe51bf68f1aa12ce4130e9de487cb07c2cafc5b7d74fb6b69e83a6d2df7a5377"
+    },
+    {
+      "path": "scripts/v3/repair_structure.py",
+      "size_bytes": 17179,
+      "sha256": "72b743a04a542bf9c3444f03e7234c3f464af4458582de01add557953b454fae"
+    },
+    {
+      "path": "scripts/v3/repair_window_connections.py",
+      "size_bytes": 4939,
+      "sha256": "e7867659552a2695c3fc4bc06c9b86124fb5315df0977d7f89a1922e28155194"
+    },
+    {
+      "path": "scripts/v4/build_canopy_stage.py",
+      "size_bytes": 1419,
+      "sha256": "abcd2e9804a5c7366e7df3497cfd90c743afb98eeebeb66ce9b9bdbfbeb9c54a"
+    },
+    {
+      "path": "scripts/v4/build_house_stage.py",
+      "size_bytes": 1331,
+      "sha256": "4046453b5f8f97acb9b28fdbc89feaf66c55478ff02b711a5197fb0e220783b0"
+    },
+    {
+      "path": "scripts/v4/collect_media.py",
+      "size_bytes": 3029,
+      "sha256": "06875f14d5f2d96363da13a8746a174bcfbb9b3b0635f39d96a0d0297df371b8"
+    },
+    {
+      "path": "scripts/v4/create_preset_contact_sheet.py",
+      "size_bytes": 3292,
+      "sha256": "41510260b887b1d0a3fcbd0d599dc34b77b7362c79f0b878df22ca80b82a0398"
+    },
+    {
+      "path": "scripts/v4/diagnose_entry_floor_fragment.py",
+      "size_bytes": 3019,
+      "sha256": "0d035a8447692062132164967093d0f82e312697bc7cd16ae59e281690880f9f"
+    },
+    {
+      "path": "scripts/v4/diagnose_entry_window_joint.py",
+      "size_bytes": 861,
+      "sha256": "3eabeebbb003179dbdaa2f5a392ee1b49cbf4f76664c918774707f16160dd2dc"
+    },
+    {
+      "path": "scripts/v4/embed_release_docs.py",
+      "size_bytes": 2045,
+      "sha256": "3f2012f97c3d0924b60d5b29d7a568dc9d54154a164a43a6636cdc659db00261"
+    },
+    {
+      "path": "scripts/v4/geometry_utils.py",
+      "size_bytes": 3461,
+      "sha256": "88fca4b1c66162907da696dd76bb52da52e4dfc03c9359f9ae663c867e82bce1"
+    },
+    {
+      "path": "scripts/v4/inspect_crown_house.py",
+      "size_bytes": 1016,
+      "sha256": "7e1f2f720cf6ce8fa124fbaf4c9d6d738baf5bb3d22756a0bcb20766e3161c7a"
+    },
+    {
+      "path": "scripts/v4/inspect_interior_layers.py",
+      "size_bytes": 3331,
+      "sha256": "ce0402d5ac76ae768d6e278784ca8c95aede785b8c7e01d403522227633ef94a"
+    },
+    {
+      "path": "scripts/v4/integrate_refinement.py",
+      "size_bytes": 7213,
+      "sha256": "30b7c1e587b9581be4458fd753ca7260e13b657ac224327569d896fc5870f39e"
+    },
+    {
+      "path": "scripts/v4/produce_remaining_media.py",
+      "size_bytes": 1726,
+      "sha256": "b01fe315348eb2fc95c9c1064864163de37e40d488076d657fd5d48ff8baf6d2"
+    },
+    {
+      "path": "scripts/v4/refine_branch_tips.py",
+      "size_bytes": 14240,
+      "sha256": "d34fdc336c8a6b6400cbb4c1c96e1d52d652bb0274dd95008fc84757fc9614f6"
+    },
+    {
+      "path": "scripts/v4/refine_canopy.py",
+      "size_bytes": 12504,
+      "sha256": "ca638e3a1d921ee6e9909a19676a92366d8e32b58a6d7a6ab8dc60f55c45de91"
+    },
+    {
+      "path": "scripts/v4/refine_interior.py",
+      "size_bytes": 50413,
+      "sha256": "272d9c378b6ae0e5147cc03b9a6a68586d01eb59d0b4078eab1fb18b077162db"
+    },
+    {
+      "path": "scripts/v4/refine_treehouse.py",
+      "size_bytes": 12300,
+      "sha256": "9220ddc13f6d8ea41815cff4cddfb8d1d40fa1029e90685e3a3bdf7ebed7b7af"
+    },
+    {
+      "path": "scripts/v4/render_8k_tiles.py",
+      "size_bytes": 2475,
+      "sha256": "19147971eb749909d85bd7cdd121dc1342bf13dad3e6d55edde44b039ac92029"
+    },
+    {
+      "path": "scripts/v4/render_interior_diagnostics.py",
+      "size_bytes": 3049,
+      "sha256": "cd2b91db56b4892b3a240b5debc4fcc6dc7bad6d34b7ef935619f22fb1a50787"
+    },
+    {
+      "path": "scripts/v4/render_release.py",
+      "size_bytes": 8396,
+      "sha256": "4e0940b8aabf8f96b7d39b1a56ed4ede01efcceb7e527de994d6fcd82ac3fab5"
+    },
+    {
+      "path": "scripts/v4/stitch_8k_tiles.py",
+      "size_bytes": 2792,
+      "sha256": "ce9189dd6807a783131b17e18ea85da8715fc8af7149c86d220f7e0545293298"
+    },
+    {
+      "path": "scripts/v5/analyze_runtime_source.py",
+      "size_bytes": 2222,
+      "sha256": "0725f667b8864a097527739687c80515d33304a89af61140fe2ea1cac520d8f9"
+    },
+    {
+      "path": "scripts/v5/build_navigation.py",
+      "size_bytes": 38008,
+      "sha256": "09465e105c99a0c2ec8717cee8b10fa8c65b2bc196ad154a3cfc38b43e2c72e1"
+    },
+    {
+      "path": "scripts/v5/consolidate_native_batches.py",
+      "size_bytes": 26812,
+      "sha256": "6b3ba6eb3d2389e5452d9254fd98c72a4bc971a517d12ec167aa5109e9ec6b19"
+    },
+    {
+      "path": "scripts/v5/export_runtime.py",
+      "size_bytes": 22563,
+      "sha256": "e2f90ad514852998d18e0167e3877add4ef7a6648ffa95b4861d2598173beaae"
+    },
+    {
+      "path": "scripts/v5/finalize_native_v5.py",
+      "size_bytes": 3438,
+      "sha256": "c3ec9067c709e378de82d44d7f9ea2c5a821d5780ac6534728130bda7a47e380"
+    },
+    {
+      "path": "scripts/v5/finalize_release_documents.py",
+      "size_bytes": 4360,
+      "sha256": "1438f04e293c24b03ec1fcf7656c83e24d116f0e09426ce94b81ae2a42896fb7"
+    },
+    {
+      "path": "scripts/v5/install_comic_finish.py",
+      "size_bytes": 3099,
+      "sha256": "aa28100d9d0b42964cc0d44d37d385c1fc59191c9ef3703911c8d1488db7c15b"
+    },
+    {
+      "path": "scripts/v5/integrate_v5.py",
+      "size_bytes": 5456,
+      "sha256": "93052bf37bf11197c6d9aade851ce9e5828bab557ebd466691631ddd2370b912"
+    },
+    {
+      "path": "scripts/v5/make_web_thumbnails.py",
+      "size_bytes": 10265,
+      "sha256": "5e695cff449dc9d1cb702f430b0f4efe3c6ddb2ac6ef420b5af579cda6247e3b"
+    },
+    {
+      "path": "scripts/v5/produce_media.py",
+      "size_bytes": 37023,
+      "sha256": "4d7fcbb5744aee03ba96aa6f21dc562ea0d0b4dc5f019bb57343e941a308baa3"
+    },
+    {
+      "path": "scripts/v5/produce_navigation.py",
+      "size_bytes": 394,
+      "sha256": "1128c42d6b1d06452e2a342ef70d3a62b66d53d51bb4d42f767f5a62ec2c43d5"
+    },
+    {
+      "path": "scripts/v5/refine_art_and_structure.py",
+      "size_bytes": 34919,
+      "sha256": "4dcb91d2ef431dd468d474db27e514f2e0db1b52c091645cdc6e25ddd2a38be4"
+    },
+    {
+      "path": "scripts/v5/refine_canopy_fullness.py",
+      "size_bytes": 16626,
+      "sha256": "19c0010ba627cae64d2752eeba1fa4d82c80b72016f64c9ec30bb33352e727ef"
+    },
+    {
+      "path": "scripts/v5/refine_native_presentation.py",
+      "size_bytes": 4827,
+      "sha256": "80ed72c3a483e05ed612605239b674bb658f352d5aa6a51d6404b2863552ee61"
+    },
+    {
+      "path": "scripts/v5/run_media_queue.py",
+      "size_bytes": 2061,
+      "sha256": "77499523429974a09396b766305076cac3806577a35714b9a29cc7a819bba4bf"
+    },
+    {
+      "path": "scripts/v5/write_release_docs.py",
+      "size_bytes": 10323,
+      "sha256": "f56184cb9ffe9ed73af263dc037ac2d639aa148f57e99a5b75906c4bd1f9c083"
+    },
+    {
+      "path": "scripts/v6/build_navigation.py",
+      "size_bytes": 38008,
+      "sha256": "2372e1753bb0ca5a516343a99c57795fa1446645fe03e3c647118b264a6d79cd"
+    },
+    {
+      "path": "scripts/v6/export_runtime.py",
+      "size_bytes": 34263,
+      "sha256": "b9582b0e8191f66f15d99cea37398a9c5f68ab36d537656bec3b0dc07a52bc26"
+    },
+    {
+      "path": "scripts/v6/finalize_leaf_shading.py",
+      "size_bytes": 2245,
+      "sha256": "fa63ae615c1c1d051d7c42f042a7822df78ff2c6f9952e61fc1fd713a0540d69"
+    },
+    {
+      "path": "scripts/v6/finish_glazing_and_fixture.py",
+      "size_bytes": 4645,
+      "sha256": "f065f356eecc928636e0c3eb0f14ac8576249b0631b15166fc382635f636344e"
+    },
+    {
+      "path": "scripts/v6/install_surface_filter.py",
+      "size_bytes": 2692,
+      "sha256": "8fc1ae296cd0c774f33c1e0f1dc214ed42475124b66604a0b08e9a3b02971825"
+    },
+    {
+      "path": "scripts/v6/integrate_v6.py",
+      "size_bytes": 8177,
+      "sha256": "48745f558036bb8095effa1953e988a660f165b5fd07119287ddc503fe3b47ce"
+    },
+    {
+      "path": "scripts/v6/make_web_thumbnails.py",
+      "size_bytes": 10707,
+      "sha256": "d6bb3c54548383bc99cfed3b1eb4abc761ced7f2204046d323af5fc7efb42abd"
+    },
+    {
+      "path": "scripts/v6/produce_media.py",
+      "size_bytes": 38198,
+      "sha256": "9265bc7e6ad47c32cffbfbaec0e034d7cad00bf90f6b745692d908cff3561aa4"
+    },
+    {
+      "path": "scripts/v6/produce_navigation.py",
+      "size_bytes": 394,
+      "sha256": "a031369fea19dbc2eb1f03e35851cef70cde2aeeeb572d416ed30775f3e591e0"
+    },
+    {
+      "path": "scripts/v6/refine_foliage_v6.py",
+      "size_bytes": 33242,
+      "sha256": "b5d762473f65a06eaa25bcd3a3bfdb0e6b4bad7b12e174a9a1a65ca76a296179"
+    },
+    {
+      "path": "scripts/v6/refine_interior_v6.py",
+      "size_bytes": 20613,
+      "sha256": "980514cf6ccfba01db205327a695eb8db678d2dff0ea44259008fe826e7fbe27"
+    },
+    {
+      "path": "scripts/v6/run_media_queue.py",
+      "size_bytes": 2061,
+      "sha256": "e9f1132bb20acf839eccde35d67409b03a7554b54f84a2168d6316f27637b1a6"
+    },
+    {
+      "path": "scripts/v6/runtime_materials_v6.py",
+      "size_bytes": 6872,
+      "sha256": "7ec011d503cb652a9a6c039b21e23b09c5aaebf163b1b720cd9304192e27d7a4"
+    },
+    {
+      "path": "scripts/v6/write_proportions_v6.py",
+      "size_bytes": 11267,
+      "sha256": "3a4768b0bef0860d08737612d8cc9035ea45027f9d3bff4afdcccb4e9ffa5b9e"
+    },
+    {
+      "path": "scripts/v6/write_release_docs.py",
+      "size_bytes": 51877,
+      "sha256": "a520f06740228c3fbf17158d97a6935c87369253a17525fad0b77bf81f489220"
+    },
+    {
+      "path": "scripts/v7/author_walk_v7.py",
+      "size_bytes": 5194,
+      "sha256": "a1a9b68135f8b497740bc27d02f78e27a9a9e6a317971e56820f6f765c65f41e"
+    },
+    {
+      "path": "scripts/v7/build_navigation.py",
+      "size_bytes": 42877,
+      "sha256": "ce30bb1e876fbb767cbd492c908cc59b6f22483591756ceef8ecf74c7fdcdd2f"
+    },
+    {
+      "path": "scripts/v7/environment_controls_v7.json",
+      "size_bytes": 37003,
+      "sha256": "dc8bbef175dfe044327a8bd9517d5e987d6768a1f64896f7c66c88318e3c1a99"
+    },
+    {
+      "path": "scripts/v7/export_runtime.py",
+      "size_bytes": 41230,
+      "sha256": "1862540275211b2bed0022b973c200d523abef9222140f9790bbf36e21cad195"
+    },
+    {
+      "path": "scripts/v7/finalize_after_media.py",
+      "size_bytes": 3455,
+      "sha256": "64167b126b86099c52150d32a7f7e8b48821f34a60c687b3f83c7d439c982c77"
+    },
+    {
+      "path": "scripts/v7/install_surface_filter.py",
+      "size_bytes": 2692,
+      "sha256": "1cc228b62e76c240740cab7162daf4246f52df00c799df888db2b6f137be61fa"
+    },
+    {
+      "path": "scripts/v7/integrate_v7.py",
+      "size_bytes": 7939,
+      "sha256": "5c4ddb3960fa9fe89fea3b5713a004730cccfb5f62c4f8d8a273d6d6fea0fd8a"
+    },
+    {
+      "path": "scripts/v7/make_web_thumbnails.py",
+      "size_bytes": 10707,
+      "sha256": "7c9ccb01dfce3fa98836ff148c76d76dfe399f1d72c38df2a1fcfb5fca64a85b"
+    },
+    {
+      "path": "scripts/v7/produce_media.py",
+      "size_bytes": 38723,
+      "sha256": "12bdec2b75fbd53754373e9d748a4cb49da151f53d14847fad7d8c7c1ae15eda"
+    },
+    {
+      "path": "scripts/v7/produce_navigation.py",
+      "size_bytes": 394,
+      "sha256": "a2580746f0b67726fbd8958d554581fb1c34a11a71bc387ffa911270898d849b"
+    },
+    {
+      "path": "scripts/v7/produce_structure_views.py",
+      "size_bytes": 6609,
+      "sha256": "54b287dfd94d5a6ec60b98a3ce581dac71235120727de95aee9f57a7cb7aa145"
+    },
+    {
+      "path": "scripts/v7/read_room_source.py",
+      "size_bytes": 1019,
+      "sha256": "f7235d28f6d5088d53448f22c9d2c70f06e2c4e6bf3aee15446f17cc94a218f3"
+    },
+    {
+      "path": "scripts/v7/rebuild_interior_v7.py",
+      "size_bytes": 47365,
+      "sha256": "3c1152937c8e56aabcb712031276f3b3b6196d5e8f44229de8a761c67737bdde"
+    },
+    {
+      "path": "scripts/v7/refine_canopy_v7.py",
+      "size_bytes": 42181,
+      "sha256": "98f504286e575f829e6fefc4f989041360e52ac02f8651dda007b0ea30ccfaa5"
+    },
+    {
+      "path": "scripts/v7/remaining_publication.py",
+      "size_bytes": 8508,
+      "sha256": "6f7bf9a5de2b4aa291c04895916fff6174c16908815fd64277579ba75e9573c6"
+    },
+    {
+      "path": "scripts/v7/render_canopy_working.py",
+      "size_bytes": 1198,
+      "sha256": "b874b6dc92ec3c5402907ae1ca19b97a2b108a6d801f32f17077575225e7b611"
+    },
+    {
+      "path": "scripts/v7/render_interior_working.py",
+      "size_bytes": 843,
+      "sha256": "b5298ba896100a8a46cf48e474cbaf8ad186735b293e26261882716af4f32de3"
+    },
+    {
+      "path": "scripts/v7/run_media_queue.py",
+      "size_bytes": 2061,
+      "sha256": "065e8dc94af74cfbf8dc507b614b66f42fdf78c757b7a3debb0bec1b4cc42ba5"
+    },
+    {
+      "path": "scripts/v7/runtime_materials_v7.py",
+      "size_bytes": 8807,
+      "sha256": "e8a0a3e83395557aa025f7e073cded828b4c64995aaba78627238588096bcfb1"
+    },
+    {
+      "path": "scripts/v7/write_geometry_records.py",
+      "size_bytes": 6166,
+      "sha256": "a46761e9cbc54638327f08ebd14985d185cecf9f09df67a1822a08c1d590eafc"
+    },
+    {
+      "path": "scripts/v7/write_release_docs.py",
+      "size_bytes": 56471,
+      "sha256": "9cb045017c125aea35f0e157aeaadaecd9b235272a029c3560eade5b855f54fa"
+    },
+    {
+      "path": "site_source/.openai/hosting.json",
+      "size_bytes": 95,
+      "sha256": "6c2339f9cd2170f527fef657372b9dfb7c4307ca985e311b76ac6238fb4c34c2"
+    },
+    {
+      "path": "site_source/HOSTING.md",
+      "size_bytes": 9550,
+      "sha256": "fbab66fa4fc6025d1e4000c9b531ba60e354c487c77f5d0938c87394fa81f15d"
+    },
+    {
+      "path": "site_source/README_RECONSTRUCTION.md",
+      "size_bytes": 7058,
+      "sha256": "8f905ac5c0ac2ee64c5e019c123b4ebaff510a6c32012a43fe97a2bf31c865d5"
+    },
+    {
+      "path": "site_source/data.json",
+      "size_bytes": 179641,
+      "sha256": "23cdb9f28cb46369b5216508306ca842090785480e7a211de379b1cb5267c025"
+    },
+    {
+      "path": "site_source/demo.html",
+      "size_bytes": 27467583,
+      "sha256": "d21544b0e296d6054d68feb55397854148e04abe60d0c009546f2136be8191e2"
+    },
+    {
+      "path": "site_source/demo_model.json",
+      "size_bytes": 1541,
+      "sha256": "dec178720bccb2c8ee508b9892d6210eb715ed5f2f7274f37544e22cecbe4902"
+    },
+    {
+      "path": "site_source/dist/.openai/hosting.json",
+      "size_bytes": 95,
+      "sha256": "6c2339f9cd2170f527fef657372b9dfb7c4307ca985e311b76ac6238fb4c34c2"
+    },
+    {
+      "path": "site_source/dist/server/index.js",
+      "size_bytes": 261243,
+      "sha256": "429745dc451e99989e0f4c02626f618b91f4cc87ba62a95590410b684cbd1bab"
+    },
+    {
+      "path": "site_source/index.html",
+      "size_bytes": 47044,
+      "sha256": "73a177d87d67597a25bd1534ac126ae26050a41e2a7a633d423f1db79cbc16c0"
+    },
+    {
+      "path": "site_source/release_fallback/index_v6.html",
+      "size_bytes": 46703,
+      "sha256": "e1f5c501b0a0a3f2e0baa02157daf07221f14f87f9f00e59787a67cff55d1019"
+    },
+    {
+      "path": "site_source/release_fallback/viewer_v6.html",
+      "size_bytes": 76783,
+      "sha256": "389455518aad8595951f710576e22b74eebb305ad7aead3b4a1b3a58c63febde"
+    },
+    {
+      "path": "site_source/release_router.json",
+      "size_bytes": 425,
+      "sha256": "c154ae094a4d497ecb194b74e83d9a6c571118dfed8ade09af27f5629c937b71"
+    },
+    {
+      "path": "site_source/releases/SCHEMA.md",
+      "size_bytes": 3223,
+      "sha256": "fdfeb2807189f55ce4daa1124d190b01e93d34192f957cee7f4d4abbb844864a"
+    },
+    {
+      "path": "site_source/releases/catalog.json",
+      "size_bytes": 63398,
+      "sha256": "3454852452a30169a6595db06fd1e7df31e72f2495fb2398e6f5d5248fe41fc3"
+    },
+    {
+      "path": "site_source/releases/history/v3.json",
+      "size_bytes": 2147,
+      "sha256": "9ddbf6073ee1f1e5f2846b5f7354fa59cf04710a1a77844898bad39467b524f5"
+    },
+    {
+      "path": "site_source/releases/history/v4.json",
+      "size_bytes": 22954,
+      "sha256": "a493ab0769cee5439d3ef01d9839aaeaa62d9bd0f37fca2ffec800133ef53f37"
+    },
+    {
+      "path": "site_source/releases/history/v5.json",
+      "size_bytes": 10581,
+      "sha256": "5fed587f562c457c8358cea3bcb1b2699a00c14fa1f55449063fd30c867d679f"
+    },
+    {
+      "path": "site_source/releases/history/v6.json",
+      "size_bytes": 13831,
+      "sha256": "84b3efa3fb5dcb48e85fbd4f1c26c74fd5d2f825217a69c02482dc3d531b0f80"
+    },
+    {
+      "path": "site_source/releases/notes/v4.json",
+      "size_bytes": 18183,
+      "sha256": "f2393c7ea3a8d0805bd203da4b08c3c0e23c90db78c3971c17baf2b1ee82759a"
+    },
+    {
+      "path": "site_source/releases/notes/v5.json",
+      "size_bytes": 2213,
+      "sha256": "0a97efde7e904a5b28a0a49d1f58803d6544f3f924c2a9c5c1ee2f868c85214c"
+    },
+    {
+      "path": "site_source/releases/notes/v7.json",
+      "size_bytes": 8326,
+      "sha256": "f8a468bb9145585fe2dc30b5a67cb0541717549e4a494d1c138e15b146b7cd69"
+    },
+    {
+      "path": "site_source/releases/schema.json",
+      "size_bytes": 4226,
+      "sha256": "eb195506ae1e6326894406867dbfc6501c6ed7593cdee7021b2b06d098c2a625"
+    },
+    {
+      "path": "site_source/releases/v7/release.json",
+      "size_bytes": 9661,
+      "sha256": "bcd4e6cdbbbe681901ae130f5e810e5012dc96e4bfa2cfb9df29b92d640dd2b8"
+    },
+    {
+      "path": "site_source/scripts/build_worker.py",
+      "size_bytes": 2040,
+      "sha256": "0aeab3a2a794f65558614b1dfa3535c3679560c6cc6209fc80aa7480a5dbe23c"
+    },
+    {
+      "path": "site_source/scripts/bundle_site_source.py",
+      "size_bytes": 12037,
+      "sha256": "08aeef09a283ab3a79e339d3ba2a52ca3c8a5cd8ea7084054a5e7d8460455ab9"
+    },
+    {
+      "path": "site_source/scripts/create_local_viewer.py",
+      "size_bytes": 6406,
+      "sha256": "13640f1ca2a86b235e671498dac07248eb8703b01661d42db81fab79b42f35fe"
+    },
+    {
+      "path": "site_source/scripts/rebuild_local_metadata.py",
+      "size_bytes": 781,
+      "sha256": "6f1429d9e89b8fe6b9e3f42b8619e27c9eafc5008ccb0bdf03b8e420410f8d39"
+    },
+    {
+      "path": "site_source/scripts/release_metadata.py",
+      "size_bytes": 22017,
+      "sha256": "6e17c6cd154e54988419b22f28a33786dc81b8438266baa0d016782bd85e226c"
+    },
+    {
+      "path": "site_source/scripts/serve_local.py",
+      "size_bytes": 9178,
+      "sha256": "0f4eb41e8ecafe8896b82b53a2641789cec360b9ec461d496d7f8e9a2816a2b1"
+    },
+    {
+      "path": "site_source/scripts/sync_release_metadata.py",
+      "size_bytes": 8931,
+      "sha256": "692ead8731132b9b7f4a71810f5649300ef8dd969e1bac954cd1bec2ef9105f6"
+    },
+    {
+      "path": "site_source/scripts/upload_release.py",
+      "size_bytes": 5896,
+      "sha256": "0e3b715b9789d530b6e7cf8f3a1c0cb6bd54057e0e93fed8d3e3faf612dea315"
+    },
+    {
+      "path": "site_source/source_bundle.json",
+      "size_bytes": 1344,
+      "sha256": "363d18b21ca2e541c2f87a248a650ca84028a5df229deac2bce8a0685eccdb86"
+    },
+    {
+      "path": "site_source/source_manifest.json",
+      "size_bytes": 6892,
+      "sha256": "3b8b5d560d1c7598b4c888479e4a29b8a5ead1f327af523b8bd1ab5c849566fc"
+    },
+    {
+      "path": "site_source/viewer.html",
+      "size_bytes": 79576,
+      "sha256": "a9fb565dd293e265c22ebd0b3d336a4b35bc42aa4964fda9eb58a0d3ca15c3a8"
+    },
+    {
+      "path": "site_source/viewer_source/contract_v7.json",
+      "size_bytes": 13733,
+      "sha256": "00b5fd472473efe0e7e1995201f14433ead6d38021022bcf61b379f3a69cc0ca"
+    },
+    {
+      "path": "site_source/viewer_source/geometry_v7.js",
+      "size_bytes": 16005,
+      "sha256": "305f5c94ca7e06d8ca7460789e2b12802dfc6bd54a5c56a1ed02bb9953ea8b5e"
+    },
+    {
+      "path": "site_source/viewer_source/runtime_v7.js",
+      "size_bytes": 50400,
+      "sha256": "543f987540aa6ab57053f02e8e1d6bf239eed43f48801e5b662ebbdee35dba71"
+    },
+    {
+      "path": "site_source/viewer_source/viewer_shell.html",
+      "size_bytes": 13196,
+      "sha256": "cd722b5393bb5ba3fb9da40776e315fa028740d822d4d1e67f35f9c484c5c55d"
+    },
+    {
+      "path": "site_source/viewer_source/viewer_template.html",
+      "size_bytes": 79576,
+      "sha256": "a9fb565dd293e265c22ebd0b3d336a4b35bc42aa4964fda9eb58a0d3ca15c3a8"
+    },
+    {
+      "path": "site_source/worker/index.js",
+      "size_bytes": 261243,
+      "sha256": "429745dc451e99989e0f4c02626f618b91f4cc87ba62a95590410b684cbd1bab"
+    },
+    {
+      "path": "site_source/worker/index.template.js",
+      "size_bytes": 8458,
+      "sha256": "8c8b29de4207a2e87a97361be71b9959e95972403acb8674e8822dc271efc08a"
+    },
+    {
+      "path": "spatial_repairs_v3.json",
+      "size_bytes": 349917,
+      "sha256": "cbedf34f97fa968d99d7aff4bc2e30d23c0f96f416aacf30e54bfd44c213897f"
+    },
+    {
+      "path": "spatial_repairs_v4.json",
+      "size_bytes": 311560,
+      "sha256": "b460a220eb5782e9061acaeb690f29df83b8b3842fd8145ec3cc9f3fc0dc490b"
+    },
+    {
+      "path": "spatial_repairs_v5.json",
+      "size_bytes": 6638,
+      "sha256": "27751da07ad6150b4645da0eb2f5710f87ad87b8e79061b16784f9082edcdad4"
+    },
+    {
+      "path": "spatial_repairs_v6.json",
+      "size_bytes": 7184,
+      "sha256": "8a66284b41176d70e436f42ca6b118b2a9be6fdadceaae7e0bd8302ccc9db6c6"
+    },
+    {
+      "path": "spatial_repairs_v7.json",
+      "size_bytes": 44032,
+      "sha256": "5df34eb2b9ceef59febfe4552f5578a3a32a5b7360d39eab0f3e6fffa7591772"
+    },
+    {
+      "path": "textures/runtime_v6/high/bark.png",
+      "size_bytes": 78164,
+      "sha256": "e58393a42a013cb54b15779c3d44ec3b5c59b51a5546add987b37e442be56175"
+    },
+    {
+      "path": "textures/runtime_v6/high/ceramic.png",
+      "size_bytes": 54751,
+      "sha256": "b47e7c115c473edbfea8636f6d62bddb1bb031390fb0e5e286fa8722c1d0b36d"
+    },
+    {
+      "path": "textures/runtime_v6/high/leaf.png",
+      "size_bytes": 16916,
+      "sha256": "022ede1ccfc39748489f4978f2e77f0b2a1f8fce720a3aa1a17c8047f7c15efa"
+    },
+    {
+      "path": "textures/runtime_v6/high/linen.png",
+      "size_bytes": 137154,
+      "sha256": "6094603d2cbb6bd82f811abf6648260103e87fbba08055c957ce88b629f7b35e"
+    },
+    {
+      "path": "textures/runtime_v6/high/paper.png",
+      "size_bytes": 21915,
+      "sha256": "bc6ccd06107e18e696dfcb3f417176d2dd2b870c114513a571445a94275d0192"
+    },
+    {
+      "path": "textures/runtime_v6/high/plaster.png",
+      "size_bytes": 75083,
+      "sha256": "4407a976edeab639a6f04c7c3c86c4a4da59fe91fd1c608a7a4860fed41dffd4"
+    },
+    {
+      "path": "textures/runtime_v6/high/stone.png",
+      "size_bytes": 107027,
+      "sha256": "7e368d8aaffdb6bc66c2523bc20db1a14f696fad9df7deddfb08112950a963e7"
+    },
+    {
+      "path": "textures/runtime_v6/high/wicker.png",
+      "size_bytes": 170546,
+      "sha256": "f9a4070220b17ab8b2559f372047061d289b067d4d2db2d18992f692553ebf31"
+    },
+    {
+      "path": "textures/runtime_v6/high/wood.png",
+      "size_bytes": 56381,
+      "sha256": "7faed48539401d7d9e41045967aa39dac0c6b201b7e8ad4b34ed1b16fb9ce814"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/bark.png",
+      "size_bytes": 11958,
+      "sha256": "327ec918b21bb5ea62ea158daebfe24933210a1adb42a8f2a228b723509a4b95"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/ceramic.png",
+      "size_bytes": 7505,
+      "sha256": "34bec810e129ca7732341c4e2dd198c04f945ad0086b1e3b63b75425b4cfe6aa"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/linen.png",
+      "size_bytes": 8383,
+      "sha256": "f94c68c26b3d7f13226a3e54051373ca662d99c71a084ffdc75c06ddde0e8b52"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/paper.png",
+      "size_bytes": 3632,
+      "sha256": "1109da1e5a89bcac46a002c40f3862d47292ffbd6bad00d5a8c50914e121ba9c"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/plaster.png",
+      "size_bytes": 11475,
+      "sha256": "52212d7ec900e41caa85f357318cbe948391a8ec94093b4581a5bf87abd0b25b"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/stone.png",
+      "size_bytes": 12324,
+      "sha256": "392f748194593caea0adea576edcd9f4f9e678408d8d780dbee5bdf92b118393"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/wicker.png",
+      "size_bytes": 16661,
+      "sha256": "72db2d9321247295342c0c6981525a62c440371a2e2c6111357772d431dbe88c"
+    },
+    {
+      "path": "textures/runtime_v6/mobile/wood.png",
+      "size_bytes": 9703,
+      "sha256": "1532533e0d2021e62cdba55eea4f12412c9dab5bf6c77a1e58afb32254037370"
+    },
+    {
+      "path": "textures/runtime_v6/standard/bark.png",
+      "size_bytes": 29521,
+      "sha256": "6bda80482547ad2a5d857086a1932ec2ea5ada566d5878cae64cdca4dbdc1e9c"
+    },
+    {
+      "path": "textures/runtime_v6/standard/ceramic.png",
+      "size_bytes": 19591,
+      "sha256": "dc02c583193df037e022b49eb835b9815fb2698ee704a28e2ea1df09885ad3c4"
+    },
+    {
+      "path": "textures/runtime_v6/standard/linen.png",
+      "size_bytes": 36093,
+      "sha256": "8069e58da0988bb4ba330a934930a4d5e2fd5a8ad1f270a8133b2c48d4f9a8fe"
+    },
+    {
+      "path": "textures/runtime_v6/standard/paper.png",
+      "size_bytes": 8973,
+      "sha256": "4bc68bedc614f0d153bc0fbb8c9f079ffa9fdc6b9a288c5c1f26c3e4ee9aeee8"
+    },
+    {
+      "path": "textures/runtime_v6/standard/plaster.png",
+      "size_bytes": 29538,
+      "sha256": "eda66485b1125f5d396f4cad4cac770f97865732b113876db067b143b00062a3"
+    },
+    {
+      "path": "textures/runtime_v6/standard/stone.png",
+      "size_bytes": 34176,
+      "sha256": "349a68dcda069c272dcb6c359ba76fe977bf557813c3b071f301ef91b162b929"
+    },
+    {
+      "path": "textures/runtime_v6/standard/wicker.png",
+      "size_bytes": 55029,
+      "sha256": "d505075aa2019e644cec3cb35c526c361e9652c8fd9fb0bb61cca15618123170"
+    },
+    {
+      "path": "textures/runtime_v6/standard/wood.png",
+      "size_bytes": 22993,
+      "sha256": "49e5771eadb71f5367e0e66dff25c9c234fd63f3b84dc795dbe49dad18fd41e7"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/bark.png",
+      "size_bytes": 78164,
+      "sha256": "e58393a42a013cb54b15779c3d44ec3b5c59b51a5546add987b37e442be56175"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/ceramic.png",
+      "size_bytes": 54751,
+      "sha256": "b47e7c115c473edbfea8636f6d62bddb1bb031390fb0e5e286fa8722c1d0b36d"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/leaf.png",
+      "size_bytes": 16916,
+      "sha256": "022ede1ccfc39748489f4978f2e77f0b2a1f8fce720a3aa1a17c8047f7c15efa"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/linen.png",
+      "size_bytes": 137154,
+      "sha256": "6094603d2cbb6bd82f811abf6648260103e87fbba08055c957ce88b629f7b35e"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/paper.png",
+      "size_bytes": 21915,
+      "sha256": "bc6ccd06107e18e696dfcb3f417176d2dd2b870c114513a571445a94275d0192"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/plaster.png",
+      "size_bytes": 75083,
+      "sha256": "4407a976edeab639a6f04c7c3c86c4a4da59fe91fd1c608a7a4860fed41dffd4"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/stone.png",
+      "size_bytes": 107027,
+      "sha256": "7e368d8aaffdb6bc66c2523bc20db1a14f696fad9df7deddfb08112950a963e7"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/wicker.png",
+      "size_bytes": 170546,
+      "sha256": "f9a4070220b17ab8b2559f372047061d289b067d4d2db2d18992f692553ebf31"
+    },
+    {
+      "path": "textures/runtime_v6/ultra/wood.png",
+      "size_bytes": 56381,
+      "sha256": "7faed48539401d7d9e41045967aa39dac0c6b201b7e8ad4b34ed1b16fb9ce814"
+    },
+    {
+      "path": "textures/runtime_v7/high/bark.png",
+      "size_bytes": 78164,
+      "sha256": "e58393a42a013cb54b15779c3d44ec3b5c59b51a5546add987b37e442be56175"
+    },
+    {
+      "path": "textures/runtime_v7/high/ceramic.png",
+      "size_bytes": 54751,
+      "sha256": "b47e7c115c473edbfea8636f6d62bddb1bb031390fb0e5e286fa8722c1d0b36d"
+    },
+    {
+      "path": "textures/runtime_v7/high/linen.png",
+      "size_bytes": 137154,
+      "sha256": "6094603d2cbb6bd82f811abf6648260103e87fbba08055c957ce88b629f7b35e"
+    },
+    {
+      "path": "textures/runtime_v7/high/paper.png",
+      "size_bytes": 21915,
+      "sha256": "bc6ccd06107e18e696dfcb3f417176d2dd2b870c114513a571445a94275d0192"
+    },
+    {
+      "path": "textures/runtime_v7/high/plaster.png",
+      "size_bytes": 75083,
+      "sha256": "4407a976edeab639a6f04c7c3c86c4a4da59fe91fd1c608a7a4860fed41dffd4"
+    },
+    {
+      "path": "textures/runtime_v7/high/portrait_00.png",
+      "size_bytes": 6286,
+      "sha256": "9e6d3578ba4716c3a92b44cccc6a355210b3cf3840204db76dc06cfdb68adcd4"
+    },
+    {
+      "path": "textures/runtime_v7/high/portrait_01.png",
+      "size_bytes": 6566,
+      "sha256": "54dd0d8c627537e790403a7ccca8ec1eb580cf3c1fd55df102205dae11b81beb"
+    },
+    {
+      "path": "textures/runtime_v7/high/portrait_02.png",
+      "size_bytes": 6200,
+      "sha256": "df59e84b87e7a0d6c1ef02651c2277d8d113395dd8a8cc57514cba2ff4c3a04b"
+    },
+    {
+      "path": "textures/runtime_v7/high/portrait_03.png",
+      "size_bytes": 6243,
+      "sha256": "5fe47dec5c02c1373e19e79ad3678e7429d32239958d5413eaa00d7b7dd3f9cf"
+    },
+    {
+      "path": "textures/runtime_v7/high/stone.png",
+      "size_bytes": 107027,
+      "sha256": "7e368d8aaffdb6bc66c2523bc20db1a14f696fad9df7deddfb08112950a963e7"
+    },
+    {
+      "path": "textures/runtime_v7/high/wicker.png",
+      "size_bytes": 170546,
+      "sha256": "f9a4070220b17ab8b2559f372047061d289b067d4d2db2d18992f692553ebf31"
+    },
+    {
+      "path": "textures/runtime_v7/high/wood.png",
+      "size_bytes": 56381,
+      "sha256": "7faed48539401d7d9e41045967aa39dac0c6b201b7e8ad4b34ed1b16fb9ce814"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/bark.png",
+      "size_bytes": 11958,
+      "sha256": "327ec918b21bb5ea62ea158daebfe24933210a1adb42a8f2a228b723509a4b95"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/ceramic.png",
+      "size_bytes": 7505,
+      "sha256": "34bec810e129ca7732341c4e2dd198c04f945ad0086b1e3b63b75425b4cfe6aa"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/linen.png",
+      "size_bytes": 8383,
+      "sha256": "f94c68c26b3d7f13226a3e54051373ca662d99c71a084ffdc75c06ddde0e8b52"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/paper.png",
+      "size_bytes": 3632,
+      "sha256": "1109da1e5a89bcac46a002c40f3862d47292ffbd6bad00d5a8c50914e121ba9c"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/plaster.png",
+      "size_bytes": 11475,
+      "sha256": "52212d7ec900e41caa85f357318cbe948391a8ec94093b4581a5bf87abd0b25b"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/portrait_00.png",
+      "size_bytes": 2789,
+      "sha256": "f23c29a9a72017c2f1e7ab0beda3bc55bf1887894cb3d7bce663c43f12b228b2"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/portrait_01.png",
+      "size_bytes": 2966,
+      "sha256": "aca8fd7c0db3a7861d914723db8421bfabf43690a3fd937a1b506dddd6ab57ac"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/portrait_02.png",
+      "size_bytes": 2756,
+      "sha256": "e9cf1754ca396314d6d378e7ad4e044a1552aeabc05dc5570a674a3d69547ce8"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/portrait_03.png",
+      "size_bytes": 2788,
+      "sha256": "8d558333cd5423226b7c2c76afd03d2df0a16e5dfdb36659b4cec127a37db3b7"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/stone.png",
+      "size_bytes": 12324,
+      "sha256": "392f748194593caea0adea576edcd9f4f9e678408d8d780dbee5bdf92b118393"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/wicker.png",
+      "size_bytes": 16661,
+      "sha256": "72db2d9321247295342c0c6981525a62c440371a2e2c6111357772d431dbe88c"
+    },
+    {
+      "path": "textures/runtime_v7/mobile/wood.png",
+      "size_bytes": 9703,
+      "sha256": "1532533e0d2021e62cdba55eea4f12412c9dab5bf6c77a1e58afb32254037370"
+    },
+    {
+      "path": "textures/runtime_v7/standard/bark.png",
+      "size_bytes": 29521,
+      "sha256": "6bda80482547ad2a5d857086a1932ec2ea5ada566d5878cae64cdca4dbdc1e9c"
+    },
+    {
+      "path": "textures/runtime_v7/standard/ceramic.png",
+      "size_bytes": 19591,
+      "sha256": "dc02c583193df037e022b49eb835b9815fb2698ee704a28e2ea1df09885ad3c4"
+    },
+    {
+      "path": "textures/runtime_v7/standard/linen.png",
+      "size_bytes": 36093,
+      "sha256": "8069e58da0988bb4ba330a934930a4d5e2fd5a8ad1f270a8133b2c48d4f9a8fe"
+    },
+    {
+      "path": "textures/runtime_v7/standard/paper.png",
+      "size_bytes": 8973,
+      "sha256": "4bc68bedc614f0d153bc0fbb8c9f079ffa9fdc6b9a288c5c1f26c3e4ee9aeee8"
+    },
+    {
+      "path": "textures/runtime_v7/standard/plaster.png",
+      "size_bytes": 29538,
+      "sha256": "eda66485b1125f5d396f4cad4cac770f97865732b113876db067b143b00062a3"
+    },
+    {
+      "path": "textures/runtime_v7/standard/portrait_00.png",
+      "size_bytes": 6286,
+      "sha256": "9e6d3578ba4716c3a92b44cccc6a355210b3cf3840204db76dc06cfdb68adcd4"
+    },
+    {
+      "path": "textures/runtime_v7/standard/portrait_01.png",
+      "size_bytes": 6566,
+      "sha256": "54dd0d8c627537e790403a7ccca8ec1eb580cf3c1fd55df102205dae11b81beb"
+    },
+    {
+      "path": "textures/runtime_v7/standard/portrait_02.png",
+      "size_bytes": 6200,
+      "sha256": "df59e84b87e7a0d6c1ef02651c2277d8d113395dd8a8cc57514cba2ff4c3a04b"
+    },
+    {
+      "path": "textures/runtime_v7/standard/portrait_03.png",
+      "size_bytes": 6243,
+      "sha256": "5fe47dec5c02c1373e19e79ad3678e7429d32239958d5413eaa00d7b7dd3f9cf"
+    },
+    {
+      "path": "textures/runtime_v7/standard/stone.png",
+      "size_bytes": 34176,
+      "sha256": "349a68dcda069c272dcb6c359ba76fe977bf557813c3b071f301ef91b162b929"
+    },
+    {
+      "path": "textures/runtime_v7/standard/wicker.png",
+      "size_bytes": 55029,
+      "sha256": "d505075aa2019e644cec3cb35c526c361e9652c8fd9fb0bb61cca15618123170"
+    },
+    {
+      "path": "textures/runtime_v7/standard/wood.png",
+      "size_bytes": 22993,
+      "sha256": "49e5771eadb71f5367e0e66dff25c9c234fd63f3b84dc795dbe49dad18fd41e7"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/bark.png",
+      "size_bytes": 78164,
+      "sha256": "e58393a42a013cb54b15779c3d44ec3b5c59b51a5546add987b37e442be56175"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/ceramic.png",
+      "size_bytes": 54751,
+      "sha256": "b47e7c115c473edbfea8636f6d62bddb1bb031390fb0e5e286fa8722c1d0b36d"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/linen.png",
+      "size_bytes": 137154,
+      "sha256": "6094603d2cbb6bd82f811abf6648260103e87fbba08055c957ce88b629f7b35e"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/paper.png",
+      "size_bytes": 21915,
+      "sha256": "bc6ccd06107e18e696dfcb3f417176d2dd2b870c114513a571445a94275d0192"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/plaster.png",
+      "size_bytes": 75083,
+      "sha256": "4407a976edeab639a6f04c7c3c86c4a4da59fe91fd1c608a7a4860fed41dffd4"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/portrait_00.png",
+      "size_bytes": 6286,
+      "sha256": "9e6d3578ba4716c3a92b44cccc6a355210b3cf3840204db76dc06cfdb68adcd4"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/portrait_01.png",
+      "size_bytes": 6566,
+      "sha256": "54dd0d8c627537e790403a7ccca8ec1eb580cf3c1fd55df102205dae11b81beb"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/portrait_02.png",
+      "size_bytes": 6200,
+      "sha256": "df59e84b87e7a0d6c1ef02651c2277d8d113395dd8a8cc57514cba2ff4c3a04b"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/portrait_03.png",
+      "size_bytes": 6243,
+      "sha256": "5fe47dec5c02c1373e19e79ad3678e7429d32239958d5413eaa00d7b7dd3f9cf"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/stone.png",
+      "size_bytes": 107027,
+      "sha256": "7e368d8aaffdb6bc66c2523bc20db1a14f696fad9df7deddfb08112950a963e7"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/wicker.png",
+      "size_bytes": 170546,
+      "sha256": "f9a4070220b17ab8b2559f372047061d289b067d4d2db2d18992f692553ebf31"
+    },
+    {
+      "path": "textures/runtime_v7/ultra/wood.png",
+      "size_bytes": 56381,
+      "sha256": "7faed48539401d7d9e41045967aa39dac0c6b201b7e8ad4b34ed1b16fb9ce814"
+    },
+    {
+      "path": "timeline_manifest.json",
+      "size_bytes": 6238,
+      "sha256": "607fe0683870580754defb6e14cedbd0ab2418d32901f31e5a192127020c8494"
+    },
+    {
+      "path": "viewer/contract_v5.json",
+      "size_bytes": 9283,
+      "sha256": "a00f88a52f8c7061f54ce7cadabf3209db2410cbd017bf69062d2619659cd02a"
+    },
+    {
+      "path": "viewer/contract_v6.json",
+      "size_bytes": 11943,
+      "sha256": "e7d774319fcc04911b26bd2fb42c3cb2ef8c0921a747f7f3b4e582260403a98b"
+    },
+    {
+      "path": "viewer/contract_v7.json",
+      "size_bytes": 13733,
+      "sha256": "00b5fd472473efe0e7e1995201f14433ead6d38021022bcf61b379f3a69cc0ca"
+    },
+    {
+      "path": "viewer/embedded_model.json",
+      "size_bytes": 2263,
+      "sha256": "4d720f10d600fa87908b7c13c35a517651948047e54365495a8ba1f358656bbc"
+    },
+    {
+      "path": "viewer/geometry_v5.js",
+      "size_bytes": 14842,
+      "sha256": "98d6c5a09f21245b45231a46c079b455926a8199ed1d5f8952ffa5f4ad1c7920"
+    },
+    {
+      "path": "viewer/geometry_v6.js",
+      "size_bytes": 15932,
+      "sha256": "080fba903d5518de6fbe8319df393b1c5d0ee9f831f3110603ef13e67adc7937"
+    },
+    {
+      "path": "viewer/geometry_v7.js",
+      "size_bytes": 16005,
+      "sha256": "305f5c94ca7e06d8ca7460789e2b12802dfc6bd54a5c56a1ed02bb9953ea8b5e"
+    },
+    {
+      "path": "viewer/index.html",
+      "size_bytes": 79576,
+      "sha256": "a9fb565dd293e265c22ebd0b3d336a4b35bc42aa4964fda9eb58a0d3ca15c3a8"
+    },
+    {
+      "path": "viewer/recovery_manifest.json",
+      "size_bytes": 1078,
+      "sha256": "edd623080b45fd2992a480a7cfc96ba323dbe1cbdfd0969248faeddb1f2d0533"
+    },
+    {
+      "path": "viewer/runtime_v5.js",
+      "size_bytes": 46070,
+      "sha256": "bbcea8d33226c6a3a1fa2244b6f90d145a23db29b7be85b0b0485f282fe1bb4c"
+    },
+    {
+      "path": "viewer/runtime_v6.js",
+      "size_bytes": 48131,
+      "sha256": "8aa3792c21a3aa4c9b1966225b0b3ae1f97da3776d32fb01637e0ab04b376feb"
+    },
+    {
+      "path": "viewer/runtime_v7.js",
+      "size_bytes": 50400,
+      "sha256": "543f987540aa6ab57053f02e8e1d6bf239eed43f48801e5b662ebbdee35dba71"
+    },
+    {
+      "path": "viewer/viewer_shell.html",
+      "size_bytes": 13196,
+      "sha256": "cd722b5393bb5ba3fb9da40776e315fa028740d822d4d1e67f35f9c484c5c55d"
+    },
+    {
+      "path": "viewer/viewer_template.html",
+      "size_bytes": 79576,
+      "sha256": "a9fb565dd293e265c22ebd0b3d336a4b35bc42aa4964fda9eb58a0d3ca15c3a8"
+    },
+    {
+      "path": "weather_roof_exclusions.json",
+      "size_bytes": 4677,
+      "sha256": "d57b12b819c232937a656052caa182a6ce8e6029575b61f67d041d93ab4c4329"
+    }
+  ]
+}

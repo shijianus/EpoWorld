@@ -1,0 +1,1452 @@
+{
+  "version": "V5",
+  "status": "applied",
+  "existing_lamps_relocated": 72,
+  "new_hangers": 72,
+  "real_lights_follow_existing_animation": true,
+  "lamp_placements": [
+    {
+      "lamp": "SPECIAL_Lamp_0_00",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        6.97127103805542,
+        0.0,
+        18.40542221069336
+      ],
+      "position": [
+        7.505900859832764,
+        0.3687865138053894,
+        17.287498474121094
+      ],
+      "actual_anchor": [
+        7.505900859832764,
+        0.3687865138053894,
+        17.61749839782715
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_0_00"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_01",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        6.907714366912842,
+        2.514202356338501,
+        17.831174850463867
+      ],
+      "position": [
+        7.560546398162842,
+        1.651001214981079,
+        15.434965133666992
+      ],
+      "actual_anchor": [
+        7.560546398162842,
+        1.651001214981079,
+        15.764965057373047
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_02",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        5.873565196990967,
+        4.928506374359131,
+        17.407215118408203
+      ],
+      "position": [
+        5.811392784118652,
+        5.4985198974609375,
+        16.809751510620117
+      ],
+      "actual_anchor": [
+        5.811392784118652,
+        5.4985198974609375,
+        17.139751434326172
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_03",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        3.7992427349090576,
+        6.58048152923584,
+        17.592754364013672
+      ],
+      "position": [
+        3.283043384552002,
+        6.376520156860352,
+        17.624364852905273
+      ],
+      "actual_anchor": [
+        3.283043384552002,
+        6.376520156860352,
+        17.954364776611328
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_04",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        1.270498514175415,
+        7.205355167388916,
+        17.797746658325195
+      ],
+      "position": [
+        1.4246525764465332,
+        7.006506443023682,
+        17.66123390197754
+      ],
+      "actual_anchor": [
+        1.4246525764465332,
+        7.006506443023682,
+        17.991233825683594
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_05",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -1.2297251224517822,
+        6.974117755889893,
+        17.432701110839844
+      ],
+      "position": [
+        -1.2055729627609253,
+        6.942771911621094,
+        17.022565841674805
+      ],
+      "actual_anchor": [
+        -1.2055729627609253,
+        6.942771911621094,
+        17.35256576538086
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_06",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -3.4050891399383545,
+        5.897787570953369,
+        18.32379150390625
+      ],
+      "position": [
+        -4.30760383605957,
+        5.5137619972229,
+        15.930196762084961
+      ],
+      "actual_anchor": [
+        -4.30760383605957,
+        5.5137619972229,
+        16.260196685791016
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_0_06"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_07",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -5.506669044494629,
+        4.6206440925598145,
+        18.15606117248535
+      ],
+      "position": [
+        -5.53175687789917,
+        4.30552339553833,
+        17.993993759155273
+      ],
+      "actual_anchor": [
+        -5.53175687789917,
+        4.30552339553833,
+        18.323993682861328
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_08",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -7.257643222808838,
+        2.641566038131714,
+        18.278419494628906
+      ],
+      "position": [
+        -7.211973667144775,
+        2.396698236465454,
+        18.04047203063965
+      ],
+      "actual_anchor": [
+        -7.211973667144775,
+        2.396698236465454,
+        18.370471954345703
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_09",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -7.502894401550293,
+        9.188395300830732e-16,
+        18.24260902404785
+      ],
+      "position": [
+        -7.332808971405029,
+        0.30927377939224243,
+        18.023099899291992
+      ],
+      "actual_anchor": [
+        -7.332808971405029,
+        0.30927377939224243,
+        18.353099822998047
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_10",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -6.993472099304199,
+        -2.5454156398773193,
+        17.48252296447754
+      ],
+      "position": [
+        -6.895164489746094,
+        -2.4267263412475586,
+        17.229150772094727
+      ],
+      "actual_anchor": [
+        -6.895164489746094,
+        -2.4267263412475586,
+        17.55915069580078
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_11",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -5.378130912780762,
+        -4.512787342071533,
+        17.036640167236328
+      ],
+      "position": [
+        -4.868429660797119,
+        -4.815049171447754,
+        16.26095962524414
+      ],
+      "actual_anchor": [
+        -4.868429660797119,
+        -4.815049171447754,
+        16.590959548950195
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_12",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -3.4980053901672363,
+        -6.058723449707031,
+        17.460874557495117
+      ],
+      "position": [
+        -3.1487765312194824,
+        -6.293022632598877,
+        16.609437942504883
+      ],
+      "actual_anchor": [
+        -3.1487765312194824,
+        -6.293022632598877,
+        16.939437866210938
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_0_12"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_13",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -1.2671558856964111,
+        -7.186398029327393,
+        18.47821617126465
+      ],
+      "position": [
+        -1.4438644647598267,
+        -7.220851898193359,
+        17.85361099243164
+      ],
+      "actual_anchor": [
+        -1.4438644647598267,
+        -7.220851898193359,
+        18.183610916137695
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_14",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        1.3154658079147339,
+        -7.460377216339111,
+        17.516141891479492
+      ],
+      "position": [
+        0.6809631586074829,
+        -7.087488174438477,
+        17.56076431274414
+      ],
+      "actual_anchor": [
+        0.6809631586074829,
+        -7.087488174438477,
+        17.890764236450195
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_15",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        3.809872627258301,
+        -6.598893165588379,
+        18.328519821166992
+      ],
+      "position": [
+        3.911353588104248,
+        -6.750991344451904,
+        17.669517517089844
+      ],
+      "actual_anchor": [
+        3.911353588104248,
+        -6.750991344451904,
+        17.9995174407959
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_16",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        5.422796726226807,
+        -4.550266742706299,
+        17.109542846679688
+      ],
+      "position": [
+        5.609167575836182,
+        -4.1727118492126465,
+        16.291767120361328
+      ],
+      "actual_anchor": [
+        5.609167575836182,
+        -4.1727118492126465,
+        16.621767044067383
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_0_17",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        7.235503673553467,
+        -2.6335079669952393,
+        18.474443435668945
+      ],
+      "position": [
+        7.306329727172852,
+        -2.629624366760254,
+        17.10506248474121
+      ],
+      "actual_anchor": [
+        7.306329727172852,
+        -2.629624366760254,
+        17.435062408447266
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_00",
+      "support": "V5_CrownBranches_00",
+      "previous_position": [
+        13.249825477600098,
+        4.987271785736084,
+        22.269298553466797
+      ],
+      "position": [
+        13.192216873168945,
+        4.461483478546143,
+        21.918428421020508
+      ],
+      "actual_anchor": [
+        13.192216873168945,
+        4.461483478546143,
+        22.248428344726562
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_1_00"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_01",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        9.57463550567627,
+        8.214134216308594,
+        22.4134464263916
+      ],
+      "position": [
+        9.806999206542969,
+        8.274255752563477,
+        21.982519149780273
+      ],
+      "actual_anchor": [
+        9.806999206542969,
+        8.274255752563477,
+        22.312519073486328
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_02",
+      "support": "V5_CrownBranches_02",
+      "previous_position": [
+        6.736994743347168,
+        11.969170570373535,
+        22.453643798828125
+      ],
+      "position": [
+        6.173072338104248,
+        11.881328582763672,
+        22.74684715270996
+      ],
+      "actual_anchor": [
+        6.173072338104248,
+        11.881328582763672,
+        23.076847076416016
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_03",
+      "support": "V5_CrownBranches_02",
+      "previous_position": [
+        2.046250581741333,
+        12.395950317382812,
+        23.048023223876953
+      ],
+      "position": [
+        2.0212435722351074,
+        12.274293899536133,
+        22.746171951293945
+      ],
+      "actual_anchor": [
+        2.0212435722351074,
+        12.274293899536133,
+        23.076171875
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_04",
+      "support": "V5_CrownBranches_03",
+      "previous_position": [
+        -2.383328914642334,
+        12.702733039855957,
+        22.439605712890625
+      ],
+      "position": [
+        -2.4325194358825684,
+        12.796344757080078,
+        22.12306022644043
+      ],
+      "actual_anchor": [
+        -2.4325194358825684,
+        12.796344757080078,
+        22.453060150146484
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_05",
+      "support": "V5_CrownBranches_03",
+      "previous_position": [
+        -6.85146951675415,
+        11.572991371154785,
+        22.290525436401367
+      ],
+      "position": [
+        -7.034730434417725,
+        12.6458101272583,
+        21.75940704345703
+      ],
+      "actual_anchor": [
+        -7.034730434417725,
+        12.6458101272583,
+        22.089406967163086
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_06",
+      "support": "V5_CrownBranches_04",
+      "previous_position": [
+        -10.543094635009766,
+        8.652037620544434,
+        22.56148910522461
+      ],
+      "position": [
+        -10.619868278503418,
+        8.605363845825195,
+        22.381872177124023
+      ],
+      "actual_anchor": [
+        -10.619868278503418,
+        8.605363845825195,
+        22.711872100830078
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_1_06"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_07",
+      "support": "V5_CrownBranches_05",
+      "previous_position": [
+        -13.254071235656738,
+        4.660610675811768,
+        22.872819900512695
+      ],
+      "position": [
+        -13.409238815307617,
+        4.100718975067139,
+        22.558353424072266
+      ],
+      "actual_anchor": [
+        -13.409238815307617,
+        4.100718975067139,
+        22.88835334777832
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_08",
+      "support": "V5_CrownBranches_05",
+      "previous_position": [
+        -13.41231918334961,
+        -0.14665815234184265,
+        23.102842330932617
+      ],
+      "position": [
+        -13.458428382873535,
+        -0.3208584785461426,
+        22.624116897583008
+      ],
+      "actual_anchor": [
+        -13.458428382873535,
+        -0.3208584785461426,
+        22.954116821289062
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_09",
+      "support": "V5_CrownBranches_06",
+      "previous_position": [
+        -11.657225608825684,
+        -4.387813091278076,
+        22.669748306274414
+      ],
+      "position": [
+        -11.598149299621582,
+        -4.048268795013428,
+        21.75143814086914
+      ],
+      "actual_anchor": [
+        -11.598149299621582,
+        -4.048268795013428,
+        22.081438064575195
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_10",
+      "support": "V5_CrownBranches_06",
+      "previous_position": [
+        -9.737302780151367,
+        -8.353687286376953,
+        22.030324935913086
+      ],
+      "position": [
+        -9.86829662322998,
+        -7.899855613708496,
+        22.246509552001953
+      ],
+      "actual_anchor": [
+        -9.86829662322998,
+        -7.899855613708496,
+        22.576509475708008
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_11",
+      "support": "SkyTree_MainTrunk_Hollow",
+      "previous_position": [
+        -6.500338554382324,
+        -11.54871940612793,
+        22.407278060913086
+      ],
+      "position": [
+        -6.670165538787842,
+        -11.557209968566895,
+        21.504117965698242
+      ],
+      "actual_anchor": [
+        -6.670165538787842,
+        -11.557209968566895,
+        21.834117889404297
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_12",
+      "support": "V5_CrownBranches_08",
+      "previous_position": [
+        -2.2528576850891113,
+        -13.647552490234375,
+        23.197874069213867
+      ],
+      "position": [
+        -2.5837011337280273,
+        -13.597481727600098,
+        22.614723205566406
+      ],
+      "actual_anchor": [
+        -2.5837011337280273,
+        -13.597481727600098,
+        22.94472312927246
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_1_12"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_13",
+      "support": "V5_CrownBranches_08",
+      "previous_position": [
+        2.3219945430755615,
+        -12.375832557678223,
+        23.182880401611328
+      ],
+      "position": [
+        1.974521279335022,
+        -12.3275146484375,
+        22.63636589050293
+      ],
+      "actual_anchor": [
+        1.974521279335022,
+        -12.3275146484375,
+        22.966365814208984
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_14",
+      "support": "V5_CrownBranches_09",
+      "previous_position": [
+        6.568873405456543,
+        -11.095651626586914,
+        22.675485610961914
+      ],
+      "position": [
+        6.893927574157715,
+        -11.175092697143555,
+        21.926834106445312
+      ],
+      "actual_anchor": [
+        6.893927574157715,
+        -11.175092697143555,
+        22.256834030151367
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_15",
+      "support": "V5_CrownBranches_09",
+      "previous_position": [
+        10.62197494506836,
+        -8.71677017211914,
+        22.487180709838867
+      ],
+      "position": [
+        9.989519119262695,
+        -9.471290588378906,
+        21.96835708618164
+      ],
+      "actual_anchor": [
+        9.989519119262695,
+        -9.471290588378906,
+        22.298357009887695
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_16",
+      "support": "V5_CrownBranches_10",
+      "previous_position": [
+        12.238539695739746,
+        -4.303513526916504,
+        22.85687828063965
+      ],
+      "position": [
+        12.312560081481934,
+        -4.199267387390137,
+        22.219867706298828
+      ],
+      "actual_anchor": [
+        12.312560081481934,
+        -4.199267387390137,
+        22.549867630004883
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_1_17",
+      "support": "V5_CrownBranches_00",
+      "previous_position": [
+        13.298226356506348,
+        0.14541058242321014,
+        22.96857261657715
+      ],
+      "position": [
+        13.660360336303711,
+        -0.6525053381919861,
+        22.034793853759766
+      ],
+      "actual_anchor": [
+        13.660360336303711,
+        -0.6525053381919861,
+        22.36479377746582
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_00",
+      "support": "V5_PrimaryTip_01",
+      "previous_position": [
+        11.58499526977539,
+        10.16082763671875,
+        26.63359260559082
+      ],
+      "position": [
+        11.463007926940918,
+        9.959640502929688,
+        25.00432777404785
+      ],
+      "actual_anchor": [
+        11.463007926940918,
+        9.959640502929688,
+        25.334327697753906
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_2_00"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_01",
+      "support": "V5_PrimaryTip_02",
+      "previous_position": [
+        7.243863582611084,
+        13.205437660217285,
+        27.528392791748047
+      ],
+      "position": [
+        4.703857421875,
+        15.585342407226562,
+        26.0229549407959
+      ],
+      "actual_anchor": [
+        4.703857421875,
+        15.585342407226562,
+        26.352954864501953
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_02",
+      "support": "V5_PrimaryTip_02",
+      "previous_position": [
+        2.2630863189697266,
+        14.708563804626465,
+        27.266359329223633
+      ],
+      "position": [
+        3.7351620197296143,
+        15.704133987426758,
+        25.945098876953125
+      ],
+      "actual_anchor": [
+        3.7351620197296143,
+        15.704133987426758,
+        26.27509880065918
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_03",
+      "support": "V5_CrownBranches_03",
+      "previous_position": [
+        -3.132206916809082,
+        15.742415428161621,
+        26.878984451293945
+      ],
+      "position": [
+        -3.9563543796539307,
+        13.79053783416748,
+        23.902050018310547
+      ],
+      "actual_anchor": [
+        -3.9563543796539307,
+        13.79053783416748,
+        24.2320499420166
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_04",
+      "support": "V5_CrownBranches_03",
+      "previous_position": [
+        -8.096399307250977,
+        13.340898513793945,
+        27.446775436401367
+      ],
+      "position": [
+        -5.369077205657959,
+        11.574931144714355,
+        24.74876594543457
+      ],
+      "actual_anchor": [
+        -5.369077205657959,
+        11.574931144714355,
+        25.078765869140625
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_05",
+      "support": "V5_PrimaryTip_04",
+      "previous_position": [
+        -12.952998161315918,
+        10.394779205322266,
+        27.280799865722656
+      ],
+      "position": [
+        -10.480873107910156,
+        9.073943138122559,
+        25.120853424072266
+      ],
+      "actual_anchor": [
+        -10.480873107910156,
+        9.073943138122559,
+        25.45085334777832
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_06",
+      "support": "V5_PrimaryTip_05",
+      "previous_position": [
+        -14.94268798828125,
+        5.071497917175293,
+        27.230575561523438
+      ],
+      "position": [
+        -14.843464851379395,
+        2.2923669815063477,
+        26.222517013549805
+      ],
+      "actual_anchor": [
+        -14.843464851379395,
+        2.2923669815063477,
+        26.55251693725586
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_2_06"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_07",
+      "support": "V5_PrimaryTip_05",
+      "previous_position": [
+        -16.09602928161621,
+        -0.3520489037036896,
+        27.431156158447266
+      ],
+      "position": [
+        -14.80372428894043,
+        1.292641520500183,
+        26.034297943115234
+      ],
+      "actual_anchor": [
+        -14.80372428894043,
+        1.292641520500183,
+        26.36429786682129
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_08",
+      "support": "V5_CrownBranches_06",
+      "previous_position": [
+        -14.41346263885498,
+        -5.6059465408325195,
+        27.18242835998535
+      ],
+      "position": [
+        -12.244882583618164,
+        -4.347609519958496,
+        25.314912796020508
+      ],
+      "actual_anchor": [
+        -12.244882583618164,
+        -4.347609519958496,
+        25.644912719726562
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_09",
+      "support": "V5_CrownBranches_06",
+      "previous_position": [
+        -12.256194114685059,
+        -10.74951457977295,
+        27.517757415771484
+      ],
+      "position": [
+        -10.892682075500488,
+        -8.98874568939209,
+        24.157470703125
+      ],
+      "actual_anchor": [
+        -10.892682075500488,
+        -8.98874568939209,
+        24.487470626831055
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_10",
+      "support": "V5_PrimaryTip_07",
+      "previous_position": [
+        -8.077260971069336,
+        -14.724706649780273,
+        26.11729621887207
+      ],
+      "position": [
+        -8.765911102294922,
+        -15.158539772033691,
+        24.667621612548828
+      ],
+      "actual_anchor": [
+        -8.765911102294922,
+        -15.158539772033691,
+        24.997621536254883
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_11",
+      "support": "V5_PrimaryTip_08",
+      "previous_position": [
+        -2.560349225997925,
+        -16.640575408935547,
+        26.904666900634766
+      ],
+      "position": [
+        -0.17281746864318848,
+        -13.770069122314453,
+        26.31403160095215
+      ],
+      "actual_anchor": [
+        -0.17281746864318848,
+        -13.770069122314453,
+        26.644031524658203
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_12",
+      "support": "V5_PrimaryTip_08",
+      "previous_position": [
+        3.190136194229126,
+        -16.033567428588867,
+        27.21569061279297
+      ],
+      "position": [
+        0.7659538388252258,
+        -13.633674621582031,
+        26.12416648864746
+      ],
+      "actual_anchor": [
+        0.7659538388252258,
+        -13.633674621582031,
+        26.454166412353516
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_2_12"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_13",
+      "support": "V5_PrimaryTip_09",
+      "previous_position": [
+        8.269745826721191,
+        -13.626531600952148,
+        26.94488525390625
+      ],
+      "position": [
+        8.111577987670898,
+        -12.804797172546387,
+        23.80622100830078
+      ],
+      "actual_anchor": [
+        8.111577987670898,
+        -12.804797172546387,
+        24.136220932006836
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_14",
+      "support": "V5_CrownBranches_10",
+      "previous_position": [
+        12.48209285736084,
+        -10.016878128051758,
+        27.1584529876709
+      ],
+      "position": [
+        11.455655097961426,
+        -8.2313232421875,
+        23.198610305786133
+      ],
+      "actual_anchor": [
+        11.455655097961426,
+        -8.2313232421875,
+        23.528610229492188
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_15",
+      "support": "V5_PrimaryTip_10",
+      "previous_position": [
+        15.281805038452148,
+        -5.186593055725098,
+        27.327360153198242
+      ],
+      "position": [
+        15.095067024230957,
+        -6.013426303863525,
+        24.744211196899414
+      ],
+      "actual_anchor": [
+        15.095067024230957,
+        -6.013426303863525,
+        25.07421112060547
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_16",
+      "support": "V5_PrimaryTip_00",
+      "previous_position": [
+        16.464136123657227,
+        0.36010006070137024,
+        27.526649475097656
+      ],
+      "position": [
+        13.630908012390137,
+        1.783443570137024,
+        23.926267623901367
+      ],
+      "actual_anchor": [
+        13.630908012390137,
+        1.783443570137024,
+        24.256267547607422
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_2_17",
+      "support": "V5_CrownBranches_00",
+      "previous_position": [
+        15.117610931396484,
+        5.879817008972168,
+        26.346193313598633
+      ],
+      "position": [
+        15.276215553283691,
+        2.7556328773498535,
+        23.142486572265625
+      ],
+      "actual_anchor": [
+        15.276215553283691,
+        2.7556328773498535,
+        23.47248649597168
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_00",
+      "support": "V5_CrownBranches_11",
+      "previous_position": [
+        4.748170852661133,
+        8.884859085083008,
+        31.361312866210938
+      ],
+      "position": [
+        6.063630104064941,
+        5.558631896972656,
+        28.16584587097168
+      ],
+      "actual_anchor": [
+        6.063630104064941,
+        5.558631896972656,
+        28.495845794677734
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_3_00"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_01",
+      "support": "V5_CrownBranches_12",
+      "previous_position": [
+        1.393940806388855,
+        9.769208908081055,
+        30.83133888244629
+      ],
+      "position": [
+        -1.5172761678695679,
+        9.235333442687988,
+        28.20316505432129
+      ],
+      "actual_anchor": [
+        -1.5172761678695679,
+        9.235333442687988,
+        28.533164978027344
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_02",
+      "support": "V5_CrownBranches_12",
+      "previous_position": [
+        -2.2468550205230713,
+        10.681083679199219,
+        30.174570083618164
+      ],
+      "position": [
+        -1.5551419258117676,
+        9.36052417755127,
+        28.203699111938477
+      ],
+      "actual_anchor": [
+        -1.5551419258117676,
+        9.36052417755127,
+        28.53369903564453
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_03",
+      "support": "V5_CrownBranches_12",
+      "previous_position": [
+        -5.4377875328063965,
+        8.743162155151367,
+        31.361690521240234
+      ],
+      "position": [
+        -5.572073459625244,
+        8.769352912902832,
+        28.824663162231445
+      ],
+      "actual_anchor": [
+        -5.572073459625244,
+        8.769352912902832,
+        29.1546630859375
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_04",
+      "support": "V5_CrownBranches_12",
+      "previous_position": [
+        -7.683165550231934,
+        6.028824329376221,
+        31.242839813232422
+      ],
+      "position": [
+        -6.631957054138184,
+        4.454838752746582,
+        29.698850631713867
+      ],
+      "actual_anchor": [
+        -6.631957054138184,
+        4.454838752746582,
+        30.028850555419922
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_05",
+      "support": "V5_CrownBranches_12",
+      "previous_position": [
+        -10.468039512634277,
+        3.42564058303833,
+        30.225610733032227
+      ],
+      "position": [
+        -6.892400741577148,
+        4.425191402435303,
+        29.675260543823242
+      ],
+      "actual_anchor": [
+        -6.892400741577148,
+        4.425191402435303,
+        30.005260467529297
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_06",
+      "support": "V5_CrownBranches_13",
+      "previous_position": [
+        -10.449289321899414,
+        -0.34288525581359863,
+        30.998762130737305
+      ],
+      "position": [
+        -8.971726417541504,
+        -0.5921871662139893,
+        28.405227661132812
+      ],
+      "actual_anchor": [
+        -8.971726417541504,
+        -0.5921871662139893,
+        28.735227584838867
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_3_06"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_07",
+      "support": "V5_CrownBranches_13",
+      "previous_position": [
+        -9.654403686523438,
+        -3.8770222663879395,
+        30.905588150024414
+      ],
+      "position": [
+        -9.121353149414062,
+        -4.845594882965088,
+        28.01908302307129
+      ],
+      "actual_anchor": [
+        -9.121353149414062,
+        -4.845594882965088,
+        28.349082946777344
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_08",
+      "support": "V5_CrownBranches_13",
+      "previous_position": [
+        -7.906167030334473,
+        -7.08867883682251,
+        30.67312240600586
+      ],
+      "position": [
+        -6.006539821624756,
+        -6.172039031982422,
+        27.87604331970215
+      ],
+      "actual_anchor": [
+        -6.006539821624756,
+        -6.172039031982422,
+        28.206043243408203
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_09",
+      "support": "V5_CrownBranches_13",
+      "previous_position": [
+        -5.147563457489014,
+        -9.632209777832031,
+        30.28905487060547
+      ],
+      "position": [
+        -6.802073955535889,
+        -6.960501194000244,
+        27.140748977661133
+      ],
+      "actual_anchor": [
+        -6.802073955535889,
+        -6.960501194000244,
+        27.470748901367188
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_10",
+      "support": "V5_CrownBranches_08",
+      "previous_position": [
+        -1.529670000076294,
+        -10.720444679260254,
+        31.158973693847656
+      ],
+      "position": [
+        -1.0897321701049805,
+        -10.889056205749512,
+        26.541099548339844
+      ],
+      "actual_anchor": [
+        -1.0897321701049805,
+        -10.889056205749512,
+        26.8710994720459
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_11",
+      "support": "V5_CrownBranches_14",
+      "previous_position": [
+        2.0514512062072754,
+        -9.752174377441406,
+        30.96650505065918
+      ],
+      "position": [
+        1.8685736656188965,
+        -8.920563697814941,
+        28.228849411010742
+      ],
+      "actual_anchor": [
+        1.8685736656188965,
+        -8.920563697814941,
+        28.558849334716797
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_12",
+      "support": "V5_CrownBranches_14",
+      "previous_position": [
+        5.3382720947265625,
+        -8.58315658569336,
+        30.502052307128906
+      ],
+      "position": [
+        5.7545390129089355,
+        -8.590221405029297,
+        29.030027389526367
+      ],
+      "actual_anchor": [
+        5.7545390129089355,
+        -8.590221405029297,
+        29.360027313232422
+      ],
+      "synchronized_point_light": "SPECIAL_Crown_Light_3_12"
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_13",
+      "support": "V5_CrownBranches_14",
+      "previous_position": [
+        8.62464427947998,
+        -6.76758337020874,
+        30.813005447387695
+      ],
+      "position": [
+        7.027168273925781,
+        -4.073833465576172,
+        29.838029861450195
+      ],
+      "actual_anchor": [
+        7.027168273925781,
+        -4.073833465576172,
+        30.16802978515625
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_14",
+      "support": "V5_CrownBranches_14",
+      "previous_position": [
+        10.137757301330566,
+        -3.317556381225586,
+        30.676969528198242
+      ],
+      "position": [
+        6.944560527801514,
+        -3.8981144428253174,
+        29.82740592956543
+      ],
+      "actual_anchor": [
+        6.944560527801514,
+        -3.8981144428253174,
+        30.157405853271484
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_15",
+      "support": "V5_CrownBranches_11",
+      "previous_position": [
+        9.965744018554688,
+        0.3270181119441986,
+        30.745956420898438
+      ],
+      "position": [
+        8.454084396362305,
+        0.24523374438285828,
+        28.57111930847168
+      ],
+      "actual_anchor": [
+        8.454084396362305,
+        0.24523374438285828,
+        28.901119232177734
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_16",
+      "support": "V5_CrownBranches_11",
+      "previous_position": [
+        10.219347953796387,
+        4.103892803192139,
+        31.465211868286133
+      ],
+      "position": [
+        9.171031951904297,
+        4.223061561584473,
+        28.39856719970703
+      ],
+      "actual_anchor": [
+        9.171031951904297,
+        4.223061561584473,
+        28.728567123413086
+      ],
+      "synchronized_point_light": null
+    },
+    {
+      "lamp": "SPECIAL_Lamp_3_17",
+      "support": "V5_CrownBranches_11",
+      "previous_position": [
+        7.388126373291016,
+        6.624203205108643,
+        30.63968849182129
+      ],
+      "position": [
+        6.063630104064941,
+        5.558631896972656,
+        28.16584587097168
+      ],
+      "actual_anchor": [
+        6.063630104064941,
+        5.558631896972656,
+        28.495845794677734
+      ],
+      "synchronized_point_light": null
+    }
+  ],
+  "daylight_fill": "V5_Daylight_Readability_Fill",
+  "special_state_evidence": "依据剧情线索重建，具体灯光细节待原片核验。",
+  "design_extension": "Hanging fixture supports and gentle daylight readability fill are original project design."
+}

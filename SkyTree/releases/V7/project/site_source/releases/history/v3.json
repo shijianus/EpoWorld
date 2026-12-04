@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "version": "V3",
+  "status": "historical",
+  "title": "连续木体、入口与庭院关系的修补",
+  "released_date": "2026-11-30",
+  "summary": "历史交付包含根干、片叶支撑、入口、家具落位、圆窗及道路连接的针对性修补。V3 文件作为固定历史版本保存。",
+  "artifact": {
+    "filename": "SkyTree_Blender_Complete.zip",
+    "url": "/releases/v3/SkyTree_Blender_Complete.zip",
+    "size_bytes": 80153726,
+    "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2",
+    "files_in_zip": 160,
+    "status": "local_archive_retained",
+    "available": false,
+    "package_path": "history/releases/v3/SkyTree_Blender_Complete.zip"
+  },
+  "changes": [
+    "根干与主要枝条形成连续木体，并切出主要室内空腔。",
+    "保留宽冠引导范围，使用连接细枝和有厚度的片叶重建冠层。",
+    "修补外开门、台阶、四个圆窗连接、家具承托和庭院落位。",
+    "道路与入口平台按原地形重建连续表面，并整理退化面、法线及厚度。"
+  ],
+  "issues": [
+    {
+      "id": "V3-SCOPE",
+      "title": "历史修补的实际范围",
+      "status": "documented",
+      "problem": "历史修补记录只能支持其所记录的局部范围。",
+      "cause": "V3 的生产与修补记录没有提供全场景任意两表面零交叉的证明。",
+      "fix": "保留原始 V3 包及其具体记录；后续反馈另开版本继续修补。",
+      "prevention": "新版本以明确问题编号、成因、修改及证据描述范围，不把局部结论推广到全场景。",
+      "evidence": []
+    }
+  ],
+  "known_limitations": [
+    "本历史包不包含 V4 新增的网站源码交付。",
+    "历史结构图仅描述 V3，不用作 V4 几何效果图。",
+    "V3 不代表已经证明全场景零碰撞；后续树冠/树屋和室内问题由 V4 单独记录。"
+  ],
+  "provenance": "Root retained the actual V3 ZIP and supplied its exact bytes, SHA-256 and file count; versioned R2 path is populated by the publishing step.",
+  "release_timezone": "America/Los_Angeles"
+}

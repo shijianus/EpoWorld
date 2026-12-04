@@ -1,0 +1,188 @@
+{
+  "version": "V4",
+  "issue_ids": [
+    "HOUSE-01",
+    "HOUSE-02",
+    "HOUSE-03"
+  ],
+  "bays": [
+    {
+      "bay": "Treehouse_Bay_00",
+      "old_objects_replaced": 38,
+      "retained_world_location": [
+        5.34621,
+        -2.11672,
+        6.6
+      ],
+      "deck_top_z_local_m": 0.037,
+      "groups": [
+        "Structure",
+        "Walls",
+        "Roof",
+        "Deck",
+        "Joinery",
+        "Details"
+      ],
+      "tree_anchors": [
+        {
+          "side": -1,
+          "trunk_surface_local": [
+            -0.99,
+            1.3208,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        },
+        {
+          "side": 1,
+          "trunk_surface_local": [
+            0.99,
+            1.5075,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        }
+      ],
+      "roof": "thin pitched shell; rafters, staggered shingles, ridge cap and fascia",
+      "back_connection": "closed service panel; no false through-tree corridor"
+    },
+    {
+      "bay": "Treehouse_Bay_01",
+      "old_objects_replaced": 38,
+      "retained_world_location": [
+        2.61045,
+        5.12329,
+        8.6
+      ],
+      "deck_top_z_local_m": 0.037,
+      "groups": [
+        "Structure",
+        "Walls",
+        "Roof",
+        "Deck",
+        "Joinery",
+        "Details"
+      ],
+      "tree_anchors": [
+        {
+          "side": -1,
+          "trunk_surface_local": [
+            -0.99,
+            1.5845,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        },
+        {
+          "side": 1,
+          "trunk_surface_local": [
+            0.99,
+            2.1137,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        }
+      ],
+      "roof": "thin pitched shell; rafters, staggered shingles, ridge cap and fascia",
+      "back_connection": "closed service panel; no false through-tree corridor"
+    },
+    {
+      "bay": "Treehouse_Bay_02",
+      "old_objects_replaced": 38,
+      "retained_world_location": [
+        -5.61152,
+        1.25432,
+        6.1
+      ],
+      "deck_top_z_local_m": 0.037,
+      "groups": [
+        "Structure",
+        "Walls",
+        "Roof",
+        "Deck",
+        "Joinery",
+        "Details"
+      ],
+      "tree_anchors": [
+        {
+          "side": -1,
+          "trunk_surface_local": [
+            -0.99,
+            1.6096,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        },
+        {
+          "side": 1,
+          "trunk_surface_local": [
+            0.99,
+            1.8522,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        }
+      ],
+      "roof": "thin pitched shell; rafters, staggered shingles, ridge cap and fascia",
+      "back_connection": "closed service panel; no false through-tree corridor"
+    },
+    {
+      "bay": "Treehouse_Bay_03",
+      "old_objects_replaced": 38,
+      "retained_world_location": [
+        -4.207,
+        -5.08539,
+        9.4
+      ],
+      "deck_top_z_local_m": 0.037,
+      "groups": [
+        "Structure",
+        "Walls",
+        "Roof",
+        "Deck",
+        "Joinery",
+        "Details"
+      ],
+      "tree_anchors": [
+        {
+          "side": -1,
+          "trunk_surface_local": [
+            -0.99,
+            2.6688,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        },
+        {
+          "side": 1,
+          "trunk_surface_local": [
+            0.99,
+            2.9138,
+            -1.9
+          ],
+          "beam_to_bark_visual_gap_m": 0.15
+        }
+      ],
+      "roof": "thin pitched shell; rafters, staggered shingles, ridge cap and fascia",
+      "back_connection": "closed service panel; no false through-tree corridor"
+    }
+  ],
+  "evidence_level": "设计扩展 / 本项目制作",
+  "method_references": [
+    "M07",
+    "M08",
+    "M09"
+  ],
+  "load_path": "deck boards > joists > main beams > angled braces and bearing hardware > living trunk",
+  "limitations": [
+    "Upper bays remain viewing-alcove shells; a continuous upper-storey circulation or official floor plan is not claimed.",
+    "The support geometry is an artistic construction model, not certified structural engineering."
+  ],
+  "recurrence_rules": [
+    "Every visible platform has boards, joists, beams and a readable trunk connection.",
+    "Roof shells are separate from rafters and gable panels; never use a solid roof wedge over an explorable interior.",
+    "Frames must surround glazing; no decorative plank crosses a visible pane.",
+    "Unmodelled upper circulation must be closed and explicitly documented, never disguised as a walkthrough."
+  ],
+  "production_seconds": 4.748
+}
