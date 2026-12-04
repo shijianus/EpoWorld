@@ -1,0 +1,44 @@
+{
+  "archives": [
+    {
+      "version": "2026-11-30",
+      "asset": "SkyTree_Blender_Complete_20261130.zip",
+      "local_names": ["SkyTree_Blender_Complete.zip", "SkyTree_Blender_Complete(6).zip"],
+      "size_bytes": 168564968,
+      "files": 131,
+      "sha256": "f85b4aeda07b15dcffdd7c95495196a423f5895930b5593aac5cf021792fc199"
+    },
+    {
+      "version": "V3",
+      "asset": "SkyTree_Blender_Complete_V3.zip",
+      "local_names": ["SkyTree_Blender_Complete (1).zip"],
+      "size_bytes": 80153726,
+      "files": 160,
+      "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2"
+    },
+    {
+      "version": "V4",
+      "asset": "SkyTree_Blender_Complete_V4.zip",
+      "local_names": ["SkyTree_Blender_Complete (2).zip", "SkyTree_Blender_Complete (3).zip"],
+      "size_bytes": 331997837,
+      "files": 278,
+      "sha256": "7d6b4a456f892c07403d16c62f45a1212b47cfb06e6d9c36e7a7ab4f5e4a52d8"
+    },
+    {
+      "version": "V5",
+      "asset": "SkyTree_Blender_Complete_V5.zip",
+      "local_names": ["SkyTree_Blender_Complete (4).zip"],
+      "size_bytes": 545046353,
+      "files": 397,
+      "sha256": "aa18899c7e30a95eb07560d38ad7e162df97a6fd7d675a945d5feff860db52de"
+    },
+    {
+      "version": "V6",
+      "asset": "SkyTree_Blender_Complete_V6.zip",
+      "local_names": ["SkyTree_Blender_Complete (5).zip"],
+      "size_bytes": 596050683,
+      "files": 445,
+      "sha256": "37d4e0861b8d5fb61c126f8d88917897e4a4e24a93dd5ea02af72aa417217cbb"
+    }
+  ]
+}

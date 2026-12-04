@@ -11,6 +11,7 @@
 Windows 可使用 `Get-FileHash -Algorithm SHA256 SkyTree_Blender_Complete.zip` 核对完整包。包内 `SHA256SUMS.txt` 可核对工程内容。
 
 - [V7 中文操作说明](SkyTree/releases/V7/project/README.md)
+- [历代原始 ZIP](https://github.com/shijianus/EpoWorld/releases/tag/skytree-history)及[文件名与 SHA-256 对照](SkyTree/releases/history.json)
 - [影视参考与原始来源](SkyTree/releases/V7/project/reference_manifest.json)
 - [网站重建说明](SkyTree/releases/V7/project/site_source/README_RECONSTRUCTION.md)
 - [原始发布与在线查看](https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/)
