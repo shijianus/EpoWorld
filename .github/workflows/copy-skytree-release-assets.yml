@@ -1,0 +1,69 @@
+name: Copy archived SkyTree assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    if: github.repository == 'shijianus/EpoWorld'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - version: '2026-11-30'
+            target: 469070500
+          - version: V3
+            target: 469070555
+          - version: V4
+            target: 469070574
+          - version: V5
+            target: 469070596
+          - version: V6
+            target: 469070626
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ matrix.version }}
+      TARGET_ID: ${{ matrix.target }}
+    steps:
+      - name: Copy the ZIP and publish its checksum in the release draft
+        shell: bash
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY"
+          manifest=$(gh api -H 'Accept: application/vnd.github.raw+json' \
+            "$endpoint/contents/SkyTree/releases/history.json?ref=$GITHUB_SHA")
+          entry=$(jq -ce --arg version "$VERSION" '.archives[] | select(.version == $version)' <<< "$manifest")
+          name=$(jq -er .asset <<< "$entry")
+          size=$(jq -er .size_bytes <<< "$entry")
+          digest=$(jq -er .sha256 <<< "$entry")
+          [[ "$name" =~ ^SkyTree_Blender_Complete_[A-Za-z0-9]+\.zip$ ]]
+          target="$endpoint/releases/$TARGET_ID"
+          gh api "$target" | jq -e '.draft' >/dev/null
+          attach() {
+            local filename=$1 mimetype=$2 expected_hash expected_bytes existing
+            expected_hash=$(sha256sum "$filename" | cut -d ' ' -f 1)
+            expected_bytes=$(stat --format '%s' "$filename")
+            existing=$(gh api "$target/assets" | jq -ce --arg name "$filename" '[.[] | select(.name == $name)]')
+            if jq -e --arg digest "sha256:$expected_hash" --argjson size "$expected_bytes" \
+              'any(.[]; .state == "uploaded" and .size == $size and .digest == $digest)' <<< "$existing" >/dev/null; then
+              return
+            fi
+            jq -e 'length == 0' <<< "$existing" >/dev/null
+            curl --fail-with-body --silent --show-error --max-time 720 \
+              -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: $mimetype" \
+              --request POST --upload-file "$filename" \
+              "https://uploads.github.com/$target/assets?name=$filename" > asset.json
+            jq -e --arg name "$filename" --arg digest "sha256:$expected_hash" --argjson size "$expected_bytes" \
+              '.name == $name and .state == "uploaded" and .size == $size and .digest == $digest' asset.json
+          }
+          curl --fail --silent --show-error --location --retry 2 --max-time 720 \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/skytree-history/$name" -o "$name"
+          test "$(stat --format '%s' "$name")" = "$size"
+          printf '%s  %s\n' "$digest" "$name" > "$name.sha256"
+          sha256sum --check "$name.sha256"
+          attach "$name" application/zip
+          attach "$name.sha256" text/plain
