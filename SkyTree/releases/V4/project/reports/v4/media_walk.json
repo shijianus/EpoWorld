@@ -1,0 +1,42 @@
+{
+  "version": "V4",
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "items": [
+    {
+      "file": "previews_v4/SkyTree_V4_FirstPerson_Walk.mp4",
+      "label": "SkyTree_V4_FirstPerson_Walk",
+      "kind": "animation",
+      "camera": "FP_Start",
+      "frame_range": [
+        5001,
+        7400
+      ],
+      "width": 1280,
+      "height": 720,
+      "engine": "BLENDER_WORKBENCH",
+      "fps": 12,
+      "frames": 240,
+      "duration_seconds": 20,
+      "production_seconds": 685.574,
+      "resumed_frames": 0,
+      "media_type": "video",
+      "native_source_fps": 60,
+      "playback_speed": 2.0,
+      "render_samples": "FXAA",
+      "preview_scope": "Actual native geometry navigation; Workbench material/studio lighting.",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "path": "previews_v4/SkyTree_V4_FirstPerson_Walk.mp4",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "file_bytes": 11129205,
+      "peak_rss_mib": 1498.7
+    }
+  ],
+  "notes": [
+    "All images/video frames are rendered directly from the delivered V4 native scene.",
+    "A saved 7680x4320 size and 60fps timeline are distinct from measured runtime performance.",
+    "No AI images, film frames, upscaled images or old-release renders stand in for V4 previews."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "blender_version": "4.3.2",
+  "render_engine": "BLENDER_EEVEE_NEXT",
+  "build_seconds": 276.46,
+  "objects": 5719,
+  "mesh_objects": 4738,
+  "unique_meshes": 1526,
+  "unique_mesh_polygons": 127906,
+  "instanced_mesh_polygons": 1535429,
+  "peak_rss_mb": 529.9,
+  "logical_cpus_available": 9,
+  "render_threads_configured": 8,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_name": "",
+  "measurement_note": "构建进程实测；未运行验收、重新打开或导入复验；不承诺交互帧率。"
+}

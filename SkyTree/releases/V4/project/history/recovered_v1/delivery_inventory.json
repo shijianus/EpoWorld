@@ -1,0 +1,246 @@
+{
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "source_animation_fps": 24,
+  "key_images": [
+    {
+      "file": "01_FirstPerson_Approach.png",
+      "camera": "FP_Start",
+      "source_frame": 1,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 167.233
+    },
+    {
+      "file": "02_UnderCanopy_Entrance.png",
+      "camera": "View_UnderCanopy",
+      "source_frame": 1,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 255.286
+    },
+    {
+      "file": "03_Main_Interior.png",
+      "camera": "FP_Interior",
+      "source_frame": 1,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 419.335
+    },
+    {
+      "file": "04_Environment_Overview.png",
+      "camera": "Overview",
+      "source_frame": 1,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 201.143
+    }
+  ],
+  "preset_images": [
+    {
+      "file": "Film_Base.png",
+      "camera": "Overview",
+      "source_frame": 1,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.448,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Spring_Morning.png",
+      "camera": "Overview",
+      "source_frame": 41,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.248,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Summer_Day.png",
+      "camera": "Overview",
+      "source_frame": 81,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.31,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Autumn_Sunset.png",
+      "camera": "Overview",
+      "source_frame": 121,
+      "width": 960,
+      "height": 540,
+      "seconds": 16.446,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Winter_Snow.png",
+      "camera": "Overview",
+      "source_frame": 161,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.694,
+      "production_report": "render_production_weather.json"
+    },
+    {
+      "file": "Clear_Night.png",
+      "camera": "Overview",
+      "source_frame": 201,
+      "width": 960,
+      "height": 540,
+      "seconds": 13.006,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Cloudy_Day.png",
+      "camera": "Overview",
+      "source_frame": 241,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.582,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Mist_Morning.png",
+      "camera": "Overview",
+      "source_frame": 281,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.703,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Rain_After.png",
+      "camera": "Overview",
+      "source_frame": 321,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.223,
+      "production_report": "render_production_weather.json"
+    },
+    {
+      "file": "Film_LightsOn.png",
+      "camera": "Overview",
+      "source_frame": 361,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.962,
+      "production_report": "render_production_presets.json"
+    }
+  ],
+  "videos": [
+    {
+      "file": "FirstPerson_Walk.mp4",
+      "camera": "FP_Start",
+      "engine": "CYCLES",
+      "source_frames": [
+        2001,
+        2720
+      ],
+      "sampled_source_frames": [
+        2001,
+        2718
+      ],
+      "source_step": 3,
+      "width": 1280,
+      "height": 720,
+      "fps": 8.0,
+      "rendered_frames": 240,
+      "duration_seconds": 30.0,
+      "production_seconds": 3717.504,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames",
+      "production_report": "render_production_walk.json"
+    },
+    {
+      "file": "DayNight_Cycle.mp4",
+      "camera": "Overview",
+      "engine": "CYCLES",
+      "source_frames": [
+        1001,
+        1241
+      ],
+      "sampled_source_frames": [
+        1001,
+        1241
+      ],
+      "source_step": 4,
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "rendered_frames": 61,
+      "duration_seconds": 10.167,
+      "production_seconds": 703.239,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames",
+      "production_report": "render_production_transitions.json"
+    },
+    {
+      "file": "Seasons_Cycle.mp4",
+      "camera": "Overview",
+      "engine": "CYCLES",
+      "source_frames": [
+        1301,
+        1541
+      ],
+      "sampled_source_frames": [
+        1301,
+        1541
+      ],
+      "source_step": 4,
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "rendered_frames": 61,
+      "duration_seconds": 10.167,
+      "production_seconds": 714.846,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames",
+      "production_report": "render_production_transitions.json"
+    },
+    {
+      "file": "Special_Lights.mp4",
+      "camera": "Overview",
+      "engine": "CYCLES",
+      "source_frames": [
+        1601,
+        1841
+      ],
+      "sampled_source_frames": [
+        1601,
+        1841
+      ],
+      "source_step": 4,
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "rendered_frames": 61,
+      "duration_seconds": 10.167,
+      "production_seconds": 784.588,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames",
+      "production_report": "render_production_transitions.json"
+    }
+  ],
+  "neutral_checkpoint_previews": {
+    "source_blend": "checkpoints/01_Complete_Form_Neutral.blend",
+    "production_report": "previews/neutral/production.json",
+    "count": 6,
+    "resolution": [
+      960,
+      540
+    ]
+  },
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "production_conditions": "production_conditions.json",
+  "note": "按实际完成的渲染生产报告汇编，不是回读测试或验收报告。视频没有插帧。"
+}

@@ -1,0 +1,158 @@
+{
+  "version": "V6",
+  "purpose": "Current original art extension; preserves original film/TV evidence identities.",
+  "original_manifest": "reference_manifest.json",
+  "method_research": "references/method_research_v6.json",
+  "source_blend_sha256": "5dffbe7c2fad7b810d077e931543c1643bb121626187e385c27e8f05804e673a",
+  "original_reference_images_preserved": "The supplied 52 film/TV reference entries and their original sources.json remain the historical evidence set; this file does not rename or substitute them.",
+  "mappings": [
+    {
+      "component": "V6 dense canopy and inward/drooping leaf layers",
+      "evidence_level": "设计扩展",
+      "historical_reference_ids": [
+        "FM001",
+        "FM002",
+        "TV004"
+      ],
+      "method_source_ids": [
+        "M6-01",
+        "M6-02",
+        "M6-03"
+      ],
+      "build_report": "reports/v6/foliage_v6.json",
+      "notes": "New density and leaf identities are V6 art direction, stable within V6; no claim every real tree has foliage on the entire trunk."
+    },
+    {
+      "component": "V6 bark and leaf surface language",
+      "evidence_level": "设计扩展",
+      "historical_reference_ids": [
+        "FM001",
+        "FM002"
+      ],
+      "method_source_ids": [
+        "M6-02",
+        "M6-03",
+        "M6-06"
+      ],
+      "notes": "Project-authored geometry/materials; the screenshot is not baked as a texture."
+    },
+    {
+      "component": "V6 pastoral main interior and furnishings",
+      "evidence_level": "设计扩展",
+      "historical_reference_ids": [
+        "A16",
+        "A19",
+        "A20",
+        "A21",
+        "A02",
+        "A06",
+        "TV007",
+        "TV008",
+        "TV009",
+        "TV010",
+        "TV011",
+        "TV012"
+      ],
+      "method_source_ids": [
+        "M6-04",
+        "M6-05",
+        "M6-06"
+      ],
+      "build_report": "reports/v6/interior_v6.json",
+      "notes": "Original version distinctions remain; these references are not asserted to form one official floor plan. Other works supply craft/material methods only."
+    },
+    {
+      "component": "Scale, unseen backs and internal connections",
+      "evidence_level": "空间推定",
+      "notes": "Engineering reconstruction in metres; not official film dimensions."
+    },
+    {
+      "component": "Shared seasonal, weather and day/night states",
+      "evidence_level": "设计扩展",
+      "notes": "Shared V6 identity; preset Film_Base keeps its historical name for compatibility."
+    },
+    {
+      "component": "Special lights",
+      "evidence_level": "设计扩展",
+      "notes": "依据剧情线索重建，具体灯光细节待原片核验。"
+    }
+  ],
+  "method_sources": [
+    {
+      "id": "M6-01",
+      "title": "Level of detail — SpeedTree Runtime SDK 10",
+      "author": "Unity / SpeedTree",
+      "url": "https://docs.unity.com/en-us/speedtree-runtime-sdk/10/level-of-detail",
+      "source_type": "official technical documentation",
+      "retrieval": "full page text",
+      "observation": "Leaf LOD reduces instance count while enlarging retained instances; tiny branches can be reduced according to visual contribution.",
+      "project_inference": "Preserve shell, internal and drooping-layer coverage separately at every quality. Do not equate random leaf thinning with preserved canopy volume."
+    },
+    {
+      "id": "M6-02",
+      "title": "Leaf mesh generator properties — SpeedTree Modeler 10",
+      "author": "Unity / SpeedTree",
+      "url": "https://docs.unity.com/en-us/speedtree-modeler/10/leaf-mesh-generator-properties",
+      "source_type": "official technical documentation",
+      "retrieval": "full page text including resolution, deformation, lighting and wind sections",
+      "observation": "Leaf resolution, fold/curl, normals and wind anchoring are distinct controls; normal adjustments help real-time leaf clusters.",
+      "project_inference": "Keep leaf bases fixed, arrange restrained directional folding, and balance cluster-facing shading with readable individual leaves."
+    },
+    {
+      "id": "M6-03",
+      "title": "My Stylized Foliage Workflow",
+      "author": "Rick Hoppmann",
+      "url": "https://tinyworlds.artstation.com/blog/VY13/my-stylized-foliage-workflow",
+      "published": "2021-05-14",
+      "source_type": "artist-authored process explanation",
+      "retrieval": "full page text",
+      "observation": "The author improved readable shape, edges and roughness while retaining the palette.",
+      "project_inference": "Improve leaf silhouette and grouping before adding surface microdetail."
+    },
+    {
+      "id": "M6-04",
+      "title": "Interior Environment Creation in Unreal Engine 5 / Rustic Kitchen",
+      "author": "Álvaro Ferrándiz",
+      "url": "https://www.therookies.co/blog/breakdowns/interior-environment-creation-in-unreal-engine-5",
+      "project_url": "https://www.therookies.co/projects/62848",
+      "published": "2024-06-03",
+      "source_type": "artist-authored first-person production article",
+      "retrieval": "Article body returned by search; direct article open returned HTTP 403; artist project page opened successfully.",
+      "observation": "Separate color and roughness work, window fill lighting and purposeful reusable props convey a lived-in rustic kitchen.",
+      "project_inference": "Use functional object groups and material-specific surface response while retaining clear walking space."
+    },
+    {
+      "id": "M6-05",
+      "title": "Bagshot Row — official interior gallery and Making of the Magic section",
+      "author": "Hobbiton Movie Set Tours",
+      "url": "https://www.hobbitontours.com/discover/bagshot/",
+      "source_type": "official production attraction description and gallery",
+      "retrieval": "Official page text and gallery links; behind-the-scenes video was not watched frame by frame.",
+      "timecodes": null,
+      "observation": "Official description identifies hand-painted and carved details, hand-stitched linens, inherited household objects, storage and soft interior lighting.",
+      "project_inference": "Use contrasting crafted materials and evidence of daily use, without copying Hobbiton architecture, branding or room plans."
+    },
+    {
+      "id": "M6-06",
+      "title": "OpenPBR artist guide",
+      "author": "Adobe Substance 3D",
+      "url": "https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/openpbr/openpbr-overview",
+      "source_type": "official technical documentation",
+      "retrieval": "full page text",
+      "observation": "Material differences follow reflection, transmission and scattering; roughness controls specular width; identical results across renderers are not guaranteed.",
+      "project_inference": "Keep material families distinct and add only motivated details. Dry wood, cloth, ceramic glaze, glass and metal should not all share one generic shiny shader."
+    }
+  ],
+  "known_boundaries": [
+    "V6 為使用者授權的原創暖漫畫／田園設計；新增葉層、家具、材質與展示安排不聲稱是電影逐鏡還原。",
+    "30／60 fps 是分檔目標，未在使用者的手機或顯卡實測；8K 靜圖、60 fps 時間線和即時 8K60 是不同指標。",
+    "GLB／WebGL 提供基準靜態模型與查看器著色；Blender 的完整天空、天氣、季節、風動、體積、合成器與全部材質動畫以 .blend 為準。",
+    "導航是單層高度場與固定障礙，沒有跳躍、蹲伏、動態剛體或上下疊層交通；不是通用遊戲物理或全場景零穿模認證。",
+    "門戶遮擋裁剪保守關閉；使用視錐、距離裁剪和按距離載入，沒有宣稱通用遮擋系統。",
+    "四組上部樹屋有完整殼體，沒有連續的上層通行路線。",
+    "葉冠覆霜是表面著色；部分屋頂、根部和地面另有幾何雪層，沒有物理厚雪沉積模擬。",
+    "降水避屋頂使用固定排除區，改動或新增建築後需同步更新，並非通用降水碰撞。",
+    "特殊點燈：依据剧情线索重建，具体灯光细节待原片核验。",
+    "獨立 HTML 只內嵌手機四區；電腦其他畫質使用完整本地網站或公開網站。"
+  ]
+}

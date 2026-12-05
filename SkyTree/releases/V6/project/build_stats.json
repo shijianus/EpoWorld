@@ -1,0 +1,452 @@
+{
+  "release_version": "V3",
+  "source_report": "native_scene_v3.json",
+  "actual_native_scene_report": {
+    "version": "V3",
+    "blender_version": "4.3.2",
+    "fps": 60,
+    "render_engine": "BLENDER_EEVEE_NEXT",
+    "saved_frame": 1,
+    "saved_camera": "FP_Start",
+    "saved_resolution": [
+      7680,
+      4320
+    ],
+    "objects": 8189,
+    "mesh_objects": 7093,
+    "mesh_instance_polygons": 2371850,
+    "preset_frames": {
+      "Film_Base": 1,
+      "Spring_Morning": 101,
+      "Summer_Day": 201,
+      "Autumn_Sunset": 301,
+      "Winter_Snow": 401,
+      "Clear_Night": 501,
+      "Cloudy_Day": 601,
+      "Mist_Morning": 701,
+      "Rain_After": 801,
+      "Film_LightsOn": 901
+    },
+    "timeline": {
+      "first_person_walk": {
+        "camera": "FP_Start",
+        "frames": [
+          5001,
+          7400
+        ],
+        "duration_seconds": 40.0,
+        "fps": 60,
+        "horizontal_path_length_m": 69.5241,
+        "moving_duration_seconds": 38.383333,
+        "average_moving_speed_m_per_second": 1.81131,
+        "stops": [
+          {
+            "waypoint": 1,
+            "label": "树冠观景停留",
+            "frames": [
+              5664,
+              5712
+            ],
+            "seconds": 0.8
+          },
+          {
+            "waypoint": 11,
+            "label": "室内停留与转身",
+            "frames": [
+              7051,
+              7099
+            ],
+            "seconds": 0.8
+          }
+        ],
+        "segments": [
+          {
+            "segment": 0,
+            "from_xy_m": [
+              0.0,
+              -44.0
+            ],
+            "to_xy_m": [
+              0,
+              -24
+            ],
+            "frames": [
+              5001,
+              5664
+            ],
+            "distance_m": 20.0,
+            "average_m_per_second": 1.81
+          },
+          {
+            "segment": 1,
+            "from_xy_m": [
+              0,
+              -24
+            ],
+            "to_xy_m": [
+              0,
+              -15
+            ],
+            "frames": [
+              5712,
+              6010
+            ],
+            "distance_m": 9.0,
+            "average_m_per_second": 1.8121
+          },
+          {
+            "segment": 2,
+            "from_xy_m": [
+              0,
+              -15
+            ],
+            "to_xy_m": [
+              0,
+              -11.1
+            ],
+            "frames": [
+              6010,
+              6139
+            ],
+            "distance_m": 3.9,
+            "average_m_per_second": 1.814
+          },
+          {
+            "segment": 3,
+            "from_xy_m": [
+              0,
+              -11.1
+            ],
+            "to_xy_m": [
+              4.248,
+              -10.255
+            ],
+            "frames": [
+              6139,
+              6283
+            ],
+            "distance_m": 4.33123,
+            "average_m_per_second": 1.8047
+          },
+          {
+            "segment": 4,
+            "from_xy_m": [
+              4.248,
+              -10.255
+            ],
+            "to_xy_m": [
+              7.849,
+              -7.849
+            ],
+            "frames": [
+              6283,
+              6427
+            ],
+            "distance_m": 4.33082,
+            "average_m_per_second": 1.8045
+          },
+          {
+            "segment": 5,
+            "from_xy_m": [
+              7.849,
+              -7.849
+            ],
+            "to_xy_m": [
+              4.248,
+              -10.255
+            ],
+            "frames": [
+              6427,
+              6570
+            ],
+            "distance_m": 4.33082,
+            "average_m_per_second": 1.8171
+          },
+          {
+            "segment": 6,
+            "from_xy_m": [
+              4.248,
+              -10.255
+            ],
+            "to_xy_m": [
+              0,
+              -11.1
+            ],
+            "frames": [
+              6570,
+              6714
+            ],
+            "distance_m": 4.33123,
+            "average_m_per_second": 1.8047
+          },
+          {
+            "segment": 7,
+            "from_xy_m": [
+              0,
+              -11.1
+            ],
+            "to_xy_m": [
+              0,
+              -7.8
+            ],
+            "frames": [
+              6714,
+              6823
+            ],
+            "distance_m": 3.3,
+            "average_m_per_second": 1.8165
+          },
+          {
+            "segment": 8,
+            "from_xy_m": [
+              0,
+              -7.8
+            ],
+            "to_xy_m": [
+              0,
+              -5.5
+            ],
+            "frames": [
+              6823,
+              6899
+            ],
+            "distance_m": 2.3,
+            "average_m_per_second": 1.8158
+          },
+          {
+            "segment": 9,
+            "from_xy_m": [
+              0,
+              -5.5
+            ],
+            "to_xy_m": [
+              0,
+              -2.8
+            ],
+            "frames": [
+              6899,
+              6988
+            ],
+            "distance_m": 2.7,
+            "average_m_per_second": 1.8202
+          },
+          {
+            "segment": 10,
+            "from_xy_m": [
+              0,
+              -2.8
+            ],
+            "to_xy_m": [
+              0,
+              -0.9
+            ],
+            "frames": [
+              6988,
+              7051
+            ],
+            "distance_m": 1.9,
+            "average_m_per_second": 1.8095
+          },
+          {
+            "segment": 11,
+            "from_xy_m": [
+              0,
+              -0.9
+            ],
+            "to_xy_m": [
+              0,
+              -2.6
+            ],
+            "frames": [
+              7099,
+              7155
+            ],
+            "distance_m": 1.7,
+            "average_m_per_second": 1.8214
+          },
+          {
+            "segment": 12,
+            "from_xy_m": [
+              0,
+              -2.6
+            ],
+            "to_xy_m": [
+              0,
+              -5.5
+            ],
+            "frames": [
+              7155,
+              7251
+            ],
+            "distance_m": 2.9,
+            "average_m_per_second": 1.8125
+          },
+          {
+            "segment": 13,
+            "from_xy_m": [
+              0,
+              -5.5
+            ],
+            "to_xy_m": [
+              0,
+              -10
+            ],
+            "frames": [
+              7251,
+              7400
+            ],
+            "distance_m": 4.5,
+            "average_m_per_second": 1.8121
+          }
+        ],
+        "eye_height_default_m": 1.6,
+        "eye_offset_object": "FP_Rig",
+        "eye_offset_property": "eye_height_offset",
+        "rotation_method": "continuous shortest-arc yaw plus pitch; Euler Y = 0; no animated look-at target",
+        "note": "40秒路线按各段水平距离分配移动时长；树冠与室内各停留0.8秒。沿已清出的环路到入口，经四级台阶进入中央净通道并返回。视向采用最短角yaw与pitch插值，Euler Y固定0。Walk/Fly不是游戏角色碰撞控制器。",
+        "source_script": "scripts/v3/integrate_spatial_repair.py",
+        "height_transition_count_authored": 0,
+        "inside_eye_z_m": 2.225,
+        "clear_interior_lane_width_m": 1.2,
+        "route_change": "Uses the cleared courtyard ring instead of the old diagonal shortcut across raised roots. Four new steps and the connected threshold guide the approach height."
+      },
+      "day_night": [
+        2501,
+        3101
+      ],
+      "seasons": [
+        3251,
+        3851
+      ],
+      "special_lights": [
+        4001,
+        4601
+      ],
+      "rain_to_after": [
+        7501,
+        8101
+      ]
+    },
+    "parameters": {
+      "README": "在对象自定义属性编辑；跳到时间线标记可恢复预设。原生驱动，无需自动执行脚本。",
+      "special_state_evidence": "依据剧情线索重建，具体灯光细节待原片核验。",
+      "time_of_day": 13.399999618530273,
+      "season_phase": 0.25,
+      "cloud_amount": 0.20000000298023224,
+      "fog_density": 0.000699999975040555,
+      "rain_amount": 0,
+      "snowfall_amount": 0.0,
+      "snow_cover": 0.0,
+      "wind_strength": 0.23999999463558197,
+      "wind_direction": 35.0,
+      "special_light_mix": 0.0,
+      "special_light_strength": 1.0,
+      "preview_quality": 1.0,
+      "wetness": 0.0,
+      "precipitation_shelter_note": "降水采用固定基准XY排除区：主树屋(0,0)半径17m；三个农舍(-48,-12)、(42,-48)、(36,36)各半径15m，包含保守的风漂移余量。这是按现有屋顶布置制作的排除范围，不是通用屋顶碰撞；新增或移动建筑需同步修改排除区。",
+      "native_preset_usage": "选择ENV_Control，在Action Editor下拉框选择ENV_PRESET__状态名，播放5001–7400；返回ENV_Timeline_All_States并跳到帧1恢复默认。"
+    },
+    "markers": [
+      {
+        "name": "Film_Base",
+        "frame": 1
+      },
+      {
+        "name": "Spring_Morning",
+        "frame": 101
+      },
+      {
+        "name": "Summer_Day",
+        "frame": 201
+      },
+      {
+        "name": "Autumn_Sunset",
+        "frame": 301
+      },
+      {
+        "name": "Winter_Snow",
+        "frame": 401
+      },
+      {
+        "name": "Clear_Night",
+        "frame": 501
+      },
+      {
+        "name": "Cloudy_Day",
+        "frame": 601
+      },
+      {
+        "name": "Mist_Morning",
+        "frame": 701
+      },
+      {
+        "name": "Rain_After",
+        "frame": 801
+      },
+      {
+        "name": "Film_LightsOn",
+        "frame": 901
+      },
+      {
+        "name": "DEMO_DayNight",
+        "frame": 2501
+      },
+      {
+        "name": "DEMO_Seasons",
+        "frame": 3251
+      },
+      {
+        "name": "DEMO_Lights",
+        "frame": 4001
+      },
+      {
+        "name": "DEMO_RainToAfter",
+        "frame": 7501
+      },
+      {
+        "name": "WALK_Start",
+        "frame": 5001
+      },
+      {
+        "name": "WALK_Canopy_View",
+        "frame": 5664
+      },
+      {
+        "name": "WALK_Clear_Ring_Path",
+        "frame": 6427
+      },
+      {
+        "name": "WALK_Entry",
+        "frame": 6823
+      },
+      {
+        "name": "WALK_Main_Interior",
+        "frame": 7051
+      },
+      {
+        "name": "WALK_Return_Courtyard",
+        "frame": 7400
+      },
+      {
+        "name": "WALK_End",
+        "frame": 7400
+      }
+    ],
+    "preset_actions": [
+      "ENV_PRESET__Autumn_Sunset",
+      "ENV_PRESET__Clear_Night",
+      "ENV_PRESET__Cloudy_Day",
+      "ENV_PRESET__Film_Base",
+      "ENV_PRESET__Film_LightsOn",
+      "ENV_PRESET__Mist_Morning",
+      "ENV_PRESET__Rain_After",
+      "ENV_PRESET__Spring_Morning",
+      "ENV_PRESET__Summer_Day",
+      "ENV_PRESET__Winter_Snow"
+    ],
+    "material_color_changes": false,
+    "geometry_repair_report": "spatial_repairs_v3.json"
+  },
+  "historical_report": "history/recovered_v1/build_stats.json",
+  "note": "当前场景数据来自 V3 原生报告；旧构建耗时和对象数仅保留在明确标注的历史文件。"
+}

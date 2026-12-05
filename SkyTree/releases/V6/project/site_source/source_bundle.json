@@ -1,0 +1,26 @@
+{
+  "release_version": "V6",
+  "created_utc": "2026-12-01T11:03:39.706330+00:00",
+  "status": "complete_sources_and_actual_demo",
+  "source_base_release": "V5",
+  "source_revision_note": "The editable release source is represented by its actual source_manifest hashes; no unobserved commit is claimed.",
+  "entrypoints": {
+    "website": "index.html",
+    "online_model": "viewer.html",
+    "offline_demo": "demo.html"
+  },
+  "runtime": "Python 3.10+ standard library for local serving/building; WebGL 2 browser for models",
+  "metadata_policy": "Bundled current-release metadata excludes current ZIP size/hash and self-referential manifest hashes. Final live metadata is generated outside the package after ZIP.",
+  "package_asset_dependencies": [
+    "../exports/",
+    "../runtime/",
+    "../SkyTree_Master.blend",
+    "../previews_v6/",
+    "../history/releases/v3/SkyTree_Blender_Complete.zip"
+  ],
+  "external_history_note": "V4 and V5 historical archives remain at its published absolute URL and requires internet; current models, runtime zones, media and pages work offline.",
+  "outer_archive_note": "The original current outer ZIP can be supplied to serve_local.py with --current-zip; it is never recursively embedded into itself.",
+  "credentials_included": false,
+  "git_metadata_included": false,
+  "missing_source_files": []
+}

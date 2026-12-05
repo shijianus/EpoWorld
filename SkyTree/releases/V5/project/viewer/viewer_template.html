@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#193d34"><title>天空树 V5 · 走进树荫里</title>
+<style>
+:root{color-scheme:dark;--ink:#163d32;--paper:#fff7e5;--leaf:#dce9b4;--line:#e3edcc2b;--glass:#153d33eb}*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;background:#163d32;color:var(--paper)}button,input{font:inherit}button,label{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{opacity:.35;cursor:default}button:focus-visible,label:focus-within{outline:3px solid #f0dfa9;outline-offset:3px}canvas{width:100%;height:100%;display:block;touch-action:none;outline:none;background:#adccbf}.glass{background:var(--glass);border:1px solid var(--line);box-shadow:0 10px 35px #0f30271a;backdrop-filter:blur(10px)}.top{position:absolute;inset:18px 20px auto;display:flex;gap:14px;align-items:start;justify-content:space-between;pointer-events:none}.identity{border-radius:17px;padding:15px 19px;flex-shrink:0}.eyebrow{font-size:11px;letter-spacing:.16em;color:#bed29f;margin:0 0 5px}.identity h1{margin:0;font-size:21px;font-weight:550;letter-spacing:.03em}.identity p{font-size:12px;line-height:1.7;color:#c5d8b7;margin:7px 0 0;max-width:275px}.controls{pointer-events:auto;border-radius:17px;padding:9px;max-width:730px}.row{display:flex;gap:5px;align-items:center;flex-wrap:wrap}.row+.row{margin-top:7px;padding-top:7px;border-top:1px solid var(--line)}button,.file{border:1px solid transparent;background:transparent;border-radius:9px;padding:9px 12px;color:var(--paper);font-size:13px;line-height:1.3;white-space:nowrap}button:not(:disabled):hover,.file:hover{background:#d8e8bb1c}button[aria-pressed=true]{background:#e4edc7;color:#1c4234}.group{display:flex;gap:3px}.quality{gap:4px}.quality button{padding:7px 12px;background:#d1e4b60b;border-color:#d4e4bb1d}.quality button[aria-pressed=true]{background:#cce0ac;color:#234231}.label{font-size:12px;color:#b7cfa6;padding:0 8px}.file{cursor:pointer;border-color:#c9deb83b;padding:8px 11px}.file input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}.separator{width:1px;height:21px;background:var(--line);margin:0 4px}.icon-btn{font-size:15px;padding:7px 10px}.viewport-note{position:absolute;top:155px;left:23px;font-size:12px;color:#eff5df;text-shadow:0 1px 5px #254a3c;pointer-events:none;max-width:410px;line-height:1.7}.bottom{position:absolute;left:20px;right:20px;bottom:max(17px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:end;gap:16px;pointer-events:none}.status-box{border-radius:14px;padding:11px 16px;max-width:670px;line-height:1.7;font-size:12px}.status-box strong{font-size:13px;font-weight:550;color:#edf1d4}.status-box .sub{color:#b7ceaa;margin-top:3px}.stats-compact{border-radius:14px;padding:10px 14px;display:flex;gap:16px;align-items:center;pointer-events:auto}.stats-compact strong{display:block;font-size:22px;font-weight:500;line-height:1.2;font-variant-numeric:tabular-nums}.stats-compact span{font-size:10px;color:#bdd1ac;display:block;margin-top:4px}.zone-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:7px;color:#bdcfae;font-size:11px}.zone-list span:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#86917e;margin-right:5px}.zone-list [data-state=loaded]:before{background:#c6dfa1}.zone-list [data-state=loading]:before,.zone-list [data-state=queued]:before{background:#e3be6b}.zone-list [data-state=error]:before{background:#e89e83}.performance{position:absolute;right:20px;top:160px;padding:19px 22px;border-radius:17px;width:305px;font-size:12px;line-height:1.7;pointer-events:auto}.performance h2{font-size:15px;font-weight:550;margin:0 0 12px}.performance dl{display:grid;grid-template-columns:1fr auto;gap:9px 16px;margin:0}.performance dt{color:#b7cda5}.performance dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.performance p{font-size:11px;color:#a9c29a;margin:14px 0 0;border-top:1px solid var(--line);padding-top:11px}.loading{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}.loading-card{pointer-events:auto;border-radius:22px;padding:29px 32px;text-align:center;width:min(420px,calc(100% - 40px))}.loading-card strong{font-size:20px;font-weight:550;line-height:1.5;display:block}.loading-card p{font-size:14px;line-height:1.8;color:#c3d6b1;margin:13px 0}.loader{width:31px;height:31px;margin:0 auto 18px;border:1px solid #dce5ba38;border-top-color:#eff0ca;border-radius:50%;animation:spin 1.5s linear infinite}.loading.ready .loader{animation:none}.loading button{border-color:#cce0ac55;background:#cce0ac18}.crosshair{display:none;position:absolute;left:50%;top:50%;width:5px;height:5px;border:1px solid #fffbe0c0;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;background:#153d3340}body[data-mode=walk] .crosshair{display:block}.touch-controls{display:none;pointer-events:none;position:absolute;left:20px;right:20px;bottom:125px}.stick{pointer-events:auto;position:relative;width:118px;height:118px;border-radius:50%;border:1px solid #e8efcc55;background:#173d3340;touch-action:none;box-shadow:inset 0 0 30px #eef8c51a}.stick:before,.stick:after{content:'';position:absolute;background:#e9efcf33}.stick:before{left:50%;top:15px;bottom:15px;width:1px}.stick:after{top:50%;left:15px;right:15px;height:1px}.stick-knob{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #eef3d68c;border-radius:50%;width:47px;height:47px;background:#e2edbd45;backdrop-filter:blur(5px)}.look-hint{position:absolute;right:15px;bottom:30px;font-size:12px;line-height:1.8;color:#fff7ddbd;text-align:center;text-shadow:0 1px 5px #234733}.look-hint strong{display:block;font-size:21px;font-weight:400}[hidden]{display:none!important}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:1050px){.identity{padding:12px 15px}.identity p{display:none}.controls{max-width:650px}.top{gap:9px}.identity h1{font-size:18px}.viewport-note{top:145px}.performance{top:145px}}
+@media(max-width:760px){.top{inset:12px 12px auto;display:block}.identity{display:inline-block;padding:8px 13px;box-shadow:none}.identity .eyebrow{display:none}.identity h1{font-size:16px}.controls{margin-top:7px;max-width:100%;padding:6px;border-radius:13px}.row{gap:2px}.row+.row{padding-top:5px;margin-top:5px}.label{font-size:10px;padding:0 5px}button,.file{font-size:11px;padding:7px 8px}.quality button{padding:6px 10px}.icon-btn{padding:6px 8px}.separator{margin:0 2px}.desktop-extra{display:none}.viewport-note{left:16px;top:151px;font-size:10px;max-width:85%;line-height:1.6}.bottom{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));gap:8px}.status-box{padding:8px 11px;font-size:10px;max-width:calc(100% - 110px)}.status-box strong{font-size:11px}.status-box .sub{display:none}.zone-list{gap:6px;font-size:9px;margin-top:4px}.stats-compact{padding:8px 10px;gap:9px}.stats-compact strong{font-size:18px}.stats-compact span{font-size:9px}.stats-compact button{padding:4px}.performance{right:12px;top:178px;width:min(290px,calc(100% - 24px));padding:16px 18px;z-index:4}.touch-controls{left:20px;right:20px;bottom:105px}.stick{width:108px;height:108px}.look-hint{right:20px;bottom:27px}.loading-card{padding:24px}.loading-card strong{font-size:18px}}
+@media(pointer:coarse){body[data-mode=walk] .touch-controls{display:block}}@media(prefers-reduced-motion:reduce){.loader{animation:none}}
+.record-button{margin-top:14px;border:1px solid #ceddb257;background:#d4e4b719;width:100%;font-size:12px}.record-link{display:block;margin-top:10px;font-size:12px;color:#eff1ce;text-underline-offset:4px}.performance{max-height:calc(100% - 180px);overflow:auto}.viewport-note{top:var(--toolbar-bottom,155px)}.performance{top:calc(var(--toolbar-bottom,155px) + 32px);max-height:calc(100% - var(--toolbar-bottom,155px) - 48px)}</style></head><body data-mode="orbit">
+<canvas id="c" tabindex="0" aria-label="天空树三维探索；可切换自由观景与第一人称行走。"></canvas>
+<div class="top"><div class="identity glass"><p class="eyebrow">SKYTREE · LIVING CANOPY</p><h1>走进树荫里</h1><p>真实分区模型 · 手机轻量，桌面可选更高细节</p></div><div class="controls glass" aria-label="探索控制">
+ <div class="row"><div class="group" role="group" aria-label="移动模式"><button id="orbitMode" aria-pressed="true">自由观景</button><button id="walkMode" aria-pressed="false" disabled>第一人称</button></div><span class="separator"></span><button id="start">回到起点</button><button id="tour" aria-pressed="false" disabled>预设漫游</button><button id="full" class="icon-btn" aria-label="切换全屏">⤢</button><label class="file" aria-label="打开本地GLB，仅用于自由观景">↥<span class="desktop-extra"> 本地 GLB</span><input id="file" type="file" accept=".glb,model/gltf-binary"></label></div>
+ <div class="row"><span class="label">实际画质</span><div class="group quality" role="group" aria-label="实际模型画质"><button data-quality="mobile">手机低档</button><button data-quality="standard">普通</button><button data-quality="high">高</button><button data-quality="ultra">超高</button></div><span class="separator desktop-extra"></span><button id="overview">主树全景</button><button id="entry" class="desktop-extra">入口</button><button id="courtyard" class="desktop-extra">庭院</button><button id="auto" class="desktop-extra" aria-pressed="false">环绕</button></div>
+</div></div>
+<div class="viewport-note"><span id="modeHint">拖动环绕 · 双指缩放／平移</span><br><span id="offlineNote">手机默认低档，桌面默认普通；档位改变实际模型与像素预算。</span></div>
+<div class="crosshair" aria-hidden="true"></div><div class="touch-controls"><div id="stick" class="stick" role="application" aria-label="触屏移动摇杆"><div id="stickKnob" class="stick-knob"></div></div><div class="look-hint" aria-hidden="true"><strong>↔</strong>拖动画面转头</div></div>
+<div class="bottom"><div class="status-box glass"><strong id="actualQuality">等待实际运行资源</strong><div id="status">正在读取 V5 分区清单</div><div class="sub" id="navScope">完整昼夜、天气、四季和编辑功能仍使用 Blender 工程。</div><div class="zone-list" aria-label="分区加载状态"><span id="zone-core">主树地面</span><span id="zone-interior">室内</span><span id="zone-courtyard">庭院</span><span id="zone-distant">远景</span></div></div><div class="stats-compact glass"><div><strong id="fps">—</strong><span>当前绘制 FPS</span></div><button id="detailsToggle" aria-expanded="false" aria-controls="performance" aria-label="展开实际性能面板">⋯</button></div></div>
+<aside id="performance" class="performance glass" hidden><h2>此设备 · 当前画面</h2><dl><dt>绘制调用</dt><dd id="drawcalls">—</dd><dt>可见模型三角形</dt><dd id="triangles">—</dd><dt>剔除批次</dt><dd id="culled">—</dd><dt>实际画布</dt><dd id="resolution">—</dd><dt>源 primitive 数</dt><dd id="sourcePrimitives">—</dd><dt>整理后模型批次</dt><dd id="preparedBatches">—</dd><dt>已载入分区</dt><dd id="loadedZones">—</dd><dt>当前阴影</dt><dd id="shadowState">—</dd><dt>渲染状态</dt><dd id="renderState">—</dd></dl><p id="loadedBudget">尚未载入模型缓冲</p><a id="qualityFile" class="record-link" hidden>下载当前档 GLB</a><button id="recordPerf" class="record-button">记录10秒表现</button><a id="recordDownload" class="record-link" hidden>下载实际表现 JSON</a><p id="recordNote">此操作由你主动开始，不自动记录。</p><p>FPS 来自当前浏览器实际绘制。源 primitive 数和整理后批次数是已载入模型结构统计；绘制调用另含天空与当帧影图。缓冲大小为已上传几何数据统计，不等同整机内存。静止时约4FPS是主动省电绘制，不表示设备失败；操作时恢复实时绘制。画布可自适应缩小。网页采用暖色漫画着色，并非 Blender 物理灯光复刻。</p></aside>
+<div id="loading" class="loading" aria-live="polite"><div class="loading-card glass"><div class="loader"></div><strong id="loadtitle">正在接近天空树</strong><p id="loadtext">先载入主树和地面，其余分区按需加入。</p><button id="retry">重新载入</button></div></div>
+<!--SKYTREE_OFFLINE_PAYLOAD-->
+<script>
+'use strict';
+// SkyTree V5. Native WebGL 2, no external libraries. Geometry is supplied by
+// the runtime manifest; every quality button selects a different real export.
+const $=id=>document.getElementById(id),text=(id,v)=>{if($(id))$(id).textContent=v;};
+const canvas=$('c'),coarse=matchMedia('(pointer:coarse)').matches;
+const mobileDevice=coarse&&Math.min(innerWidth,innerHeight)<900;
+const gl=canvas.getContext('webgl2',{antialias:!mobileDevice,alpha:false,powerPreference:mobileDevice?'low-power':'high-performance'});
+const OFFLINE=!!$('skytree-manifest'),QUALITY={
+ mobile:{label:'手机低档',shadowSize:0,shadowRange:30,maxPixels:900000,dpr:1,cell:12,mergeVertices:65000,distance:105,propDistance:55,loadDistance:65,unloadDistance:95,fog:.0065},
+ standard:{label:'普通',shadowSize:1024,shadowRange:32,maxPixels:2073600,dpr:1.25,cell:12,mergeVertices:100000,distance:175,propDistance:95,loadDistance:105,unloadDistance:145,fog:.0045},
+ high:{label:'高',shadowSize:2048,shadowRange:40,maxPixels:3686400,dpr:1.6,cell:10,mergeVertices:120000,distance:250,propDistance:150,loadDistance:160,unloadDistance:205,fog:.003},
+ ultra:{label:'超高',shadowSize:2048,shadowRange:48,maxPixels:8294400,dpr:2,cell:10,mergeVertices:140000,distance:360,propDistance:240,loadDistance:230,unloadDistance:290,fog:.0023}
+};
+let quality=OFFLINE?'mobile':(mobileDevice?'mobile':'standard'),qualitySettings=QUALITY[quality],manifest=null,navigation=null;
+let generation=0,zones=new Map(),loadQueue=[],activeLoads=0,loaded=false,contextLost=false,manualFile=null;
+let program,skyProgram,skyVao,U={},S={},maxCanvasSize=4096,frameDrawcalls=0,frameTriangles=0,culledBatches=0;
+let mode='orbit',orbit={target:[0,16,0],distance:78,yaw:0,pitch:.20},walker={position:[0,1.6,28],yaw:0,pitch:0};
+let initialWalkPending=false;
+let autoOrbit=false,cameraMove=null,tourTime=0,tourPlaying=false,navReady=false,keys=new Set(),pointers=new Map(),joystick={x:0,y:0,id:null};
+let lastTime=0,lastRender=0,lastStream=0,lastHud=0,fpsStart=0,fpsFrames=0,displayFps=0,adaptiveScale=1,frameEMA=16,adaptTime=0,interactedAt=0;
+let lastEye=[0,30,76],lastForward=[0,-.2,-1],lastVP=null,frustum=[],inputLocked=false,lookDragging=false;
+let shadowProgram,shadowFBO=null,shadowTexture=null,shadowVP=null,shadowAnchor=null,shadowDirty=true,shadowSize=0,D={};
+let perfRecord=null,perfDownloadURL=null,restoreQuality=null;
+let sourceBytes=0,visible=true,zoneMessage='',lastLoadError='',movementNotice='',tourSamples=[];
+const I=()=>new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t;
+const norm=v=>{let l=Math.hypot(...v)||1;return v.map(x=>x/l)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+const sub=(a,b)=>a.map((v,i)=>v-b[i]),distance3=(a,b)=>Math.hypot(...sub(a,b));
+const yieldFrame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
+function mul(a,b){let o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)for(let k=0;k<4;k++)o[c*4+r]+=a[k*4+r]*b[c*4+k];return o}
+function nodeMatrix(n){if(n.matrix)return new Float32Array(n.matrix);let [x,y,z,w]=n.rotation||[0,0,0,1],s=n.scale||[1,1,1],t=n.translation||[0,0,0];return new Float32Array([(1-2*y*y-2*z*z)*s[0],(2*x*y+2*w*z)*s[0],(2*x*z-2*w*y)*s[0],0,(2*x*y-2*w*z)*s[1],(1-2*x*x-2*z*z)*s[1],(2*y*z+2*w*x)*s[1],0,(2*x*z+2*w*y)*s[2],(2*y*z-2*w*x)*s[2],(1-2*x*x-2*y*y)*s[2],0,...t,1])}
+function determinant(m){return m[0]*(m[5]*m[10]-m[9]*m[6])-m[4]*(m[1]*m[10]-m[9]*m[2])+m[8]*(m[1]*m[6]-m[5]*m[2])}
+function normalMatrix(m){let a=m[0],b=m[4],c=m[8],d=m[1],e=m[5],f=m[9],g=m[2],h=m[6],i=m[10],det=a*(e*i-f*h)-b*(d*i-f*g)+c*(d*h-e*g);if(Math.abs(det)<1e-20)return new Float32Array([1,0,0,0,1,0,0,0,1]);return new Float32Array([(e*i-f*h)/det,(c*h-b*i)/det,(b*f-c*e)/det,(f*g-d*i)/det,(a*i-c*g)/det,(c*d-a*f)/det,(d*h-e*g)/det,(b*g-a*h)/det,(a*e-b*d)/det])}
+function viewMatrix(eye,to){let z=norm(sub(eye,to)),x=norm(cross([0,1,0],z)),y=cross(z,x);return new Float32Array([x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,eye),-dot(y,eye),-dot(z,eye),1])}
+function perspective(aspect){let horizontal=(mode==='orbit'?58:65)*Math.PI/180,f=aspect/Math.tan(horizontal/2),n=.075,fa=600;return new Float32Array([f/aspect,0,0,0,0,f,0,0,0,0,(fa+n)/(n-fa),-1,0,0,2*fa*n/(n-fa),0])}
+const emptyBounds=()=>({min:[Infinity,Infinity,Infinity],max:[-Infinity,-Infinity,-Infinity]});
+function expandBounds(a,b){for(let i=0;i<3;i++){a.min[i]=Math.min(a.min[i],b.min[i]);a.max[i]=Math.max(a.max[i],b.max[i]);}return a}
+const boundsCenter=b=>b.min.map((v,i)=>(v+b.max[i])/2),boundsRadius=b=>Math.hypot(...b.max.map((v,i)=>(v-b.min[i])/2));
+function transformBounds(b,m){let o=emptyBounds();for(let mask=0;mask<8;mask++){const v=[0,1,2].map(i=>(mask&(1<<i))?b.max[i]:b.min[i]),w=[0,1,2].map(i=>m[i]*v[0]+m[4+i]*v[1]+m[8+i]*v[2]+m[12+i]);expandBounds(o,{min:w,max:w});}return o}
+function asBounds(b){return Array.isArray(b)&&b.length===2?{min:b[0],max:b[1]}:b;}
+function insideBounds(p,b,margin=0){b=asBounds(b);return b&&p.every((v,i)=>v>=b.min[i]-margin&&v<=b.max[i]+margin)}
+function distanceBounds(p,b){b=asBounds(b);if(!b)return 0;return Math.hypot(...p.map((v,i)=>Math.max(b.min[i]-v,0,v-b.max[i])))}
+function updateFrustum(m){frustum=[];for(let axis=0;axis<3;axis++)for(let sign of [-1,1]){let p=[0,1,2,3].map(k=>m[k*4+3]+sign*m[k*4+axis]),l=Math.hypot(p[0],p[1],p[2]);frustum.push(p.map(v=>v/l));}}
+function sphereVisible(center,radius){return frustum.every(p=>p[0]*center[0]+p[1]*center[1]+p[2]*center[2]+p[3]>=-radius)}
+function cancelled(){let e=Error('资源请求已取消');e.aborted=true;return e}
+function dispose(resources){if(!gl||!resources)return;for(let b of resources.buffers)gl.deleteBuffer(b);for(let v of resources.vaos)gl.deleteVertexArray(v);for(let t of resources.textures)gl.deleteTexture(t)}
+function setZoneProgress(s){zoneMessage=s;text('loadtext',s);}
+function shader(type,src){let s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){let error=gl.getShaderInfoLog(s);gl.deleteShader(s);throw Error(error)}return s}
+function linkProgram(vs,fs){let p=gl.createProgram(),v=shader(gl.VERTEX_SHADER,vs),f=shader(gl.FRAGMENT_SHADER,fs);gl.attachShader(p,v);gl.attachShader(p,f);gl.linkProgram(p);gl.deleteShader(v);gl.deleteShader(f);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));return p}
+function initGL(){
+ if(!gl)throw Error('当前浏览器需要支持 WebGL 2。完整工程可在 Blender 打开。');
+ maxCanvasSize=Math.min(8192,gl.getParameter(gl.MAX_RENDERBUFFER_SIZE));
+ program=linkProgram(`#version 300 es
+precision highp float;
+layout(location=0)in vec3 p;layout(location=1)in vec3 n;layout(location=2)in vec2 uv;
+layout(location=3)in vec4 i0;layout(location=4)in vec4 i1;layout(location=5)in vec4 i2;layout(location=6)in vec4 i3;
+layout(location=7)in vec3 j0;layout(location=8)in vec3 j1;layout(location=9)in vec3 j2;layout(location=10)in float hand;layout(location=11)in vec4 vertexColor;
+uniform mat4 vp;out vec3 N;out vec3 W;out vec2 Uv;out vec4 VC;flat out float H;
+void main(){mat4 world=mat4(i0,i1,i2,i3);vec4 w=world*vec4(p,1.);W=w.xyz;N=mat3(j0,j1,j2)*n;Uv=uv;VC=vertexColor;H=hand;gl_Position=vp*w;}
+`, `#version 300 es
+precision highp float;
+in vec3 N;in vec3 W;in vec2 Uv;in vec4 VC;flat in float H;
+uniform vec4 color;uniform vec3 emission;uniform vec3 eye;uniform sampler2D tex;uniform bool hasTex;uniform bool hasNormal;
+uniform float alphaCut;uniform float roughness;uniform float metallic;uniform float fogDensity;
+uniform mat4 shadowVP;uniform sampler2D shadowTex;uniform bool shadowEnabled;uniform float shadowTexel;uniform bool groundMaterial;
+out vec4 outColor;
+vec3 toSRGB(vec3 c){return mix(12.92*c,1.055*pow(max(c,vec3(0.)),vec3(1./2.4))-.055,step(vec3(.0031308),c));}
+float sunVisibility(vec3 n){
+ if(!shadowEnabled)return 1.;vec4 sc=shadowVP*vec4(W+n*.035,1.);vec3 q=sc.xyz/sc.w*.5+.5;
+ if(any(lessThan(q,vec3(0.)))||any(greaterThan(q,vec3(1.))))return 1.;
+ float bias=.0007+.0011*(1.-max(dot(n,normalize(vec3(-.52,.83,.43))),0.)),sum=0.;
+ for(int x=0;x<2;x++)for(int y=0;y<2;y++){vec2 o=(vec2(float(x),float(y))-.5)*shadowTexel*1.7;sum+=step(q.z-bias,texture(shadowTex,q.xy+o).r);}
+ return sum*.25;
+}
+void main(){
+ vec4 base=color*VC;if(hasTex)base*=texture(tex,Uv);if(base.a<alphaCut)discard;
+ vec3 n=hasNormal?normalize(N):normalize(cross(dFdx(W),dFdy(W)));if((gl_FrontFacing?1.:-1.)*H<0.)n=-n;
+ vec3 L=normalize(vec3(-.52,.83,.43)),V=normalize(eye-W);float nl=dot(n,L),hemi=.5+.5*n.y;
+ float band=.23+.37*smoothstep(-.08,.12,nl)+.40*smoothstep(.48,.70,nl);
+ vec3 ambient=mix(vec3(.25,.31,.28),vec3(.44,.55,.55),hemi);
+ float vis=sunVisibility(n);vec3 sun=vec3(1.04,.82,.56)*band*mix(.40,1.,vis);float rim=pow(1.-max(dot(n,V),0.),3.)*smoothstep(-.1,.7,nl);
+ vec3 c=base.rgb*(ambient+sun*.65)*(1.-metallic*.25)+vec3(.25,.31,.20)*rim*.18+emission*.70;
+ float spec=pow(max(dot(n,normalize(L+V)),0.),mix(110.,12.,roughness))*.10*max(nl,0.);
+ c+=mix(vec3(.9,.78,.55),base.rgb,metallic)*spec*vis;
+ if(!shadowEnabled&&groundMaterial){vec2 r=W.xz/vec2(18.,15.);float canopy=.14*exp(-dot(r,r))*smoothstep(.45,.85,n.y);c*=1.-canopy;}
+ float dist=length(W-eye),heightFactor=mix(1.1,.55,smoothstep(0.,35.,W.y));
+ float haze=1.-exp(-fogDensity*dist*heightFactor);haze=clamp(haze,0.,.88);
+ c=mix(c,vec3(.64,.73,.64),haze);c=c/(vec3(1.)+.22*c);
+ outColor=vec4(clamp(toSRGB(c),0.,1.),base.a);
+}`);
+ for(const name of ['vp','color','emission','eye','tex','hasTex','hasNormal','alphaCut','roughness','metallic','fogDensity','shadowVP','shadowTex','shadowEnabled','shadowTexel','groundMaterial'])U[name]=gl.getUniformLocation(program,name);
+ skyProgram=linkProgram(`#version 300 es
+precision highp float;out vec2 Q;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));Q=p;gl_Position=vec4(p*2.-1.,1.,1.);}
+`,`#version 300 es
+precision highp float;in vec2 Q;out vec4 C;uniform vec3 forward;uniform vec3 right;uniform vec3 up;uniform vec2 fovScale;
+void main(){vec2 q=Q*2.-1.;vec3 d=normalize(forward+right*q.x*fovScale.x+up*q.y*fovScale.y);float h=clamp(d.y*.65+.30,0.,1.);
+ vec3 c=mix(vec3(.88,.86,.71),vec3(.40,.68,.76),pow(h,.65));vec3 sun=normalize(vec3(-.52,.83,.43));float sd=max(dot(d,sun),0.);
+ c+=vec3(.22,.14,.045)*pow(sd,28.)+vec3(.30,.24,.11)*smoothstep(.9982,.9996,sd);
+ float cloud=sin(d.x*17.+d.z*8.)*.27+sin(d.z*29.-d.x*11.)*.15+sin(d.x*39.+d.z*27.)*.07;
+ cloud=smoothstep(.22,.37,cloud)*smoothstep(.02,.12,d.y)*(1.-smoothstep(.42,.75,d.y));c=mix(c,vec3(.96,.94,.83),cloud*.42);
+ C=vec4(clamp(c,0.,1.),1.);}`);
+ for(const name of ['forward','right','up','fovScale'])S[name]=gl.getUniformLocation(skyProgram,name);
+ shadowProgram=linkProgram(`#version 300 es
+precision highp float;layout(location=0)in vec3 p;layout(location=2)in vec2 uv;layout(location=3)in vec4 i0;layout(location=4)in vec4 i1;layout(location=5)in vec4 i2;layout(location=6)in vec4 i3;layout(location=11)in vec4 vertexColor;
+uniform mat4 lightVP;out vec2 Uv;out float A;void main(){Uv=uv;A=vertexColor.a;gl_Position=lightVP*mat4(i0,i1,i2,i3)*vec4(p,1.);}
+`,`#version 300 es
+precision highp float;in vec2 Uv;in float A;uniform sampler2D tex;uniform bool hasTex;uniform float alphaCut;uniform float alpha;
+void main(){float a=alpha*A;if(hasTex)a*=texture(tex,Uv).a;if(a<alphaCut)discard;}`);
+ for(const n of ['lightVP','tex','hasTex','alphaCut','alpha'])D[n]=gl.getUniformLocation(shadowProgram,n);
+ skyVao=gl.createVertexArray();gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);resetShadow();
+}
+
+function resetShadow(){
+ shadowVP=I();
+ if(shadowFBO)gl.deleteFramebuffer(shadowFBO);if(shadowTexture)gl.deleteTexture(shadowTexture);shadowFBO=shadowTexture=null;shadowSize=qualitySettings.shadowSize;shadowAnchor=null;shadowDirty=true;
+ if(!shadowSize)return;shadowTexture=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,shadowTexture);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,shadowSize,shadowSize,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ shadowFBO=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,shadowFBO);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shadowTexture,0);gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+}
+function renderShadow(eye){
+ if(!shadowTexture||!shadowFBO){shadowDirty=false;return;}let center=mode==='orbit'?orbit.target:[eye[0],9,eye[2]];center=[Math.round(center[0]/2)*2,9,Math.round(center[2]/2)*2];
+ if(!shadowDirty&&shadowAnchor&&distance3(center,shadowAnchor)<2.5)return;shadowDirty=false;shadowAnchor=center;
+ const L=norm([-.52,.83,.43]),lightEye=center.map((v,i)=>v+L[i]*85),range=qualitySettings.shadowRange,near=1,far=180;
+ const ortho=new Float32Array([1/range,0,0,0,0,1/range,0,0,0,0,-2/(far-near),0,0,0,-(far+near)/(far-near),1]);shadowVP=mul(ortho,viewMatrix(lightEye,center));
+ const oldPlanes=frustum;updateFrustum(shadowVP);gl.bindFramebuffer(gl.FRAMEBUFFER,shadowFBO);gl.viewport(0,0,shadowSize,shadowSize);gl.colorMask(false,false,false,false);gl.depthMask(true);gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(shadowProgram);gl.uniformMatrix4fv(D.lightVP,false,shadowVP);gl.uniform1i(D.tex,0);
+ for(const zone of zones.values())if(zone.status==='loaded')for(const d of zone.opaque){if(!sphereVisible(d.center,d.radius))continue;gl.bindVertexArray(d.vao);gl.uniform1i(D.hasTex,!!d.texture);gl.uniform1f(D.alphaCut,d.cut);gl.uniform1f(D.alpha,d.color[3]);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,d.texture);if(d.indexType!==null)gl.drawElementsInstanced(d.mode,d.count,d.indexType,d.indexOffset,d.instanceCount);else gl.drawArraysInstanced(d.mode,0,d.count,d.instanceCount);frameDrawcalls++;}
+ gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.colorMask(true,true,true,true);gl.bindVertexArray(null);frustum=oldPlanes;
+}
+
+function decodeBase64(s){const raw=atob(s.trim()),out=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)out[i]=raw.charCodeAt(i);return out;}
+function prepareNavigation(config){
+ navigation=config||{};navReady=false;let grid=navigation.height_grid;
+ if(grid?.heights_i16_base64&&grid?.blocked_u8_base64){
+  const raw=decodeBase64(grid.heights_i16_base64),view=new DataView(raw.buffer),count=grid.width*grid.depth;
+  if(raw.byteLength!==count*2)throw Error('导航高度数据长度与清单不一致。');
+  const heights=new Int16Array(count);for(let i=0;i<count;i++)heights[i]=view.getInt16(i*2,true);
+  const blocked=decodeBase64(grid.blocked_u8_base64);if(blocked.length!==count)throw Error('导航阻塞数据长度与清单不一致。');
+  navigation.grid={...grid,heights,blocked};navReady=navigation.enabled===true;
+ }else if(navigation.enabled&&(navigation.ground?.heights||navigation.floors?.length)){navReady=true;}
+ tourSamples=navigation.tour?.points||[];
+ const start=navigation.start_camera||manifest?.start_camera;
+ if(start?.position&&start?.target){walker.position=[...start.position];setWalkLook(start.target);}
+ const views=navigation.viewpoints||{};if(views.overview)orbit={...orbit,...views.overview};
+ initialWalkPending=navReady;$('walkMode').disabled=!(navReady&&loaded);$('start').disabled=!(navReady&&loaded);$('tour').disabled=!(navReady&&loaded&&tourSamples.length>1);
+ text('navScope',navReady?'共享导航骨架 · 地面跟随与导出边界阻挡':'自由观景 · 此资源未提供导航骨架');
+}
+function polygonContains(x,z,p){let inside=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const a=p[i],b=p[j];if(((a[1]>z)!==(b[1]>z))&&(x<(b[0]-a[0])*(z-a[1])/(b[1]-a[1])+a[0]))inside=!inside;}return inside;}
+function floorHeight(x,z){let best=null,priority=-Infinity;for(const f of navigation?.floors||[])if(f.polygon&&polygonContains(x,z,f.polygon)&&(f.priority||0)>=priority){best=f.height;priority=f.priority||0;}return best;}
+function sampleGround(x,z){
+ if(!navigation)return null;let grid=navigation.grid,override=floorHeight(x,z);
+ if(grid){let [ox,oz]=grid.origin,cell=Array.isArray(grid.cell_size)?grid.cell_size:[grid.cell_size,grid.cell_size],gx=(x-ox)/cell[0],gz=(z-oz)/cell[1];
+  let nearestX=Math.round(gx),nearestZ=Math.round(gz);if(nearestX<0||nearestZ<0||nearestX>=grid.width||nearestZ>=grid.depth)return null;
+  // Exported mask already includes the character radius. Do not dilate again.
+  if(grid.blocked[nearestZ*grid.width+nearestX])return null;
+  let ix=Math.floor(gx),iz=Math.floor(gz);if(ix<0||iz<0||ix+1>=grid.width||iz+1>=grid.depth)return null;
+  let ids=[iz*grid.width+ix,iz*grid.width+ix+1,(iz+1)*grid.width+ix,(iz+1)*grid.width+ix+1],values=ids.map(i=>grid.heights[i]);
+  if(values.some(v=>v===(grid.invalid_height??-32768)))return null;
+  if(override!==null)return override;
+  let fx=gx-ix,fz=gz-iz;return lerp(lerp(values[0],values[1],fx),lerp(values[2],values[3],fx),fz)*(grid.height_scale??.01);
+ }
+ if(override!==null)return override;let g=navigation.ground;if(!g?.heights)return null;
+ let cell=Array.isArray(g.cell_size)?g.cell_size:[g.cell_size,g.cell_size],gx=(x-g.origin[0])/cell[0],gz=(z-g.origin[1])/cell[1],ix=Math.floor(gx),iz=Math.floor(gz);
+ if(ix<0||iz<0||ix+1>=g.width||iz+1>=g.depth)return g.default_height??null;
+ let v=[g.heights[iz*g.width+ix],g.heights[iz*g.width+ix+1],g.heights[(iz+1)*g.width+ix],g.heights[(iz+1)*g.width+ix+1]];if(v.some(a=>!Number.isFinite(a)))return null;
+ return lerp(lerp(v[0],v[1],gx-ix),lerp(v[2],v[3],gx-ix),gz-iz);
+}
+function barrierAt(x,z,foot){
+ const r=navigation.radius??.26,top=foot+(navigation.body_height??1.8);
+ for(const c of navigation.colliders||[]){
+  const minY=c.min_y??c.min?.[1]??((c.center?.[1]||0)-(c.half_extents?.[1]||0)),maxY=c.max_y??c.max?.[1]??((c.center?.[1]||0)+(c.half_extents?.[1]||0));
+  if(top<=minY+.02||foot+.04>=maxY)continue;
+  if(c.type==='cylinder'){if(Math.hypot(x-c.center[0],z-c.center[2])<(c.radius+r))return true;}
+  else if(c.type==='segment'){let dx=c.b[0]-c.a[0],dz=c.b[1]-c.a[1],t=clamp(((x-c.a[0])*dx+(z-c.a[1])*dz)/(dx*dx+dz*dz||1),0,1);if(Math.hypot(x-c.a[0]-t*dx,z-c.a[1]-t*dz)<r+(c.thickness||0)/2)return true;}
+  else {let px=x,pz=z,lo=c.min,hi=c.max;if(c.type==='obb'){let a=-(c.yaw||0),dx=x-c.center[0],dz=z-c.center[2];px=Math.cos(a)*dx-Math.sin(a)*dz;pz=Math.sin(a)*dx+Math.cos(a)*dz;lo=c.half_extents.map(v=>-v);hi=c.half_extents;}if(lo&&hi&&Math.hypot(px-clamp(px,lo[0],hi[0]),pz-clamp(pz,lo[2],hi[2]))<r)return true;}
+ }return false;
+}
+function candidateMove(position,x,z){
+ const ground=sampleGround(x,z);if(ground===null||!Number.isFinite(ground))return null;const eyeHeight=navigation.eye_height??1.6,foot=position[1]-eyeHeight;
+ if(ground-foot>(navigation.step_height??.30)+.015||foot-ground>.8)return null;
+ if(navigation.world_bounds&&!insideBounds([x,ground,z],navigation.world_bounds))return null;
+ if(barrierAt(x,z,ground))return null;
+ const next=[x,ground+eyeHeight,z],room=navigation.interior;
+ if(room?.bounds&&insideBounds(next,room.bounds)&&zones.get('interior')?.status!=='loaded'){
+  requestZone('interior',true);movementNotice='室内正在载入，请在入口稍候';return null;
+ }
+ movementNotice='';return next;
+}
+function moveWalker(dx,dz){
+ const length=Math.hypot(dx,dz),steps=Math.max(1,Math.ceil(length/.06));dx/=steps;dz/=steps;
+ for(let s=0;s<steps;s++){let p=walker.position,n=candidateMove(p,p[0]+dx,p[2]+dz);
+  if(!n)n=candidateMove(p,p[0]+dx,p[2]);if(!n)n=candidateMove(p,p[0],p[2]+dz);if(n)walker.position=n;
+ }
+}
+function setWalkLook(target){let d=norm(sub(target,walker.position));walker.yaw=Math.atan2(-d[0],-d[2]);walker.pitch=Math.asin(clamp(d[1],-.99,.99));}
+function stopInput(){keys.clear();joystick.x=joystick.y=0;joystick.id=null;pointers.clear();lookDragging=false;$('stickKnob').style.transform='translate(-50%,-50%)';}
+function setMode(next){if(next==='walk'&&(!navReady||!loaded))return;initialWalkPending=false;mode=next;tourPlaying=false;autoOrbit=false;cameraMove=null;stopInput();
+ $('orbitMode').setAttribute('aria-pressed',String(mode==='orbit'));$('walkMode').setAttribute('aria-pressed',String(mode==='walk'));$('tour').setAttribute('aria-pressed','false');
+ document.body.dataset.mode=mode;text('modeHint',mode==='walk'?(coarse?'左侧移动 · 右侧拖动转头':'点击画面转头 · WASD 行走 · Esc 释放鼠标'):'拖动环绕 · 双指缩放／平移');
+ if(mode==='orbit'&&document.pointerLockElement===canvas)document.exitPointerLock();interactedAt=performance.now();
+}
+function startWalk(){if(!navReady||!loaded)return;const s=navigation.start_camera||manifest.start_camera;if(s){walker.position=[...s.position];setWalkLook(s.target);}setMode('walk');}
+function chooseView(id){let defaults={overview:{target:[0,16,0],distance:78,yaw:0,pitch:.2},entry:{target:[0,2,5],distance:12,yaw:0,pitch:.05},courtyard:{target:[-4,1.5,14],distance:13,yaw:-.6,pitch:.18}};
+ const to={...defaults[id],...(navigation?.viewpoints?.[id]||{})};setMode('orbit');cameraMove={start:performance.now(),from:{...orbit,target:[...orbit.target]},to};}
+function playTour(){if(!navReady||tourSamples.length<2)return;if(tourPlaying){stopTour();return;}setMode('walk');tourTime=0;tourPlaying=true;$('tour').setAttribute('aria-pressed','true');text('tour','停止漫游');}
+function updateCamera(now,dt){
+ if(tourPlaying){tourTime+=dt;let end=navigation.tour.duration_seconds??tourSamples[tourSamples.length-1].t;if(tourTime>=end){tourTime=end;tourPlaying=false;text('tour','预设漫游');$('tour').setAttribute('aria-pressed','false');}
+  let b=tourSamples.findIndex(p=>p.t>=tourTime);if(b<0)b=tourSamples.length-1;else if(b<1)b=1;let a=tourSamples[b-1],c=tourSamples[b],t=clamp((tourTime-a.t)/(c.t-a.t||1),0,1),pos=a.position.map((v,i)=>lerp(v,c.position[i],t));
+  if(navigation.interior?.bounds&&insideBounds(pos,navigation.interior.bounds)&&zones.get('interior')?.status!=='loaded'){requestZone('interior',true);tourTime=Math.max(0,tourTime-dt);movementNotice='预设漫游等待室内载入';}
+  else{walker.position=pos;setWalkLook(a.target.map((v,i)=>lerp(v,c.target[i],t)));movementNotice='';}
+ }else if(mode==='walk'&&navReady&&loaded){
+  let forward=(keys.has('KeyW')||keys.has('ArrowUp')?1:0)-(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-joystick.y;
+  let side=(keys.has('KeyD')?1:0)-(keys.has('KeyA')?1:0)+joystick.x,l=Math.hypot(forward,side);if(l>1){forward/=l;side/=l;}
+  if(l){let speed=(navigation.walk_speed??2.2)*(keys.has('ShiftLeft')?(navigation.run_multiplier??1.45):1);moveWalker((Math.cos(walker.yaw)*side-Math.sin(walker.yaw)*forward)*speed*dt,(-Math.sin(walker.yaw)*side-Math.cos(walker.yaw)*forward)*speed*dt);interactedAt=now;}
+  if(keys.has('ArrowLeft'))walker.yaw+=dt*.9;if(keys.has('ArrowRight'))walker.yaw-=dt*.9;
+ }
+ if(mode==='orbit'){if(cameraMove){let t=clamp((now-cameraMove.start)/800,0,1),s=t*t*(3-2*t),a=cameraMove.from,b=cameraMove.to;orbit.target=a.target.map((v,i)=>lerp(v,b.target[i],s));for(let k of ['distance','yaw','pitch'])orbit[k]=lerp(a[k],b[k],s);if(t===1)cameraMove=null;}else if(autoOrbit&&!pointers.size){orbit.yaw+=dt*.09;interactedAt=now;}}
+}
+function cameraPose(){if(mode==='walk'){let f=[-Math.sin(walker.yaw)*Math.cos(walker.pitch),Math.sin(walker.pitch),-Math.cos(walker.yaw)*Math.cos(walker.pitch)];return {eye:walker.position,forward:f,to:walker.position.map((v,i)=>v+f[i])};}
+ const t=orbit.target,d=orbit.distance,e=[t[0]+Math.sin(orbit.yaw)*Math.cos(orbit.pitch)*d,t[1]+Math.sin(orbit.pitch)*d,t[2]+Math.cos(orbit.yaw)*Math.cos(orbit.pitch)*d];return {eye:e,forward:norm(sub(t,e)),to:t};}
+function portalVisible(eye){const room=navigation?.interior;if(room?.occlusion_enabled!==true||!room?.bounds||insideBounds(eye,room.bounds,.4)||!room.portals?.length)return true;
+ return room.portals.some(p=>{let radius=Math.hypot(p.width/2,p.height/2);return distance3(eye,p.center)<2||sphereVisible(p.center,radius+.8);});}
+function portalDistance(eye){let room=navigation?.interior;if(!room)return Infinity;if(insideBounds(eye,room.bounds||{min:[0,0,0],max:[0,0,0]},1))return 0;return room.portals?.length?Math.min(...room.portals.map(p=>distance3(eye,p.center))):distanceBounds(eye,room.bounds);}
+function qualityAssets(){return manifest?.qualities?.[quality]?.zones||{};}
+function requestZone(id,priority=false){const entry=qualityAssets()[id];if(!entry||manualFile)return;let zone=zones.get(id);
+ if(zone?.status==='loaded'){zone.lastWanted=performance.now();return;}
+ if(zone?.status==='loading'||zone?.status==='queued')return;if(zone?.status==='error'&&performance.now()-zone.failedAt<10000)return;
+ zone={id,entry,status:'queued',lastWanted:performance.now(),controller:new AbortController(),ticket:generation};zones.set(id,zone);if(priority)loadQueue.unshift(zone);else loadQueue.push(zone);pumpQueue();
+}
+async function zoneBuffer(zone){
+ if(OFFLINE){const block=$('skytree-zone-'+quality+'-'+zone.id);if(!block)throw Error('离线 HTML 未包含该实际资源档位。');await yieldFrame();return decodeBase64(block.textContent).buffer;}
+ const response=await fetch(zone.entry.url,{cache:'no-store',signal:zone.controller.signal});if(!response.ok)throw Error('分区 '+zone.id+' 下载失败（'+response.status+'）');
+ const buffer=await response.arrayBuffer();return buffer;
+}
+async function pumpQueue(){if(activeLoads||contextLost)return;const zone=loadQueue.shift();if(!zone)return;if(zone.ticket!==generation){pumpQueue();return;}activeLoads++;zone.status='loading';
+ try{setZoneProgress(qualitySettings.label+' · 载入 '+({core:'主树与地面',interior:'主室内',courtyard:'庭院',distant:'远景'}[zone.id]||zone.id));
+  const buffer=await zoneBuffer(zone);if(zone.ticket!==generation)throw cancelled();const asset=await parseAsset(buffer,zone.id,quality+':'+zone.id,zone.ticket);if(zone.ticket!==generation){dispose(asset.resources);throw cancelled();}
+  Object.assign(zone,asset,{status:'loaded',lastWanted:performance.now()});shadowDirty=true;sourceBytes+=asset.bytes;lastLoadError='';
+  if(zone.id==='core'){loaded=true;$('loading').hidden=true;$('walkMode').disabled=!navReady;$('start').disabled=!navReady;$('tour').disabled=!(navReady&&tourSamples.length>1);if(initialWalkPending){initialWalkPending=false;startWalk();}requestZone('courtyard');}
+ }catch(e){if(!e.aborted&&e.name!=='AbortError'&&zone.ticket===generation){zone.status='error';zone.failedAt=performance.now();lastLoadError=e.message;if(zone.id==='core')showError(e);}}
+ finally{activeLoads--;pumpQueue();}
+}
+function unloadZone(id){let zone=zones.get(id);if(!zone)return;if(zone.controller)zone.controller.abort();if(zone.resources){dispose(zone.resources);sourceBytes-=zone.bytes||0;}zones.delete(id);shadowDirty=true;}
+function updateStreaming(now,eye){if(manualFile||!manifest||!loaded||now-lastStream<400)return;lastStream=now;
+ const assets=qualityAssets();for(const id of ['courtyard','distant']){const entry=assets[id];if(!entry)continue;let dist=distanceBounds(eye,entry.bounds),want=id==='distant'||mode==='orbit'||dist<qualitySettings.loadDistance;
+  if(want)requestZone(id);else{let z=zones.get(id);if(z?.status==='loaded'&&dist>qualitySettings.unloadDistance&&now-z.lastWanted>15000)unloadZone(id);}}
+ let pd=portalDistance(eye),room=navigation?.interior,near=pd<(room?.load_distance??18);if(near)requestZone('interior',true);
+ else{let z=zones.get('interior');if(z?.status==='loaded'&&pd>(room?.unload_distance??34)&&now-z.lastWanted>12000)unloadZone('interior');}
+}
+async function chooseQuality(next){if(!QUALITY[next]||!manifest?.qualities?.[next]||(OFFLINE&&next!=='mobile'))return;
+ if(perfRecord){perfRecord=null;text('recordPerf','记录10秒表现');text('recordNote','档位变化，本次记录已取消。');}
+ stopInput();stopTour();autoOrbit=false;cameraMove=null;$('auto').setAttribute('aria-pressed','false');navReady=!!(navigation?.enabled&&(navigation.grid||navigation.ground?.heights||navigation.floors?.length));$('walkMode').disabled=true;$('start').disabled=true;$('tour').disabled=true;
+ quality=next;qualitySettings={...QUALITY[next],maxPixels:manifest.qualities[next].pixel_cap||QUALITY[next].maxPixels};generation++;for(const id of [...zones.keys()])unloadZone(id);loadQueue=[];loaded=false;manualFile=null;sourceBytes=0;adaptiveScale=1;fpsStart=0;frameEMA=16;resetShadow();
+ for(const b of document.querySelectorAll('[data-quality]'))b.setAttribute('aria-pressed',String(b.dataset.quality===quality));
+ const completeGLB=manifest.qualities[next].complete_glb||manifest.qualities[next].model_url;$('qualityFile').hidden=OFFLINE||!completeGLB;if(completeGLB&&!OFFLINE){$('qualityFile').href=completeGLB;$('qualityFile').textContent='下载当前 '+qualitySettings.label+' 完整 GLB';}
+ text('actualQuality',qualitySettings.label+(OFFLINE?' · 离线手机资源':''));$('loading').hidden=false;text('loadtitle','正在载入 '+qualitySettings.label);requestZone('core',true);
+}
+function drawModel(eye,vp){
+ gl.useProgram(program);gl.uniformMatrix4fv(U.shadowVP,false,shadowVP);gl.uniform1i(U.shadowEnabled,!!shadowTexture);gl.uniform1f(U.shadowTexel,1/Math.max(1,shadowSize));gl.uniform1i(U.shadowTex,1);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,shadowTexture);gl.useProgram(program);gl.uniformMatrix4fv(U.vp,false,vp);gl.uniform3fv(U.eye,eye);gl.uniform1i(U.tex,0);gl.uniform1f(U.fogDensity,qualitySettings.fog);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LESS);gl.depthMask(true);gl.disable(gl.BLEND);
+ let opaque=[],transparent=[],roomVisible=portalVisible(eye);
+ for(const zone of zones.values()){if(zone.status!=='loaded')continue;if(zone.id==='interior'&&!roomVisible){culledBatches+=zone.draws.length;continue;}
+  for(const d of zone.draws){let maxDistance=zone.id==='courtyard'?qualitySettings.propDistance:qualitySettings.distance;
+   if(!sphereVisible(d.center,d.radius)||(zone.id!=='core'&&distance3(eye,d.center)-d.radius>maxDistance)){culledBatches++;continue;}
+   (d.blend?transparent:opaque).push(d);
+  }
+ }
+ opaque.sort((a,b)=>a.materialKey.localeCompare(b.materialKey));transparent.sort((a,b)=>distance3(eye,b.center)-distance3(eye,a.center));
+ let lastMaterial=null,lastNormals=null;
+ for(const list of [opaque,transparent]){if(list===transparent){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);}
+  for(const d of list){gl.bindVertexArray(d.vao);if(d.materialKey!==lastMaterial){gl.uniform4fv(U.color,d.color);gl.uniform3fv(U.emission,d.emission);gl.uniform1f(U.alphaCut,d.cut);gl.uniform1i(U.hasTex,!!d.texture);gl.uniform1f(U.roughness,d.roughness);gl.uniform1f(U.metallic,d.metallic);gl.uniform1i(U.groundMaterial,!!d.groundMaterial);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,d.texture);lastMaterial=d.materialKey;}
+   if(d.hasNormals!==lastNormals){gl.uniform1i(U.hasNormal,d.hasNormals);lastNormals=d.hasNormals;}if(d.indexType!==null)gl.drawElementsInstanced(d.mode,d.count,d.indexType,d.indexOffset,d.instanceCount);else gl.drawArraysInstanced(d.mode,0,d.count,d.instanceCount);frameDrawcalls++;frameTriangles+=d.triangles;
+  }
+ }
+ gl.depthMask(true);gl.disable(gl.BLEND);gl.bindVertexArray(null);
+}
+function render(now){
+ requestAnimationFrame(render);if(!gl||contextLost||!visible){lastTime=0;return;}let dt=lastTime?Math.min((now-lastTime)/1000,.05):0;lastTime=now;updateCamera(now,dt);
+ const moving=tourPlaying||cameraMove||autoOrbit||keys.size||pointers.size||now-interactedAt<1800;
+ if(!moving&&!activeLoads&&!shadowDirty&&now-lastRender<250)return;lastRender=now;
+ const pose=cameraPose();lastEye=pose.eye;lastForward=pose.forward;let w=canvas.clientWidth,h=canvas.clientHeight,dpr=Math.min(devicePixelRatio||1,qualitySettings.dpr);
+ let scale=Math.min(dpr,Math.sqrt(qualitySettings.maxPixels/(Math.max(1,w*h))))*adaptiveScale;
+ w=Math.max(1,Math.min(maxCanvasSize,Math.round(w*scale)));h=Math.max(1,Math.min(maxCanvasSize,Math.round(h*scale)));
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h);}
+ frameDrawcalls=0;frameTriangles=0;culledBatches=0;if(loaded)renderShadow(pose.eye);gl.viewport(0,0,w,h);gl.clearColor(.7,.81,.74,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.depthMask(false);
+ gl.useProgram(skyProgram);gl.bindVertexArray(skyVao);let right=norm(cross(pose.forward,[0,1,0])),up=cross(right,pose.forward),hfov=(mode==='orbit'?58:65)*Math.PI/360;
+ gl.uniform3fv(S.forward,pose.forward);gl.uniform3fv(S.right,right);gl.uniform3fv(S.up,up);gl.uniform2f(S.fovScale,Math.tan(hfov),Math.tan(hfov)/(w/h));gl.drawArrays(gl.TRIANGLES,0,3);frameDrawcalls++;
+ lastVP=mul(perspective(w/h),viewMatrix(pose.eye,pose.to));updateFrustum(lastVP);if(loaded)drawModel(pose.eye,lastVP);else gl.depthMask(true);updateStreaming(now,pose.eye);
+ if(!fpsStart){fpsStart=now;fpsFrames=0;}else fpsFrames++;if(now-fpsStart>=1000){displayFps=fpsFrames*1000/(now-fpsStart);fpsFrames=0;fpsStart=now;
+  if(moving&&loaded&&now-adaptTime>2500){if(displayFps<26&&adaptiveScale>.58)adaptiveScale=Math.max(.58,adaptiveScale*.88);else if(displayFps>53&&adaptiveScale<1)adaptiveScale=Math.min(1,adaptiveScale+.04);adaptTime=now;}}
+ recordRenderedFrame(now,w,h);if(now-lastHud>500){lastHud=now;updateHUD(w,h,moving);}
+}
+function updateHUD(w,h,moving){
+ text('fps',loaded?(moving&&displayFps?displayFps.toFixed(0):'空闲'):'—');text('drawcalls',frameDrawcalls.toLocaleString());text('triangles',frameTriangles.toLocaleString());text('culled',culledBatches.toLocaleString());text('resolution',w+' × '+h);
+ const ready=[...zones.values()].filter(z=>z.status==='loaded'),total=ready.reduce((n,z)=>n+(z.triangles||0),0),gpu=ready.reduce((n,z)=>n+(z.resources?.gpuBytes||0),0);
+ text('loadedZones',ready.length+'/'+(manualFile?1:4));text('sourcePrimitives',ready.reduce((n,z)=>n+(z.sourceCount||0),0).toLocaleString());text('preparedBatches',ready.reduce((n,z)=>n+z.draws.length,0).toLocaleString());text('loadedBudget',(total/1000).toFixed(0)+'k 三角形 · '+(gpu/1048576).toFixed(1)+' MiB 缓冲');
+ text('renderState',moving?'实时交互':'空闲节能绘制');text('shadowState',shadowTexture?'方向光影图 '+shadowSize+'²':'顶点明暗 + 树冠地面近似');text('status',movementNotice||lastLoadError||(activeLoads?zoneMessage:(OFFLINE?'离线手机档 · 分区按需解码':'实际 '+qualitySettings.label+' 资源 · 暖色漫画着色')));
+ for(const id of ['core','interior','courtyard','distant']){const el=$('zone-'+id),status=zones.get(id)?.status||'idle';if(el){el.dataset.state=status;el.title=({loaded:'已载入',loading:'正在载入',queued:'等待载入',idle:'尚未需要',error:'载入失败，可重试'}[status]);}}
+}
+
+function startPerformanceRecord(){
+ if(!loaded){text('recordNote','请等主树载入后再记录。');return;}
+ if(perfRecord)return;
+ if(perfDownloadURL){URL.revokeObjectURL(perfDownloadURL);perfDownloadURL=null;}$('recordDownload').hidden=true;
+ perfRecord={started_utc:new Date().toISOString(),quality,mode,frames:[],elapsed:0,last:null,canvas:[],first_canvas:[canvas.width,canvas.height]};
+ text('recordPerf','正在记录 10 秒');text('recordNote','请按平常方式操作。静止时约4FPS是主动省电绘制，不表示设备失败。切出页面时间不计入；切换画质会取消本次记录。');
+}
+function recordRenderedFrame(now,w,h){
+ if(!perfRecord||!loaded||!visible)return;const r=perfRecord;if(r.last!==null){let elapsed=now-r.last;if(elapsed>0){r.frames.push(elapsed);r.elapsed+=elapsed;}}r.last=now;
+ if(!r.canvas.some(v=>v[0]===w&&v[1]===h))r.canvas.push([w,h]);
+ text('recordPerf','记录中 '+Math.min(10,r.elapsed/1000).toFixed(1)+' / 10 秒');if(r.elapsed<10000)return;
+ const sorted=[...r.frames].sort((a,b)=>a-b),quantile=p=>{let k=(sorted.length-1)*p,a=Math.floor(k),b=Math.ceil(k);return lerp(sorted[a],sorted[b],k-a);};
+ const ready=[...zones.values()].filter(z=>z.status==='loaded');
+ const report={schema:'skytree.browser.performance.v1',runtime_version:'V5',started_utc:r.started_utc,completed_utc:new Date().toISOString(),quality:r.quality,mode:r.mode,
+  measured_visible_seconds:r.elapsed/1000,rendered_intervals:r.frames.length,actual_draw_fps:r.frames.length*1000/r.elapsed,
+  frame_ms:{p50:quantile(.5),p95:quantile(.95),min:sorted[0],max:sorted[sorted.length-1]},canvas_sizes:r.canvas,viewport_css:[canvas.clientWidth,canvas.clientHeight],
+  loaded_glb_bytes:ready.reduce((n,z)=>n+(z.bytes||0),0),loaded_geometry_buffer_bytes:ready.reduce((n,z)=>n+(z.resources?.gpuBytes||0),0),
+  loaded_zones:ready.map(z=>({zone:z.id,glb_bytes:z.bytes,triangles:z.triangles,source_primitives_before_viewer_batching:z.sourceCount,prepared_batches:z.draws.length})),
+  shadow_map_size:shadowSize,adaptive_pixel_scale:adaptiveScale,offline:OFFLINE,hidden_time_excluded:true,idle_render_interval_ms:250,idle_policy:'Approximately 4 FPS while inactive is intentional power saving, not device failure.',
+  scope:'User-triggered measurement in this browser and view. Includes actual rendering and streaming stalls while visible; idle rendering is intentionally reduced. Not a guarantee for other devices or scenes.'};
+ const blob=new Blob([JSON.stringify(report,null,2)],{type:'application/json'});perfDownloadURL=URL.createObjectURL(blob);$('recordDownload').href=perfDownloadURL;$('recordDownload').download='SkyTree_V5_'+r.quality+'_Performance.json';$('recordDownload').hidden=false;
+ text('recordPerf','重新记录10秒');text('recordNote','记录已完成，可下载本设备的实际表现 JSON。');perfRecord=null;
+}
+
+function showError(e){if(e?.aborted)return;$('loading').hidden=false;$('loading').classList.add('ready');text('loadtitle','资源暂未载入');text('loadtext',e.message||String(e));text('status','可重试载入；手动打开 GLB 时使用自由观景模式。');}
+async function openFile(file){if(!file)return;generation++;for(const id of [...zones.keys()])unloadZone(id);loadQueue=[];manualFile=file;loaded=false;setMode('orbit');navReady=false;$('walkMode').disabled=true;$('tour').disabled=true;
+ $('loading').hidden=false;text('loadtitle','正在打开 '+file.name);text('actualQuality','本地文件 · 自由观景');try{let asset=await parseAsset(await file.arrayBuffer(),file.name,'local',generation);zones.set('core',{...asset,status:'loaded',id:'core'});loaded=true;$('loading').hidden=true;}catch(e){showError(e);}}
+function stopTour(){tourPlaying=false;text('tour','预设漫游');$('tour').setAttribute('aria-pressed','false');}
+function look(dx,dy){stopTour();walker.yaw-=dx*.003;walker.pitch=clamp(walker.pitch-dy*.003,-1.30,1.30);interactedAt=performance.now();}
+function pointerDown(e){if(e.target!==canvas)return;canvas.focus({preventScroll:true});interactedAt=performance.now();cameraMove=null;
+ if(mode==='walk'&&e.pointerType==='mouse'){canvas.requestPointerLock?.();lookDragging=true;}
+ pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,pan:e.shiftKey||e.button===2,type:e.pointerType});canvas.setPointerCapture(e.pointerId);
+}
+function pointerMove(e){const p=pointers.get(e.pointerId);if(inputLocked&&e.pointerType==='mouse'&&mode==='walk'){look(e.movementX,e.movementY);return;}if(!p)return;
+ const dx=e.clientX-p.x,dy=e.clientY-p.y;interactedAt=performance.now();
+ if(mode==='walk'){look(dx,dy);p.x=e.clientX;p.y=e.clientY;return;}
+ if(pointers.size>=2){const pair=[...pointers.entries()].slice(0,2),other=pair.find(a=>a[0]!==e.pointerId)?.[1];if(other){let before=Math.hypot(p.x-other.x,p.y-other.y),after=Math.hypot(e.clientX-other.x,e.clientY-other.y);if(before>4&&after>4)orbit.distance=clamp(orbit.distance*before/after,1.5,280);orbit.target[0]-=dx*orbit.distance*.00035*Math.cos(orbit.yaw);orbit.target[2]+=dx*orbit.distance*.00035*Math.sin(orbit.yaw);orbit.target[1]+=dy*orbit.distance*.00035;}}
+ else if(p.pan){orbit.target[0]-=dx*orbit.distance*.0009*Math.cos(orbit.yaw);orbit.target[2]+=dx*orbit.distance*.0009*Math.sin(orbit.yaw);orbit.target[1]+=dy*orbit.distance*.0009;}
+ else{orbit.yaw-=dx*.005;orbit.pitch=clamp(orbit.pitch+dy*.005,-1.25,1.43);}p.x=e.clientX;p.y=e.clientY;
+}
+function pointerEnd(e){pointers.delete(e.pointerId);lookDragging=false;}
+function bindInputs(){
+ const layout=()=>document.documentElement.style.setProperty('--toolbar-bottom',document.querySelector('.top').getBoundingClientRect().bottom+8+'px');new ResizeObserver(layout).observe(document.querySelector('.top'));layout();
+ canvas.addEventListener('pointerdown',pointerDown);canvas.addEventListener('pointermove',pointerMove);canvas.addEventListener('pointerup',pointerEnd);canvas.addEventListener('pointercancel',pointerEnd);canvas.addEventListener('contextmenu',e=>e.preventDefault());
+ canvas.addEventListener('wheel',e=>{if(mode!=='orbit')return;e.preventDefault();orbit.distance=clamp(orbit.distance*Math.exp(e.deltaY*.001),1.5,280);interactedAt=performance.now();},{passive:false});
+ document.addEventListener('pointerlockchange',()=>{inputLocked=document.pointerLockElement===canvas;if(!inputLocked)stopInput();});
+ document.addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft'].includes(e.code)&&mode==='walk'){e.preventDefault();keys.add(e.code);stopTour();interactedAt=performance.now();}});
+ document.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',stopInput);
+ const stick=$('stick');function stickMove(e){if(joystick.id!==e.pointerId)return;let rect=stick.getBoundingClientRect(),dx=(e.clientX-rect.left-rect.width/2)/(rect.width*.34),dy=(e.clientY-rect.top-rect.height/2)/(rect.height*.34),l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l;}joystick.x=Math.abs(dx)<.08?0:dx;joystick.y=Math.abs(dy)<.08?0:dy;$('stickKnob').style.transform='translate(calc(-50% + '+dx*34+'px),calc(-50% + '+dy*34+'px))';stopTour();interactedAt=performance.now();}
+ stick.addEventListener('pointerdown',e=>{e.preventDefault();joystick.id=e.pointerId;stick.setPointerCapture(e.pointerId);stickMove(e);});stick.addEventListener('pointermove',stickMove);for(let kind of ['pointerup','pointercancel','lostpointercapture'])stick.addEventListener(kind,()=>{joystick.id=null;joystick.x=joystick.y=0;$('stickKnob').style.transform='translate(-50%,-50%)';});
+ $('orbitMode').onclick=()=>setMode('orbit');$('walkMode').onclick=()=>setMode('walk');$('start').onclick=startWalk;$('tour').onclick=playTour;
+ for(const id of ['overview','entry','courtyard'])$(id).onclick=()=>chooseView(id);
+ $('auto').onclick=()=>{if(mode!=='orbit')setMode('orbit');autoOrbit=!autoOrbit;$('auto').setAttribute('aria-pressed',String(autoOrbit));};
+ for(const button of document.querySelectorAll('[data-quality]'))button.onclick=()=>chooseQuality(button.dataset.quality);
+ $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch(e){text('status','当前嵌入方式未开放全屏；可在独立查看器页面打开。');}};
+ $('recordPerf').onclick=startPerformanceRecord;
+ $('detailsToggle').onclick=()=>{const panel=$('performance');panel.hidden=!panel.hidden;$('detailsToggle').setAttribute('aria-expanded',String(!panel.hidden));};
+ $('retry').onclick=()=>{lastLoadError='';for(const [id,z] of zones)if(z.status==='error')zones.delete(id);requestZone('core',true);if(loaded)updateStreaming(performance.now()+500,lastEye);};
+ $('file').onchange=e=>openFile(e.target.files[0]);canvas.addEventListener('dragover',e=>e.preventDefault());canvas.addEventListener('drop',e=>{e.preventDefault();openFile(e.dataTransfer?.files[0]);});
+ document.addEventListener('visibilitychange',()=>{visible=!document.hidden;fpsStart=0;lastTime=0;if(perfRecord)perfRecord.last=null;if(!visible)stopInput();});
+ canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();contextLost=true;const order=['mobile','standard','high','ultra'];restoreQuality=OFFLINE?'mobile':order[Math.max(0,order.indexOf(quality)-1)];if(perfRecord){perfRecord=null;text('recordPerf','记录10秒表现');text('recordNote','图形上下文中断，本次记录已取消。');}generation++;loaded=false;for(const z of zones.values())z.controller?.abort();loadQueue=[];showError(Error('图形上下文中断，浏览器恢复后会重新按区载入。'));});
+ canvas.addEventListener('webglcontextrestored',()=>{contextLost=false;zones.clear();sourceBytes=0;shadowFBO=shadowTexture=null;try{initGL();if(manualFile)openFile(manualFile);else chooseQuality(restoreQuality||quality);text('status','图形上下文已恢复；已采用更保守的可用档位重新载入。');}catch(e){showError(e);}});
+}
+async function boot(){
+ try{initGL();bindInputs();requestAnimationFrame(render);
+  if(OFFLINE){manifest=JSON.parse($('skytree-manifest').textContent);text('offlineNote','离线手机档 · 仅内嵌四个低档分区；高档请启动完整本地站点。');}
+  else{if(location.protocol==='file:')throw Error('此模板需通过本地服务器打开；可双击随包的 SkyTree_Local_Viewer.html。');const response=await fetch('/runtime/runtime_manifest.json',{cache:'no-store'});if(!response.ok)throw Error('V5 运行清单尚未载入。');manifest=await response.json();}
+  if(manifest.version!=='V5'||manifest.up_axis!=='Y'||manifest.units!=='meters')throw Error('运行清单需要 V5 / Y-up / meters。');
+  prepareNavigation(manifest.navigation);for(const b of document.querySelectorAll('[data-quality]')){b.disabled=!manifest.qualities?.[b.dataset.quality]||(OFFLINE&&b.dataset.quality!=='mobile');if(b.disabled)b.title=OFFLINE?'离线单文件只包含真实手机档；完整本地站点提供其他档位。':'该档位未提供实际资源。';}
+  if(!manifest.qualities?.[quality])quality=Object.keys(manifest.qualities||{}).find(k=>QUALITY[k]);if(!quality)throw Error('清单没有实际模型档位。');
+  await chooseQuality(quality);if(!navReady)setMode('orbit');
+ }catch(e){showError(e);}
+}
+queueMicrotask(boot);
+
+const sizes={5120:1,5121:1,5122:2,5123:2,5125:4,5126:4},widths={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT2:4,MAT3:9,MAT4:16};
+function scalar(view,offset,type){switch(type){case 5120:return view.getInt8(offset);case 5121:return view.getUint8(offset);case 5122:return view.getInt16(offset,true);case 5123:return view.getUint16(offset,true);case 5125:return view.getUint32(offset,true);case 5126:return view.getFloat32(offset,true);default:throw Error('GLB 使用了不支持的数值类型。')}}
+function normalized(v,type){switch(type){case 5120:return Math.max(v/127,-1);case 5121:return v/255;case 5122:return Math.max(v/32767,-1);case 5123:return v/65535;default:return v}}
+async function parseAsset(buffer,name,assetKey,ticket){
+  if(!gl||contextLost)throw Error('WebGL 2 暂不可用，请恢复浏览器图形功能后重试。');
+  const resources={buffers:[],vaos:[],textures:[],gpuBytes:0};
+  try{
+    const dv=new DataView(buffer);if(buffer.byteLength<20||dv.getUint32(0,true)!==0x46546c67)throw Error('所选文件不是有效的 GLB 容器。');
+    if(dv.getUint32(4,true)!==2)throw Error('查看器支持 glTF 2.0 GLB。');
+    const declared=dv.getUint32(8,true);if(declared>buffer.byteLength)throw Error('GLB 数据不完整，请重新下载完整文件。');
+    let off=12,gltf,bin;
+    while(off+8<=declared){let len=dv.getUint32(off,true),type=dv.getUint32(off+4,true);if(off+8+len>declared)throw Error('GLB 数据块超出文件范围。');if(type===0x4e4f534a)gltf=JSON.parse(new TextDecoder().decode(new Uint8Array(buffer,off+8,len)).replace(/\0+$/,''));if(type===0x004e4942)bin=new Uint8Array(buffer,off+8,len);off+=8+len;}
+    if(!gltf||!bin)throw Error('GLB 缺少模型数据。');
+    if((gltf.extensionsRequired||[]).some(x=>x==='KHR_draco_mesh_compression'||x==='EXT_meshopt_compression'))throw Error('此轻量查看器不解码 Draco／Meshopt；请选择随包的未压缩基础 GLB。');
+    const views=gltf.bufferViews||[],accessors=gltf.accessors||[],viewGPU=new Map(),denseCache=new Map(),binaryView=new DataView(bin.buffer,bin.byteOffset,bin.byteLength);
+    function viewInfo(i){const v=views[i];if(!v||v.buffer&&v.buffer!==0)throw Error('此查看器需要 GLB 内嵌的模型缓冲区。');if((v.byteOffset||0)+v.byteLength>bin.byteLength)throw Error('模型缓冲区不完整。');return v;}
+    function bufferGPU(i,target=gl.ARRAY_BUFFER){const key=i+':'+target;if(viewGPU.has(key))return viewGPU.get(key);let v=viewInfo(i),b=gl.createBuffer();resources.buffers.push(b);gl.bindBuffer(target,b);gl.bufferData(target,bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength),gl.STATIC_DRAW);resources.gpuBytes+=v.byteLength;viewGPU.set(key,b);return b;}
+    function denseAccessor(ai){
+      if(denseCache.has(ai))return denseCache.get(ai);
+      let a=accessors[ai];if(!a)throw Error('模型引用了缺失的几何数据。');let components=widths[a.type],bytes=sizes[a.componentType];if(!components||!bytes)throw Error('模型访问器类型不受支持。');
+      let data=new Float32Array(a.count*components);
+      if(a.bufferView!==undefined){let v=viewInfo(a.bufferView),stride=v.byteStride||components*bytes,start=(v.byteOffset||0)+(a.byteOffset||0);for(let i=0;i<a.count;i++)for(let ch=0;ch<components;ch++){let value=scalar(binaryView,start+i*stride+ch*bytes,a.componentType);data[i*components+ch]=a.normalized?normalized(value,a.componentType):value;}}
+      if(a.sparse){let sp=a.sparse,iv=viewInfo(sp.indices.bufferView),vv=viewInfo(sp.values.bufferView),istart=(iv.byteOffset||0)+(sp.indices.byteOffset||0),vstart=(vv.byteOffset||0)+(sp.values.byteOffset||0),ib=sizes[sp.indices.componentType];for(let i=0;i<sp.count;i++){let index=scalar(binaryView,istart+i*ib,sp.indices.componentType);for(let ch=0;ch<components;ch++){let val=scalar(binaryView,vstart+(i*components+ch)*bytes,a.componentType);data[index*components+ch]=a.normalized?normalized(val,a.componentType):val;}}}
+      denseCache.set(ai,data);return data;
+    }
+    let textures=[];
+    for(const tx of gltf.textures||[]){
+      const im=gltf.images?.[tx.source];if(!im||im.bufferView===undefined){textures.push(null);continue;}
+      let v=viewInfo(im.bufferView),bytes=bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength);
+      try{let bitmap=await createImageBitmap(new Blob([bytes],{type:im.mimeType||'image/png'}),{imageOrientation:'none',premultiplyAlpha:'none',colorSpaceConversion:'none'});if(ticket!==generation){bitmap.close();throw cancelled();}let t=gl.createTexture();resources.textures.push(t);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.SRGB8_ALPHA8,gl.RGBA,gl.UNSIGNED_BYTE,bitmap);gl.generateMipmap(gl.TEXTURE_2D);const sampler=gltf.samplers?.[tx.sampler]||{};gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,sampler.wrapS||gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,sampler.wrapT||gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,sampler.minFilter||gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,sampler.magFilter||gl.LINEAR);textures.push(t);bitmap.close();}catch(e){if(e.aborted)throw e;textures.push(null);}
+    }
+    if(ticket!==generation)throw cancelled();
+    const groups=new Map(),materialCache=new Map();let sourceCount=0,triangles=0;
+    function material(index){
+      if(materialCache.has(index))return materialCache.get(index);
+      let m=gltf.materials?.[index]||{},p=m.pbrMetallicRoughness||{},strength=m.extensions?.KHR_materials_emissive_strength?.emissiveStrength??1;
+      let out={materialKey:assetKey+':'+String(index??-1),color:p.baseColorFactor||[.55,.65,.45,1],emission:(m.emissiveFactor||[0,0,0]).map(x=>x*strength),roughness:p.roughnessFactor??1,metallic:p.metallicFactor??0,texture:p.baseColorTexture?textures[p.baseColorTexture.index]:null,cut:m.alphaMode==='MASK'?(m.alphaCutoff??.5):0,blend:m.alphaMode==='BLEND',groundMaterial:/ground|terrain|soil|path|road|grass_/i.test(m.name||'')};
+      materialCache.set(index,out);return out;
+    }
+    const boundsCache=new Map();
+    function primitiveBounds(p,world){
+      let ai=p.attributes.POSITION,b=boundsCache.get(ai),a=accessors[ai];
+      if(!b){if(a.min&&a.max)b={min:a.min,max:a.max};else{let v=denseAccessor(ai),lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];for(let i=0;i<v.length;i+=3)for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],v[i+k]);hi[k]=Math.max(hi[k],v[i+k]);}b={min:lo,max:hi};}boundsCache.set(ai,b);}
+      return transformBounds(b,world);
+    }
+    function collectPrimitive(p,world){
+      if(p.extensions?.KHR_draco_mesh_compression)throw Error('GLB 含 Draco 压缩，请选择未压缩基础导出。');
+      if(p.attributes?.POSITION===undefined)return;
+      const mat=material(p.material),count=p.indices!==undefined?accessors[p.indices].count:accessors[p.attributes.POSITION].count,mode=p.mode??4;
+      const geometryKey=Object.keys(p.attributes).sort().map(k=>k+':'+p.attributes[k]).join(',')+'|'+(p.indices??'-')+'|'+mode;
+      // Transparent instances remain individually sortable; the opaque tree,
+      // leaves, grass and repeated props are submitted through GPU instancing.
+      const bounds=primitiveBounds(p,world),center=boundsCenter(bounds),cell=center.map(v=>Math.floor(v/qualitySettings.cell)).join(',');
+      const key=geometryKey+'|m'+mat.materialKey+'|cell'+cell+(mat.blend?'|transparent'+sourceCount:'');
+      let group=groups.get(key);if(!group){group={...mat,primitive:p,count,mode,instances:[],cell,bounds:emptyBounds(),hasNormals:p.attributes.NORMAL!==undefined};groups.set(key,group);}
+      group.instances.push(world);expandBounds(group.bounds,bounds);sourceCount++;
+      if(mode===4)triangles+=Math.floor(count/3);else if(mode===5||mode===6)triangles+=Math.max(0,count-2);
+    }
+    const active=new Set();
+    function visit(index,parent,depth=0){if(depth>512||active.has(index))throw Error('GLB 节点层级无效。');const n=gltf.nodes?.[index];if(!n)return;active.add(index);const world=mul(parent,nodeMatrix(n));if(n.mesh!==undefined){const mesh=gltf.meshes?.[n.mesh];for(const p of mesh?.primitives||[])collectPrimitive(p,world);}for(const child of n.children||[])visit(child,world,depth+1);active.delete(index);}
+    const selected=gltf.scenes?.[gltf.scene??0];if(!selected)throw Error('GLB 没有可查看的场景。');for(const root of selected.nodes||[])visit(root,I());
+    setZoneProgress(name+' · 正在建立空间批次');
+    await new Promise(resolve=>requestAnimationFrame(resolve));if(ticket!==generation)throw cancelled();
+    let work=[],singleBuckets=new Map();
+    for(const g of groups.values()){
+      if(g.instances.length===1&&!g.blend&&g.mode===4&&g.hasNormals){let key=g.materialKey+'|'+g.cell;let bucket=singleBuckets.get(key);if(!bucket){bucket=[];singleBuckets.set(key,bucket);}bucket.push(g);}else work.push(g);
+    }
+    function mergedBatch(parts){
+      if(parts.length===1){work.push(parts[0]);return;}
+      let vcount=0,icount=0;for(const g of parts){vcount+=accessors[g.primitive.attributes.POSITION].count;icount+=g.count;}
+      const vertices=new Float32Array(vcount*12),indices=new Uint32Array(icount);let vo=0,io=0;
+      for(const g of parts){const p=g.primitive,m=g.instances[0],nm=normalMatrix(m),pos=denseAccessor(p.attributes.POSITION),nor=denseAccessor(p.attributes.NORMAL),uv=p.attributes.TEXCOORD_0!==undefined?denseAccessor(p.attributes.TEXCOORD_0):null,colors=p.attributes.COLOR_0!==undefined?denseAccessor(p.attributes.COLOR_0):null,cc=p.attributes.COLOR_0!==undefined?widths[accessors[p.attributes.COLOR_0].type]:4,num=pos.length/3,base=vo;for(let i=0;i<num;i++){const x=pos[i*3],y=pos[i*3+1],z=pos[i*3+2],nx=nor[i*3],ny=nor[i*3+1],nz=nor[i*3+2],k=vo*12;vertices[k]=m[0]*x+m[4]*y+m[8]*z+m[12];vertices[k+1]=m[1]*x+m[5]*y+m[9]*z+m[13];vertices[k+2]=m[2]*x+m[6]*y+m[10]*z+m[14];let ax=nm[0]*nx+nm[3]*ny+nm[6]*nz,ay=nm[1]*nx+nm[4]*ny+nm[7]*nz,az=nm[2]*nx+nm[5]*ny+nm[8]*nz,len=Math.hypot(ax,ay,az)||1;vertices[k+3]=ax/len;vertices[k+4]=ay/len;vertices[k+5]=az/len;vertices[k+6]=uv?uv[i*2]:0;vertices[k+7]=uv?uv[i*2+1]:0;for(let c=0;c<4;c++)vertices[k+8+c]=colors&&c<cc?colors[i*cc+c]:1;vo++;}
+        const idx=p.indices!==undefined?denseAccessor(p.indices):null,flip=determinant(m)<0;for(let j=0;j<g.count;j+=3){let a=idx?idx[j]:j,b=idx?idx[j+1]:j+1,c=idx?idx[j+2]:j+2;indices[io++]=base+a;indices[io++]=base+(flip?c:b);indices[io++]=base+(flip?b:c);}}
+      const mergedBounds=emptyBounds();for(const part of parts)expandBounds(mergedBounds,part.bounds);
+      work.push({...parts[0],bounds:mergedBounds,primitive:null,packedVertices:vertices,packedIndices:indices,count:icount,instances:[I()],hasNormals:true,mergedParts:parts.length});
+    }
+    for(const parts of singleBuckets.values()){
+      let batch=[],vertices=0;for(const g of parts){const n=accessors[g.primitive.attributes.POSITION].count;if(batch.length&&vertices+n>qualitySettings.mergeVertices){mergedBatch(batch);batch=[];vertices=0;}batch.push(g);vertices+=n;}if(batch.length)mergedBatch(batch);
+    }
+    let finalDraws=[];
+    function newBuffer(target,data){let b=gl.createBuffer();resources.buffers.push(b);gl.bindBuffer(target,b);gl.bufferData(target,data,gl.STATIC_DRAW);resources.gpuBytes+=data.byteLength;return b;}
+    function bindAttribute(ai,location,components){
+      if(ai===undefined){gl.disableVertexAttribArray(location);if(location===1)gl.vertexAttrib3f(location,0,1,0);else if(location===11)gl.vertexAttrib4f(location,1,1,1,1);else gl.vertexAttrib2f(location,0,0);return;}
+      let a=accessors[ai];gl.enableVertexAttribArray(location);
+      if(a.sparse||a.bufferView===undefined){newBuffer(gl.ARRAY_BUFFER,denseAccessor(ai));gl.vertexAttribPointer(location,components,gl.FLOAT,false,0,0);}else{let v=viewInfo(a.bufferView);gl.bindBuffer(gl.ARRAY_BUFFER,bufferGPU(a.bufferView));gl.vertexAttribPointer(location,components,a.componentType,!!a.normalized,v.byteStride||0,a.byteOffset||0);}gl.vertexAttribDivisor(location,0);
+    }
+    for(const g of work){
+      const vao=gl.createVertexArray();resources.vaos.push(vao);gl.bindVertexArray(vao);let indexType=null,indexOffset=0;
+      if(g.packedVertices){newBuffer(gl.ARRAY_BUFFER,g.packedVertices);for(const [loc,count,offset] of [[0,3,0],[1,3,12],[2,2,24],[11,4,32]]){gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,count,gl.FLOAT,false,48,offset);gl.vertexAttribDivisor(loc,0);}newBuffer(gl.ELEMENT_ARRAY_BUFFER,g.packedIndices);indexType=gl.UNSIGNED_INT;}
+      else{const p=g.primitive;bindAttribute(p.attributes.POSITION,0,3);bindAttribute(p.attributes.NORMAL,1,3);bindAttribute(p.attributes.TEXCOORD_0,2,2);bindAttribute(p.attributes.COLOR_0,11,p.attributes.COLOR_0!==undefined?widths[accessors[p.attributes.COLOR_0].type]:4);if(p.indices!==undefined){const a=accessors[p.indices];if(a.sparse||a.bufferView===undefined){newBuffer(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(denseAccessor(p.indices)));indexType=gl.UNSIGNED_INT;}else{gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,bufferGPU(a.bufferView,gl.ELEMENT_ARRAY_BUFFER));indexType=a.componentType;indexOffset=a.byteOffset||0;}}}
+      const transforms=new Float32Array(g.instances.length*26);let center=boundsCenter(g.bounds);
+      for(let i=0;i<g.instances.length;i++){const m=g.instances[i],at=i*26;transforms.set(m,at);transforms.set(normalMatrix(m),at+16);transforms[at+25]=determinant(m)<0?-1:1;}
+      newBuffer(gl.ARRAY_BUFFER,transforms);
+      for(let column=0;column<4;column++){const loc=3+column;gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,4,gl.FLOAT,false,104,column*16);gl.vertexAttribDivisor(loc,1);}
+      for(let column=0;column<3;column++){const loc=7+column;gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,3,gl.FLOAT,false,104,64+column*12);gl.vertexAttribDivisor(loc,1);}
+      gl.enableVertexAttribArray(10);gl.vertexAttribPointer(10,1,gl.FLOAT,false,104,100);gl.vertexAttribDivisor(10,1);
+      finalDraws.push({vao,indexType,indexOffset,count:g.count,mode:g.mode,instanceCount:g.instances.length,color:g.color,emission:g.emission,texture:g.texture,cut:g.cut,blend:g.blend,roughness:g.roughness,metallic:g.metallic,materialKey:g.materialKey,hasNormals:g.hasNormals,groundMaterial:g.groundMaterial,center,bounds:g.bounds,radius:boundsRadius(g.bounds),triangles:(g.mode===4?Math.floor(g.count/3):Math.max(0,g.count-2))*g.instances.length,assetKey});
+      if(finalDraws.length%40===0){await yieldFrame();if(ticket!==generation)throw cancelled();}
+    }
+    gl.bindVertexArray(null);if(ticket!==generation)throw cancelled();
+    return {resources,draws:finalDraws,opaque:finalDraws.filter(g=>!g.blend).sort((a,b)=>a.materialKey.localeCompare(b.materialKey)),
+            transparent:finalDraws.filter(g=>g.blend),sourceCount,triangles,bytes:buffer.byteLength,name};
+  }catch(e){dispose(resources);if(ticket!==generation)throw cancelled();throw e;}
+}
+
+</script></body></html>

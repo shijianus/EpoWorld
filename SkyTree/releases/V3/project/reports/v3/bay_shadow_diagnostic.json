@@ -1,0 +1,159 @@
+{
+  "scope": "Only the bright fragments on bay 03 rear connector in the saved V3 neutral view.",
+  "source": "/workspace/scratch/c607f4dbebcd/skytree_v3/package/SkyTree_Master.blend",
+  "master_saved": false,
+  "shadow_off_only": true,
+  "ray_samples": [
+    {
+      "original_1280x720_pixel": [
+        430,
+        215
+      ],
+      "surfaces_in_ray_order": [
+        {
+          "object": "V3_Bay_03_Connector_Cheek_1",
+          "distance_m": 31.620882034301758,
+          "point_m": [
+            -2.090513229370117,
+            -3.5859527587890625,
+            11.546274185180664
+          ],
+          "face": 4
+        },
+        {
+          "object": "V3_Bay_03_Connector_Cheek_-1",
+          "distance_m": 32.86363220214844,
+          "point_m": [
+            -2.8801021575927734,
+            -2.626443862915039,
+            11.528441429138184
+          ],
+          "face": 4
+        }
+      ],
+      "first_second_surface_separation_m": 1.2427501678466797
+    },
+    {
+      "original_1280x720_pixel": [
+        378,
+        232
+      ],
+      "surfaces_in_ray_order": [
+        {
+          "object": "V3_Bay_03_Connector_Cheek_1",
+          "distance_m": 31.464487075805664,
+          "point_m": [
+            -2.677854537963867,
+            -4.295917510986328,
+            11.253806114196777
+          ],
+          "face": 4
+        },
+        {
+          "object": "V3_Bay_03_Connector_Cheek_-1",
+          "distance_m": 32.70108413696289,
+          "point_m": [
+            -3.4905223846435547,
+            -3.3643131256103516,
+            11.224479675292969
+          ],
+          "face": 4
+        }
+      ],
+      "first_second_surface_separation_m": 1.2365970611572266
+    },
+    {
+      "original_1280x720_pixel": [
+        365,
+        241
+      ],
+      "surfaces_in_ray_order": [
+        {
+          "object": "V3_Bay_03_Connector_Cheek_1",
+          "distance_m": 31.432260513305664,
+          "point_m": [
+            -2.824220657348633,
+            -4.472841262817383,
+            11.099020004272461
+          ],
+          "face": 4
+        },
+        {
+          "object": "V3_Bay_03_Connector_Cheek_-1",
+          "distance_m": 32.66759490966797,
+          "point_m": [
+            -3.6426429748535156,
+            -3.548189163208008,
+            11.063610076904297
+          ],
+          "face": 4
+        }
+      ],
+      "first_second_surface_separation_m": 1.2353343963623047
+    },
+    {
+      "original_1280x720_pixel": [
+        409,
+        279
+      ],
+      "surfaces_in_ray_order": [
+        {
+          "object": "V3_Bay_03_Connector_Cheek_1",
+          "distance_m": 31.585756301879883,
+          "point_m": [
+            -2.3370361328125,
+            -3.8839378356933594,
+            10.425007820129395
+          ],
+          "face": 4
+        },
+        {
+          "object": "V3_Bay_03_Connector_Cheek_-1",
+          "distance_m": 32.827117919921875,
+          "point_m": [
+            -3.1363086700439453,
+            -2.9361438751220703,
+            10.36310863494873
+          ],
+          "face": 4
+        }
+      ],
+      "first_second_surface_separation_m": 1.2413616180419922
+    },
+    {
+      "original_1280x720_pixel": [
+        393,
+        261
+      ],
+      "surfaces_in_ray_order": [
+        {
+          "object": "V3_Bay_03_Connector_Cheek_1",
+          "distance_m": 31.52306365966797,
+          "point_m": [
+            -2.5145301818847656,
+            -4.098491668701172,
+            10.744749069213867
+          ],
+          "face": 4
+        },
+        {
+          "object": "V3_Bay_03_Connector_Cheek_-1",
+          "distance_m": 32.761962890625,
+          "point_m": [
+            -3.3207778930664062,
+            -3.159130096435547,
+            10.695415496826172
+          ],
+          "face": 4
+        }
+      ],
+      "first_second_surface_separation_m": 1.2388992309570312
+    }
+  ],
+  "left_bay_parent": "Treehouse_Bay_03",
+  "comparison_resolution": [
+    640,
+    360
+  ],
+  "anti_aliasing": "5"
+}

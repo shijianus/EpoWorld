@@ -1,0 +1,103 @@
+{
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "job": "presets_final_inventory",
+  "still_samples": 8,
+  "video_samples": 8,
+  "items": [
+    {
+      "file": "Film_Base.png",
+      "camera": "Overview",
+      "source_frame": 1,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.448,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Spring_Morning.png",
+      "camera": "Overview",
+      "source_frame": 41,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.248,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Summer_Day.png",
+      "camera": "Overview",
+      "source_frame": 81,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.31,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Autumn_Sunset.png",
+      "camera": "Overview",
+      "source_frame": 121,
+      "width": 960,
+      "height": 540,
+      "seconds": 16.446,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Winter_Snow.png",
+      "camera": "Overview",
+      "source_frame": 161,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.694,
+      "production_report": "render_production_weather.json"
+    },
+    {
+      "file": "Clear_Night.png",
+      "camera": "Overview",
+      "source_frame": 201,
+      "width": 960,
+      "height": 540,
+      "seconds": 13.006,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Cloudy_Day.png",
+      "camera": "Overview",
+      "source_frame": 241,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.582,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Mist_Morning.png",
+      "camera": "Overview",
+      "source_frame": 281,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.703,
+      "production_report": "render_production_presets.json"
+    },
+    {
+      "file": "Rain_After.png",
+      "camera": "Overview",
+      "source_frame": 321,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.223,
+      "production_report": "render_production_weather.json"
+    },
+    {
+      "file": "Film_LightsOn.png",
+      "camera": "Overview",
+      "source_frame": 361,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.962,
+      "production_report": "render_production_presets.json"
+    }
+  ],
+  "note": "当前十张交付预设图的实际生产记录；冬季与雨后两图在统一云雨雪风向后直接重新生产。按生产记录汇编，未执行视觉验收。",
+  "summed_image_production_seconds": 148.622
+}

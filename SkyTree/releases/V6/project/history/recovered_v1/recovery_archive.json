@@ -1,0 +1,20 @@
+{
+  "archived_metadata": [
+    "README.md",
+    "PROGRESS.md",
+    "delivery_inventory.json",
+    "production_conditions.json",
+    "export_stats.json",
+    "build_stats.json",
+    "final_scene_stats.json",
+    "timeline_manifest.json",
+    "presets.json",
+    "preset_actions_manifest.json",
+    "release_info.json",
+    "file_manifest.json",
+    "SHA256SUMS.txt",
+    "scripts/environment_controls.json"
+  ],
+  "historical_media": [],
+  "scope": "Recovered earlier release only, excluded from the current V3 media inventory"
+}

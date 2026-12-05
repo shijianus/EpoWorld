@@ -1,0 +1,90 @@
+{
+  "version": "V5",
+  "blender_version": "4.3.2",
+  "render_engine": "BLENDER_EEVEE_NEXT",
+  "default_output": [
+    1920,
+    1080
+  ],
+  "optional_8k_output": [
+    7680,
+    4320
+  ],
+  "fps": 60,
+  "default_camera": "FP_Start",
+  "default_frame": 1,
+  "default_viewport": "SOLID material colors",
+  "before": {
+    "objects": 8693,
+    "mesh_objects": 7543,
+    "mesh_instance_polygons": 3044414
+  },
+  "objects": 3691,
+  "mesh_objects": 2542,
+  "mesh_instance_polygons": 603324,
+  "unique_mesh_polygons": 414840,
+  "leaf_count": 10528,
+  "presets": {
+    "Film_Base": 1,
+    "Spring_Morning": 101,
+    "Summer_Day": 201,
+    "Autumn_Sunset": 301,
+    "Winter_Snow": 401,
+    "Clear_Night": 501,
+    "Cloudy_Day": 601,
+    "Mist_Morning": 701,
+    "Rain_After": 801,
+    "Film_LightsOn": 901
+  },
+  "walk_frames": [
+    5001,
+    7400
+  ],
+  "walk_seconds": 40,
+  "environment_parameters": {
+    "README": "在对象自定义属性编辑；跳到时间线标记可恢复预设。原生驱动，无需自动执行脚本。",
+    "special_state_evidence": "依据剧情线索重建，具体灯光细节待原片核验。",
+    "time_of_day": 13.399999618530273,
+    "season_phase": 0.25,
+    "cloud_amount": 0.20000000298023224,
+    "fog_density": 0.000699999975040555,
+    "rain_amount": 0,
+    "snowfall_amount": 0.0,
+    "snow_cover": 0.0,
+    "wind_strength": 0.23999999463558197,
+    "wind_direction": 35.0,
+    "special_light_mix": 0.0,
+    "special_light_strength": 1.0,
+    "preview_quality": 1.0,
+    "wetness": 0.0,
+    "precipitation_shelter_note": "降水采用固定基准XY排除区：主树屋(0,0)半径17m；三个农舍(-48,-12)、(42,-48)、(36,36)各半径15m，包含保守的风漂移余量。这是按现有屋顶布置制作的排除范围，不是通用屋顶碰撞；新增或移动建筑需同步修改排除区。",
+    "native_preset_usage": "选择ENV_Control，在Action Editor下拉框选择ENV_PRESET__状态名，播放5001–7400；返回ENV_Timeline_All_States并跳到帧1恢复默认。",
+    "v5_art_direction": "原創溫暖漫畫風；Film_Base 保留為相容預設名稱，V5造型與配色不再聲稱電影逐畫面還原。",
+    "v5_runtime_quality": "Mobile / Standard / High / Ultra assets are independent exports; native controls remain editable.",
+    "illustration_finish": 1.0
+  },
+  "production_seconds": 22.283,
+  "production_peak_rss_mib": 696.5,
+  "performance_scope": "Actual authored scene counts and production resource use; target-device frame times are not inferred.",
+  "intermediate_v5_before_fullness": {
+    "objects": 3618,
+    "mesh_objects": 2470,
+    "mesh_instance_polygons": 602748,
+    "unique_mesh_polygons": 414264
+  },
+  "final_refinement": {
+    "fullness_report": "reports/v5/canopy_fullness_v5.json",
+    "presentation_report": "reports/v5/native_presentation_v5.json",
+    "production_seconds": 2.635,
+    "production_peak_rss_mib": 592.5
+  },
+  "compositor_finish": {
+    "node": "V5_Comic_Edge_Finish",
+    "method": "ANISOTROPIC_KUWAHARA",
+    "size_pixels": 3,
+    "mix": 1,
+    "before_glare": true,
+    "ai_generated": false,
+    "scope": "Native finishing only; GLB and WebGL remain unfiltered real geometry."
+  }
+}

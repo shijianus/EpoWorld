@@ -1,0 +1,36 @@
+{
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "job": "walk",
+  "still_samples": 24,
+  "video_samples": 4,
+  "items": [
+    {
+      "file": "FirstPerson_Walk.mp4",
+      "camera": "FP_Start",
+      "engine": "CYCLES",
+      "source_frames": [
+        2001,
+        2720
+      ],
+      "sampled_source_frames": [
+        2001,
+        2718
+      ],
+      "source_step": 3,
+      "width": 1280,
+      "height": 720,
+      "fps": 8.0,
+      "rendered_frames": 240,
+      "duration_seconds": 30.0,
+      "production_seconds": 3717.504,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames"
+    }
+  ],
+  "note": "所有图像均由所载入的最终 Blender 工程实际渲染；此脚本不保存覆盖主工程。连续动画生产避免逐帧重新初始化；实际加速幅度未作对比测试，不承诺交互帧率。"
+}

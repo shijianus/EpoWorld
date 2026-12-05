@@ -1,0 +1,93 @@
+{
+  "version": "V3",
+  "blender_version": "4.3.2",
+  "source_blend": "SkyTree_Master.blend",
+  "engine": "BLENDER_WORKBENCH",
+  "style": "neutral geometry preview",
+  "width": 1280,
+  "height": 720,
+  "items": [
+    {
+      "file": "previews_v3/04_Entry_Connection.png",
+      "camera": "V3_Entry_Connection",
+      "label": "真实门洞、外开门与连续台阶",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.312,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 992159
+    },
+    {
+      "file": "previews_v3/05_Interior_Clear_Path.png",
+      "camera": "V3_Interior_Clear_Path",
+      "label": "家具落地与中央净通道",
+      "width": 1280,
+      "height": 720,
+      "seconds": 4.864,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 1070114
+    },
+    {
+      "file": "previews_v3/01_Structure_Front.png",
+      "camera": "V3_Structure_Front",
+      "label": "完整树形与结构连接",
+      "width": 1280,
+      "height": 720,
+      "seconds": 15.004,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 1126142
+    },
+    {
+      "file": "previews_v3/02_Structure_Rear.png",
+      "camera": "V3_Structure_Rear",
+      "label": "后方树屋与连续木体",
+      "width": 1280,
+      "height": 720,
+      "seconds": 9.816,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 1129461
+    },
+    {
+      "file": "previews_v3/03_Bay_Connections.png",
+      "camera": "V3_Bay_Connections",
+      "label": "树屋退距、承托与背部接点",
+      "width": 1280,
+      "height": 720,
+      "seconds": 4.222,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 1074495
+    },
+    {
+      "file": "previews_v3/06_Courtyard_Circulation.png",
+      "camera": "V3_Courtyard_Circulation",
+      "label": "环路缺口与庭院摆布",
+      "width": 1280,
+      "height": 720,
+      "seconds": 3.967,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 1272484
+    },
+    {
+      "file": "previews_v3/07_Crown_Underside.png",
+      "camera": "V3_Crown_Underside",
+      "label": "有支撑的叶枝与树冠内部",
+      "width": 1280,
+      "height": 720,
+      "seconds": 13.432,
+      "actual_blender_render": true,
+      "neutral_geometry_preview": true,
+      "file_bytes": 1331609
+    }
+  ],
+  "notes": [
+    "Actual renders of the saved V3 geometry. Neutral surface override and studio lighting are temporary preview settings.",
+    "No AI concept image, upscaling, external scene or old release render is used.",
+    "The native Master retains its existing material colors, environment systems and full detail."
+  ]
+}

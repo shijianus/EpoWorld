@@ -1,0 +1,53 @@
+{
+  "source": "checkpoints/01_Complete_Form_Neutral.blend",
+  "items": [
+    {
+      "file": "Neutral_Front.png",
+      "seconds": 54.89,
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    {
+      "file": "Neutral_Back.png",
+      "seconds": 27.8,
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    {
+      "file": "Neutral_Side.png",
+      "seconds": 27.53,
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    {
+      "file": "Neutral_Top.png",
+      "seconds": 24.43,
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    {
+      "file": "FP_Start.png",
+      "seconds": 28.33,
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    {
+      "file": "FP_Entrance.png",
+      "seconds": 15.76,
+      "resolution": [
+        960,
+        540
+      ]
+    }
+  ]
+}

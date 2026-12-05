@@ -1,0 +1,43 @@
+{
+  "source": "checkpoints/05_V2_Before_Spatial_Repair.blend",
+  "source_sha256": "d19f38f445b68bd0bd3bbf6ea6a8b753fbfb6ef2f22f0f3709b5d68621e09446",
+  "saved_blend_format": [
+    4,
+    3,
+    34
+  ],
+  "default_camera": "FP_Start",
+  "blender_recovery_version": "5.3.0",
+  "preview": {
+    "path": "previews/01_V2_Checkpoint_Overview.png",
+    "camera": "Overview",
+    "frame": 1,
+    "width": 1280,
+    "height": 720,
+    "engine": "BLENDER_WORKBENCH"
+  },
+  "export": {
+    "path": "exports/SkyTree_Base.glb",
+    "frame": 1,
+    "size_bytes": 14911548,
+    "sha256": "42fbdd8c8d9c0a7139323c442002df0a7c52a3c026ee508cd2eb75074adbec2a",
+    "source_core_collections": [
+      "TREE_STRUCTURE",
+      "TREE_FOLIAGE",
+      "TREEHOUSE",
+      "INTERIOR",
+      "TERRAIN_PATHS",
+      "PROPS",
+      "PROPS_V2"
+    ],
+    "exported_objects": 5820,
+    "converted_curve_objects": 871,
+    "unique_export_meshes": 2396,
+    "unique_export_materials": 65,
+    "unique_export_mesh_polygons": 241564,
+    "object_instance_mesh_polygons": 1816246,
+    "geometry_method": "Ordinary mesh nodes, shared mesh data where applicable, evaluated curves/modifiers; no GPU instancing extension.",
+    "material_method": "Simple Principled PBR, original diffuse_color, roughness and metallic; procedural texture detail and native environment are not exported."
+  },
+  "viewer": "Recovered V2 template with the newly exported checkpoint GLB"
+}

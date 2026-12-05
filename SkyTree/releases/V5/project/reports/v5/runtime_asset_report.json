@@ -1,0 +1,486 @@
+{
+  "version": "V5",
+  "blender_version": "4.3.2",
+  "qualities": {
+    "mobile": {
+      "source_selection": {
+        "included_sources": 2129,
+        "omitted_sources": 1030,
+        "retained_leaves": 2319
+      },
+      "whole_model": {
+        "bytes": 6625500,
+        "triangles": 164594,
+        "vertices": 194637,
+        "draw_primitives": 174,
+        "mesh_nodes": 169,
+        "sha256": "e3288aa1313eedbf44c3b542f25503c137e3f8f7968107a11c48044e515bde01"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/mobile/core.glb",
+          "bytes": 3215276,
+          "triangles": 89643,
+          "vertices": 94387,
+          "draw_primitives": 32,
+          "mesh_nodes": 32,
+          "sha256": "77f83ceb0e189f5c1f18da5dbca7add1eb0ce30ace960c680f45ab40b7820e7e",
+          "bounds": [
+            [
+              -245.00042724609375,
+              -3.559518337249756,
+              -245.00140380859375
+            ],
+            [
+              245.00042724609375,
+              35.20647430419922,
+              245.00140380859375
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/mobile/interior.glb",
+          "bytes": 1573848,
+          "triangles": 25567,
+          "vertices": 50529,
+          "draw_primitives": 5,
+          "mesh_nodes": 4,
+          "sha256": "8b208ca19b56fb7467c38793b01361fc9cb89eaae6fe9c0731b57ec015eb2a04",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/mobile/courtyard.glb",
+          "bytes": 1684508,
+          "triangles": 44638,
+          "vertices": 46925,
+          "draw_primitives": 95,
+          "mesh_nodes": 91,
+          "sha256": "21656730a655af9679a2ce21639ef8d261d7c9c67062dedef1df25ba578cb92b",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.79911470413208,
+              -39.58854293823242
+            ],
+            [
+              47.497406005859375,
+              4.9363203048706055,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/mobile/distant.glb",
+          "bytes": 151916,
+          "triangles": 4746,
+          "vertices": 2796,
+          "draw_primitives": 42,
+          "mesh_nodes": 42,
+          "sha256": "c442cffe6cad64819bece226d0767d1731366f74e6ca7e45989ba569ff77bdae",
+          "bounds": [
+            [
+              -243.31163024902344,
+              -38.91823196411133,
+              -237.03515625
+            ],
+            [
+              241.4104766845703,
+              18.936796188354492,
+              260.71588134765625
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 7597,
+        "entry": 14802,
+        "field": 2399,
+        "foliage": 27828,
+        "grass": 1743,
+        "ground": 3150,
+        "horizon": 4746,
+        "house": 6136,
+        "interior": 25567,
+        "props": 13949,
+        "road": 2244,
+        "trunk": 25487,
+        "vegetation": 28946
+      },
+      "production_seconds": 9.056
+    },
+    "standard": {
+      "source_selection": {
+        "included_sources": 2360,
+        "omitted_sources": 799,
+        "retained_leaves": 5267
+      },
+      "whole_model": {
+        "bytes": 13392792,
+        "triangles": 376060,
+        "vertices": 389579,
+        "draw_primitives": 213,
+        "mesh_nodes": 197,
+        "sha256": "7a0076f5748701c070a49b1031261dfbaa88de97359638bd3e9fc6bf9c27fa6d"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/standard/core.glb",
+          "bytes": 6853180,
+          "triangles": 206644,
+          "vertices": 199093,
+          "draw_primitives": 37,
+          "mesh_nodes": 32,
+          "sha256": "95ad53f48a432ada7df40cc10e6c52faab32bc02dc9bbaf7fdd9776d4c2a9d2e",
+          "bounds": [
+            [
+              -245.00015258789062,
+              -3.534976005554199,
+              -245.00033569335938
+            ],
+            [
+              245.00015258789062,
+              34.79645919799805,
+              245.00033569335938
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/standard/interior.glb",
+          "bytes": 2105012,
+          "triangles": 33436,
+          "vertices": 67752,
+          "draw_primitives": 7,
+          "mesh_nodes": 4,
+          "sha256": "1eb95c2c266c6de1c18698f401da998fe0833b40980cc0d8b6e97236a777187a",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/standard/courtyard.glb",
+          "bytes": 4038976,
+          "triangles": 119902,
+          "vertices": 113700,
+          "draw_primitives": 126,
+          "mesh_nodes": 118,
+          "sha256": "928767dc4065f91e358f8c3f323e25d3176ea7a74e673babb0f2ea0c5f588085",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.898854374885559,
+              -48.933509826660156
+            ],
+            [
+              48.25481033325195,
+              4.9363203048706055,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/standard/distant.glb",
+          "bytes": 396012,
+          "triangles": 16078,
+          "vertices": 9034,
+          "draw_primitives": 43,
+          "mesh_nodes": 43,
+          "sha256": "2f83798f89666599714407ffc033a21a43fe437a4d4cab76d336a77561494b13",
+          "bounds": [
+            [
+              -243.1965789794922,
+              -38.64524841308594,
+              -237.0351104736328
+            ],
+            [
+              241.4137420654297,
+              18.645244598388672,
+              260.7272644042969
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 21631,
+        "entry": 22908,
+        "field": 4232,
+        "foliage": 63204,
+        "furrow": 3590,
+        "grass": 7069,
+        "ground": 8100,
+        "horizon": 12488,
+        "house": 16048,
+        "interior": 33436,
+        "props": 37100,
+        "road": 3858,
+        "trunk": 66663,
+        "vegetation": 75733
+      },
+      "production_seconds": 9.771
+    },
+    "high": {
+      "source_selection": {
+        "included_sources": 2750,
+        "omitted_sources": 409,
+        "retained_leaves": 8007
+      },
+      "whole_model": {
+        "bytes": 23470472,
+        "triangles": 677566,
+        "vertices": 670904,
+        "draw_primitives": 214,
+        "mesh_nodes": 198,
+        "sha256": "746253ca8740d533ef41dea114c352bfff217713ed24aee14f7b5d7e0a343646"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/high/core.glb",
+          "bytes": 11411412,
+          "triangles": 351672,
+          "vertices": 324500,
+          "draw_primitives": 37,
+          "mesh_nodes": 32,
+          "sha256": "a84361d88fac198033aa6642277ebf2d2bb8d5c890693f472d55cb8b00f78db3",
+          "bounds": [
+            [
+              -245.00001525878906,
+              -3.536608934402466,
+              -245.00001525878906
+            ],
+            [
+              245.00001525878906,
+              34.683250427246094,
+              245.00001525878906
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/high/interior.glb",
+          "bytes": 4202100,
+          "triangles": 60970,
+          "vertices": 129139,
+          "draw_primitives": 7,
+          "mesh_nodes": 4,
+          "sha256": "314c1c9636552900f53b2454d6b2a4ca690554ce9dc37a825ee7bb87bb78eaf3",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/high/courtyard.glb",
+          "bytes": 6846144,
+          "triangles": 220009,
+          "vertices": 192454,
+          "draw_primitives": 127,
+          "mesh_nodes": 119,
+          "sha256": "9d40685347dc78bc83203c3e2029fcb841850b56442e86ea649ea43912e6f1db",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.898854374885559,
+              -48.9464111328125
+            ],
+            [
+              48.25481033325195,
+              4.936443328857422,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/high/distant.glb",
+          "bytes": 1010836,
+          "triangles": 44915,
+          "vertices": 24811,
+          "draw_primitives": 43,
+          "mesh_nodes": 43,
+          "sha256": "44ce00734231f7d9ed703e34dab0fcb58d4541344fae98ef972ac40b0b7e75c4",
+          "bounds": [
+            [
+              -243.20025634765625,
+              -38.65327453613281,
+              -237.03846740722656
+            ],
+            [
+              241.4137420654297,
+              18.65327262878418,
+              260.73162841796875
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 41803,
+        "entry": 29956,
+        "field": 5644,
+        "foliage": 96084,
+        "furrow": 22120,
+        "grass": 13106,
+        "ground": 21600,
+        "horizon": 22795,
+        "house": 29272,
+        "interior": 60970,
+        "props": 68760,
+        "road": 5752,
+        "trunk": 121561,
+        "vegetation": 138143
+      },
+      "production_seconds": 13.266
+    },
+    "ultra": {
+      "source_selection": {
+        "included_sources": 3159,
+        "omitted_sources": 0,
+        "retained_leaves": 10528
+      },
+      "whole_model": {
+        "bytes": 39945416,
+        "triangles": 1176270,
+        "vertices": 1105635,
+        "draw_primitives": 214,
+        "mesh_nodes": 198,
+        "sha256": "6a0ade6a853c9f8e98cec27b3e6e31fe83cee6c4708168209c7ba1083d64b66a"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/ultra/core.glb",
+          "bytes": 17977312,
+          "triangles": 533917,
+          "vertices": 476806,
+          "draw_primitives": 37,
+          "mesh_nodes": 32,
+          "sha256": "1500daf7746d3520305ba3a478414fa5f0578cdbda74c8c43a127cbd9fa7c1ea",
+          "bounds": [
+            [
+              -245.0,
+              -3.536608934402466,
+              -245.0
+            ],
+            [
+              245.0,
+              34.58748245239258,
+              245.0
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/ultra/interior.glb",
+          "bytes": 7013152,
+          "triangles": 98346,
+          "vertices": 217880,
+          "draw_primitives": 7,
+          "mesh_nodes": 4,
+          "sha256": "208caecf2f8b4bb7ef59a85caa815781ae98127446ab28223dcdb705067e0812",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/ultra/courtyard.glb",
+          "bytes": 12802920,
+          "triangles": 444447,
+          "vertices": 357085,
+          "draw_primitives": 127,
+          "mesh_nodes": 119,
+          "sha256": "29ff132517c0144bb705b9bfa8cfcfc7da9a94f1ae40950d6ea4ef3ee14bf908",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.898854374885559,
+              -48.9464111328125
+            ],
+            [
+              48.257896423339844,
+              4.936567783355713,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/ultra/distant.glb",
+          "bytes": 2152380,
+          "triangles": 99560,
+          "vertices": 53864,
+          "draw_primitives": 43,
+          "mesh_nodes": 43,
+          "sha256": "58d2f7d55ec93fa222b2351300c1c8eeee7eadb3f05f95d2abb19a2d4853e6de",
+          "bounds": [
+            [
+              -243.20025634765625,
+              -38.65327453613281,
+              -237.03846740722656
+            ],
+            [
+              241.4137420654297,
+              18.65327262878418,
+              260.73162841796875
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 69980,
+        "entry": 35244,
+        "field": 7056,
+        "foliage": 126336,
+        "furrow": 62720,
+        "grass": 31185,
+        "ground": 45000,
+        "horizon": 36840,
+        "house": 47216,
+        "interior": 98346,
+        "props": 112110,
+        "road": 7016,
+        "trunk": 196069,
+        "vegetation": 301152
+      },
+      "production_seconds": 15.578
+    }
+  },
+  "baseline_v4": {
+    "file_bytes": 26197484,
+    "triangles_counting_nodes": 5082621,
+    "mesh_nodes": 8232,
+    "draw_primitives_before_viewer_batching": 20646,
+    "note": "Actual static GLB content counts; V4 viewer may batch some draws. Not a measured frame-time result."
+  },
+  "production_seconds": 48.72,
+  "native_master_modified": false
+}

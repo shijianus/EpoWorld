@@ -12,9 +12,13 @@
       "size_bytes": 542505887,
       "sha256": "ed6b501d14e4232667ae94ca06384b4fb6d13dd6dea1310f4d6942ccf7b14e46",
       "file_count": 544,
-      "local_paths": ["SkyTree/releases/V7/SkyTree_Blender_Complete.zip"],
+      "local_paths": [
+        "SkyTree/releases/V7/SkyTree_Blender_Complete.zip"
+      ],
       "notes": "docs/releases/v7.md",
-      "preview": "docs/assets/v7/overview.webp"
+      "preview": "docs/assets/v7/overview.webp",
+      "source_snapshot": "SkyTree/releases/V7/source_snapshot.json",
+      "specification": "docs/specs/v7.json"
     },
     {
       "version": "V6",
@@ -25,9 +29,13 @@
       "size_bytes": 596050683,
       "sha256": "37d4e0861b8d5fb61c126f8d88917897e4a4e24a93dd5ea02af72aa417217cbb",
       "file_count": 445,
-      "local_paths": ["SkyTree_Blender_Complete (5).zip"],
+      "local_paths": [
+        "SkyTree_Blender_Complete (5).zip"
+      ],
       "notes": "docs/releases/v6.md",
-      "preview": "docs/assets/history/v6.webp"
+      "preview": "docs/assets/history/v6.webp",
+      "source_snapshot": "SkyTree/releases/V6/source_snapshot.json",
+      "specification": "docs/specs/v6.json"
     },
     {
       "version": "V5",
@@ -38,9 +46,13 @@
       "size_bytes": 545046353,
       "sha256": "aa18899c7e30a95eb07560d38ad7e162df97a6fd7d675a945d5feff860db52de",
       "file_count": 397,
-      "local_paths": ["SkyTree_Blender_Complete (4).zip"],
+      "local_paths": [
+        "SkyTree_Blender_Complete (4).zip"
+      ],
       "notes": "docs/releases/v5.md",
-      "preview": "docs/assets/history/v5.webp"
+      "preview": "docs/assets/history/v5.webp",
+      "source_snapshot": "SkyTree/releases/V5/source_snapshot.json",
+      "specification": "docs/specs/v5.json"
     },
     {
       "version": "V4",
@@ -51,9 +63,14 @@
       "size_bytes": 331997837,
       "sha256": "7d6b4a456f892c07403d16c62f45a1212b47cfb06e6d9c36e7a7ab4f5e4a52d8",
       "file_count": 278,
-      "local_paths": ["SkyTree_Blender_Complete (2).zip", "SkyTree_Blender_Complete (3).zip"],
+      "local_paths": [
+        "SkyTree_Blender_Complete (2).zip",
+        "SkyTree_Blender_Complete (3).zip"
+      ],
       "notes": "docs/releases/v4.md",
-      "preview": "docs/assets/history/v4.webp"
+      "preview": "docs/assets/history/v4.webp",
+      "source_snapshot": "SkyTree/releases/V4/source_snapshot.json",
+      "specification": "docs/specs/v4.json"
     },
     {
       "version": "V3",
@@ -64,9 +81,13 @@
       "size_bytes": 80153726,
       "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2",
       "file_count": 160,
-      "local_paths": ["SkyTree_Blender_Complete (1).zip"],
+      "local_paths": [
+        "SkyTree_Blender_Complete (1).zip"
+      ],
       "notes": "docs/releases/v3.md",
-      "preview": "docs/assets/history/v3.webp"
+      "preview": "docs/assets/history/v3.webp",
+      "source_snapshot": "SkyTree/releases/V3/source_snapshot.json",
+      "specification": "docs/specs/v3.json"
     },
     {
       "version": "V2",
@@ -77,9 +98,13 @@
       "size_bytes": 19677613,
       "sha256": "9388031a05dc9540576e4e1866c086434d645ab965b3b7d4e2e9cc319cb5b683",
       "file_count": 13,
-      "local_paths": [".local/skytree/SkyTree_V2_Recovery.zip"],
+      "local_paths": [
+        ".local/skytree/SkyTree_V2_Recovery.zip"
+      ],
       "notes": "docs/releases/v2.md",
-      "preview": "docs/assets/history/v2.webp"
+      "preview": "docs/assets/history/v2.webp",
+      "source_snapshot": "SkyTree/releases/V2/source_snapshot.json",
+      "specification": "docs/specs/v2.json"
     },
     {
       "version": "V1",
@@ -90,9 +115,14 @@
       "size_bytes": 168564968,
       "sha256": "f85b4aeda07b15dcffdd7c95495196a423f5895930b5593aac5cf021792fc199",
       "file_count": 131,
-      "local_paths": ["SkyTree_Blender_Complete.zip", "SkyTree_Blender_Complete(6).zip"],
+      "local_paths": [
+        "SkyTree_Blender_Complete.zip",
+        "SkyTree_Blender_Complete(6).zip"
+      ],
       "notes": "docs/releases/v1.md",
-      "preview": "docs/assets/history/v1.webp"
+      "preview": "docs/assets/history/v1.webp",
+      "source_snapshot": "SkyTree/releases/V1/source_snapshot.json",
+      "specification": "docs/specs/v1.json"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "current_version": "V6",
+  "fallback_version": "V5",
+  "activation_key": "data.json",
+  "fallback_site_html": "release_fallback/index_v5.html",
+  "fallback_viewer_html": "release_fallback/viewer_v5.html",
+  "policy": "Keep prior published pages and version-resolved current asset aliases until data.json selects V6; publish data.json only after every matching artifact and runtime manifest."
+}

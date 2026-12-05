@@ -25,6 +25,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOWNLOADS = ROOT / '.local' / 'skytree' / 'downloads'
 CATALOG = ROOT / 'SkyTree' / 'releases' / 'catalog.json'
 HASH_FILES = {'file_manifest.json', 'SHA256SUMS.txt'}
+SOURCE_SUFFIXES = {'.py', '.json', '.md', '.txt', '.js', '.css', '.html', '.csv'}
+SOURCE_EXCLUSIONS = {'SkyTree_Local_Viewer.html', 'site_source/demo.html'}
 SHA256 = re.compile(r'[0-9a-f]{64}')
 CHUNK_SIZE = 1024 * 1024
 
@@ -92,6 +94,7 @@ def checked_members(package):
     paths = set()
     members = {}
     for info in package.infolist():
+        require(info.orig_filename == info.filename, f'Noncanonical archive path: {info.orig_filename}')
         name = info.filename.rstrip('/')
         parts = name.split('/')
         require(all(part and part not in {'.', '..'} and not part.endswith(('.', ' '))
@@ -161,6 +164,39 @@ def restore(archive, entry, destination):
     print(f'Restored {destination}')
 
 
+def export_sources(archive, entry):
+    """Preserve reviewable archive text verbatim, separate from restored binaries."""
+    verify_package(archive, entry)
+    base = CATALOG.parent / entry['version']
+    records = []
+    with ZipFile(archive) as package:
+        for name, info in sorted(checked_members(package).items()):
+            if (PurePosixPath(name).suffix not in SOURCE_SUFFIXES
+                    or name in SOURCE_EXCLUSIONS or info.file_size > 2 * CHUNK_SIZE):
+                continue
+            content = package.read(info)
+            content.decode('utf-8-sig')
+            target = base / 'project' / name
+            if target.exists():
+                require(target.read_bytes() == content, f'Source differs from archive: {target}')
+            else:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(content)
+            records.append({'path': name, 'size_bytes': len(content),
+                            'sha256': hashlib.sha256(content).hexdigest()})
+    snapshot = {
+        'schema_version': 1, 'version': entry['version'],
+        'archive': entry['filename'], 'archive_sha256': entry['sha256'],
+        'policy': 'Verbatim UTF-8 text up to 2 MiB; exclude embedded binary viewers.',
+        'files': records,
+    }
+    (base / 'source_snapshot.json').write_text(
+        json.dumps(snapshot, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    (base / (entry['filename'] + '.sha256')).write_text(
+        f"{entry['sha256']}  {entry['filename']}\n", encoding='utf-8', newline='\n')
+    print(f"{entry['version']}: preserved {len(records)} source and documentation files")
+
+
 def check_repository(data, entries):
     archives = {entry['filename']: entry for entry in entries.values()}
     history = json.loads((CATALOG.parent / 'history.json').read_bytes())
@@ -180,11 +216,48 @@ def check_repository(data, entries):
         notes = (ROOT / entry['notes']).read_text(encoding='utf-8')
         require(download_url(data, entry) in notes, f'Missing download URL for {version}')
         require(entry['sha256'] in notes, f'Missing SHA-256 in {version} release notes')
+        snapshot_path = ROOT / entry['source_snapshot']
+        snapshot = json.loads(snapshot_path.read_bytes())
+        require((snapshot['version'], snapshot['archive'], snapshot['archive_sha256']) ==
+                (version, entry['filename'], entry['sha256']), f'Invalid source identity: {version}')
+        require(snapshot['files'], f'Empty source snapshot: {version}')
+        names = set()
+        for record in snapshot['files']:
+            name = record['path']
+            parts = name.split('/')
+            require(all(part and part not in {'.', '..'} and ':' not in part and '\\' not in part
+                        for part in parts), f'Unsafe source snapshot path: {name}')
+            require(name not in names, f'Duplicate source record: {version}/{name}')
+            names.add(name)
+            source = snapshot_path.parent / 'project' / name
+            require(source.is_file() and source.stat().st_size == record['size_bytes'] and
+                    file_sha256(source) == record['sha256'], f'Archive source mismatch: {version}/{name}')
+        checksum = snapshot_path.parent / (entry['filename'] + '.sha256')
+        require(checksum.read_text(encoding='utf-8').split() == [entry['sha256'], entry['filename']],
+                f'Invalid archive checksum file: {version}')
+        specification = json.loads((ROOT / entry['specification']).read_bytes())
+        require((specification['version'], specification['kind']) == (version, entry['kind']),
+                f'Invalid specification identity: {version}')
+        require(specification['archive'] == {key: entry[key] for key in
+                ('filename', 'size_bytes', 'sha256', 'file_count')}, f'Archive specification mismatch: {version}')
+        require(specification['limitations'] and specification['evidence'], f'Missing evidence: {version}')
+        for evidence in specification['evidence']:
+            source = ROOT / evidence['path']
+            require(source.is_file() and file_sha256(source) == evidence['sha256'],
+                    f'Specification evidence mismatch: {evidence["path"]}')
+        require(any(image['path'] == preview['source']['file'] for image in specification['images']
+                    for preview in json.loads((ROOT / 'docs/assets/media.json').read_bytes())['files']
+                    if preview['path'] == entry['preview']), f'Missing primary image specification: {version}')
     media = json.loads((ROOT / 'docs/assets/media.json').read_bytes())
     for entry in media['files']:
         path = ROOT / entry['path']
         require(path.is_file(), f'Missing preview: {path}')
         require(file_sha256(path) == entry['sha256'], f'Preview SHA-256 mismatch: {path}')
+        release = entries[entry['release']]
+        manifest = json.loads((ROOT / release['source_snapshot']).parent.joinpath('project/file_manifest.json').read_bytes())
+        original = next((row for row in manifest['files'] if row['path'] == entry['source']['file']), None)
+        require(original and original['sha256'] == entry['source']['sha256'] and
+                entry['source']['archive'] == release['filename'], f'Preview source mismatch: {path}')
     known_media = {entry['path'] for entry in media['files']}
     require(all(entry['preview'] in known_media for entry in entries.values()), 'Missing preview provenance')
     markdown = [*ROOT.glob('*.md'), *(ROOT / 'docs').rglob('*.md')]
@@ -203,7 +276,7 @@ def main():
     commands = parser.add_subparsers(dest='command', required=True)
     commands.add_parser('list', help='List available versioned release assets')
     commands.add_parser('check', help='Check the Git repository catalog, previews and Markdown links')
-    for name in ('verify', 'restore'):
+    for name in ('verify', 'restore', 'sources'):
         command = commands.add_parser(name)
         command.add_argument('version', nargs='?', default=data['latest'], type=str.upper, choices=entries)
         command.add_argument('--archive', type=Path, help='Use an existing archive')
@@ -219,9 +292,12 @@ def main():
         return
     entry = entries[args.version]
     archive = archive_path(entry, args.archive)
-    if args.command == 'verify':
+    if args.command in ('verify', 'sources'):
         require(archive is not None, 'Local ZIP not found. Pass --archive or run restore first.')
-        verify_package(archive, entry)
+        if args.command == 'sources':
+            export_sources(archive, entry)
+        else:
+            verify_package(archive, entry)
     else:
         destination = (args.output or ROOT / '.local' / 'skytree' / args.version / 'project').resolve()
         require(not destination.exists(), f'Destination already exists: {destination}')

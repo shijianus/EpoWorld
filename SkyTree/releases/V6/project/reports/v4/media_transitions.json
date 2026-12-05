@@ -1,0 +1,102 @@
+{
+  "version": "V4",
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "items": [
+    {
+      "file": "previews_v4/SkyTree_V4_DayNight.mp4",
+      "label": "SkyTree_V4_DayNight",
+      "kind": "animation",
+      "camera": "V4_Overview",
+      "frame_range": [
+        2501,
+        3101
+      ],
+      "width": 480,
+      "height": 270,
+      "engine": "CYCLES",
+      "fps": 6,
+      "frames": 48,
+      "duration_seconds": 8,
+      "production_seconds": 151.641,
+      "resumed_frames": 0,
+      "media_type": "video",
+      "native_source_fps": 60,
+      "playback_speed": 1.2521,
+      "render_samples": 4,
+      "preview_scope": "Actual animated native environment.",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "path": "previews_v4/SkyTree_V4_DayNight.mp4",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "file_bytes": 1128763,
+      "peak_rss_mib": 1619.7
+    },
+    {
+      "file": "previews_v4/SkyTree_V4_Seasons.mp4",
+      "label": "SkyTree_V4_Seasons",
+      "kind": "animation",
+      "camera": "V4_Overview",
+      "frame_range": [
+        3251,
+        3851
+      ],
+      "width": 480,
+      "height": 270,
+      "engine": "CYCLES",
+      "fps": 6,
+      "frames": 48,
+      "duration_seconds": 8,
+      "production_seconds": 138.258,
+      "resumed_frames": 0,
+      "media_type": "video",
+      "native_source_fps": 60,
+      "playback_speed": 1.2521,
+      "render_samples": 4,
+      "preview_scope": "Actual animated native environment.",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "path": "previews_v4/SkyTree_V4_Seasons.mp4",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "file_bytes": 524458,
+      "peak_rss_mib": 1619.7
+    },
+    {
+      "file": "previews_v4/SkyTree_V4_SpecialLights.mp4",
+      "label": "SkyTree_V4_SpecialLights",
+      "kind": "animation",
+      "camera": "V4_Overview",
+      "frame_range": [
+        4001,
+        4601
+      ],
+      "width": 480,
+      "height": 270,
+      "engine": "CYCLES",
+      "fps": 6,
+      "frames": 48,
+      "duration_seconds": 8,
+      "production_seconds": 166.58,
+      "resumed_frames": 0,
+      "media_type": "video",
+      "native_source_fps": 60,
+      "playback_speed": 1.2521,
+      "render_samples": 4,
+      "preview_scope": "Actual animated native environment.",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "path": "previews_v4/SkyTree_V4_SpecialLights.mp4",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "file_bytes": 563861,
+      "peak_rss_mib": 1628.5
+    }
+  ],
+  "notes": [
+    "All images/video frames are rendered directly from the delivered V4 native scene.",
+    "A saved 7680x4320 size and 60fps timeline are distinct from measured runtime performance.",
+    "No AI images, film frames, upscaled images or old-release renders stand in for V4 previews."
+  ]
+}

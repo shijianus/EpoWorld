@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "version": "V2",
+  "kind": "recovery",
+  "archive": {
+    "filename": "SkyTree_V2_Recovery.zip",
+    "size_bytes": 19677613,
+    "sha256": "9388031a05dc9540576e4e1866c086434d645ab965b3b7d4e2e9cc319cb5b683",
+    "file_count": 13
+  },
+  "native": {
+    "recovery_blender_version": "5.3.0",
+    "checkpoint": "checkpoints/05_V2_Before_Spatial_Repair.blend",
+    "checkpoint_sha256": "d19f38f445b68bd0bd3bbf6ea6a8b753fbfb6ef2f22f0f3709b5d68621e09446",
+    "saved_blend_format": [
+      4,
+      3,
+      34
+    ]
+  },
+  "base_glb": {
+    "path": "exports/SkyTree_Base.glb",
+    "bytes": 14911548,
+    "quality": "single"
+  },
+  "runtime_qualities": {},
+  "images": [
+    {
+      "path": "previews/01_V2_Checkpoint_Overview.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1307131
+    }
+  ],
+  "videos": [],
+  "limitations": "这是检查点恢复交付，原 V2 完整 ZIP、原内嵌 GLB 与原单文件 HTML 的字节仍缺失。GLB 和概览图由保留的检查点重新生成，不能作为原 V2 发布媒体；本包也不包含完整四档网站。",
+  "evidence": [
+    {
+      "path": "SkyTree/releases/V2/project/recovery_report.json",
+      "sha256": "be1f10868afc240b308e3e3c6a599c7d8874eeb0f20983b8760635316cb1bc06"
+    }
+  ]
+}

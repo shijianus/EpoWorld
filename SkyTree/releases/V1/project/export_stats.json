@@ -1,0 +1,74 @@
+{
+  "source_core_collections": [
+    "TREE_STRUCTURE",
+    "TREE_FOLIAGE",
+    "TREEHOUSE",
+    "INTERIOR",
+    "TERRAIN_PATHS",
+    "PROPS"
+  ],
+  "exported_objects": 5276,
+  "converted_curve_objects": 846,
+  "unique_export_meshes": 2058,
+  "unique_export_materials": 36,
+  "unique_export_mesh_polygons": 155689,
+  "object_instance_mesh_polygons": 1563469,
+  "geometry_method": "Ordinary mesh nodes, shared mesh data where applicable, evaluated curves/modifiers; no GPU instancing extension.",
+  "material_method": "Simple Principled PBR, original diffuse_color, roughness and metallic; procedural texture detail and native environment are not exported.",
+  "state": "Film_Base",
+  "state_frame": 1,
+  "blender_version": "4.3.2",
+  "export_seconds": 13.297,
+  "integration_and_export_seconds": 16.005,
+  "file": "exports/SkyTree_Base.glb",
+  "file_size_bytes": 10208268,
+  "peak_rss_mb": 749.5,
+  "integration": {
+    "retimed": true,
+    "retimed_keyframe_points": 2945,
+    "extra_seasonal_materials": [
+      "Field_00",
+      "Field_01",
+      "Field_02",
+      "Field_03",
+      "Field_04",
+      "Field_05",
+      "Grass_Blade",
+      "Grass_Tip"
+    ],
+    "density_controlled_leaf_clusters": 212,
+    "timeline": {
+      "fps": 24,
+      "first_person_walk": {
+        "camera": "FP_Start",
+        "frames": [
+          2001,
+          2720
+        ],
+        "duration_seconds": 30.0,
+        "eye_height_default_m": 1.6,
+        "eye_offset_object": "FP_Rig",
+        "eye_offset_property": "eye_height_offset"
+      },
+      "day_night": [
+        1001,
+        1241
+      ],
+      "seasons": [
+        1301,
+        1541
+      ],
+      "special_lights": [
+        1601,
+        1841
+      ],
+      "rain_to_after": [
+        3001,
+        3241
+      ],
+      "scene_end": 3241,
+      "retiming_note": "原2001–2480路线按时间比例映射到2001–2720；空间路线和机位顺序保持原设计。"
+    }
+  },
+  "note": "实际导出生产记录；没有执行GLB重导入、重新打开验收或渲染复验。"
+}

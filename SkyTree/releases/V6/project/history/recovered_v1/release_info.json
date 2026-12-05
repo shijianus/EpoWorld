@@ -1,0 +1,12 @@
+{
+  "project": "天空树 Blender 影视参考空间重建",
+  "release_date": "2026-11-30",
+  "site_url": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site",
+  "online_viewer": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/viewer.html",
+  "complete_zip": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/downloads/SkyTree_Blender_Complete.zip",
+  "readme": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/downloads/README.md",
+  "static_asset_limit_bytes": 26214400,
+  "delivery_method": "一个完整ZIP存储为R2对象，由公开Worker流式响应；支持Range。",
+  "previous_reference_site_unchanged": true,
+  "publication_scope": "仅本任务成品、说明、影视参考及真实渲染预览。"
+}

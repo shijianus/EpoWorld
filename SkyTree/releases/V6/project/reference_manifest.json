@@ -1,0 +1,4102 @@
+{
+  "schema_version": "1.0",
+  "project": "SkyTree Blender Complete",
+  "date": "2026-11-30",
+  "status": "实际工程部件与来源映射；未执行额外验收；原片缺证如实保留",
+  "main_version": "摩尔庄园3：魔幻列车大冒险",
+  "main_reference_identity_status": "FM001电影报道归属已确认，具体树名与正片时间码未确认；天空树为目标用途判断",
+  "original_bundle": {
+    "filename": "mole_film_animation_scenes.zip",
+    "version": "2.0",
+    "size_bytes": 23608010,
+    "sha256": "6a0e8b3aa6088e1fe1c7bedcae5cd3f4d240e68dc84a49f4fad5ea10559fc048",
+    "download_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/downloads/mole_film_animation_scenes.zip",
+    "image_count": 52,
+    "film": 16,
+    "tv_primary_frames": 25,
+    "tv_secondary_stills": 11,
+    "game": 0
+  },
+  "evidence_levels": {
+    "画面直接可见": "对应具体图片中可见的轮廓、颜色、构件或位置；不包括不可见背面或官方尺寸",
+    "空间推定": "补足三维遮挡区、背面、厚度、尺寸和连接的工程重建",
+    "设计扩展": "为交互、天气、季节、展示或暂未核实点灯而制作的变化"
+  },
+  "components": [
+    {
+      "component": "tree_crown",
+      "evidence_level": "画面直接可见",
+      "reference_ids": [
+        "FM001"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        }
+      ],
+      "observation_or_inference": "电影3主参考圆顶宽冠，蓝青叶层；只支持投影轮廓、色彩与宏观比例",
+      "implemented_objects_or_controls": [
+        "TREE_FOLIAGE/FoliagePivot_*",
+        "TREE_FOLIAGE/Crown_InnerVolume_*",
+        "TREE_FOLIAGE/LeafCluster_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_CANOPY"
+      ]
+    },
+    {
+      "component": "tree_foliage_detail",
+      "evidence_level": "画面直接可见",
+      "reference_ids": [
+        "FM002"
+      ],
+      "references": [
+        {
+          "id": "FM002",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2fc14c653b1b30e924b899f38c",
+          "source_video_url": null,
+          "resolution": [
+            673,
+            362
+          ],
+          "original_package_path": "images/03_film_stills/FM002.jpg"
+        }
+      ],
+      "observation_or_inference": "同电影蓝青椭圆叶与厚粗枝语言；与FM001的具体位置对应未核实",
+      "implemented_objects_or_controls": [
+        "Leaf_Main",
+        "Leaf_Light",
+        "Leaf_Shade",
+        "LeafCluster_Variant_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_CANOPY"
+      ]
+    },
+    {
+      "component": "tree_back_and_interior_branches",
+      "evidence_level": "空间推定",
+      "reference_ids": [
+        "FM001",
+        "FM002"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "FM002",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2fc14c653b1b30e924b899f38c",
+          "source_video_url": null,
+          "resolution": [
+            673,
+            362
+          ],
+          "original_package_path": "images/03_film_stills/FM002.jpg"
+        }
+      ],
+      "observation_or_inference": "补足背面、冠内枝条、遮挡区与360度体积，不能声称官方结构",
+      "implemented_objects_or_controls": [
+        "TREE_STRUCTURE/Branch_Primary_*",
+        "TREE_STRUCTURE/Branch_Secondary_*",
+        "TREE_STRUCTURE/Twig_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_WOOD"
+      ]
+    },
+    {
+      "component": "trunk_roots",
+      "evidence_level": "空间推定",
+      "reference_ids": [
+        "FM001"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        }
+      ],
+      "observation_or_inference": "主干粗壮和根部体块有画面依据，完整根网、内部壳厚和可探索开口由项目重建",
+      "implemented_objects_or_controls": [
+        "SkyTree_MainTrunk_Hollow",
+        "Root_Buttress_*",
+        "Root_Ridge_*",
+        "Bark_Flute_*",
+        "Bark_Knot_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_WOOD"
+      ]
+    },
+    {
+      "component": "treehouse_mass",
+      "evidence_level": "画面直接可见",
+      "reference_ids": [
+        "FM001"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        }
+      ],
+      "observation_or_inference": "根干周围树屋群的总体量印象；低清不足以辨认全部门窗",
+      "implemented_objects_or_controls": [
+        "Treehouse_Bay_*",
+        "Bay_Wall_*",
+        "Bay_Roof_*",
+        "Bay_Balcony_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_TREEHOUSE"
+      ]
+    },
+    {
+      "component": "treehouse_entrance_reconstruction",
+      "evidence_level": "空间推定",
+      "reference_ids": [
+        "FM001",
+        "A18"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "A18",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/8c1001e93901213fb80e2c0359bd21d12f2eb8383fe0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            884
+          ],
+          "original_package_path": "images/01_animation_stills/A18.png"
+        }
+      ],
+      "observation_or_inference": "以电影群体量为主，A18独立电视版本的蓝门、弧瓦篷和尖桩围栏可作为兼容细节推定；不把A15当其白天版本",
+      "implemented_objects_or_controls": [
+        "Door_Blue_Open",
+        "Door_Hinge_Open",
+        "Entry_*",
+        "Entrance_Tiled_Awning*",
+        "Courtyard_Picket_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_ENTRY"
+      ]
+    },
+    {
+      "component": "main_interior_reconstruction",
+      "evidence_level": "空间推定",
+      "reference_ids": [
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "references": [
+        {
+          "id": "A19",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e9390174d0b5546cec54e737d139e0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            881
+          ],
+          "original_package_path": "images/01_animation_stills/A19.png"
+        },
+        {
+          "id": "A20",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf47b42c6b561094b36adaf2ce0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            869
+          ],
+          "original_package_path": "images/01_animation_stills/A20.png"
+        },
+        {
+          "id": "A21",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1001e96dee2c65af0e7bec55e73ae0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            868
+          ],
+          "original_package_path": "images/01_animation_stills/A21.png"
+        }
+      ],
+      "observation_or_inference": "选取同组电视住宅的暖木墙地、橘沙发、浅绿帘与格墙裙语言；与电影主模型的房间连接和尺度由项目设计",
+      "implemented_objects_or_controls": [
+        "INTERIOR",
+        "Sofa_*",
+        "Tea_Table_*",
+        "Bookcase_*",
+        "Floor_Plank_*",
+        "Desk_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_INTERIOR"
+      ]
+    },
+    {
+      "component": "terrain_ring_path_fields",
+      "evidence_level": "画面直接可见",
+      "reference_ids": [
+        "FM001"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        }
+      ],
+      "observation_or_inference": "草丘、外围浅米环路、田块、竖向植被和柔和远丘关系",
+      "implemented_objects_or_controls": [
+        "Terrain_Main",
+        "Road_Ring_Continuous",
+        "Road_Approach",
+        "Field_Patch_*",
+        "Farmhouse_*",
+        "Ring_Cypress_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_GROUND"
+      ]
+    },
+    {
+      "component": "terrain_back_continuity",
+      "evidence_level": "空间推定",
+      "reference_ids": [
+        "FM001",
+        "FM009"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "FM009",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+          "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647426_980x1200_281.jpg",
+          "source_video_url": null,
+          "resolution": [
+            640,
+            360
+          ],
+          "original_package_path": "images/03_film_stills/FM009.jpg"
+        }
+      ],
+      "observation_or_inference": "连续地面、全环路、背面田野、边界与远景衔接由项目重建",
+      "implemented_objects_or_controls": [
+        "Terrain_Main",
+        "Horizon_Hill_*",
+        "Horizon_Cypress_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_GROUND"
+      ]
+    },
+    {
+      "component": "film_palette",
+      "evidence_level": "画面直接可见",
+      "reference_ids": [
+        "FM001",
+        "FM002",
+        "FM004",
+        "FM009"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "FM002",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2fc14c653b1b30e924b899f38c",
+          "source_video_url": null,
+          "resolution": [
+            673,
+            362
+          ],
+          "original_package_path": "images/03_film_stills/FM002.jpg"
+        },
+        {
+          "id": "FM004",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i3.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220558.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            275
+          ],
+          "original_package_path": "images/03_film_stills/FM004.jpg"
+        },
+        {
+          "id": "FM009",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+          "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647426_980x1200_281.jpg",
+          "source_video_url": null,
+          "resolution": [
+            640,
+            360
+          ],
+          "original_package_path": "images/03_film_stills/FM009.jpg"
+        }
+      ],
+      "observation_or_inference": "电影蓝青巨树、青绿田野、暖棕木构及月夜/风暴色彩语言；不推定地点完全相同",
+      "implemented_objects_or_controls": [
+        "Bark_Main",
+        "Leaf_Main",
+        "Leaf_Light",
+        "Leaf_Shade",
+        "Ground_Grass",
+        "Field_*"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_CANOPY",
+        "V4_TREEHOUSE",
+        "V4_GROUND"
+      ]
+    },
+    {
+      "component": "day_night_cycle",
+      "evidence_level": "设计扩展",
+      "reference_ids": [
+        "FM001",
+        "FM004"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "FM004",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i3.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220558.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            275
+          ],
+          "original_package_path": "images/03_film_stills/FM004.jpg"
+        }
+      ],
+      "observation_or_inference": "连续时刻与太阳/月光/环境光的工程控制，不是天文学模拟或官方时间设定",
+      "implemented_objects_or_controls": [
+        "ENV_Control.time_of_day",
+        "SkyTree_Full_Sky",
+        "ENV_Sun",
+        "ENV_Moon"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_ENVIRONMENT"
+      ]
+    },
+    {
+      "component": "weather",
+      "evidence_level": "设计扩展",
+      "reference_ids": [
+        "FM009",
+        "A22"
+      ],
+      "references": [
+        {
+          "id": "FM009",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+          "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647426_980x1200_281.jpg",
+          "source_video_url": null,
+          "resolution": [
+            640,
+            360
+          ],
+          "original_package_path": "images/03_film_stills/FM009.jpg"
+        },
+        {
+          "id": "A22",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/7dd98d1001e93901213feee176b643e736d12e2e38e0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            866
+          ],
+          "original_package_path": "images/01_animation_stills/A22.png"
+        }
+      ],
+      "observation_or_inference": "晴、多云、阴、雾、小雨/雨后、雪的组合；仅借用影视氛围，不声称所有天气发生于主树",
+      "implemented_objects_or_controls": [
+        "ENV_Control.cloud_amount",
+        "ENV_Control.fog_density",
+        "ENV_Control.rain_amount",
+        "ENV_Control.snowfall_amount",
+        "ENV_Control.wetness",
+        "ENV_SKY_WEATHER"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_ENVIRONMENT"
+      ]
+    },
+    {
+      "component": "four_seasons",
+      "evidence_level": "设计扩展",
+      "reference_ids": [
+        "FM001",
+        "FM002",
+        "A22"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "FM002",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2fc14c653b1b30e924b899f38c",
+          "source_video_url": null,
+          "resolution": [
+            673,
+            362
+          ],
+          "original_package_path": "images/03_film_stills/FM002.jpg"
+        },
+        {
+          "id": "A22",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/7dd98d1001e93901213feee176b643e736d12e2e38e0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            866
+          ],
+          "original_package_path": "images/01_animation_stills/A22.png"
+        }
+      ],
+      "observation_or_inference": "保留同一主树与蓝青识别度的四季。春季新生植被、局部秋色、冬季霜雪为本项目制作",
+      "implemented_objects_or_controls": [
+        "ENV_Control.season_phase",
+        "ENV_Control.snow_cover",
+        "Snow_*",
+        "Autumn_Leaf_Litter",
+        "ENV_Season_Tint"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_ENVIRONMENT"
+      ]
+    },
+    {
+      "component": "special_lights",
+      "evidence_level": "设计扩展",
+      "reference_ids": [],
+      "references": [],
+      "observation_or_inference": "依据剧情线索重建，具体灯光细节待原片核验。没有取得亮前/过程/后原片帧；不声称实体开花、形变或全树自发光",
+      "implemented_objects_or_controls": [
+        "SPECIAL_LIGHTS",
+        "ENV_Control.special_light_mix",
+        "ENV_Control.special_light_strength"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_SPECIAL"
+      ]
+    },
+    {
+      "component": "first_person_route",
+      "evidence_level": "空间推定",
+      "reference_ids": [
+        "FM001",
+        "A18"
+      ],
+      "references": [
+        {
+          "id": "FM001",
+          "work": "摩尔庄园3：魔幻列车大冒险",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+          "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+          "source_video_url": null,
+          "resolution": [
+            550,
+            327
+          ],
+          "original_package_path": "images/03_film_stills/FM001.jpg"
+        },
+        {
+          "id": "A18",
+          "work": "《摩尔庄园》电视动画（具体季集未核实）",
+          "episode": null,
+          "timestamp": null,
+          "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+          "source_image_url": "https://bkimg.cdn.bcebos.com/pic/8c1001e93901213fb80e2c0359bd21d12f2eb8383fe0",
+          "source_video_url": null,
+          "resolution": [
+            1448,
+            884
+          ],
+          "original_package_path": "images/01_animation_stills/A18.png"
+        }
+      ],
+      "observation_or_inference": "连续环绕、入口、主要室内与返回路线是工程重建；不是原作镜头复现",
+      "implemented_objects_or_controls": [
+        "FP_Start",
+        "FP_Rig",
+        "2001–2720"
+      ],
+      "implemented_mapping_scope": "original_baseline_historical",
+      "current_v4_mapping_ids": [
+        "V4_CAMERAS"
+      ]
+    }
+  ],
+  "source_images": [
+    {
+      "id": "FM001",
+      "title": "巨树、树屋与田野全景（天空树主参考）",
+      "category": "sky_tree_home",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+      "source_image_url": "http://i0.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220559.jpg",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文图集第4幅，图注“宫崎骏式的绝美画面”",
+      "source_caption": "宫崎骏式的绝美画面",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "新浪娱乐2015-01-06的电影3定档报道配图；正文明确作品是上海淘米动画出品的《摩尔庄园3魔幻列车大冒险》，本图对应第4幅电影画面。",
+      "width": 550,
+      "height": 327,
+      "format": "JPEG",
+      "bytes": 31783,
+      "sha256": "c7a055f3b1b7974b3823fdaa5fb5ec7b62d5eaea70072cda0a9a07ed20b0cf93",
+      "filename": "FM001.jpg",
+      "package_path": "images/03_film_stills/FM001.jpg",
+      "original": "/assets/animation_only/FM001.jpg",
+      "preview": "/assets/animation_only/FM001.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM001.jpg",
+      "modeling_use": "整体树冠轮廓、树干与树屋群的体量关系、基部地形、环形道路与周边农田尺度层次。",
+      "limitations": "原图仅550×327；可用于构图与体块，不能据此读取精细纹理或绝对尺寸。报道没有为此图单独写出树名，“天空树主参考”是本包的用途标签。；正片时间码未核实，不提供推测定位；原始可得尺寸为550×327，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "A15",
+      "title": "天空树正面：树干树皮、蓝门、三级台阶、白栅栏、草灌；人物遮挡右侧",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/09fa513d269759ee3d6d580dbfa154166d224e4a71f9",
+      "source_video_url": "",
+      "source_album_label": "摩乐乐剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“摩乐乐剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1600,
+      "height": 1000,
+      "format": "PNG",
+      "bytes": 1547705,
+      "sha256": "70179b551d649dfb69b0e0912064e947cd0fd5429f7966ff6a225ec8d463847e",
+      "filename": "A15.png",
+      "package_path": "images/01_animation_stills/A15.png",
+      "original": "/assets/animation_only/A15.png",
+      "preview": "/assets/animation_only/A15.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A15.png",
+      "modeling_use": "树干分叉与树根、蓝门、台阶、围栏、灌木和道路的相互位置",
+      "limitations": "角色遮挡右侧；树冠顶部、背面和左右完整侧面缺失；与 A18 的门窗、瓦篷和围栏设计不同；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A18",
+      "title": "天空树入口夜景：蓝色拱门、瓦顶、台阶、树干",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/8c1001e93901213fb80e2c0359bd21d12f2eb8383fe0",
+      "source_video_url": "",
+      "source_album_label": "对父母的思念剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“对父母的思念剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1448,
+      "height": 884,
+      "format": "PNG",
+      "bytes": 1330406,
+      "sha256": "ee968d22bd0237a387eefe1bad803c3ced98462ffa0fbc3a2f420a8e8a3419f1",
+      "filename": "A18.png",
+      "package_path": "images/01_animation_stills/A18.png",
+      "original": "/assets/animation_only/A18.png",
+      "preview": "/assets/animation_only/A18.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A18.png",
+      "modeling_use": "门窗、瓦篷、台阶、尖桩围栏与树干的连接",
+      "limitations": "人物遮挡右侧；缺少完整树冠；入口设计与 A15 不同，具体季或制作版本未逐帧匹配；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A16",
+      "title": "树屋客厅俯视：沙发窗户、矮柜、木地板、厨房拱门；人物遮挡中心",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/908fa0ec08fa513d26975218303742fbb2fb421673f9",
+      "source_video_url": "",
+      "source_album_label": "摩乐乐剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“摩乐乐剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1600,
+      "height": 1000,
+      "format": "PNG",
+      "bytes": 2014887,
+      "sha256": "444e24db8fdd1eeb1a6b2205e660d4a2eafde77d88fed51bb9324561ffb5ede4",
+      "filename": "A16.png",
+      "package_path": "images/01_animation_stills/A16.png",
+      "original": "/assets/animation_only/A16.png",
+      "preview": "/assets/animation_only/A16.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A16.png",
+      "modeling_use": "沙发、窗户、矮柜、木地板与拱形开口的位置关系",
+      "limitations": "人物遮挡中央，画外墙面和完整平面未显示；不可据此声称官方准确户型；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A19",
+      "title": "树屋客厅：蓝色拱门内侧、橙色沙发、木地板",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e9390174d0b5546cec54e737d139e0",
+      "source_video_url": "",
+      "source_album_label": "对父母的思念剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“对父母的思念剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1448,
+      "height": 881,
+      "format": "PNG",
+      "bytes": 1293901,
+      "sha256": "fcdb16eb7af6db9f96e776dfe081826b225ff0d447ec1eb1dcf9266f3ef22bcf",
+      "filename": "A19.png",
+      "package_path": "images/01_animation_stills/A19.png",
+      "original": "/assets/animation_only/A19.png",
+      "preview": "/assets/animation_only/A19.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A19.png",
+      "modeling_use": "门内侧、窗格、沙发、踢脚及墙面小装饰的位置关系",
+      "limitations": "多人遮挡室内中心，侧墙与房间整体边界不完整；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A20",
+      "title": "树屋室内：窗帘、木横梁与台面",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf47b42c6b561094b36adaf2ce0",
+      "source_video_url": "",
+      "source_album_label": "对父母的思念剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“对父母的思念剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1448,
+      "height": 869,
+      "format": "PNG",
+      "bytes": 1172301,
+      "sha256": "be9a661c7c7eed9793a0f8b7a772990d3ddd1fe81628792e72629d6b889e129b",
+      "filename": "A20.png",
+      "package_path": "images/01_animation_stills/A20.png",
+      "original": "/assets/animation_only/A20.png",
+      "preview": "/assets/animation_only/A20.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A20.png",
+      "modeling_use": "窗帘杆与窗形、木横梁、前景台面厚度",
+      "limitations": "人物遮挡大部分中部；吊挂物仅露出绳线，不能确认吊灯完整形状；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A21",
+      "title": "餐桌与绿白格墙裙、墙上木搁板",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1001e96dee2c65af0e7bec55e73ae0",
+      "source_video_url": "",
+      "source_album_label": "对父母的思念剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“对父母的思念剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1448,
+      "height": 868,
+      "format": "PNG",
+      "bytes": 1303066,
+      "sha256": "20478a94a89b4d869760926a11cea5ae6a089036deac695184a6e106e5eee905",
+      "filename": "A21.png",
+      "package_path": "images/01_animation_stills/A21.png",
+      "original": "/assets/animation_only/A21.png",
+      "preview": "/assets/animation_only/A21.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A21.png",
+      "modeling_use": "餐桌边缘、墙裙方格及木搁板",
+      "limitations": "人物遮挡中央，桌面整体和另一侧墙面未显示；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A22",
+      "title": "庄园雪夜街道：二层商铺、弯曲积雪屋顶",
+      "category": "庄园/雪夜街道",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/7dd98d1001e93901213feee176b643e736d12e2e38e0",
+      "source_video_url": "",
+      "source_album_label": "对父母的思念剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“对父母的思念剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1448,
+      "height": 866,
+      "format": "PNG",
+      "bytes": 1427192,
+      "sha256": "e4e42de6cc1cabefe9b1e50f8f184ba12eb9cdbe0ae53c887e6e4009c682d629",
+      "filename": "A22.png",
+      "package_path": "images/01_animation_stills/A22.png",
+      "original": "/assets/animation_only/A22.png",
+      "preview": "/assets/animation_only/A22.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A22.png",
+      "modeling_use": "二层商铺立面、阳台栏杆、屋顶曲线、檐篷及积雪层",
+      "limitations": "人物遮挡左侧街道；建筑背面、侧面及街道总平面缺失；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A02",
+      "title": "客厅电视柜、相框、木地板",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/0e2442a7d933c895d14369a5dc4964f082025bafaae1",
+      "source_video_url": "",
+      "source_album_label": "摩乐乐剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“摩乐乐剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1280,
+      "height": 800,
+      "format": "PNG",
+      "bytes": 1032511,
+      "sha256": "4a1e187b5c09dd66b89b032c592759481d19291cec1dcbfb8aca8b93566ab2a2",
+      "filename": "A02.png",
+      "package_path": "images/01_animation_stills/A02.png",
+      "original": "/assets/animation_only/A02.png",
+      "preview": "/assets/animation_only/A02.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A02.png",
+      "modeling_use": "电视机与电视柜体块、相框布置、地板方向",
+      "limitations": "人物遮挡柜体左侧，房间侧墙与背面未显示；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A06",
+      "title": "树屋室内，木纹墙壁、门框、桌板",
+      "category": "sky_tree_home",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7ca7bcb11b0ff45a9096b63f72403f9",
+      "source_video_url": "",
+      "source_album_label": "摩乐乐剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“摩乐乐剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1536,
+      "height": 864,
+      "format": "PNG",
+      "bytes": 1288891,
+      "sha256": "9190e8d7e7fd7b7a76ce78b3b1e577bfd0d8249483e36fd5b828fed15b3485a9",
+      "filename": "A06.png",
+      "package_path": "images/01_animation_stills/A06.png",
+      "original": "/assets/animation_only/A06.png",
+      "preview": "/assets/animation_only/A06.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A06.png",
+      "modeling_use": "木纹走向、墙面弧度表现、柱梁和地板连接",
+      "limitations": "人物遮挡中心，不能单独推断房间宽深；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A07",
+      "title": "夜间树林，摩乐乐与菩提",
+      "category": "自然环境/夜间树林",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46eee9b3537c63f6246a6002f9",
+      "source_video_url": "",
+      "source_album_label": "摩乐乐剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“摩乐乐剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 2048,
+      "height": 1152,
+      "format": "PNG",
+      "bytes": 2039028,
+      "sha256": "374a7f220e198b7bfcc683f52a85ccb44fd6834f379e248b45c075e2f2be2511",
+      "filename": "A07.png",
+      "package_path": "images/01_animation_stills/A07.png",
+      "original": "/assets/animation_only/A07.png",
+      "preview": "/assets/animation_only/A07.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A07.png",
+      "modeling_use": "林木体块、前后层次、树冠轮廓与夜景色彩",
+      "limitations": "人物遮挡前景，地面和树顶没有完整呈现；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "A08",
+      "title": "户外球场与球网、草坡及天空",
+      "category": "庄园/球场",
+      "work": "《摩尔庄园》电视动画（具体季集未核实）",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "tv_animation",
+      "source_kind": "existing",
+      "source_page_url": "https://bkso.baidu.com/item/%E6%91%A9%E4%B9%90%E4%B9%90/8093929?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca613d071ce51fbe096a637cf9",
+      "source_video_url": "",
+      "source_album_label": "摩乐乐剧照",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电视动画剧照图册，具体集数未逐帧匹配",
+      "provenance_evidence": "来源页明确将此图列在“摩乐乐剧照”图册；画面为动画镜头，无游戏界面、鼠标或玩法控件。图册页面同时涵盖游戏角色资料，故只采用其明确标注剧照的图片，不以页面角色名称推定来源。",
+      "width": 1536,
+      "height": 864,
+      "format": "PNG",
+      "bytes": 1479897,
+      "sha256": "3980126c609e6a394d1d8dbea08c1adf40594804cdb6fafd13be61f957c8ed52",
+      "filename": "A08.png",
+      "package_path": "images/01_animation_stills/A08.png",
+      "original": "/assets/animation_only/A08.png",
+      "preview": "/assets/animation_only/A08.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/A08.png",
+      "modeling_use": "球网弯曲形态、场地线、围边和草坡",
+      "limitations": "运动类型未核实，人物与球网遮挡后景，缺少场地完整边界；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM002",
+      "title": "蓝绿色枝叶、粗枝与树干近景",
+      "category": "sky_tree",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2fc14c653b1b30e924b899f38c",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“魔幻列车大冒险 海报”混合图册第10幅（该幅实际为无海报版式的场景画面）",
+      "source_caption": "魔幻列车大冒险 海报",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "电影3专属词条图册中的场景画面，经视觉核验为影片角色处于树冠枝干之间的镜头；没有游戏界面或海报排版。图册标题将海报和场景图混收，已按单图筛选。",
+      "width": 673,
+      "height": 362,
+      "format": "JPEG",
+      "bytes": 132937,
+      "sha256": "de5440d8ce7b3cdbba970746de2751a32eb64e1acc19d90e690a303cf999841c",
+      "filename": "FM002.jpg",
+      "package_path": "images/03_film_stills/FM002.jpg",
+      "original": "/assets/animation_only/FM002.jpg",
+      "preview": "/assets/animation_only/FM002.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM002.jpg",
+      "modeling_use": "粗枝截面、树干弯曲、叶簇密度、冷暖阴影与枝干遮挡关系。",
+      "limitations": "图册未给该帧时间码或具体树名；不能仅凭此图断定与FM001为同一棵树。角色遮挡中央部分枝干。；正片时间码未核实，不提供推测定位；原始可得尺寸为673×362，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM003",
+      "title": "金色森林与林间列车远景",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/7af40ad162d9f2d382fc5cdcadec8a136327cc10",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条混合图册第9幅；同构图亦见新浪2015-01-06报道第2幅，图注“绝美画面”",
+      "source_caption": "魔幻列车大冒险 海报",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "百度电影3词条保存673×362版本；与新浪电影3定档报道第2幅森林画面逐图视觉比对一致，电影出处得到新闻报道交叉确认。",
+      "width": 673,
+      "height": 362,
+      "format": "JPEG",
+      "bytes": 104209,
+      "sha256": "fb7c24536fe40d044f29918af547920bfe5c1a4848dacab348c890c8e81828cc",
+      "filename": "FM003.jpg",
+      "package_path": "images/03_film_stills/FM003.jpg",
+      "original": "/assets/animation_only/FM003.jpg",
+      "preview": "/assets/animation_only/FM003.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM003.jpg",
+      "modeling_use": "大树前中后景层次、林间空地、远景列车相对尺度、树干排布与夕照体积感。",
+      "limitations": "列车在画面中很小，只适合定位与粗略比例；树木被画面边缘裁切；没有精确尺寸。；正片时间码未核实，不提供推测定位；原始可得尺寸为673×362，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM004",
+      "title": "月夜田野、村路与远山全景",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+      "source_image_url": "http://i3.sinaimg.cn/ent/2015/0106/U7562P28DT20150106220558.jpg",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文图集第3幅，图注“绝美画面”",
+      "source_caption": "绝美画面",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "新浪娱乐电影3定档报道正文图集第3幅；作品归属由文章标题与正文确认。",
+      "width": 550,
+      "height": 275,
+      "format": "JPEG",
+      "bytes": 15921,
+      "sha256": "042ab086476cda5105e65436b2ca042d744c9ff195304a65f2b5d53648de1bfb",
+      "filename": "FM004.jpg",
+      "package_path": "images/03_film_stills/FM004.jpg",
+      "original": "/assets/animation_only/FM004.jpg",
+      "preview": "/assets/animation_only/FM004.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM004.jpg",
+      "modeling_use": "农田分区、曲线路径、丘陵起伏、远山层次和月夜环境色。",
+      "limitations": "原图550×275；适合地形轮廓与灯光配色，无法提供建筑细节。；正片时间码未核实，不提供推测定位；原始可得尺寸为550×275，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM005",
+      "title": "蝴蝶花谷与圆丘地形",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+      "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647420_980x1200_281.jpg",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文8幅图集第1幅",
+      "source_caption": "《摩尔庄园3》主题曲受热捧 精彩花絮引猜想（电影报道配图）",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "温州网转载腾讯娱乐2015-01-19电影3主题曲MV报道；配图来自该电影宣传内容，正文明确列出蝴蝶谷等电影景观。",
+      "width": 640,
+      "height": 345,
+      "format": "JPEG",
+      "bytes": 60750,
+      "sha256": "d606737c3cb6482637499f1a3c65e3b5d8d135f2e12ca2419363ce10527a91e1",
+      "filename": "FM005.jpg",
+      "package_path": "images/03_film_stills/FM005.jpg",
+      "original": "/assets/animation_only/FM005.jpg",
+      "preview": "/assets/animation_only/FM005.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM005.jpg",
+      "modeling_use": "圆丘轮廓、洞口造型、花海铺陈、谷地前中后景与夕照配色。",
+      "limitations": "640×345的宣传图；小型植被与蝴蝶仅作视觉密度参考，没有可还原的逐物件坐标。；正片时间码未核实，不提供推测定位；原始可得尺寸为640×345，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM006",
+      "title": "彩虹瀑布与高处行驶的列车",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+      "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647421_980x1200_281.png",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文8幅图集第2幅",
+      "source_caption": "《摩尔庄园3》主题曲受热捧 精彩花絮引猜想（电影报道配图）",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "温州网转载腾讯娱乐电影3主题曲MV报道第2幅；正文明确描述电影中的彩虹瀑布。",
+      "width": 640,
+      "height": 345,
+      "format": "PNG",
+      "bytes": 330518,
+      "sha256": "6cbb4aa6be07d074bdd99a37becddbddb3886d962dbd7a7310c45338bd9d70fa",
+      "filename": "FM006.png",
+      "package_path": "images/03_film_stills/FM006.png",
+      "original": "/assets/animation_only/FM006.png",
+      "preview": "/assets/animation_only/FM006.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM006.png",
+      "modeling_use": "瀑布落差、彩虹弧形、两岸植被与巨石、列车和环境的体量关系。",
+      "limitations": "列车过小且部分细节受彩虹遮挡；图像表现具有动画夸张，不能据此推算真实结构力学。；正片时间码未核实，不提供推测定位；原始可得尺寸为640×345，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM007",
+      "title": "森林河流鸟瞰与金色阶梯建筑",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+      "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647422_980x1200_281.png",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文8幅图集第3幅",
+      "source_caption": "《摩尔庄园3》主题曲受热捧 精彩花絮引猜想（电影报道配图）",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "温州网转载腾讯娱乐电影3主题曲MV报道第3幅，来自明确以该动画电影为主题的连续宣传图集。",
+      "width": 640,
+      "height": 345,
+      "format": "PNG",
+      "bytes": 381752,
+      "sha256": "dd16636dc40ea1526ba53558831ed71cb12699a589a83ead0a5f0b2fc801ad7a",
+      "filename": "FM007.png",
+      "package_path": "images/03_film_stills/FM007.png",
+      "original": "/assets/animation_only/FM007.png",
+      "preview": "/assets/animation_only/FM007.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM007.png",
+      "modeling_use": "河网弯曲走势、密林覆盖、林中建筑的相对高度、区域性场景布局。",
+      "limitations": "建筑距离远，外轮廓可参考，内部空间与细部不可确定；未见原文给出场景专名。；正片时间码未核实，不提供推测定位；原始可得尺寸为640×345，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM008",
+      "title": "月光湖面与丘陵远景",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+      "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647423_980x1200_281.jpg",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文8幅图集第4幅",
+      "source_caption": "《摩尔庄园3》主题曲受热捧 精彩花絮引猜想（电影报道配图）",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "温州网转载腾讯娱乐电影3主题曲MV报道第4幅；正文明确描述电影里的幽静湖面。",
+      "width": 640,
+      "height": 360,
+      "format": "JPEG",
+      "bytes": 41345,
+      "sha256": "e1d62abf7d60cd4b36708e2e0450b2d14156aeedf3ccfc1c21b5bc8ab2bb626c",
+      "filename": "FM008.jpg",
+      "package_path": "images/03_film_stills/FM008.jpg",
+      "original": "/assets/animation_only/FM008.jpg",
+      "preview": "/assets/animation_only/FM008.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM008.jpg",
+      "modeling_use": "湖岸线、半岛与远山叠层、月光反射方向、夜景色彩与水面质感。",
+      "limitations": "单一远景视角，没有岸线背面或真实尺寸；图中水面细节不宜直接当无缝贴图。；正片时间码未核实，不提供推测定位；原始可得尺寸为640×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM009",
+      "title": "风暴天空下的农田、房屋与树木",
+      "category": "landscape",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://news.66wz.com/system/2015/01/19/104335073.shtml",
+      "source_image_url": "https://img1.gtimg.com/11/1164/116474/11647426_980x1200_281.jpg",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "正文8幅图集第7幅",
+      "source_caption": "《摩尔庄园3》主题曲受热捧 精彩花絮引猜想（电影报道配图）",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "温州网转载腾讯娱乐电影3主题曲MV报道第7幅，经视觉检查含电影中的房屋、田野、巨树与旋涡云天。",
+      "width": 640,
+      "height": 360,
+      "format": "JPEG",
+      "bytes": 41884,
+      "sha256": "b6cd5c473d733b665dcdc986195508c1e2074f577481874ae6ed16c2cdd46dbe",
+      "filename": "FM009.jpg",
+      "package_path": "images/03_film_stills/FM009.jpg",
+      "original": "/assets/animation_only/FM009.jpg",
+      "preview": "/assets/animation_only/FM009.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM009.jpg",
+      "modeling_use": "农舍体块、树木与田野分布、地平线层次；可与晴天图比较场景在极端天气下的氛围。",
+      "limitations": "天空是叙事特效，不能代表常态天气；部分环境被暗部和飞散物遮挡；没有单图场景名称。；正片时间码未核实，不提供推测定位；原始可得尺寸为640×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM010",
+      "title": "暖色木质房间、床铺与墙面陈设",
+      "category": "interior",
+      "work": "摩尔庄园3：魔幻列车大冒险",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园大电影3：魔幻列车大冒险/13006338?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/4e4a20a4462309f77beed521760e0cf3d7cad604",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“魔幻列车大冒险 海报”混合图册第11幅（该幅实际为场景画面）",
+      "source_caption": "魔幻列车大冒险 海报",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "电影3专属词条图册中的连续场景图，经视觉核验为室内镜头，无游戏界面或海报版式。图册混收海报与剧中画面，已逐图筛选。",
+      "width": 673,
+      "height": 362,
+      "format": "JPEG",
+      "bytes": 84496,
+      "sha256": "29eb3a715b3a05f1cfbc1bb51c6a75107978d7b5aa00c71a8bd82800f08c47ce",
+      "filename": "FM010.jpg",
+      "package_path": "images/03_film_stills/FM010.jpg",
+      "original": "/assets/animation_only/FM010.jpg",
+      "preview": "/assets/animation_only/FM010.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM010.jpg",
+      "modeling_use": "床铺和墙面的空间关系、木质墙面色彩、相框与烛台陈设、近景照明。",
+      "limitations": "人物遮挡画面中心和部分床面；缺少房间全景、另一侧墙体与可测尺寸；图册没有时间码。；正片时间码未核实，不提供推测定位；原始可得尺寸为673×362，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM011",
+      "title": "夜间庆典广场鸟瞰",
+      "category": "town",
+      "work": "摩尔庄园：冰世纪",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园：冰世纪/19395848?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a86c1ae7c8cb134954082376fa",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“影片剧照”图册第3幅（共6幅）",
+      "source_caption": "影片剧照",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "《摩尔庄园：冰世纪》电影专属词条的“影片剧照”图册第3幅；视觉为连续环境全景，非游戏画面。",
+      "width": 600,
+      "height": 450,
+      "format": "JPEG",
+      "bytes": 403923,
+      "sha256": "1cd4021720d934083641355168727cd891e9cd408e3fae7b3565a123874a5ce4",
+      "filename": "FM011.jpg",
+      "package_path": "images/03_film_stills/FM011.jpg",
+      "original": "/assets/animation_only/FM011.jpg",
+      "preview": "/assets/animation_only/FM011.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM011.jpg",
+      "modeling_use": "环形广场布局、周围房屋排布、舞台位置、上层桥梁与夜间灯光层次。",
+      "limitations": "600×450，广场内细部拥挤；原图带影片标识和发布方水印，均原样保留；无法建立统一实测比例。；正片时间码未核实，不提供推测定位；原始可得尺寸为600×450，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM012",
+      "title": "冰封街道与沿街店铺",
+      "category": "town",
+      "work": "摩尔庄园：冰世纪",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园：冰世纪/19395848?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/bd315c6034a85edfbe74a16a49540923dc5475fa",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“影片剧照”图册第4幅（共6幅）",
+      "source_caption": "影片剧照",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "《摩尔庄园：冰世纪》电影专属词条的“影片剧照”图册第4幅；环境透视、角色和影片图册归属均已核验。",
+      "width": 550,
+      "height": 308,
+      "format": "GIF",
+      "bytes": 128922,
+      "sha256": "114ec5cf108979d469a845ef49e648e15b890712fa38a8ed159b3a2d1ef84d6e",
+      "filename": "FM012.gif",
+      "package_path": "images/03_film_stills/FM012.gif",
+      "original": "/assets/animation_only/FM012.gif",
+      "preview": "/assets/animation_only/FM012.gif",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM012.gif",
+      "modeling_use": "街道宽高比、木石墙面、店铺招牌、屋檐冰柱、门窗尺度与消失点。",
+      "limitations": "原始文件为单帧GIF，550×308；保持原格式和原像素。只有一个街道方向，没有建筑背立面或侧立面。；正片时间码未核实，不提供推测定位；原始可得尺寸为550×308，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM013",
+      "title": "双圆塔建筑、前庭与纪念雕像",
+      "category": "town",
+      "work": "摩尔庄园：冰世纪",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园：冰世纪/19395848?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/5d6034a85edf8db1ffd6232d0923dd54574e74fa",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“影片剧照”图册第5幅（共6幅）",
+      "source_caption": "影片剧照",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "《摩尔庄园：冰世纪》电影专属词条的“影片剧照”图册第5幅；配图含影片标识，环境明确属于电影。",
+      "width": 600,
+      "height": 324,
+      "format": "JPEG",
+      "bytes": 243361,
+      "sha256": "93b694ffccc69a20b862b247c977d44fa0155c266de431ffca714a3aaf996d96",
+      "filename": "FM013.jpg",
+      "package_path": "images/03_film_stills/FM013.jpg",
+      "original": "/assets/animation_only/FM013.jpg",
+      "preview": "/assets/animation_only/FM013.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM013.jpg",
+      "modeling_use": "双圆塔、红瓦屋顶、立面窗洞节奏、前庭铺地、雕像基座与植被位置。",
+      "limitations": "部分底部空间被角色和前景构件遮挡；原图含水印；视角不足以确定建筑进深。；正片时间码未核实，不提供推测定位；原始可得尺寸为600×324，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM014",
+      "title": "夕照中的城镇屋顶与塔楼",
+      "category": "town",
+      "work": "摩尔庄园：冰世纪",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园：冰世纪/19395848?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/6a600c338744ebf8fb993b76d9f9d72a6159a78b",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“影片剧照”图册第6幅（共6幅）",
+      "source_caption": "影片剧照",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "《摩尔庄园：冰世纪》电影专属词条的“影片剧照”图册第6幅，显示城镇建筑连续环境。",
+      "width": 500,
+      "height": 302,
+      "format": "JPEG",
+      "bytes": 24975,
+      "sha256": "c9707d76d770adf2bb99b973c910b42bfc0434311613ef22101ca74256574e86",
+      "filename": "FM014.jpg",
+      "package_path": "images/03_film_stills/FM014.jpg",
+      "original": "/assets/animation_only/FM014.jpg",
+      "preview": "/assets/animation_only/FM014.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM014.jpg",
+      "modeling_use": "尖顶和曲面屋顶造型、塔楼层次、街区建筑高差、夕照色调。",
+      "limitations": "500×302，原图含黑边和淘米水印；不裁切、不去水印。画面缺少地面，不能据此还原完整街道布局。；正片时间码未核实，不提供推测定位；原始可得尺寸为500×302，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM015",
+      "title": "海岸断崖与落日海面",
+      "category": "landscape",
+      "work": "摩尔庄园Ⅱ：海妖宝藏",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园Ⅱ：海妖宝藏/19395088?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/11385343fbf2b211d86fa22bcd8065380cd78e15",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“剧照”图册第2幅（共12幅）",
+      "source_caption": "剧照",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "《摩尔庄园Ⅱ：海妖宝藏》电影专属词条的“剧照”图册第2幅；原图左下保留对应电影标识。",
+      "width": 1000,
+      "height": 425,
+      "format": "JPEG",
+      "bytes": 53972,
+      "sha256": "31de81ba6b17994b132f003d65eeb3f3aa05be75f666820e6e1f8bafe76a1dff",
+      "filename": "FM015.jpg",
+      "package_path": "images/03_film_stills/FM015.jpg",
+      "original": "/assets/animation_only/FM015.jpg",
+      "preview": "/assets/animation_only/FM015.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM015.jpg",
+      "modeling_use": "海岸悬崖剖面、孤立岩峰、海平线与近远景尺度、落日云层。",
+      "limitations": "宽画幅1000×425；断崖底部被画面裁切；小角色提供相对尺度但不构成真实测量。；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "FM016",
+      "title": "碧海、尖峰岩岛与远景地貌",
+      "category": "landscape",
+      "work": "摩尔庄园Ⅱ：海妖宝藏",
+      "episode": "",
+      "section": "",
+      "timestamp": "",
+      "timestamp_seconds": null,
+      "media_type": "animated_film",
+      "source_kind": "film",
+      "source_page_url": "https://bkso.baidu.com/item/摩尔庄园Ⅱ：海妖宝藏/19395088?fromModule=lemma_inlink",
+      "source_image_url": "https://bkimg.cdn.bcebos.com/pic/242dd42a2834349b387349e0ceea15ce36d3be59",
+      "source_video_url": "",
+      "source_album_label": "",
+      "source_position": "电影词条“剧照”图册第5幅（共12幅）",
+      "source_caption": "剧照",
+      "source_sample_aspect_ratio": "",
+      "frame_index": null,
+      "timestamp_method": "",
+      "provenance": "B｜电影报道/剧照图册，已核对页面归属与画面",
+      "provenance_evidence": "《摩尔庄园Ⅱ：海妖宝藏》电影专属词条的“剧照”图册第5幅；左下电影标识与词条作品一致。",
+      "width": 1000,
+      "height": 425,
+      "format": "JPEG",
+      "bytes": 72776,
+      "sha256": "4c4958b3dfd4d15a60e5a04df176d81627aa7ddd5c7a3f738a032f99cec8ac06",
+      "filename": "FM016.jpg",
+      "package_path": "images/03_film_stills/FM016.jpg",
+      "original": "/assets/animation_only/FM016.jpg",
+      "preview": "/assets/animation_only/FM016.jpg",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/FM016.jpg",
+      "modeling_use": "尖峰岩岛形状、海面明暗分区、雾化远景和地貌比例；可作海洋场景补充。",
+      "limitations": "前景飞行生物和角色遮挡较多，仅将未遮挡的岩岛、水面用于环境参考；不能推断岛屿背面。；正片时间码未核实，不提供推测定位",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV001",
+      "title": "树屋与院落远景",
+      "category": "sky_tree",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "00:06.00",
+      "timestamp_seconds": 6.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 150,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 234934,
+      "sha256": "5656ee7851dab89d7321126e1c8909be37e117b519815415ad548028b87c9d2a",
+      "filename": "TV001.png",
+      "package_path": "images/02_verified_tv_frames/TV001.png",
+      "original": "/assets/animation_only/TV001.png",
+      "preview": "/assets/animation_only/TV001.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV001.png",
+      "modeling_use": "树冠、树干、门前台阶、曲线路径与院落的空间关系",
+      "limitations": "正片建立镜头；树体细节较小，右侧另有巨大树干进入画面。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV002",
+      "title": "树屋门口正面",
+      "category": "sky_tree",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "00:08.00",
+      "timestamp_seconds": 8.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 200,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 266669,
+      "sha256": "d77c6d6685545dda32a1c704e9703d8178bfa061fce8414ec7491fe9af6470e7",
+      "filename": "TV002.png",
+      "package_path": "images/02_verified_tv_frames/TV002.png",
+      "original": "/assets/animation_only/TV002.png",
+      "preview": "/assets/animation_only/TV002.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV002.png",
+      "modeling_use": "木门轮廓、门上饰物、台阶、围栏和植被",
+      "limitations": "角色遮挡门右侧一小部分；应与同集TV001配对使用。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV003",
+      "title": "树屋前院俯视",
+      "category": "sky_tree",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "00:41.00",
+      "timestamp_seconds": 41.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 1025,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 172841,
+      "sha256": "1a1d4e17a8879c0053ff131bbabf12739963b6a58615c77665ade1c1c7bbfbbf",
+      "filename": "TV003.png",
+      "package_path": "images/02_verified_tv_frames/TV003.png",
+      "original": "/assets/animation_only/TV003.png",
+      "preview": "/assets/animation_only/TV003.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV003.png",
+      "modeling_use": "围栏弧线、院落边界、踏步和地面尺度关系",
+      "limitations": "高角度镜头；树冠不在此图中。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV004",
+      "title": "片尾天空树完整轮廓",
+      "category": "sky_tree_home",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "片尾",
+      "timestamp": "10:06.50",
+      "timestamp_seconds": 606.5,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 15150,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 264361,
+      "sha256": "48e12325ae1a895e0ba5a0e6017882ae523d26f9b267223b4fe959c2547e7190",
+      "filename": "TV004.png",
+      "package_path": "images/02_verified_tv_frames/TV004.png",
+      "original": "/assets/animation_only/TV004.png",
+      "preview": "/assets/animation_only/TV004.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV004.png",
+      "modeling_use": "蓝色树冠、主干、枝桠与整体剪影",
+      "limitations": "片尾的装饰性画风，底部有演职员字幕；与正片造型分开建参考组。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV005",
+      "title": "树屋巨型树干与入口远景",
+      "category": "sky_tree",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "01:13.00",
+      "timestamp_seconds": 73.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 1825,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 193070,
+      "sha256": "f5edb146c77b98aef8b70634787ea72e84b9c0567d32d33a057327f945142068",
+      "filename": "TV005.png",
+      "package_path": "images/02_verified_tv_frames/TV005.png",
+      "original": "/assets/animation_only/TV005.png",
+      "preview": "/assets/animation_only/TV005.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV005.png",
+      "modeling_use": "树干表面大块树皮、顶部草沿、入口与围栏",
+      "limitations": "此集外观与菩提大伯的一天不同，不应自动拼成同一建模正侧视图。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV006",
+      "title": "树屋木门及半圆窗近景",
+      "category": "sky_tree",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "01:18.00",
+      "timestamp_seconds": 78.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 1950,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 169080,
+      "sha256": "0de4a56834c98da2ad1e0432a0af72be7c646d3b76b96186a6e2714ac69647d5",
+      "filename": "TV006.png",
+      "package_path": "images/02_verified_tv_frames/TV006.png",
+      "original": "/assets/animation_only/TV006.png",
+      "preview": "/assets/animation_only/TV006.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV006.png",
+      "modeling_use": "弧形门框、木板门、窗格与边缘构造",
+      "limitations": "近景有透视倾斜；不提供真实尺寸。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV007",
+      "title": "树屋客厅沙发与置物架正面",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "01:24.00",
+      "timestamp_seconds": 84.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 2100,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 160476,
+      "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e",
+      "filename": "TV007.png",
+      "package_path": "images/02_verified_tv_frames/TV007.png",
+      "original": "/assets/animation_only/TV007.png",
+      "preview": "/assets/animation_only/TV007.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV007.png",
+      "modeling_use": "沙发体块、书架、边桌、墙板、地板接缝",
+      "limitations": "正片空景信息较完整；底部和顶部黑边保留。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV008",
+      "title": "树屋客厅俯视全景",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "01:34.00",
+      "timestamp_seconds": 94.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 2350,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 205214,
+      "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7",
+      "filename": "TV008.png",
+      "package_path": "images/02_verified_tv_frames/TV008.png",
+      "original": "/assets/animation_only/TV008.png",
+      "preview": "/assets/animation_only/TV008.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV008.png",
+      "modeling_use": "沙发、中央桌、椅子、入口和地面的相对布局",
+      "limitations": "人物出现在画面中央；该图可与TV007交叉观察家具位置。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV009",
+      "title": "树屋客厅书桌与墙面正面",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "01:39.00",
+      "timestamp_seconds": 99.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 2475,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 180048,
+      "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed",
+      "filename": "TV009.png",
+      "package_path": "images/02_verified_tv_frames/TV009.png",
+      "original": "/assets/animation_only/TV009.png",
+      "preview": "/assets/animation_only/TV009.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV009.png",
+      "modeling_use": "木桌、墙上相框、吊饰、黑板/墙面区域",
+      "limitations": "部分道具进入前景，保留原画面。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV010",
+      "title": "树屋室内广角与黑板墙",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "00:49.00",
+      "timestamp_seconds": 49.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 1225,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 291619,
+      "sha256": "7c0c293d9f160a9e3285f805310fe05b5aa684f8a39b853417537475f9394ad5",
+      "filename": "TV010.png",
+      "package_path": "images/02_verified_tv_frames/TV010.png",
+      "original": "/assets/animation_only/TV010.png",
+      "preview": "/assets/animation_only/TV010.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV010.png",
+      "modeling_use": "天花木构、吊饰、桌椅、黑板和沙发的空间关系",
+      "limitations": "带字幕和节目角标；不与不同制作画风的电影室内硬拼。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV011",
+      "title": "树屋置物柜与沙发侧向关系",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "02:55.00",
+      "timestamp_seconds": 175.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 4375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 204756,
+      "sha256": "c708e33c934866b7e3b8a2591ffaf2de1009428bc652c60db4c3c6da5b576525",
+      "filename": "TV011.png",
+      "package_path": "images/02_verified_tv_frames/TV011.png",
+      "original": "/assets/animation_only/TV011.png",
+      "preview": "/assets/animation_only/TV011.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV011.png",
+      "modeling_use": "柜体纵深、沙发侧面、地面砖缝与墙面转角",
+      "limitations": "角色占前景右侧；中央与左侧场景可读。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV012",
+      "title": "室内炉灶与茶壶局部",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "01:35.00",
+      "timestamp_seconds": 95.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 2375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 191684,
+      "sha256": "d9cb27fafe488011e2901e372dcab63282b52b584762955524bace178e259f2e",
+      "filename": "TV012.png",
+      "package_path": "images/02_verified_tv_frames/TV012.png",
+      "original": "/assets/animation_only/TV012.png",
+      "preview": "/assets/animation_only/TV012.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV012.png",
+      "modeling_use": "茶壶、炉火、台面局部造型",
+      "limitations": "仅为道具与炉灶局部，不构成完整厨房平面参考。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV013",
+      "title": "街道建筑拱门与窗户",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "02:55.00",
+      "timestamp_seconds": 175.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 4375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 187914,
+      "sha256": "1b3f499f9a86d2e5953b45fdf6c8283dd1786ed9ca76255d5b3b4dbb48072b75",
+      "filename": "TV013.png",
+      "package_path": "images/02_verified_tv_frames/TV013.png",
+      "original": "/assets/animation_only/TV013.png",
+      "preview": "/assets/animation_only/TV013.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV013.png",
+      "modeling_use": "门扇、拱门厚度、窗格及石墙立面",
+      "limitations": "角色遮挡画面右侧；主要参考左侧入口。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV014",
+      "title": "街角钟楼建筑与店铺",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "04:05.00",
+      "timestamp_seconds": 245.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 6125,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 223897,
+      "sha256": "5891def38050c730639f222bf381db958eafbe9c8dc8a63f2abd64e329112859",
+      "filename": "TV014.png",
+      "package_path": "images/02_verified_tv_frames/TV014.png",
+      "original": "/assets/animation_only/TV014.png",
+      "preview": "/assets/animation_only/TV014.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV014.png",
+      "modeling_use": "屋顶体块、钟面立面、街道转角和路缘",
+      "limitations": "角色尺寸小，建筑信息为主体。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV015",
+      "title": "街道商铺连续屋顶透视",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "04:25.00",
+      "timestamp_seconds": 265.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 6625,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 205071,
+      "sha256": "f63f26ab60c795d023e04a6e0d057e6674aceb7a3d4297987dacdb1eedec9f7e",
+      "filename": "TV015.png",
+      "package_path": "images/02_verified_tv_frames/TV015.png",
+      "original": "/assets/animation_only/TV015.png",
+      "preview": "/assets/animation_only/TV015.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV015.png",
+      "modeling_use": "连续店铺、斜屋顶、檐口、立面色彩",
+      "limitations": "人物在前景左侧，适合观察背景屋顶串联，不作为无障碍正视图。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV016",
+      "title": "阳光牧场石砌入口",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "05:35.02",
+      "timestamp_seconds": 335.02,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 8375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 190196,
+      "sha256": "d9287913a76382948923a4e2ac1c268ac332b5bc210e92fbab2d396f4e0f6c23",
+      "filename": "TV016.png",
+      "package_path": "images/02_verified_tv_frames/TV016.png",
+      "original": "/assets/animation_only/TV016.png",
+      "preview": "/assets/animation_only/TV016.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV016.png",
+      "modeling_use": "拱门厚度、砖石分块、弧形道路与两侧绿化",
+      "limitations": "画面有原播出台标和上下黑边。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV017",
+      "title": "林间弯曲小路俯视",
+      "category": "landscape",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "谁动了神奇笔",
+      "section": "正片",
+      "timestamp": "10:15.35",
+      "timestamp_seconds": 615.35,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/11/14/VIDE57V0FMQWjKlDK5G0WKrD131114.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 15375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 150249,
+      "sha256": "b1a52dd69fb0781260ff6f408f9f1b5b8d5535cbe00c64d6bf46a2bce3f1af98",
+      "filename": "TV017.png",
+      "package_path": "images/02_verified_tv_frames/TV017.png",
+      "original": "/assets/animation_only/TV017.png",
+      "preview": "/assets/animation_only/TV017.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV017.png",
+      "modeling_use": "路径走向、灌木层级、路边小石与草地",
+      "limitations": "角色在小路上；树冠背面形态无法由此图确定。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV018",
+      "title": "庄园主街纵深全景",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "04:15.00",
+      "timestamp_seconds": 255.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 6375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 299043,
+      "sha256": "510f480ccbf03c1955e138057bb1841994853dc95d05d3446ee79992364d0680",
+      "filename": "TV018.png",
+      "package_path": "images/02_verified_tv_frames/TV018.png",
+      "original": "/assets/animation_only/TV018.png",
+      "preview": "/assets/animation_only/TV018.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV018.png",
+      "modeling_use": "两侧建筑排列、路面透视、檐口与屋顶高度",
+      "limitations": "人物位于街道中部；保留字幕。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV019",
+      "title": "庄园弯曲街道与高屋顶",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "09:35.26",
+      "timestamp_seconds": 575.26,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 14375,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 320600,
+      "sha256": "fcdcdab1c4bffaa1df4a80aa2cf609673b7c695ee239312e552a263d3170ec7a",
+      "filename": "TV019.png",
+      "package_path": "images/02_verified_tv_frames/TV019.png",
+      "original": "/assets/animation_only/TV019.png",
+      "preview": "/assets/animation_only/TV019.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV019.png",
+      "modeling_use": "建筑高低、转角围合、屋顶层次与道路纵深",
+      "limitations": "前景人物局部遮挡；不提供官方尺度。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV020",
+      "title": "庄园大道与尖顶塔楼远景",
+      "category": "town",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "10:03.50",
+      "timestamp_seconds": 603.5,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 15075,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 249430,
+      "sha256": "a9eed418a0ebdeb3058ab597226a60081c6f55b11bdd79e30b33459ebb0c3d60",
+      "filename": "TV020.png",
+      "package_path": "images/02_verified_tv_frames/TV020.png",
+      "original": "/assets/animation_only/TV020.png",
+      "preview": "/assets/animation_only/TV020.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV020.png",
+      "modeling_use": "大道轴线、两侧房屋、尖顶塔楼、远处山形",
+      "limitations": "右下角节目角标保留，天空和山体完整可见。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV021",
+      "title": "石塔顶部俯视",
+      "category": "architecture",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "05:05.26",
+      "timestamp_seconds": 305.26,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 7625,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 181874,
+      "sha256": "12c564941d785e1184a13671e6b90cf429ae996a45d15171fb5bab5ea1de2139",
+      "filename": "TV021.png",
+      "package_path": "images/02_verified_tv_frames/TV021.png",
+      "original": "/assets/animation_only/TV021.png",
+      "preview": "/assets/animation_only/TV021.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV021.png",
+      "modeling_use": "圆塔截面、垛口节奏、墙体厚度和窗洞",
+      "limitations": "顶视透视，画面不是正交建筑图。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV022",
+      "title": "石塔内部走廊",
+      "category": "interior",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "菩提大伯的一天",
+      "section": "正片",
+      "timestamp": "05:14.26",
+      "timestamp_seconds": 314.26,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/03/29/VIDE838VEpXgB4m3lqUC1lWw130329.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 7850,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 164271,
+      "sha256": "174904ac868be4b842499368082a36c1216a62fab15bc53edb698aaf660f6bd8",
+      "filename": "TV022.png",
+      "package_path": "images/02_verified_tv_frames/TV022.png",
+      "original": "/assets/animation_only/TV022.png",
+      "preview": "/assets/animation_only/TV022.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV022.png",
+      "modeling_use": "墙面石块、顶棚砖缝、地面与走廊纵深",
+      "limitations": "人物位于末端，仍可辨认主要墙面/顶棚结构。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV023",
+      "title": "夜间城堡正面全景",
+      "category": "architecture",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "公主的宴会",
+      "section": "正片",
+      "timestamp": "00:06.00",
+      "timestamp_seconds": 6.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/04/02/VIDEWEyORR3AxwtT9G0z0hnk130402.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/04/02/VIDEWEyORR3AxwtT9G0z0hnk130402.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 150,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 233482,
+      "sha256": "061a5f74d6c43a06643abdb58078caa8dd48e58b4aa968945d392c1da13e5c5d",
+      "filename": "TV023.png",
+      "package_path": "images/02_verified_tv_frames/TV023.png",
+      "original": "/assets/animation_only/TV023.png",
+      "preview": "/assets/animation_only/TV023.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV023.png",
+      "modeling_use": "多塔屋顶、中央入口、台阶、前场与灯光",
+      "limitations": "庆典装饰覆盖部分立面；夜景色彩不代表白天材质。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV024",
+      "title": "城堡前庆典台阶纵深",
+      "category": "architecture",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "公主的宴会",
+      "section": "正片",
+      "timestamp": "03:05.00",
+      "timestamp_seconds": 185.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/04/02/VIDEWEyORR3AxwtT9G0z0hnk130402.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/04/02/VIDEWEyORR3AxwtT9G0z0hnk130402.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 4625,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 266230,
+      "sha256": "1cfa28e6a1d88bd2f56efae348401d1f2e01267753c99082ef8cef15eee35363",
+      "filename": "TV024.png",
+      "package_path": "images/02_verified_tv_frames/TV024.png",
+      "original": "/assets/animation_only/TV024.png",
+      "preview": "/assets/animation_only/TV024.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV024.png",
+      "modeling_use": "台阶、栏杆、圆形场地入口与观众边界",
+      "limitations": "夜间庆典布置；不能当作日常无装饰城堡平面。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    },
+    {
+      "id": "TV025",
+      "title": "城堡前圆形广场俯视",
+      "category": "architecture",
+      "work": "摩尔庄园（电视动画）",
+      "episode": "公主的宴会",
+      "section": "正片",
+      "timestamp": "03:25.00",
+      "timestamp_seconds": 205.0,
+      "media_type": "tv_animation",
+      "source_kind": "tv",
+      "source_page_url": "https://tv.cctv.com/2013/04/02/VIDEWEyORR3AxwtT9G0z0hnk130402.shtml",
+      "source_image_url": "",
+      "source_video_url": "https://tv.cctv.com/2013/04/02/VIDEWEyORR3AxwtT9G0z0hnk130402.shtml",
+      "source_album_label": "",
+      "source_position": "",
+      "source_caption": "",
+      "source_sample_aspect_ratio": "12:11",
+      "frame_index": 5125,
+      "timestamp_method": "视频25fps；首视频PTS为1.44秒、音频首PTS为1.40秒。时间码采用ffmpeg showinfo实际输出的首视频帧归零后相对pts_time，不包含TS绝对起始PTS；时间轴中存在转码间隙，因此不以帧数/帧率代替时间码；不同播放器首帧对齐可能有轻微差异。",
+      "provenance": "A｜央视动画播出取帧，可回到来源页与时间码",
+      "provenance_evidence": "从央视网该集公开、未加密的播出视频逐帧提取；标题卡与来源页集名相符，画面保留CCTV/CNTV台标及节目画面。",
+      "width": 480,
+      "height": 360,
+      "format": "PNG",
+      "bytes": 304170,
+      "sha256": "b14880e38ddd4929f1153687cde289f68b2ef77b566c5e2bdd2737bfe620713e",
+      "filename": "TV025.png",
+      "package_path": "images/02_verified_tv_frames/TV025.png",
+      "original": "/assets/animation_only/TV025.png",
+      "preview": "/assets/animation_only/TV025.png",
+      "hosted_url": "https://lele-sky-tree-report-20261120.ezekie7poop.chatgpt.site/assets/animation_only/TV025.png",
+      "modeling_use": "圆形广场边界、台阶连接、周围地面铺装",
+      "limitations": "人物密集但广场整体轮廓可见；保留字幕和台标。 央视现存文件为480×360标清源；没有AI放大、去水印、重绘或裁剪。；原始可得尺寸为480×360，仅作构图/形体参考，未放大",
+      "is_game_asset": false
+    }
+  ],
+  "special_light_research": {
+    "status": "依据剧情线索重建，具体灯光细节待原片核验。",
+    "secondary_story_url": "https://moegirl.uk/生命中的光",
+    "clip_candidates": [
+      {
+        "url": "https://www.bilibili.com/video/av30736549/",
+        "reason": "二手条目嵌入的插曲片段",
+        "access_result": "网页检索不可达；元数据接口HTTP 412；未取得帧"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1QQ4y1a7Ri/?p=7",
+        "reason": "公开检索得到的生命中的光音乐MV候选",
+        "access_result": "仅取得页面曲目描述，未取得原片帧"
+      }
+    ],
+    "frames_before": [],
+    "frames_progress": [],
+    "frames_after": [],
+    "timecode": null,
+    "unverified": [
+      "灯具外形",
+      "光色",
+      "数量",
+      "亮起顺序",
+      "发生时段",
+      "是否存在实体花朵",
+      "是否树形变化"
+    ]
+  },
+  "originals_viewed": [
+    "FM001",
+    "FM002",
+    "FM004",
+    "FM009",
+    "A15",
+    "A18",
+    "A16",
+    "A19",
+    "A20",
+    "A21",
+    "TV001",
+    "TV002",
+    "TV003",
+    "TV004",
+    "TV005",
+    "TV006"
+  ],
+  "all_images_seen_in_contact_sheet": true,
+  "excluded_from_core": {
+    "A15": "入口版本与A18不同；仅对照，不混当昼夜",
+    "TV001-TV003": "绿色小树屋与课堂院落；FM001巨树对应关系未证实",
+    "TV005-TV006": "黄色卷曲门楣入口独立版本，不合并",
+    "TV004": "片尾风格化，仅轮廓辅助",
+    "TV007-TV012": "课堂空间，不拼住宅户型",
+    "FM003,FM005-FM008": "地点连接未证实，山谷/瀑布/湖等不自动加入",
+    "FM010": "卧室地点未证实",
+    "FM011-FM014,TV013-TV025,A22": "城镇/城堡/雪氛围，不设在核心附近",
+    "FM015-FM016": "海岸海岛不加入核心"
+  },
+  "production_assets": "自制几何、程序化材质、手绘/程序纹理均为本项目制作，不是原作证据",
+  "engineering_dimensions_m": {
+    "tree_height_approx": 34.2,
+    "crown_width_approx": 39,
+    "trunk_diameter_at_ground": 11.4,
+    "interior_radius": 3.62,
+    "door_opening_width": 2.8,
+    "door_opening_height": 3.85,
+    "ring_road_radius": 33,
+    "ring_road_width": 4.3,
+    "eye_height": 1.6,
+    "horizontal_fov_degrees": 65,
+    "note": "本项目工程设定，不是官方尺寸。"
+  },
+  "selected_entrance": "A18兼容细节的跨版本空间推定，不是已核验的电影3入口",
+  "selected_interior": "A19-A21家具/木作语言；连接和完整户型由本项目推定",
+  "authored_assets_notice": "本项目全部模型、叶片实体网格、瓦片、家具、材质与控制代码为本项目程序化制作。没有把影视截图或AI图用作模型表面纹理。",
+  "reference_visibility": "REF集合默认不渲染；原始参考仅在references中及说明中保留。",
+  "release_version": "V5",
+  "v3_implementation_addendum": {
+    "report": "spatial_repairs_v3.json",
+    "evidence_level": "空间推定",
+    "source_policy": "影视原编号、作品、URL、时间码及分辨率保持原记录；本轮几何修补没有新增已核验原片证据。",
+    "original_object_mapping_note": "原 components 中的 implemented_objects_or_controls 保留初版构建追溯；V3替换或合并的对象以本附录和实际修补报告为准，不能将旧对象名当作当前完整清单。",
+    "current_components": [
+      {
+        "component": "连续根干与主枝、室内空腔",
+        "report_section": "structural",
+        "reference_ids": [
+          "FM001",
+          "FM002"
+        ],
+        "evidence_level": "空间推定",
+        "note": "影视形体语言保留；木体融合、隐藏连接和空腔尺度是工程重建。"
+      },
+      {
+        "component": "有连接细枝与实体片叶的冠层",
+        "report_section": "foliage",
+        "reference_ids": [
+          "FM001",
+          "FM002"
+        ],
+        "evidence_level": "空间推定",
+        "note": "参考宽冠与片叶语言；完整三维枝叶支撑网络由本项目制作。"
+      },
+      {
+        "component": "入口、上部树屋支承与窗洞衬套",
+        "report_section": "structural/windows",
+        "reference_ids": [
+          "FM001",
+          "A18"
+        ],
+        "evidence_level": "空间推定",
+        "note": "构件语言来自分开的电影/电视来源；支撑、后侧连接、门运动和连续洞壁不宣称官方结构。"
+      },
+      {
+        "component": "家具支撑与中央通道",
+        "report_section": "interior",
+        "reference_ids": [
+          "A19",
+          "A20",
+          "A21"
+        ],
+        "evidence_level": "空间推定",
+        "note": "沿用对应版本家具语言；当前布局和物件接触关系为本项目补足。"
+      },
+      {
+        "component": "道路接地、交汇表面、庭院物件与植被落位",
+        "report_section": "ground/road_junction",
+        "reference_ids": [
+          "FM001",
+          "FM009"
+        ],
+        "evidence_level": "空间推定",
+        "note": "保留环路/田野语言；接地厚度、交汇拼接、支撑和局部净空为工程设定。"
+      }
+    ],
+    "actual_changes": [
+      "树干、根部和主要枝干的 23 个原构件形成连续木体；为主要室内切出半径 3.62 m 的空腔，整理根尖与院路关系。",
+      "入口采用有支撑的四级台阶、相连平台和有厚度的拱门内衬；门向外打开，记录净宽 2.82 m，室内中央通道净宽 1.2 m。",
+      "4 个上部树屋向外重新布置，以锚固斜撑、承托木块和后侧连接支承；其内部为小型空心观景壳体，不代表完整上层户型。",
+      "四个地面圆窗按周圈实际树干表面定位整套外框，补上连接室内与外框的连续厚窗洞衬套；玻璃端面法线改为平面，保留原有材质和配色。",
+      "树冠在原有宽冠引导范围内重建为 3,864 组有厚度的片叶，使用 28 组相连细枝支撑；替换不透明内冠泡状壳体和不连枝的末端叶团，保留原生风与季节控制。",
+      "室内 212 个家具／附属对象按实际支撑面重新安放：沙发增设落地脚，书落在层板上，桌凳接地，纸张、茶壶、杯碟按桌面及承托面排列。",
+      "3 条主要道路修正表面朝向与地形接触；围栏调整为连贯布置，花盆、长椅和园艺车按地面落位，农舍增加坡地基础。",
+      "入口平台与道路交汇处重建为贴合原地形的连续表面，清除重复顶面及交汇内部壁产生的接缝；保留道路轮廓与原有材质，来源对象映射随道路修补报告记录。",
+      "道路表面的退化三角片与残留分裂法线一并整理，厚度沿世界 Z 方向直接构造，清除法线驱动厚度产生的碎片。",
+      "1,155 组草丛接地，并调整 23 组灌木与 53 组草的位置，腾出道路、入口和物件周边空间。"
+    ],
+    "special_light_evidence": "依据剧情线索重建，具体灯光细节待原片核验。"
+  },
+  "v4_implementation_addendum": {
+    "scope": "Canopy growth, explicit primary-terminal continuation, layered timber construction and complete interior interface repair",
+    "evidence_level": "设计扩展 / 空间推定",
+    "method_reference_file": "references/method_research_v4.json",
+    "method_reference_ids": [
+      "M01",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09"
+    ],
+    "source_boundary": "非摩尔庄园作品仅作为本次制作方法和构造逻辑参考，不作为原作影视设计证据；全部新增几何与节点为本项目自制。",
+    "geometry_report": "spatial_repairs_v4.json",
+    "canopy": "28 attached growth guides, 12 linked solid-leaf twig variants, full branch-to-leaf support hierarchy; broad movie-inspired silhouette.",
+    "treehouse": "Four unchanged bay positions; layered roofs, decks, beams and bearing joinery; rear service panels close unmodelled upper circulation.",
+    "interior": "Coherent lining, window seats, ceiling bearings and shared Window00/entry timber interface; living and work areas arranged around clear walk space.",
+    "winter": "Old detached spherical crown snow caps removed. Upward-facing leaf frost is a material layer; root/roof/ground snow geometry retained.",
+    "special_light_status": "依据剧情线索重建，具体灯光细节待原片核验。",
+    "current_mapping_version": "V4_current_implementation_2026-12-01",
+    "current_object_mappings": [
+      {
+        "id": "V4_CANOPY",
+        "components": [
+          "tree_crown",
+          "tree_foliage_detail",
+          "film_palette"
+        ],
+        "collections": [
+          "TREE_FOLIAGE"
+        ],
+        "object_prefixes": [
+          "FoliagePivot_",
+          "V4_LeafShoot_"
+        ],
+        "materials": [
+          "Leaf_Main",
+          "Leaf_Light",
+          "Leaf_Shade"
+        ],
+        "interpretation": "保留引导父级；当前叶组是有实体叶与枝梢的 V4_LeafShoot_*，不要求旧 LeafCluster_* 或内冠壳存在。原影视引用只支持宏观轮廓／色彩，具体生成层级为项目实现。",
+        "report": "reports/v4/canopy_refinement_v4.json"
+      },
+      {
+        "id": "V4_WOOD",
+        "components": [
+          "tree_back_and_interior_branches",
+          "trunk_roots"
+        ],
+        "collections": [
+          "TREE_STRUCTURE"
+        ],
+        "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+        "object_prefixes": [
+          "V4_Primary_Tip_Fork_"
+        ],
+        "interpretation": "原主枝已并入主木体；旧 Branch_Primary_* 仅作为来源编号，新末梢由下方逐端映射定位。主根／木体接合沿用 V3，细枝承托层级见 V4 冠层报告。",
+        "reports": [
+          "spatial_repairs_v3.json",
+          "reports/v4/canopy_refinement_v4.json",
+          "reports/v4/branch_tips_refinement_v4.json"
+        ]
+      },
+      {
+        "id": "V4_TREEHOUSE",
+        "components": [
+          "treehouse_mass",
+          "film_palette"
+        ],
+        "collections": [
+          "TREEHOUSE"
+        ],
+        "hierarchy_roots": [
+          "Treehouse_Bay_00",
+          "Treehouse_Bay_01",
+          "Treehouse_Bay_02",
+          "Treehouse_Bay_03"
+        ],
+        "descendant_groups": [
+          "Structure",
+          "Walls",
+          "Roof",
+          "Deck",
+          "Joinery",
+          "Details"
+        ],
+        "interpretation": "四个保留位置的树屋父级及其 Structure/Walls/Roof/Deck/Joinery/Details 子层级；不以旧 Bay_Wall_* 等历史命名保证当前构件存在。",
+        "report": "reports/v4/treehouse_refinement_v4.json"
+      },
+      {
+        "id": "V4_ENTRY",
+        "components": [
+          "treehouse_entrance_reconstruction"
+        ],
+        "collections": [
+          "TREEHOUSE",
+          "INTERIOR"
+        ],
+        "current_shared_interface": "V4_Shared_Entry_Window00_Joinery",
+        "replaced_interface_objects": [
+          "V3_Entry_Solid_Arch_Reveal",
+          "V3_Window_0_Continuous_Reveal",
+          "V4_Entry_Interior_Casing",
+          "V4_Window_00_Fitted_Casing"
+        ],
+        "interpretation": "外部入口沿用修补后的 V3 几何；相邻门与 Window00 的内部接口以新共享木体替换四个旧接口，旧名只作来源记录。",
+        "report": "reports/v4/interior_refinement_v4.json"
+      },
+      {
+        "id": "V4_INTERIOR",
+        "components": [
+          "main_interior_reconstruction"
+        ],
+        "collections": [
+          "INTERIOR"
+        ],
+        "functional_groups": [
+          "V4_INT_Room_Assembly",
+          "V4_INT_Floor_and_Entry",
+          "V4_INT_Walls_and_Windows",
+          "V4_INT_Ceiling_Structure",
+          "V4_INT_Seating",
+          "V4_INT_Tea_Table",
+          "V4_INT_Tea_Service",
+          "V4_INT_Writing_Desk",
+          "V4_INT_Stool_Tucked",
+          "V4_INT_Bookcase",
+          "V4_INT_Lighting",
+          "V4_INT_Decor",
+          "V4_INT_Window_00",
+          "V4_INT_Window_01",
+          "V4_INT_Window_02",
+          "V4_INT_Window_03"
+        ],
+        "current_shared_interface": "V4_Shared_Entry_Window00_Joinery",
+        "interpretation": "以实际功能分组和新内墙／接点报告定位当前室内；保留家具可编辑，不能把历史旧墙饰条名称当成当前清单。",
+        "report": "reports/v4/interior_refinement_v4.json"
+      },
+      {
+        "id": "V4_GROUND",
+        "components": [
+          "terrain_ring_path_fields",
+          "terrain_back_continuity",
+          "film_palette"
+        ],
+        "collections": [
+          "TERRAIN_PATHS",
+          "PROPS",
+          "PROPS_V2"
+        ],
+        "object_names": [
+          "Terrain_Main"
+        ],
+        "interpretation": "当前接地路面与庭院沿用 V3 修补；道路来源对象可能为别名／来源记录而非独立重复铺面。精确道路归属见 V3 修补记录。",
+        "report": "spatial_repairs_v3.json"
+      },
+      {
+        "id": "V4_ENVIRONMENT",
+        "components": [
+          "day_night_cycle",
+          "weather",
+          "four_seasons"
+        ],
+        "collections": [
+          "ENV_SKY_WEATHER",
+          "CONTROLS"
+        ],
+        "control_object": "ENV_Control",
+        "control_properties": [
+          "time_of_day",
+          "season_phase",
+          "cloud_amount",
+          "fog_density",
+          "rain_amount",
+          "snowfall_amount",
+          "snow_cover",
+          "wind_strength",
+          "wind_direction",
+          "preview_quality",
+          "wetness"
+        ],
+        "winter_leaf_materials": [
+          "Leaf_Main",
+          "Leaf_Light",
+          "Leaf_Shade"
+        ],
+        "interpretation": "环境控制继续使用原生连接；冬季叶面为朝上法线覆霜，旧 Snow_Crown_* 已移除，屋顶／根部／地面几何雪层保留。不是物理深雪沉积。",
+        "reports": [
+          "native_scene_v4.json",
+          "reports/v4/canopy_refinement_v4.json"
+        ]
+      },
+      {
+        "id": "V4_SPECIAL",
+        "components": [
+          "special_lights"
+        ],
+        "collections": [
+          "SPECIAL_LIGHTS",
+          "CONTROLS"
+        ],
+        "controls": [
+          "ENV_Control.special_light_mix",
+          "ENV_Control.special_light_strength"
+        ],
+        "evidence_label": "依据剧情线索重建，具体灯光细节待原片核验。"
+      },
+      {
+        "id": "V4_CAMERAS",
+        "components": [
+          "first_person_route"
+        ],
+        "collections": [
+          "CAMERAS",
+          "CONTROLS"
+        ],
+        "object_names": [
+          "FP_Start",
+          "FP_Rig"
+        ],
+        "native_walk_frames": [
+          5001,
+          7400
+        ],
+        "native_fps": 60,
+        "interpretation": "当前原生漫游相机和可调眼高父级；视口自由导航不构成通用角色碰撞。",
+        "report": "native_scene_v4.json"
+      }
+    ],
+    "primary_terminal_mapping": {
+      "issue_id": "CROWN-04",
+      "status": "applied",
+      "evidence_level": "本项目设计扩充：补足原工程粗枝末端的自然渐细和分叉，不宣称电影官方树木构造。",
+      "source_film_reference_ids": [],
+      "film_boundary": "新增末梢的精确数量、位置与分叉不是原片可见证据；它修补本项目原有几何。原片宏观树形证据仍由原 components 与 source_images 保留。",
+      "method_reference_ids": [
+        "M01",
+        "M03",
+        "M04"
+      ],
+      "method_sources": [
+        {
+          "id": "M01",
+          "title": "Sprite Fright Production Log #23",
+          "url": "https://studio.blender.org/projects/sprite-fright/production-log/138/",
+          "scope": "制作方法参考，不是摩尔庄园电影设计证据"
+        },
+        {
+          "id": "M03",
+          "title": "Generation Editor — SpeedTree Modeler 10",
+          "url": "https://docs.unity.com/en-us/speedtree-modeler/10/generation-editor",
+          "scope": "制作方法参考，不是摩尔庄园电影设计证据"
+        },
+        {
+          "id": "M04",
+          "title": "Prepare a branch or twig mesh",
+          "url": "https://docs.unity.com/en-us/speedtree-modeler/10/prepare-a-branch-or-twig-mesh",
+          "scope": "制作方法参考，不是摩尔庄园电影设计证据"
+        }
+      ],
+      "report": "reports/v4/branch_tips_refinement_v4.json",
+      "module_source": "scripts/v4/refine_branch_tips.py",
+      "source_provenance": {
+        "primary_centerlines": "scripts/build_scene.py: 11 Branch_Primary tubes; angle=2*pi*i/11+.16, reach=12.8+(i%4)*1.2, endz=23+(i%3)*1.2, terminal radius=.26m.",
+        "merged_current_owner": "scripts/v3/repair_structure.py: primary branches merged into SkyTree_MainTrunk_Hollow.",
+        "removed_original_fine_tips": "scripts/v3/repair_foliage_layout.py removes Branch_Secondary_* and Twig_*.",
+        "preserved_existing_leaf_growth": "scripts/v4/refine_canopy.py creates fixed-seed V4_LeafShoot_*; this pass reads target positions only."
+      },
+      "primary_tips_processed": 11,
+      "new_mesh_objects": 11,
+      "paired_fork_junctions": 9,
+      "single_tapered_leaders": 2,
+      "terminal_stem_count": 20,
+      "source_cap_radius_m": 0.26,
+      "solid_leaf_count_before": 64512,
+      "solid_leaf_count_after": 64512,
+      "existing_leaf_objects_changed": 0,
+      "existing_main_wood_vertices_changed": 0,
+      "intentional_contact": "Embedded branch roots and overlapping fork bases are deliberate same-wood growth junctions; cap surfaces are inside the continuation, not exposed cut faces.",
+      "wind_note": "Existing leaf shoots keep their original wind parents and supporting hierarchy. The new static thin terminal ends lie within those leaf volumes; no leaf is detached or reassigned.",
+      "source_name_role": "source_primary_branch 是原始中心线编号；当前原主枝木体由 current_primary_owner 承载，不声称旧编号仍是独立对象。",
+      "recurrence_rule": "每次重生成保留或重建原主枝到实际端部、新渐细末梢和既有叶束的显式映射；只替换冠层不能省略旧粗枝端头的处理。",
+      "global_collision_claim": false,
+      "extensions": [
+        {
+          "source_primary_branch": "Branch_Primary_00",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_00",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_01_02_0_1",
+              "target_kind": "existing_stem_tip_0",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_01_02_1_2",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_01",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_01",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_13_01_0_3",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_13_01_3_2",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_02",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_02",
+          "terminal_profile": "single_tapered_leader",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_14_04_3_3",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_03",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_03",
+          "terminal_profile": "single_tapered_leader",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_14_07_3_3",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_04",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_04",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_15_07_0_3",
+              "target_kind": "existing_stem_tip_0",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_15_07_1_0",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_05",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_05",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_16_07_3_2",
+              "target_kind": "existing_stem_tip_0",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_16_07_3_0",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_06",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_06",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_06_01_3_2",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_07_01_3_3",
+              "target_kind": "existing_stem_tip_0",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_07",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_07",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_08_01_2_3",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "gentle_upward_crown_edge_bend",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_08_01_2_2",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "gentle_upward_crown_edge_bend",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_08",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_08",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_19_07_2_2",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_18_05_2_3",
+              "target_kind": "existing_stem_tip_0",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_09",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_09",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_10_01_1_1",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_10_04_1_1",
+              "target_kind": "existing_stem_tip_2",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        },
+        {
+          "source_primary_branch": "Branch_Primary_10",
+          "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+          "extension_object": "V4_Primary_Tip_Fork_10",
+          "terminal_profile": "paired_fork",
+          "embedded_length_m": 0.62,
+          "targets": [
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_11_01_3_2",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.006
+            },
+            {
+              "existing_leaf_shoot": "V4_LeafShoot_11_01_2_3",
+              "target_kind": "existing_stem_tip_1",
+              "growth_direction_rule": "forward",
+              "terminal_radius_m": 0.004
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "object_mapping_policy": {
+    "baseline_field": "components[].implemented_objects_or_controls",
+    "baseline_scope": "原始基准工程的历史对象／控制模式，保留用于回查来源；不是 V4 当前对象清单。",
+    "current_mapping_field": "v4_implementation_addendum.current_object_mappings",
+    "terminal_mapping_field": "v4_implementation_addendum.primary_terminal_mapping",
+    "notice": "LeafCluster_*、Crown_InnerVolume_*、Branch_Secondary_*、Twig_* 等旧模式不表示当前 Master 中仍有这些对象。原 Branch_Primary_* 是中心线来源编号；当前主要木体由 SkyTree_MainTrunk_Hollow 承载。只用新增 V4 映射识别当前实现，不改变原影视观察和证据等级。",
+    "mapping_type": "集合／对象前缀／保留父级与明确对象身份；完整逐对象库存另见实际原生工程及生产记录。"
+  },
+  "v5_implementation_addendum": {
+    "schema_version": "1.0",
+    "release_version": "V5",
+    "date": "2026-12-01",
+    "project": "SkyTree Blender Complete",
+    "document_role": "V5 的來源用途、設計授權、當前物件映射與實作邊界補充；不覆寫原始影視 manifest。",
+    "base_manifest": "reference_manifest.json",
+    "method_research": [
+      "references/METHOD_RESEARCH_V5.md",
+      "references/method_research_v5.json"
+    ],
+    "performance_document": "docs/V5_RENDERING_AND_PERFORMANCE.md",
+    "authorization_scope": {
+      "source": "使用者本輪 V5 指示",
+      "summary": "使用者明確要求減少雜亂枝條、降低卡頓、手機最低與 PC 普通／高／超高檔，並授權擺脫動畫外觀，自創溫暖漫畫氣氛及朝可玩場景發展。",
+      "evidence_class": "设计扩展",
+      "film_base_name_policy": "Film_Base 為相容既有預設和時間線保留的名稱，不表示 V5 造型與配色已按電影逐畫面還原。",
+      "third_party_asset_policy": "外部文章只提供方法；本輪沒有複製第三方場景、下載付費模型、貼圖或會員工程。"
+    },
+    "evidence_policy": {
+      "画面直接可见": "原片或已保留影視圖中實際可見的內容；沿用 base manifest 的編號、URL、時間碼和限制，不增加未取得的證據。",
+      "空间推定": "為三維背面、厚度、尺度、連接、地面和室內通行所作的工程重建。",
+      "设计扩展": "V5 原創漫畫枝葉、配色、分級資產、簡單導航及其他經授權的展示／互動實作。",
+      "technical_method_sources_are_film_evidence": false,
+      "new_film_frames_acquired_for_v5": false,
+      "official_dimensions_claimed": false,
+      "official_floorplan_claimed": false
+    },
+    "historical_film_evidence": {
+      "identity_status": "FM001 的電影報導歸屬已確認，具體樹名和正片時間碼未確認；天空樹為原任務用途判斷。",
+      "main_film_article": "https://ent.sina.com.cn/m/c/2015-01-06/22074269095.shtml",
+      "entrance_scope": "A18 的相容構件用於跨版本空間推定，並非已核實的電影 3 入口。",
+      "interior_scope": "A19—A21 提供家具／木作語彙；室內連接和完整戶型由本專案推定。",
+      "original_source_data": "原始圖片與 source_images 等來源欄位完整沿用 reference_manifest.json 及 references 內既有資料。",
+      "special_lights": {
+        "label": "依据剧情线索重建，具体灯光细节待原片核验。",
+        "secondary_story_url": "https://moegirl.uk/生命中的光",
+        "before_during_after_frames_verified": false,
+        "unknowns": [
+          "燈具外形",
+          "光色",
+          "數量",
+          "點亮次序",
+          "發生時段",
+          "實體花朵或樹形變化"
+        ],
+        "policy": "V5 美術授權不補足缺失的原片證據，也不改寫歷史未核實標籤。"
+      }
+    },
+    "native_production_evidence": {
+      "status": "applied_final_native_refinement_and_compositor",
+      "reports": [
+        "native_scene_v5.json",
+        "reports/v5/art_structure_v5.json",
+        "reports/v5/native_batches_v5.json",
+        "reports/v5/canopy_fullness_v5.json",
+        "reports/v5/native_presentation_v5.json"
+      ],
+      "blender_version": "4.3.2",
+      "scene_objects": 3691,
+      "mesh_objects": 2542,
+      "mesh_instance_polygons": 603324,
+      "unique_mesh_polygons": 414840,
+      "count_scope": "原生 Blender 物件／多邊形計數；不是匯出三角形、當幀 draw calls 或裝置 FPS。",
+      "production_seconds": 22.283,
+      "production_peak_rss_mib": 696.5,
+      "resource_scope": "該次原生建置程序的耗時與峰值 RSS；不是手機用量、顯存、開檔固定用量或即時幀率。",
+      "restored_input_inventory": "reports/v5/source_geometry_inventory.json",
+      "input_inventory_scope": "恢復的 V4 輸入盤點，不能拿來當 V5 最終物件清單。",
+      "production_stage_scope": "production_seconds / production_peak_rss_mib 描述初次整合程序；最後冠層／燈具修整為 final_refinement 的獨立程序，非同一次總耗時或裝置 FPS。",
+      "intermediate_v5_before_fullness": {
+        "objects": 3618,
+        "mesh_objects": 2470,
+        "mesh_instance_polygons": 602748,
+        "unique_mesh_polygons": 414264
+      },
+      "final_refinement": {
+        "fullness_report": "reports/v5/canopy_fullness_v5.json",
+        "presentation_report": "reports/v5/native_presentation_v5.json",
+        "production_seconds": 2.635,
+        "production_peak_rss_mib": 592.5
+      },
+      "compositor_finish": {
+        "node": "V5_Comic_Edge_Finish",
+        "method": "ANISOTROPIC_KUWAHARA",
+        "size_pixels": 3,
+        "mix": 1,
+        "before_glare": true,
+        "ai_generated": false,
+        "scope": "Native finishing only; GLB and WebGL remain unfiltered real geometry."
+      }
+    },
+    "current_object_mappings": [
+      {
+        "id": "V5-CROWN",
+        "component": "有主次的原創漫畫冠層",
+        "evidence_class": "设计扩展",
+        "collections": [
+          "TREE_STRUCTURE",
+          "TREE_FOLIAGE"
+        ],
+        "objects_or_patterns": [
+          "V5_Canopy_Assembly",
+          "V5_CrownSupport_*",
+          "V5_CrownWind_*",
+          "V5_CrownBranches_*",
+          "V5_CrownLeaves_*",
+          "V5_TerminalLeaves"
+        ],
+        "actual_counts": {
+          "lobes": 18,
+          "lower_lobes": 11,
+          "middle_lobes": 4,
+          "top_lobes": 3,
+          "closed_leaves": 10528,
+          "crown_objects_including_guides": 85,
+          "crown_mesh_objects": 66,
+          "wind_guides": 18,
+          "assembly_parent": 1,
+          "controlled_medium_branches": 73,
+          "short_leaf_bearing_stems": 752,
+          "leaf_vertices_each": 8,
+          "leaf_triangles_each": 12,
+          "leaf_triangle_total": 126336
+        },
+        "construction": "每冠瓣從有嵌入接點的支撐連到有限的中枝和短葉梗；葉基部附著於真實梗體，明確減少同尺度細枝噪聲。",
+        "stable_attributes": [
+          "v5_leaf_id",
+          "v5_leaf_group",
+          "v5_leaf_role",
+          "v5_leaf_center",
+          "v5_leaf_base"
+        ],
+        "lod_rule": "以穩定 ID 保留／刪除整片葉；不拆掉留下葉片的個別三角面。",
+        "reports": [
+          "reports/v5/art_structure_v5.json",
+          "reports/v5/canopy_fullness_v5.json"
+        ],
+        "method_source_ids": [
+          "V5M01",
+          "V5M02",
+          "V5M05",
+          "V5M06",
+          "V5M07"
+        ],
+        "film_identity_claim": false,
+        "final_position_policy": "初次冠瓣配方保留來源身份；最終葉片／短梗位置以當前 Master 及 canopy_fullness_v5.json 為準。"
+      },
+      {
+        "id": "V5-PRIMARY-TERMINALS",
+        "component": "11 處既有粗枝末端的漸細收束",
+        "evidence_class": "设计扩展",
+        "collections": [
+          "TREE_STRUCTURE",
+          "TREE_FOLIAGE"
+        ],
+        "objects_or_patterns": [
+          "V5_PrimaryTip_*",
+          "V5_TerminalLeaves"
+        ],
+        "existing_main_wood": "SkyTree_MainTrunk_Hollow",
+        "primary_endpoint_count": 11,
+        "paired_continuations_per_endpoint": 2,
+        "attached_terminal_leaves_per_endpoint": 28,
+        "attached_terminal_leaves_total": 308,
+        "construction": "新短分叉從原端蓋內嵌接出並漸細；原主幹、根和 11 條主枝木體幾何未修改。木接點和葉基部接觸是刻意的生長連接。",
+        "current_source_mapping": "reports/v5/art_structure_v5.json 的 primary_terminal_connections 包含逐端點、實際端蓋、嵌入根點、終點及葉數。",
+        "history_policy": "V4 的 20 條末梢紀錄屬歷史版本；V5 已替換為本欄所列 11 處成對連接，不混用兩版計數。",
+        "global_zero_intersection_claim": false
+      },
+      {
+        "id": "V5-PALETTE-SEASONS",
+        "component": "暖木與青綠葉層的原創色彩、季節及局部風動",
+        "evidence_class": "设计扩展",
+        "control": "ENV_Control",
+        "materials_or_nodes": [
+          "V5_Crown_Wood",
+          "V5_Authored_Palette",
+          "Leaf_Main",
+          "Leaf_Light",
+          "Leaf_Shade",
+          "Ground_Grass",
+          "Grass_Blade",
+          "Grass_Tip"
+        ],
+        "native_connections": [
+          "season_phase 驅動季節 RGB",
+          "葉基部局部季節尺寸 Shape Keys",
+          "18 個冠層風動支點",
+          "wind_strength 與 wind_direction 驅動葉尖微動",
+          "既有 snow_cover 與向上法線霜色網路"
+        ],
+        "winter_boundary": "葉冠霜色是表面著色，不是物理厚積雪；保留的屋頂／根／地面雪幾何另屬原有場景。",
+        "method_source_ids": [
+          "V5M07",
+          "V5M08"
+        ],
+        "report": "reports/v5/art_structure_v5.json",
+        "reports": [
+          "reports/v5/art_structure_v5.json",
+          "reports/v5/canopy_fullness_v5.json"
+        ],
+        "final_palette_policy": "最後葉色以 canopy_fullness_v5.json 的 material_changes 及實際原生驅動為準；覆霜網路保留。"
+      },
+      {
+        "id": "V5-INHERITED-SPACE",
+        "component": "主木體、樹屋、入口與主要室內",
+        "evidence_class": "空间推定",
+        "collections": [
+          "TREE_STRUCTURE",
+          "TREEHOUSE",
+          "INTERIOR",
+          "TERRAIN_PATHS"
+        ],
+        "objects_or_patterns": [
+          "SkyTree_MainTrunk_Hollow",
+          "V4_Shared_Entry_Window00_Joinery",
+          "V4_Entry_Finish_Threshold",
+          "V4_Floor_Plank_*",
+          "V3_Entry_Step_*",
+          "V3_Entry_Connected_Landing",
+          "Road_Ring_Continuous"
+        ],
+        "scope": "V5 美術模組保留主幹／根、建築與室內幾何位置、共享門窗接點、家具、相機及路線。部分屋面／平台物件在獨立批次步驟改為同位置的可編輯網格島。",
+        "historical_sources": [
+          "A18",
+          "A19",
+          "A20",
+          "A21"
+        ],
+        "source_policy": "這些編號提供歷史構件語彙，完整三維戶型和連接仍是工程推定。",
+        "upper_circulation": "既有高處樹屋凹室不等於已建立完整可步行的上層連通路線。",
+        "reports": [
+          "reports/v5/art_structure_v5.json",
+          "reports/v5/native_batches_v5.json",
+          "reports/v4/interior_refinement_v4.json"
+        ]
+      },
+      {
+        "id": "V5-NATIVE-BATCHES",
+        "component": "可編輯屋面／平台與草叢合批",
+        "evidence_class": "设计扩展",
+        "objects_or_patterns": [
+          "V5_Batch_*"
+        ],
+        "metadata": [
+          "v5_source_island",
+          "v5_batch_kind",
+          "v5_semantics"
+        ],
+        "batches_created": 79,
+        "donor_objects_consolidated": 1567,
+        "retained_live_near_grass": 80,
+        "grass_cell_size_m": 12.0,
+        "editing_policy": "保留原分離網格島、來源名稱和可相容的 Bevel；不是焊成不可拆的整棵樹。",
+        "animation_tradeoff": "其餘被合批的普通草使用實際第 1 幀姿態以減少原生依賴；季節材質仍連接。",
+        "report": "reports/v5/native_batches_v5.json",
+        "method_source_ids": [
+          "V5M05",
+          "V5M06"
+        ]
+      },
+      {
+        "id": "V5-CROWN-FULLNESS",
+        "component": "同葉數的冠層厚度與立體折面修整",
+        "evidence_class": "设计扩展",
+        "status": "applied",
+        "module": "scripts/v5/refine_canopy_fullness.py",
+        "report": "reports/v5/canopy_fullness_v5.json",
+        "collections": [
+          "TREE_FOLIAGE"
+        ],
+        "objects_or_patterns": [
+          "V5_CrownLeaves_*",
+          "V5_CrownBranches_*",
+          "V5_TerminalLeaves"
+        ],
+        "leaf_count_before": 10528,
+        "leaf_count_after": 10528,
+        "new_leaves": 0,
+        "new_objects": 0,
+        "new_core_shells_or_spheres": 0,
+        "unchanged_leaf_triangles": 126336,
+        "short_stems_vertically_spread": 730,
+        "construction": "加寬並強化實體葉的三維折面，將冠瓣短梗向上下展開以連接中上層輪廓；葉基部與其實際短梗使用相同分段位移，不把葉移離梗體。",
+        "preserved": "穩定葉ID/group/role、葉拓撲、材質索引、風動父級、季節／微風Shape Keys、覆霜網路；主幹、樹屋、開口和室內位置不變。",
+        "lod_metadata": "已重算最終本地座標的 v5_leaf_center 與 v5_leaf_base，分檔可沿用穩定身份。",
+        "film_evidence": false
+      },
+      {
+        "id": "V5-FIXTURE-PRESENTATION",
+        "component": "實際木體上的特殊燈具支撐與日間補光",
+        "evidence_class": "设计扩展",
+        "status": "applied",
+        "module": "scripts/v5/refine_native_presentation.py",
+        "report": "reports/v5/native_presentation_v5.json",
+        "collections": [
+          "SPECIAL_LIGHTS",
+          "ENV_SKY_WEATHER"
+        ],
+        "objects_or_patterns": [
+          "SPECIAL_Lamp_*",
+          "SPECIAL_Crown_Light_*",
+          "V5_Lamp_Hanger_*",
+          "V5_Daylight_Readability_Fill"
+        ],
+        "existing_lamps_reanchored": 72,
+        "new_hangers": 72,
+        "new_direct_daylight_fill": 1,
+        "real_lights_follow_existing_animation": true,
+        "daylight_controls": [
+          "ENV_Control.time_of_day",
+          "ENV_Control.cloud_amount"
+        ],
+        "scope": "原生特殊燈光系統；低強度補光是實際直接光，不是烘焙GI或完整動態間接照明。",
+        "special_state_evidence": "依据剧情线索重建，具体灯光细节待原片核验。",
+        "film_evidence": false
+      },
+      {
+        "id": "V5-NATIVE-COMIC-FINISH",
+        "component": "原生可切換漫畫合成收尾",
+        "evidence_class": "设计扩展",
+        "status": "saved_in_native_source",
+        "module": "scripts/v5/install_comic_finish.py",
+        "report": "native_scene_v5.json:compositor_finish",
+        "nodes": [
+          "V5_Comic_Edge_Finish",
+          "V5_Comic_Finish_Mix"
+        ],
+        "node_type": "CompositorNodeKuwahara",
+        "variation": "ANISOTROPIC",
+        "size_pixels": 3,
+        "uniformity": 2,
+        "sharpness": 0.72,
+        "eccentricity": 0.65,
+        "use_high_precision": true,
+        "control": {
+          "name": "ENV_Control.illustration_finish",
+          "min": 0,
+          "max": 1,
+          "default": 1
+        },
+        "placement": "實際Render Layers影像 → 原像素／Kuwahara混合 → 原有Glare等下游節點。",
+        "zero_behavior": "0繞過本濾鏡，原有下游Glare仍保留；不代表關閉全部合成器。",
+        "scope": "只處理使用合成器的原生成圖；幾何不變，GLB／WebGL不套用，Workbench結構生產停用合成器。",
+        "ai_generated_assets": false,
+        "oidn_used": false,
+        "optix_used": false,
+        "method_source_ids": [
+          "V5M09",
+          "V5M10"
+        ],
+        "boundary": "確定性影像處理不增加物理採樣，不承諾完全無損細節；成本依畫幅與設定而變。"
+      }
+    ],
+    "retired_object_mapping_policy": {
+      "retired_v4_patterns": [
+        "V4_LeafShoot_*",
+        "V4_BranchHierarchy_*",
+        "V4_Crown_Bough_*",
+        "V4_Primary_Tip_Fork_*"
+      ],
+      "current_mapping": "以本 addendum 的 current_object_mappings 及 V5 實際生產報告為準。",
+      "notice": "原 base manifest 的 components 與 V4 addendum 留作來源沿革，不能據其舊前綴聲稱那些物件仍存在於 V5；不改動其原始影視證據。"
+    },
+    "runtime_and_navigation_scope": {
+      "evidence_class": "设计扩展",
+      "quality_keys": [
+        "mobile",
+        "standard",
+        "high",
+        "ultra"
+      ],
+      "zones": [
+        "core",
+        "interior",
+        "courtyard",
+        "distant"
+      ],
+      "geometry_export_module": "scripts/v5/export_runtime.py",
+      "actual_export_counts_source": "reports/v5/runtime_asset_report.json",
+      "actual_manifest_source": "runtime/runtime_manifest.json",
+      "runtime_counts": {
+        "mobile": {
+          "complete_glb": "exports/SkyTree_Mobile.glb",
+          "whole_model": {
+            "bytes": 6625500,
+            "triangles": 164594,
+            "vertices": 194637,
+            "draw_primitives": 174,
+            "mesh_nodes": 169,
+            "sha256": "e3288aa1313eedbf44c3b542f25503c137e3f8f7968107a11c48044e515bde01"
+          },
+          "retained_leaves": 2319,
+          "zones": {
+            "core": {
+              "url": "/runtime/mobile/core.glb",
+              "bytes": 3215276,
+              "triangles": 89643,
+              "vertices": 94387,
+              "draw_primitives": 32,
+              "mesh_nodes": 32,
+              "sha256": "77f83ceb0e189f5c1f18da5dbca7add1eb0ce30ace960c680f45ab40b7820e7e"
+            },
+            "interior": {
+              "url": "/runtime/mobile/interior.glb",
+              "bytes": 1573848,
+              "triangles": 25567,
+              "vertices": 50529,
+              "draw_primitives": 5,
+              "mesh_nodes": 4,
+              "sha256": "8b208ca19b56fb7467c38793b01361fc9cb89eaae6fe9c0731b57ec015eb2a04"
+            },
+            "courtyard": {
+              "url": "/runtime/mobile/courtyard.glb",
+              "bytes": 1684508,
+              "triangles": 44638,
+              "vertices": 46925,
+              "draw_primitives": 95,
+              "mesh_nodes": 91,
+              "sha256": "21656730a655af9679a2ce21639ef8d261d7c9c67062dedef1df25ba578cb92b"
+            },
+            "distant": {
+              "url": "/runtime/mobile/distant.glb",
+              "bytes": 151916,
+              "triangles": 4746,
+              "vertices": 2796,
+              "draw_primitives": 42,
+              "mesh_nodes": 42,
+              "sha256": "c442cffe6cad64819bece226d0767d1731366f74e6ca7e45989ba569ff77bdae"
+            }
+          },
+          "production_seconds": 9.056
+        },
+        "standard": {
+          "complete_glb": "exports/SkyTree_Standard.glb",
+          "whole_model": {
+            "bytes": 13392792,
+            "triangles": 376060,
+            "vertices": 389579,
+            "draw_primitives": 213,
+            "mesh_nodes": 197,
+            "sha256": "7a0076f5748701c070a49b1031261dfbaa88de97359638bd3e9fc6bf9c27fa6d"
+          },
+          "retained_leaves": 5267,
+          "zones": {
+            "core": {
+              "url": "/runtime/standard/core.glb",
+              "bytes": 6853180,
+              "triangles": 206644,
+              "vertices": 199093,
+              "draw_primitives": 37,
+              "mesh_nodes": 32,
+              "sha256": "95ad53f48a432ada7df40cc10e6c52faab32bc02dc9bbaf7fdd9776d4c2a9d2e"
+            },
+            "interior": {
+              "url": "/runtime/standard/interior.glb",
+              "bytes": 2105012,
+              "triangles": 33436,
+              "vertices": 67752,
+              "draw_primitives": 7,
+              "mesh_nodes": 4,
+              "sha256": "1eb95c2c266c6de1c18698f401da998fe0833b40980cc0d8b6e97236a777187a"
+            },
+            "courtyard": {
+              "url": "/runtime/standard/courtyard.glb",
+              "bytes": 4038976,
+              "triangles": 119902,
+              "vertices": 113700,
+              "draw_primitives": 126,
+              "mesh_nodes": 118,
+              "sha256": "928767dc4065f91e358f8c3f323e25d3176ea7a74e673babb0f2ea0c5f588085"
+            },
+            "distant": {
+              "url": "/runtime/standard/distant.glb",
+              "bytes": 396012,
+              "triangles": 16078,
+              "vertices": 9034,
+              "draw_primitives": 43,
+              "mesh_nodes": 43,
+              "sha256": "2f83798f89666599714407ffc033a21a43fe437a4d4cab76d336a77561494b13"
+            }
+          },
+          "production_seconds": 9.771
+        },
+        "high": {
+          "complete_glb": "exports/SkyTree_High.glb",
+          "whole_model": {
+            "bytes": 23470472,
+            "triangles": 677566,
+            "vertices": 670904,
+            "draw_primitives": 214,
+            "mesh_nodes": 198,
+            "sha256": "746253ca8740d533ef41dea114c352bfff217713ed24aee14f7b5d7e0a343646"
+          },
+          "retained_leaves": 8007,
+          "zones": {
+            "core": {
+              "url": "/runtime/high/core.glb",
+              "bytes": 11411412,
+              "triangles": 351672,
+              "vertices": 324500,
+              "draw_primitives": 37,
+              "mesh_nodes": 32,
+              "sha256": "a84361d88fac198033aa6642277ebf2d2bb8d5c890693f472d55cb8b00f78db3"
+            },
+            "interior": {
+              "url": "/runtime/high/interior.glb",
+              "bytes": 4202100,
+              "triangles": 60970,
+              "vertices": 129139,
+              "draw_primitives": 7,
+              "mesh_nodes": 4,
+              "sha256": "314c1c9636552900f53b2454d6b2a4ca690554ce9dc37a825ee7bb87bb78eaf3"
+            },
+            "courtyard": {
+              "url": "/runtime/high/courtyard.glb",
+              "bytes": 6846144,
+              "triangles": 220009,
+              "vertices": 192454,
+              "draw_primitives": 127,
+              "mesh_nodes": 119,
+              "sha256": "9d40685347dc78bc83203c3e2029fcb841850b56442e86ea649ea43912e6f1db"
+            },
+            "distant": {
+              "url": "/runtime/high/distant.glb",
+              "bytes": 1010836,
+              "triangles": 44915,
+              "vertices": 24811,
+              "draw_primitives": 43,
+              "mesh_nodes": 43,
+              "sha256": "44ce00734231f7d9ed703e34dab0fcb58d4541344fae98ef972ac40b0b7e75c4"
+            }
+          },
+          "production_seconds": 13.266
+        },
+        "ultra": {
+          "complete_glb": "exports/SkyTree_Ultra.glb",
+          "whole_model": {
+            "bytes": 39945416,
+            "triangles": 1176270,
+            "vertices": 1105635,
+            "draw_primitives": 214,
+            "mesh_nodes": 198,
+            "sha256": "6a0ade6a853c9f8e98cec27b3e6e31fe83cee6c4708168209c7ba1083d64b66a"
+          },
+          "retained_leaves": 10528,
+          "zones": {
+            "core": {
+              "url": "/runtime/ultra/core.glb",
+              "bytes": 17977312,
+              "triangles": 533917,
+              "vertices": 476806,
+              "draw_primitives": 37,
+              "mesh_nodes": 32,
+              "sha256": "1500daf7746d3520305ba3a478414fa5f0578cdbda74c8c43a127cbd9fa7c1ea"
+            },
+            "interior": {
+              "url": "/runtime/ultra/interior.glb",
+              "bytes": 7013152,
+              "triangles": 98346,
+              "vertices": 217880,
+              "draw_primitives": 7,
+              "mesh_nodes": 4,
+              "sha256": "208caecf2f8b4bb7ef59a85caa815781ae98127446ab28223dcdb705067e0812"
+            },
+            "courtyard": {
+              "url": "/runtime/ultra/courtyard.glb",
+              "bytes": 12802920,
+              "triangles": 444447,
+              "vertices": 357085,
+              "draw_primitives": 127,
+              "mesh_nodes": 119,
+              "sha256": "29ff132517c0144bb705b9bfa8cfcfc7da9a94f1ae40950d6ea4ef3ee14bf908"
+            },
+            "distant": {
+              "url": "/runtime/ultra/distant.glb",
+              "bytes": 2152380,
+              "triangles": 99560,
+              "vertices": 53864,
+              "draw_primitives": 43,
+              "mesh_nodes": 43,
+              "sha256": "58d2f7d55ec93fa222b2351300c1c8eeee7eadb3f05f95d2abb19a2d4853e6de"
+            }
+          },
+          "production_seconds": 15.578
+        }
+      },
+      "runtime_counts_policy": "四檔均已實際生成；whole_model 為完整 GLB 內容統計，zones 為分區檔案統計，primitive 不等於當幀 draw calls。",
+      "fps_targets": {
+        "mobile": 30,
+        "standard": 60,
+        "high": 60,
+        "ultra": 60
+      },
+      "measured_device_fps": null,
+      "fps_policy": "target_fps 是設計預算。沒有對任意手機／PC、即時 8K 60 fps 或全場景穩定幀率作保證。",
+      "rendering": "自製 WebGL 2、空間批次／實例、視錐及距離剔除、分區載入、有限陰影與明暗近似。沒有通用遮擋或連續幾何誤差 LOD 的完成聲明。",
+      "native_features_boundary": "原生季節、風動、天氣、世界、體積、合成器及全部材質動畫以 .blend 為準；目前 GLB／WebGL 為未套原生合成濾鏡的靜態基準三維幾何，不執行原生風動。",
+      "navigation": {
+        "module": "scripts/v5/build_navigation.py",
+        "generated_data": "runtime/navigation.json",
+        "production_report": "reports/v5/navigation_build.json",
+        "execution_evidence_policy": "共用導航已從實際載入場景完成採樣；下列數據來自 reports/v5/navigation_build.json，不是全場景通行或碰撞驗收。",
+        "coordinate_transform": "Blender(x,y,z)->glTF(x,z,-y)",
+        "origin": [
+          -85.0,
+          -85.0
+        ],
+        "cell_size_m": 0.25,
+        "width": 681,
+        "depth": 681,
+        "height_scale_m": 0.01,
+        "height_encoding": "little-endian int16 base64",
+        "invalid_height": -32768,
+        "body_height_m": 1.8,
+        "eye_height_m": 1.6,
+        "radius_m": 0.26,
+        "step_height_m": 0.3,
+        "walk_speed_m_s": 2.2,
+        "cell_coverage_margin_m": 0.1767766953,
+        "effective_surface_query_distance_m": 0.4367766953,
+        "blocked_mask_policy": "已含半徑及格覆蓋餘量；前端最近格查詢不再重複膨脹。",
+        "ground_policy": "只採實際地形、道路、入口台階／平台／門檻及室內地板；不用桌面或屋頂當地面。",
+        "solid_policy": "採實際障礙表面距離與逐物件水平射線奇偶判定，不用實心圓柱封住中空房間。草葉和小裝飾排除。",
+        "interior_load_distance_m": 18,
+        "interior_unload_distance_m": 28,
+        "portal_occlusion_enabled": false,
+        "tour": {
+          "source_camera": "FP_Start",
+          "source_frames": [
+            5001,
+            7400
+          ],
+          "sample_stride_frames": 15,
+          "duration_seconds": 40,
+          "target_distance_m": 12
+        },
+        "limitations": [
+          "單高度場而非完整物理引擎",
+          "保守餘量可能縮窄入口或室內窄通道",
+          "有限身體高度採樣與開放網格內外判定有近似",
+          "不提供堆疊樓層、跳躍、蹲伏或剛體推動",
+          "相機導覽與玩家行走模式分開",
+          "移動家具或建築後須重建導航"
+        ],
+        "production_status": "built_from_loaded_scene",
+        "actual_production": {
+          "ground_source_objects": 33,
+          "obstacle_source_objects": 416,
+          "finite_height_cells": 463761,
+          "blocked_cells": 7109,
+          "walkable_cells": 456652,
+          "tour_sample_count": 161,
+          "portal_count": 5,
+          "portal_list_complete": true,
+          "navigation_file_bytes": 1874785,
+          "production_seconds": 10.457
+        }
+      },
+      "runtime_production_seconds": 48.72,
+      "native_master_modified_by_export": false,
+      "runtime_counts_status": "produced_actual_assets",
+      "browser_native_wind_enabled": false,
+      "native_compositor_applied_in_browser": false,
+      "media_production_configuration": {
+        "status": "production_configuration_not_completion_claim",
+        "completion_source": "render_production_v5.json:items",
+        "keys": {
+          "engine": "CYCLES",
+          "samples": 48,
+          "native_illustration_finish": true
+        },
+        "presets": {
+          "engine": "CYCLES",
+          "samples": 12,
+          "native_illustration_finish": true
+        },
+        "states": {
+          "engine": "CYCLES",
+          "samples": 8,
+          "native_illustration_finish": true
+        },
+        "walk": {
+          "engine": "BLENDER_WORKBENCH",
+          "duration_seconds": 20,
+          "width": 1280,
+          "height": 720,
+          "output_fps": 12,
+          "native_route_seconds": 40,
+          "speed_ratio": 2,
+          "native_compositor": false
+        },
+        "structure8k": {
+          "engine": "BLENDER_WORKBENCH",
+          "width": 7680,
+          "height": 4320,
+          "native_compositor": false
+        },
+        "oidn_used": false,
+        "optix_used": false
+      }
+    },
+    "method_sources": [
+      {
+        "id": "V5M01",
+        "author": "Godot Engine contributors",
+        "title": "Mesh level of detail (LOD)",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html",
+        "role": "螢幕尺度、離散 LOD 與誤差界限的分工",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M02",
+        "author": "Godot Engine contributors",
+        "title": "Visibility ranges (HLOD)",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html",
+        "role": "整組遠景替換、遲滯與批次成本",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M03",
+        "author": "Godot Engine contributors",
+        "title": "Optimizing 3D performance",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/performance/optimizing_3d_performance.html",
+        "role": "視錐、遮擋、材質與提交工作分開計算",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M04",
+        "author": "Godot Engine contributors",
+        "title": "Occlusion culling",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html",
+        "role": "保守遮擋體與真門窗／葉縫的界線",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M05",
+        "author": "Godot Engine contributors",
+        "title": "MultiMesh",
+        "url": "https://docs.godotengine.org/en/stable/classes/class_multimesh.html",
+        "role": "GPU instancing 及空間批次的可見性取捨",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M06",
+        "author": "Godot Engine contributors",
+        "title": "GPU optimization",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+        "role": "頂點、片元、狀態切換、透明重疊和陰影成本",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M07",
+        "author": "Rick Hoppmann / Tiny Worlds",
+        "title": "My Stylized Foliage Workflow",
+        "url": "https://tinyworlds.artstation.com/blog/VY13/my-stylized-foliage-workflow",
+        "role": "輪廓、寬面明暗與材質可讀性；本案原創轉譯",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M08",
+        "author": "Andy Goralczyk / Blender Studio",
+        "title": "Sprite Fright Master Class: Lighting & Rendering",
+        "url": "https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/",
+        "role": "暖主光、偏冷填色、局部對比與背景層次；本案原創轉譯",
+        "access_note": "直接開頁在研究時回傳 HTTP 402；使用官方搜尋索引返回的文章本文，未取得會員資產。",
+        "film_evidence": false
+      },
+      {
+        "id": "V5M09",
+        "author": "Blender Foundation / Blender documentation contributors",
+        "title": "Kuwahara Node — Blender 4.3 Manual",
+        "url": "https://docs.blender.org/manual/en/4.3/compositing/types/filter/kuwahara.html",
+        "role": "原生保留邊緣的影像平滑／方向性筆觸方法；本案3px等數值來自實際安裝腳本。",
+        "film_evidence": false,
+        "access_note": "直接開頁HTTP402；官方搜尋索引返回本文，版本4.3。"
+      },
+      {
+        "id": "V5M10",
+        "author": "Blender Foundation / Blender documentation contributors",
+        "title": "CompositorNodeKuwahara — Blender Python API 4.3",
+        "url": "https://docs.blender.org/api/4.3/bpy.types.CompositorNodeKuwahara.html",
+        "role": "4.3的variation、uniformity、sharpness、eccentricity與use_high_precision介面參考。",
+        "film_evidence": false,
+        "access_note": "直接開頁HTTP402；官方搜尋索引返回本文，版本4.3。"
+      }
+    ],
+    "known_boundaries": [
+      "V5 的新造型與配色是獲授權的原創漫畫改編，不是電影逐畫面還原。",
+      "原片樹名、完整戶型、背面、官方尺度及點燈細節的歷史缺項仍存在。",
+      "枝根嵌接與葉基部接合是刻意的連接，不作整場零交叉保證。",
+      "上層凹室不是完整上層通行系統；簡單地面導航也不是通用遊戲物理。",
+      "冬季葉冠霜色不等於物理厚積雪；原降水排除區也不是通用屋頂碰撞。",
+      "建置計數與程序用量不能換算成通用裝置 FPS；沒有即時 8K 60 fps 的實測聲明。",
+      "本文只新增文檔，不執行環境檢查、獨立驗收、重新開啟或效能測試。",
+      "原生漫畫收尾是可關閉的確定性合成濾鏡；不改原始幾何，不套到GLB／WebGL，不使用OIDN／OptiX，也不生成AI圖像資產。"
+    ],
+    "reproduction_order": [
+      "scripts/v5/integrate_v5.py (checkpoints/09_V4_Before_V5.blend)",
+      "scripts/v5/finalize_native_v5.py",
+      "scripts/v5/install_comic_finish.py",
+      "scripts/v5/produce_navigation.py",
+      "scripts/v5/export_runtime.py",
+      "scripts/v5/produce_media.py"
+    ]
+  },
+  "v5_engineering_dimensions": {
+    "version": "V5",
+    "units": "meters",
+    "source": "Actual full-detail exported tree structure and foliage bounds at nativeframe1; glTF Y-up.",
+    "tree_bounds": [
+      [
+        -17.298431396484375,
+        -0.19069528579711914,
+        -18.050045013427734
+      ],
+      [
+        16.491268157958984,
+        34.58748245239258,
+        16.659896850585938
+      ]
+    ],
+    "tree_width_x": 33.79,
+    "tree_height_y": 34.778,
+    "tree_depth_z": 34.71,
+    "default_eye_height": 1.6,
+    "main_entry_clear_width": 2.82,
+    "main_entry_clear_height": 3.82,
+    "interior_floor_top_native_z": 0.625,
+    "scale_evidence": "工程尺度與原創設計，不是原作官方尺寸。",
+    "export_bounds_not_collision_shape": true
+  },
+  "historical_main_version": "摩尔庄园3：魔幻列车大冒险",
+  "current_visual_direction": "V5：使用者授權的原創溫暖漫畫樹屋場景；電影主版本欄與原始影視證據保留作歷史出發點，不表示V5逐鏡還原。",
+  "main_version_role": "historical_film_reference",
+  "version_addenda": [
+    "references/reference_manifest_v6_addendum.json"
+  ]
+}

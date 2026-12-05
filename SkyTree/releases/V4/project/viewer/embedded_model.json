@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-01T03:22:20.118387+00:00",
+  "input_glb": "SkyTree_Base.glb",
+  "glb_size_bytes": 26197484,
+  "glb_sha256": "2dcbc041521dc433e28f532c404cf52168bb9f8063240684b3db1d13a792dd11",
+  "template": "viewer_template.html",
+  "template_sha256": "92441073421b07d3ace535c52355d4ff4c4f3d171af82ae04b64a85b5752d860",
+  "output": "SkyTree_Local_Viewer.html",
+  "html_size_bytes": 34964097,
+  "html_sha256": "b37acdaa4562c36068525da7bc6bc420dea0652fc1ca4b8ecb836d120b612591",
+  "method": "Exact GLB bytes embedded as base64; optimized recovered viewer source retained",
+  "external_dependencies": [],
+  "scope": "Static base geometry and compatible materials. Complete environment and editable animation remain in .blend."
+}

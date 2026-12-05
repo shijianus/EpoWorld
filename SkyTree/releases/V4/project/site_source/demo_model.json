@@ -1,0 +1,10 @@
+{
+  "release_version": "V4",
+  "source": "../SkyTree_Local_Viewer.html",
+  "method": "Exact byte-for-byte copy of the final self-contained viewer",
+  "html_size_bytes": 34964097,
+  "html_sha256": "b37acdaa4562c36068525da7bc6bc420dea0652fc1ca4b8ecb836d120b612591",
+  "glb_sha256": "2dcbc041521dc433e28f532c404cf52168bb9f8063240684b3db1d13a792dd11",
+  "glb_size_bytes": 26197484,
+  "external_dependencies": []
+}

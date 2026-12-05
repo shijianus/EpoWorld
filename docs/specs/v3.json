@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "version": "V3",
+  "kind": "original",
+  "archive": {
+    "filename": "SkyTree_Blender_Complete_V3.zip",
+    "size_bytes": 80153726,
+    "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2",
+    "file_count": 160
+  },
+  "native": {
+    "blender_version": "4.3.2",
+    "fps": 60,
+    "objects": 8189,
+    "mesh_objects": 7093,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "output": [
+      7680,
+      4320
+    ],
+    "walk_frames": [
+      5001,
+      7400
+    ],
+    "walk_seconds": 40.0
+  },
+  "base_glb": {
+    "path": "exports/SkyTree_Base.glb",
+    "bytes": 23409708,
+    "quality": "single"
+  },
+  "runtime_qualities": {},
+  "images": [
+    {
+      "path": "previews_v3/01_Structure_Front.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1126142
+    },
+    {
+      "path": "previews_v3/02_Structure_Rear.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1129461
+    },
+    {
+      "path": "previews_v3/03_Bay_Connections.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1074495
+    },
+    {
+      "path": "previews_v3/04_Entry_Connection.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 992159
+    },
+    {
+      "path": "previews_v3/05_Interior_Clear_Path.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1070114
+    },
+    {
+      "path": "previews_v3/06_Courtyard_Circulation.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1272484
+    },
+    {
+      "path": "previews_v3/07_Crown_Underside.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1331609
+    }
+  ],
+  "videos": [],
+  "limitations": "原生保存分辨率为 7680 × 4320，但本版已交付的七张结构 PNG 为 1280 × 720，不能据保存设置宣称完成 8K 美术成片。GLB 仍为单档静态导出。",
+  "evidence": [
+    {
+      "path": "SkyTree/releases/V3/project/native_scene_v3.json",
+      "sha256": "c1df1b74f8fb5dffbe3ae5464bc5e3603d1cab96ab7e5ee62b62bc75c29ae342"
+    }
+  ]
+}

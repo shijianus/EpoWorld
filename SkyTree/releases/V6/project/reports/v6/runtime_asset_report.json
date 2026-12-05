@@ -1,0 +1,980 @@
+{
+  "version": "V6",
+  "material_implementation": {
+    "families": {
+      "opaque": {
+        "roughness": 0.83,
+        "metallic": 0.0,
+        "code": 0
+      },
+      "wood": {
+        "roughness": 0.76,
+        "metallic": 0.0,
+        "code": 1
+      },
+      "bark": {
+        "roughness": 0.92,
+        "metallic": 0.0,
+        "code": 2
+      },
+      "linen": {
+        "roughness": 0.96,
+        "metallic": 0.0,
+        "code": 3
+      },
+      "wicker": {
+        "roughness": 0.88,
+        "metallic": 0.0,
+        "code": 4
+      },
+      "ceramic": {
+        "roughness": 0.43,
+        "metallic": 0.0,
+        "code": 5
+      },
+      "paper": {
+        "roughness": 0.92,
+        "metallic": 0.0,
+        "code": 6
+      },
+      "leaf": {
+        "roughness": 0.78,
+        "metallic": 0.0,
+        "code": 7
+      },
+      "plaster": {
+        "roughness": 0.94,
+        "metallic": 0.0,
+        "code": 8
+      },
+      "metal": {
+        "roughness": 0.49,
+        "metallic": 0.68,
+        "code": 9
+      },
+      "glass": {
+        "roughness": 0.16,
+        "metallic": 0.0,
+        "code": 10
+      },
+      "light": {
+        "roughness": 0.62,
+        "metallic": 0.0,
+        "code": 11
+      },
+      "ground": {
+        "roughness": 0.96,
+        "metallic": 0.0,
+        "code": 12
+      },
+      "stone": {
+        "roughness": 0.89,
+        "metallic": 0.0,
+        "code": 13
+      }
+    },
+    "texture_resolution_by_tier": {
+      "mobile": 256,
+      "standard": 512,
+      "high": 1024,
+      "ultra": 1024
+    },
+    "provenance": "Original procedural texture tiles embedded in GLB and saved in textures/runtime_v6; no external runtime dependencies.",
+    "limitations": "World/object projected base-colour modulation and family PBR factors, not a full bake of every Blender procedural node."
+  },
+  "blender_version": "4.3.2",
+  "qualities": {
+    "mobile": {
+      "source_selection": {
+        "included_sources": 2184,
+        "omitted_sources": 1204,
+        "retained_leaves": 17550,
+        "botanical_groups": 2046,
+        "minimum_leaves_per_group": 8,
+        "detail_tier_included": {
+          "0": 2184
+        },
+        "house_clearance_limited_leaf_growth": 1,
+        "mobile_simplified_closed_blades": 17550,
+        "mobile_leaf_triangles_saved": 70200
+      },
+      "whole_model": {
+        "bytes": 17661452,
+        "triangles": 300437,
+        "vertices": 428935,
+        "draw_primitives": 284,
+        "mesh_nodes": 182,
+        "material_families": [
+          "ceramic",
+          "glass",
+          "metal",
+          "opaque",
+          "stone",
+          "wood",
+          "bark",
+          "bark",
+          "ceramic",
+          "ceramic",
+          "ceramic",
+          "ground",
+          "light",
+          "linen",
+          "linen",
+          "linen",
+          "metal",
+          "paper",
+          "paper",
+          "plaster",
+          "wicker",
+          "wood",
+          "wood",
+          "wood",
+          "wood",
+          "wicker",
+          "glass",
+          "paper",
+          "leaf"
+        ],
+        "embedded_textures": 8,
+        "texture_resolution": 256,
+        "sha256": "e4200e0ae0be1b144dea8b2f030c682f637df502319e2a92b2e2e8335cd6eb31"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/mobile/core.glb",
+          "bytes": 11413528,
+          "triangles": 217029,
+          "vertices": 277469,
+          "draw_primitives": 67,
+          "mesh_nodes": 45,
+          "material_families": [
+            "ceramic",
+            "glass",
+            "metal",
+            "opaque",
+            "stone",
+            "wood",
+            "bark",
+            "bark",
+            "ground",
+            "leaf"
+          ],
+          "embedded_textures": 4,
+          "texture_resolution": 256,
+          "sha256": "7bdeebe4a950ed25aeb51f5fa9549343efacc0112e748bbd9430904758f4620c",
+          "bounds": [
+            [
+              -245.00042724609375,
+              -3.559518337249756,
+              -245.00140380859375
+            ],
+            [
+              245.00042724609375,
+              34.35283279418945,
+              245.00140380859375
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/mobile/interior.glb",
+          "bytes": 2678664,
+          "triangles": 34024,
+          "vertices": 66025,
+          "draw_primitives": 32,
+          "mesh_nodes": 4,
+          "material_families": [
+            "ceramic",
+            "ceramic",
+            "ceramic",
+            "ground",
+            "light",
+            "linen",
+            "linen",
+            "linen",
+            "metal",
+            "paper",
+            "paper",
+            "plaster",
+            "wicker",
+            "wood",
+            "wood",
+            "wood",
+            "wood",
+            "opaque"
+          ],
+          "embedded_textures": 6,
+          "texture_resolution": 256,
+          "sha256": "2d60766b0b42f069ccb325991b736a86efa24af37c478a03f5ccd926803004d3",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/mobile/courtyard.glb",
+          "bytes": 3400892,
+          "triangles": 44638,
+          "vertices": 80499,
+          "draw_primitives": 140,
+          "mesh_nodes": 91,
+          "material_families": [
+            "opaque",
+            "stone",
+            "wicker",
+            "wood",
+            "ceramic",
+            "glass",
+            "ground",
+            "linen",
+            "metal",
+            "paper",
+            "glass",
+            "leaf",
+            "bark"
+          ],
+          "embedded_textures": 7,
+          "texture_resolution": 256,
+          "sha256": "1fa5bbfffc0cdbc922dd28473f8143117778cf99b76ecec8ae7390494736f772",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.79911470413208,
+              -39.58854293823242
+            ],
+            [
+              47.497406005859375,
+              4.9363203048706055,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/mobile/distant.glb",
+          "bytes": 273604,
+          "triangles": 4746,
+          "vertices": 4942,
+          "draw_primitives": 45,
+          "mesh_nodes": 42,
+          "material_families": [
+            "ground",
+            "bark"
+          ],
+          "embedded_textures": 1,
+          "texture_resolution": 256,
+          "sha256": "220de60e1f578837a9efee1c2e36104b9a88155c0153fe7f69dd2a24319f6224",
+          "bounds": [
+            [
+              -243.31163024902344,
+              -38.91823196411133,
+              -237.03515625
+            ],
+            [
+              241.4104766845703,
+              18.936796188354492,
+              260.71588134765625
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 22411,
+        "entry": 14802,
+        "field": 2399,
+        "foliage": 140400,
+        "grass": 1743,
+        "ground": 3150,
+        "horizon": 4746,
+        "house": 6136,
+        "interior": 34024,
+        "props": 13949,
+        "road": 2244,
+        "trunk": 25487,
+        "vegetation": 28946
+      },
+      "production_seconds": 13.701
+    },
+    "standard": {
+      "source_selection": {
+        "included_sources": 2505,
+        "omitted_sources": 883,
+        "retained_leaves": 25734,
+        "botanical_groups": 2046,
+        "minimum_leaves_per_group": 12,
+        "detail_tier_included": {
+          "0": 2415,
+          "1": 90
+        },
+        "house_clearance_limited_leaf_growth": 1,
+        "mobile_simplified_closed_blades": 0,
+        "mobile_leaf_triangles_saved": 0
+      },
+      "whole_model": {
+        "bytes": 36356312,
+        "triangles": 687231,
+        "vertices": 878425,
+        "draw_primitives": 313,
+        "mesh_nodes": 210,
+        "material_families": [
+          "ceramic",
+          "glass",
+          "metal",
+          "opaque",
+          "stone",
+          "wood",
+          "bark",
+          "bark",
+          "ceramic",
+          "ceramic",
+          "ceramic",
+          "ground",
+          "light",
+          "linen",
+          "linen",
+          "linen",
+          "metal",
+          "metal",
+          "paper",
+          "paper",
+          "plaster",
+          "wicker",
+          "wood",
+          "wood",
+          "wood",
+          "wood",
+          "wicker",
+          "glass",
+          "paper",
+          "leaf"
+        ],
+        "embedded_textures": 8,
+        "texture_resolution": 512,
+        "sha256": "8d36898d576ec364d7fa22847dda183174c3534d8b13ab8c14bfefd6c069f00a"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/standard/core.glb",
+          "bytes": 23401220,
+          "triangles": 490991,
+          "vertices": 562991,
+          "draw_primitives": 67,
+          "mesh_nodes": 45,
+          "material_families": [
+            "ceramic",
+            "glass",
+            "metal",
+            "opaque",
+            "stone",
+            "wood",
+            "bark",
+            "bark",
+            "ground",
+            "leaf"
+          ],
+          "embedded_textures": 4,
+          "texture_resolution": 512,
+          "sha256": "7ea4e788cd3e4fcc1f67d2de6e83830db178269e90c6383b88d3f45d53760e87",
+          "bounds": [
+            [
+              -245.00015258789062,
+              -3.534976005554199,
+              -245.00033569335938
+            ],
+            [
+              245.00015258789062,
+              34.234825134277344,
+              245.00033569335938
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/standard/interior.glb",
+          "bytes": 4929524,
+          "triangles": 60259,
+          "vertices": 120945,
+          "draw_primitives": 33,
+          "mesh_nodes": 4,
+          "material_families": [
+            "ceramic",
+            "ceramic",
+            "ceramic",
+            "ground",
+            "light",
+            "linen",
+            "linen",
+            "linen",
+            "metal",
+            "metal",
+            "paper",
+            "paper",
+            "plaster",
+            "wicker",
+            "wood",
+            "wood",
+            "wood",
+            "wood",
+            "opaque"
+          ],
+          "embedded_textures": 6,
+          "texture_resolution": 512,
+          "sha256": "0e96283da39ef295072dc7608a28d6274de507c3618bf30f8cae4c91408d164b",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/standard/courtyard.glb",
+          "bytes": 7680968,
+          "triangles": 119903,
+          "vertices": 182110,
+          "draw_primitives": 167,
+          "mesh_nodes": 118,
+          "material_families": [
+            "opaque",
+            "stone",
+            "wicker",
+            "wood",
+            "ceramic",
+            "glass",
+            "ground",
+            "linen",
+            "metal",
+            "paper",
+            "glass",
+            "leaf",
+            "bark"
+          ],
+          "embedded_textures": 7,
+          "texture_resolution": 512,
+          "sha256": "2f584724d7f6d13b26212c4fd0fd7bac4b81b02092f510e19536ad3e040cddb8",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.898854374885559,
+              -48.933509826660156
+            ],
+            [
+              48.25481033325195,
+              4.9363203048706055,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/standard/distant.glb",
+          "bytes": 628296,
+          "triangles": 16078,
+          "vertices": 12379,
+          "draw_primitives": 46,
+          "mesh_nodes": 43,
+          "material_families": [
+            "ground",
+            "bark"
+          ],
+          "embedded_textures": 1,
+          "texture_resolution": 512,
+          "sha256": "16b1bec3aa359da7e711d1c99254595b2620b6bb8a3ad62425b5c9965ee5c80e",
+          "bounds": [
+            [
+              -243.1965789794922,
+              -38.64524841308594,
+              -237.0351104736328
+            ],
+            [
+              241.4137420654297,
+              18.645244598388672,
+              260.7272644042969
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 60374,
+        "entry": 22908,
+        "field": 4232,
+        "foliage": 308808,
+        "furrow": 3590,
+        "grass": 7069,
+        "ground": 8100,
+        "horizon": 12488,
+        "house": 16048,
+        "interior": 60259,
+        "props": 37101,
+        "road": 3858,
+        "trunk": 66663,
+        "vegetation": 75733
+      },
+      "production_seconds": 16.866
+    },
+    "high": {
+      "source_selection": {
+        "included_sources": 2973,
+        "omitted_sources": 415,
+        "retained_leaves": 31870,
+        "botanical_groups": 2046,
+        "minimum_leaves_per_group": 15,
+        "detail_tier_included": {
+          "0": 2805,
+          "1": 90,
+          "2": 78
+        },
+        "house_clearance_limited_leaf_growth": 1,
+        "mobile_simplified_closed_blades": 0,
+        "mobile_leaf_triangles_saved": 0
+      },
+      "whole_model": {
+        "bytes": 53498588,
+        "triangles": 1060556,
+        "vertices": 1278919,
+        "draw_primitives": 314,
+        "mesh_nodes": 211,
+        "material_families": [
+          "ceramic",
+          "glass",
+          "metal",
+          "opaque",
+          "stone",
+          "wood",
+          "bark",
+          "bark",
+          "ceramic",
+          "ceramic",
+          "ceramic",
+          "ground",
+          "light",
+          "linen",
+          "linen",
+          "linen",
+          "metal",
+          "metal",
+          "paper",
+          "paper",
+          "plaster",
+          "wicker",
+          "wood",
+          "wood",
+          "wood",
+          "wood",
+          "wicker",
+          "glass",
+          "paper",
+          "leaf"
+        ],
+        "embedded_textures": 9,
+        "texture_resolution": 1024,
+        "sha256": "12e6e4c45d4246f426ceb54d931f26bb2b2a304d4e86e9775168ff8a3a404b7f"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/high/core.glb",
+          "bytes": 32573804,
+          "triangles": 708678,
+          "vertices": 775742,
+          "draw_primitives": 67,
+          "mesh_nodes": 45,
+          "material_families": [
+            "ceramic",
+            "glass",
+            "metal",
+            "opaque",
+            "stone",
+            "wood",
+            "bark",
+            "bark",
+            "ground",
+            "leaf"
+          ],
+          "embedded_textures": 5,
+          "texture_resolution": 1024,
+          "sha256": "714d7fbe7ec4f5077f27d3ed702cb4310ec8c2d97e90c139a67f4b177fe2bf70",
+          "bounds": [
+            [
+              -245.00001525878906,
+              -3.536608934402466,
+              -245.00001525878906
+            ],
+            [
+              245.00001525878906,
+              34.161067962646484,
+              245.00001525878906
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/high/interior.glb",
+          "bytes": 7279836,
+          "triangles": 86954,
+          "vertices": 172236,
+          "draw_primitives": 33,
+          "mesh_nodes": 4,
+          "material_families": [
+            "ceramic",
+            "ceramic",
+            "ceramic",
+            "ground",
+            "light",
+            "linen",
+            "linen",
+            "linen",
+            "metal",
+            "metal",
+            "paper",
+            "paper",
+            "plaster",
+            "wicker",
+            "wood",
+            "wood",
+            "wood",
+            "wood",
+            "opaque"
+          ],
+          "embedded_textures": 6,
+          "texture_resolution": 1024,
+          "sha256": "f105fbe4dd6be563a969b4c02d3b47f6a664c9dce7f948cfd5cd65d5a602f889",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/high/courtyard.glb",
+          "bytes": 13005648,
+          "triangles": 220009,
+          "vertices": 301148,
+          "draw_primitives": 168,
+          "mesh_nodes": 119,
+          "material_families": [
+            "opaque",
+            "stone",
+            "wicker",
+            "wood",
+            "ceramic",
+            "glass",
+            "ground",
+            "linen",
+            "metal",
+            "paper",
+            "glass",
+            "leaf",
+            "bark"
+          ],
+          "embedded_textures": 8,
+          "texture_resolution": 1024,
+          "sha256": "ed54f72902dda1aa5f6944c59f113ce20b046fd9dec059564133292008413eec",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.898854374885559,
+              -48.9464111328125
+            ],
+            [
+              48.25481033325195,
+              4.936443328857422,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/high/distant.glb",
+          "bytes": 1477096,
+          "triangles": 44915,
+          "vertices": 29793,
+          "draw_primitives": 46,
+          "mesh_nodes": 43,
+          "material_families": [
+            "ground",
+            "bark"
+          ],
+          "embedded_textures": 1,
+          "texture_resolution": 1024,
+          "sha256": "b3773668d9249f1560d592186c291a6cd402d22206ea78b4486f26df15d4ae9d",
+          "bounds": [
+            [
+              -243.20025634765625,
+              -38.65327453613281,
+              -237.03846740722656
+            ],
+            [
+              241.4137420654297,
+              18.65327262878418,
+              260.73162841796875
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 112453,
+        "entry": 29956,
+        "field": 5644,
+        "foliage": 382440,
+        "furrow": 22120,
+        "grass": 13106,
+        "ground": 21600,
+        "horizon": 22795,
+        "house": 29272,
+        "interior": 86954,
+        "props": 68760,
+        "road": 5752,
+        "trunk": 121561,
+        "vegetation": 138143
+      },
+      "production_seconds": 22.734
+    },
+    "ultra": {
+      "source_selection": {
+        "included_sources": 3388,
+        "omitted_sources": 0,
+        "retained_leaves": 36826,
+        "botanical_groups": 2046,
+        "minimum_leaves_per_group": 17,
+        "detail_tier_included": {
+          "0": 3214,
+          "1": 90,
+          "2": 78,
+          "3": 6
+        },
+        "house_clearance_limited_leaf_growth": 0,
+        "mobile_simplified_closed_blades": 0,
+        "mobile_leaf_triangles_saved": 0
+      },
+      "whole_model": {
+        "bytes": 77676332,
+        "triangles": 1611050,
+        "vertices": 1814975,
+        "draw_primitives": 314,
+        "mesh_nodes": 211,
+        "material_families": [
+          "ceramic",
+          "glass",
+          "metal",
+          "opaque",
+          "stone",
+          "wood",
+          "bark",
+          "bark",
+          "ceramic",
+          "ceramic",
+          "ceramic",
+          "ground",
+          "light",
+          "linen",
+          "linen",
+          "linen",
+          "metal",
+          "metal",
+          "paper",
+          "paper",
+          "plaster",
+          "wicker",
+          "wood",
+          "wood",
+          "wood",
+          "wood",
+          "wicker",
+          "glass",
+          "paper",
+          "leaf"
+        ],
+        "embedded_textures": 9,
+        "texture_resolution": 1024,
+        "sha256": "db83ea3afc2810aa06792dda6b28e9f9b9e22dcf888204faf00a0222c12e2689"
+      },
+      "zones": {
+        "core": {
+          "url": "/runtime/ultra/core.glb",
+          "bytes": 43516956,
+          "triangles": 963449,
+          "vertices": 1004580,
+          "draw_primitives": 67,
+          "mesh_nodes": 45,
+          "material_families": [
+            "ceramic",
+            "glass",
+            "metal",
+            "opaque",
+            "stone",
+            "wood",
+            "bark",
+            "bark",
+            "ground",
+            "leaf"
+          ],
+          "embedded_textures": 5,
+          "texture_resolution": 1024,
+          "sha256": "b4557451e290fccc9fece28f2d10ca4ff8bb455b61f8ec74dcf6576df806e30b",
+          "bounds": [
+            [
+              -245.0,
+              -3.536608934402466,
+              -245.0
+            ],
+            [
+              245.0,
+              34.121734619140625,
+              245.0
+            ]
+          ]
+        },
+        "interior": {
+          "url": "/runtime/ultra/interior.glb",
+          "bytes": 8622008,
+          "triangles": 103594,
+          "vertices": 206746,
+          "draw_primitives": 33,
+          "mesh_nodes": 4,
+          "material_families": [
+            "ceramic",
+            "ceramic",
+            "ceramic",
+            "ground",
+            "light",
+            "linen",
+            "linen",
+            "linen",
+            "metal",
+            "metal",
+            "paper",
+            "paper",
+            "plaster",
+            "wicker",
+            "wood",
+            "wood",
+            "wood",
+            "wood",
+            "opaque"
+          ],
+          "embedded_textures": 6,
+          "texture_resolution": 1024,
+          "sha256": "b42791da61ed26de43ba0810eeb1c19b07bd7a58de2a91d5d8a6cfdccfdf8190",
+          "bounds": [
+            [
+              -3.640000104904175,
+              0.23999999463558197,
+              -3.640000104904175
+            ],
+            [
+              3.640000104904175,
+              6.039999961853027,
+              5.75
+            ]
+          ]
+        },
+        "courtyard": {
+          "url": "/runtime/ultra/courtyard.glb",
+          "bytes": 23477332,
+          "triangles": 444447,
+          "vertices": 543499,
+          "draw_primitives": 168,
+          "mesh_nodes": 119,
+          "material_families": [
+            "opaque",
+            "stone",
+            "wicker",
+            "wood",
+            "ceramic",
+            "glass",
+            "ground",
+            "linen",
+            "metal",
+            "paper",
+            "glass",
+            "leaf",
+            "bark"
+          ],
+          "embedded_textures": 8,
+          "texture_resolution": 1024,
+          "sha256": "8e9963e8487c2cb12999f8e4b6979a5df3dac9f2baac3fa247de0ab81bc657de",
+          "bounds": [
+            [
+              -53.423072814941406,
+              -1.898854374885559,
+              -48.9464111328125
+            ],
+            [
+              48.257896423339844,
+              4.936567783355713,
+              52.401885986328125
+            ]
+          ]
+        },
+        "distant": {
+          "url": "/runtime/ultra/distant.glb",
+          "bytes": 2897936,
+          "triangles": 99560,
+          "vertices": 60150,
+          "draw_primitives": 46,
+          "mesh_nodes": 43,
+          "material_families": [
+            "ground",
+            "bark"
+          ],
+          "embedded_textures": 1,
+          "texture_resolution": 1024,
+          "sha256": "a09d73dde1d80324752a056d8ae6f88fb76294053c65f4283d7d8c7cd440a909",
+          "bounds": [
+            [
+              -243.20025634765625,
+              -38.65327453613281,
+              -237.03846740722656
+            ],
+            [
+              241.4137420654297,
+              18.65327262878418,
+              260.73162841796875
+            ]
+          ]
+        }
+      },
+      "triangles_by_kind": {
+        "branch": 183936,
+        "entry": 35244,
+        "field": 7056,
+        "foliage": 441912,
+        "furrow": 62720,
+        "grass": 31185,
+        "ground": 45000,
+        "horizon": 36840,
+        "house": 47216,
+        "interior": 103594,
+        "props": 112110,
+        "road": 7016,
+        "trunk": 196069,
+        "vegetation": 301152
+      },
+      "production_seconds": 24.946
+    }
+  },
+  "baseline_v5": {
+    "file_bytes": 13392792,
+    "triangles_counting_nodes": 376060,
+    "mesh_nodes": 197,
+    "draw_primitives_before_viewer_batching": 213,
+    "note": "Static glTF content counts, not measured frame time; V4 viewer may batch some draws."
+  },
+  "production_seconds": 79.377,
+  "native_master_modified": false
+}

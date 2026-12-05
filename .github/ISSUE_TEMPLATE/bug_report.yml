@@ -1,0 +1,26 @@
+name: 问题报告
+description: 报告下载、模型、查看器或仓库工具问题
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 版本与入口
+      description: 例如 V6 原始包、V2 恢复包、V7 网页或当前 Git 提交
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤、预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 系统与软件
+      description: 操作系统、Blender 或浏览器版本；涉及工具时附 Python 版本
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或日志
+      description: 可附截图、文件名与 SHA-256。不要上传访问令牌或私人资料。

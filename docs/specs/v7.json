@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "version": "V7",
+  "kind": "original",
+  "archive": {
+    "filename": "SkyTree_Blender_Complete.zip",
+    "size_bytes": 542505887,
+    "sha256": "ed6b501d14e4232667ae94ca06384b4fb6d13dd6dea1310f4d6942ccf7b14e46",
+    "file_count": 544
+  },
+  "native": {
+    "blender_version": "4.3.2",
+    "fps": 60,
+    "objects": 4321,
+    "mesh_objects": 2961,
+    "leaf_count": 33789,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "output": [
+      1920,
+      1080
+    ],
+    "walk_frames": [
+      5001,
+      7400
+    ],
+    "walk_seconds": 40
+  },
+  "base_glb": {
+    "path": "exports/SkyTree_Base.glb",
+    "bytes": 31719208,
+    "quality": "standard"
+  },
+  "runtime_qualities": {
+    "mobile": {
+      "bytes": 19024544,
+      "triangles": 423203,
+      "leaves": 22883
+    },
+    "standard": {
+      "bytes": 31719208,
+      "triangles": 693151,
+      "leaves": 28239
+    },
+    "high": {
+      "bytes": 47130288,
+      "triangles": 1038001,
+      "leaves": 33037
+    },
+    "ultra": {
+      "bytes": 68620588,
+      "triangles": 1528792,
+      "leaves": 33789
+    }
+  },
+  "images": [
+    {
+      "path": "previews_v7/01_FirstPerson_Approach.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2384406
+    },
+    {
+      "path": "previews_v7/02_Entrance_Warm.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1987594
+    },
+    {
+      "path": "previews_v7/03_Main_Interior.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2050830
+    },
+    {
+      "path": "previews_v7/04_Environment_Overview.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2416636
+    },
+    {
+      "path": "previews_v7/05_Lower_Canopy.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2481196
+    },
+    {
+      "path": "previews_v7/06_Golden_Canopy.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2342464
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Beauty.png",
+      "width": 7680,
+      "height": 4320,
+      "bytes": 29145271
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Beauty_Thumbnail.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2211521
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Structure.png",
+      "width": 7680,
+      "height": 4320,
+      "bytes": 31389778
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_8K_Structure_Thumbnail.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2033086
+    },
+    {
+      "path": "previews_v7/preset_Autumn_Sunset.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 287252
+    },
+    {
+      "path": "previews_v7/preset_Clear_Night.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 270769
+    },
+    {
+      "path": "previews_v7/preset_Cloudy_Day.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 318207
+    },
+    {
+      "path": "previews_v7/preset_Film_Base.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 318964
+    },
+    {
+      "path": "previews_v7/preset_Film_LightsOn.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 311351
+    },
+    {
+      "path": "previews_v7/preset_Mist_Morning.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 287858
+    },
+    {
+      "path": "previews_v7/preset_Rain_After.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 321344
+    },
+    {
+      "path": "previews_v7/preset_Spring_Morning.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 328068
+    },
+    {
+      "path": "previews_v7/preset_Summer_Day.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 321355
+    },
+    {
+      "path": "previews_v7/preset_Winter_Snow.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 358629
+    },
+    {
+      "path": "previews_v7/structure_Back.png",
+      "width": 1280,
+      "height": 960,
+      "bytes": 1331260
+    },
+    {
+      "path": "previews_v7/structure_Front.png",
+      "width": 1280,
+      "height": 960,
+      "bytes": 1250631
+    },
+    {
+      "path": "previews_v7/structure_Side.png",
+      "width": 1280,
+      "height": 960,
+      "bytes": 1215159
+    },
+    {
+      "path": "previews_v7/structure_Top.png",
+      "width": 1280,
+      "height": 960,
+      "bytes": 1302940
+    }
+  ],
+  "videos": [
+    {
+      "path": "previews_v7/SkyTree_V7_FirstPerson_Walk.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 12,
+      "duration_seconds": 20,
+      "engine": "BLENDER_WORKBENCH"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_DayNight.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": 12,
+      "duration_seconds": 4,
+      "engine": "CYCLES"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_Seasons.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": 12,
+      "duration_seconds": 4,
+      "engine": "CYCLES"
+    },
+    {
+      "path": "previews_v7/SkyTree_V7_SpecialLights.mp4",
+      "width": 640,
+      "height": 360,
+      "fps": 12,
+      "duration_seconds": 4,
+      "engine": "CYCLES"
+    }
+  ],
+  "limitations": "由 V5 检查点继续制作，不能视为完整继承 V6 的模型。全冠金光属于设计扩展。网页使用近似灯光与单层地面导航；完整程序材质、天气和动画保存在 .blend 中。",
+  "evidence": [
+    {
+      "path": "SkyTree/releases/V7/project/native_scene_v7.json",
+      "sha256": "911a13a16a78a90995c17650b5d5f90cc3a7397e97b34bad6baedbb39f558936"
+    },
+    {
+      "path": "SkyTree/releases/V7/project/reports/v7/runtime_asset_report.json",
+      "sha256": "4796b0872da54495710c85f954968a872f229770e4710e38eb6dfe3d1a11a066"
+    },
+    {
+      "path": "SkyTree/releases/V7/project/render_production_v7.json",
+      "sha256": "1b8a23cc1ef5ade4885236ca48eae22f90a32d09307f92d005c100d095c00e94"
+    }
+  ]
+}

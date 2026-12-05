@@ -1,0 +1,795 @@
+{
+  "schema_version": "1.0",
+  "current_version": "V6",
+  "updated": "2026-12-01T11:03:39.773808+00:00",
+  "releases": [
+    {
+      "schema_version": "1.0",
+      "version": "V6",
+      "title": "天空樹 V6 · 森蔭與木香",
+      "released_date": "2026-12-01",
+      "release_timezone": "America/Los_Angeles",
+      "status": "prepared",
+      "summary": "補足外冠到主幹周圍的連續濃密葉層，以不同材料和生活陳列重做田園室內；手機與電腦分別保留完整外觀及不同細節。",
+      "changes": [
+        "以 32 個有方向的葉群補足外冠、內層、頂層及向主幹延伸的低垂葉層；實際生成 36,826 片封閉薄葉，保留原木體和房屋開口。 由 V5 的 10,528 片重做為本版葉群；分層為外冠 11、中層 7、頂層 3、主幹附近的低垂層 11。葉群延伸至主幹分叉周圍，並未覆蓋整個地面門洞或樹根。 以植物葉組內交錯的穩定 rank 選擇 LOD，讓基部、中段和末端都保留葉子；主幹附近與下垂層另有最低保留比例，較低畫質放大保留葉片補足覆蓋。 使用較薄的橢圓葉形、較柔的材質反射與有限的摺葉方向，保留原生葉尖風動、群集輕擺、季節調色和朝上覆霜。 依第一張實際製作畫面，再增加既有葉片的有效面積，補足葉群之間的透空；葉數、葉片 ID、附著點與厚度維持，房屋附近按淨空限制調整。具體倍率與例外以 coverage_finish 紀錄為準。",
+        "地板、桌面、書架與木框重新分配有方向的木作材質；座墊、地毯、窗簾與披毯使用亞麻／織物，茶器區分釉面陶與陶土，金屬五金保持自己的受光。 移除 156 個重複書冊／金邊零件，重做 26 本具有封面、書脊與內頁分工的書冊；增加儲物編籃、罐碗、桌巾、茶匙、窗簾和有骨架的吊燈細節。 室內模組新增 308 個幾何零件，分配到四個細節等級。主要家具佔地、地板及開口延續既有布局；新物件使用層板、桌面、扶手和側面／上方掛點，不以填滿中央通道營造豐富。 窗玻璃在原生材質採 transmission 0.98、roughness 0.13；吊燈具有實際照明位置。披毯採本專案三色拼布並沿扶手支撐，地毯補 32 個菱形織紋邊飾，窗邊保留亞麻布簾。網頁玻璃是透明近似，並非原生光線追蹤折射。",
+        "四個畫質分別輸出完整 GLB 和四個分區；新家具使用 v6_detail_tier 0—3 分配細節，主要物件和葉群覆蓋在低檔保留。 GLB 嵌入木材、樹皮、亞麻、編織、陶器、紙、灰泥與石材八類本專案自製程序貼圖；手機 256²、普通 512²、高／超高 1024²，材質家族分別使用粗糙度與查看器受光。 高／超高另加入葉中脈與側脈貼圖；手機／普通省去這張微細節貼圖，但保留完整封閉葉形和厚度。粗糙度從原生材料讀取再按小步長分組，無釉陶與釉面茶器不使用同一反光值。 手機保留的每片葉使用封閉 8 三角形／6 個幾何頂點；桌面及原生保留 12 三角形／8 個幾何頂點，葉片的上下法線與 UV 仍分開保存。 保留分區載入、視野／距離裁剪與像素預算；這些貼圖是相容實現，並非將全部原生程序材質完整烘焙。 手機 300,437 個三角形／PC 普通 687,231 個三角形／PC 高 1,060,556 個三角形／PC 超高 1,611,050 個三角形。",
+        "完整 Blender 環境、十個預設、四季與漫遊繼續保留；實際 V6 媒體和完整網站源碼同包交付。",
+        "實際媒體：6 張主視角、10 張預設對比、4 段影片、2 張原生 8K 靜圖；各項規格見媒體紀錄。"
+      ],
+      "issues": [
+        {
+          "id": "CROWN-06",
+          "title": "連續葉層覆蓋枝架",
+          "status": "implemented",
+          "problem": "V5 的外冠與內側之間太透空，部分視角仍像稀疏葉片點綴枝條。",
+          "cause": "只看總葉數或單一輪廓，不能保證從地面仰視、側面與主幹附近都有連續遮擋。",
+          "fix": "以 32 個有方向的葉群補足外冠、內層、頂層及向主幹延伸的低垂葉層；實際生成 36,826 片封閉薄葉，保留原木體和房屋開口。 由 V5 的 10,528 片重做為本版葉群；分層為外冠 11、中層 7、頂層 3、主幹附近的低垂層 11。葉群延伸至主幹分叉周圍，並未覆蓋整個地面門洞或樹根。 以植物葉組內交錯的穩定 rank 選擇 LOD，讓基部、中段和末端都保留葉子；主幹附近與下垂層另有最低保留比例，較低畫質放大保留葉片補足覆蓋。 使用較薄的橢圓葉形、較柔的材質反射與有限的摺葉方向，保留原生葉尖風動、群集輕擺、季節調色和朝上覆霜。 依第一張實際製作畫面，再增加既有葉片的有效面積，補足葉群之間的透空；葉數、葉片 ID、附著點與厚度維持，房屋附近按淨空限制調整。具體倍率與例外以 coverage_finish 紀錄為準。",
+          "prevention": "保留外冠、內層、下垂層的分工與穩定身份；低畫質維持主要覆蓋，不只對全冠做均勻隨機抽葉。",
+          "evidence": [
+            {
+              "label": "V6 冠層構建",
+              "path": "/releases/v6/evidence/reports/v6/foliage_v6.json",
+              "package_path": "reports/v6/foliage_v6.json",
+              "available": true
+            },
+            {
+              "label": "實際四檔數據",
+              "path": "/releases/v6/evidence/reports/v6/runtime_asset_report.json",
+              "package_path": "reports/v6/runtime_asset_report.json",
+              "available": true
+            },
+            {
+              "label": "方法來源",
+              "path": "/releases/v6/evidence/references/METHOD_RESEARCH_V6.md",
+              "package_path": "references/METHOD_RESEARCH_V6.md",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "HOME-06",
+          "title": "田園陳列與材質分工",
+          "status": "implemented",
+          "problem": "室內家具和燈窗缺少材質差異，簡單表面與陳列關係造成塑膠玩具感。",
+          "cause": "同類反射、方向不明的紋理及欠缺支撐／內壁的物件，削弱了近距離可信度。",
+          "fix": "地板、桌面、書架與木框重新分配有方向的木作材質；座墊、地毯、窗簾與披毯使用亞麻／織物，茶器區分釉面陶與陶土，金屬五金保持自己的受光。 移除 156 個重複書冊／金邊零件，重做 26 本具有封面、書脊與內頁分工的書冊；增加儲物編籃、罐碗、桌巾、茶匙、窗簾和有骨架的吊燈細節。 室內模組新增 308 個幾何零件，分配到四個細節等級。主要家具佔地、地板及開口延續既有布局；新物件使用層板、桌面、扶手和側面／上方掛點，不以填滿中央通道營造豐富。 窗玻璃在原生材質採 transmission 0.98、roughness 0.13；吊燈具有實際照明位置。披毯採本專案三色拼布並沿扶手支撐，地毯補 32 個菱形織紋邊飾，窗邊保留亞麻布簾。網頁玻璃是透明近似，並非原生光線追蹤折射。",
+          "prevention": "每件物件有明確材質與擺放用途；新增細節分檔，改動地面家具後同步重建共用導航。",
+          "evidence": [
+            {
+              "label": "V6 室內與材質構建",
+              "path": "/releases/v6/evidence/reports/v6/interior_v6.json",
+              "package_path": "reports/v6/interior_v6.json",
+              "available": true
+            },
+            {
+              "label": "原生場景",
+              "path": "/releases/v6/evidence/native_scene_v6.json",
+              "package_path": "native_scene_v6.json",
+              "available": true
+            },
+            {
+              "label": "導航生成",
+              "path": "/releases/v6/evidence/reports/v6/navigation_build.json",
+              "package_path": "reports/v6/navigation_build.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "DETAIL-06",
+          "title": "完整外觀與分檔細節一起保留",
+          "status": "implemented",
+          "problem": "單純增加葉片和小道具容易重現手機負荷過高；過度減量則損失完整外觀。",
+          "cause": "可見覆蓋、幾何細節和像素成本需要分開分配。",
+          "fix": "四個畫質分別輸出完整 GLB 和四個分區；新家具使用 v6_detail_tier 0—3 分配細節，主要物件和葉群覆蓋在低檔保留。 GLB 嵌入木材、樹皮、亞麻、編織、陶器、紙、灰泥與石材八類本專案自製程序貼圖；手機 256²、普通 512²、高／超高 1024²，材質家族分別使用粗糙度與查看器受光。 高／超高另加入葉中脈與側脈貼圖；手機／普通省去這張微細節貼圖，但保留完整封閉葉形和厚度。粗糙度從原生材料讀取再按小步長分組，無釉陶與釉面茶器不使用同一反光值。 手機保留的每片葉使用封閉 8 三角形／6 個幾何頂點；桌面及原生保留 12 三角形／8 個幾何頂點，葉片的上下法線與 UV 仍分開保存。 保留分區載入、視野／距離裁剪與像素預算；這些貼圖是相容實現，並非將全部原生程序材質完整烘焙。 手機 300,437 個三角形／PC 普通 687,231 個三角形／PC 高 1,060,556 個三角形／PC 超高 1,611,050 個三角形。",
+          "prevention": "發布每檔實際數量、檔案大小和取捨；FPS 目標與裝置實測分開，完整原生工程保留。",
+          "evidence": [
+            {
+              "label": "四檔資產報告",
+              "path": "/releases/v6/evidence/reports/v6/runtime_asset_report.json",
+              "package_path": "reports/v6/runtime_asset_report.json",
+              "available": true
+            },
+            {
+              "label": "查看器實作",
+              "path": "/releases/v6/evidence/reports/v6/viewer_implementation.json",
+              "package_path": "reports/v6/viewer_implementation.json",
+              "available": true
+            },
+            {
+              "label": "查看器契約",
+              "path": "/releases/v6/evidence/viewer/contract_v6.json",
+              "package_path": "viewer/contract_v6.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "RELEASE-06",
+          "title": "本版模型、預覽與整站源碼同版交付",
+          "status": "implemented",
+          "problem": "修改版需要可回查來源、實際畫面與完整重建檔，不能只換版本標籤。",
+          "cause": "模型、媒體、網站與下載目錄各有產出，必須明確記錄版本和來源。",
+          "fix": "本版說明讀取 V6 原生、匯出與媒體報告；保留歷史版本，完整 ZIP 收入 Blender、四檔模型、實際離線 demo.html 與完整網站源碼。",
+          "prevention": "媒體只計入最終 Master 身份的已完成條目；ZIP 哈希在封包後記於包外，歷史發布路徑不覆寫。",
+          "evidence": [
+            {
+              "label": "原生模型紀錄",
+              "path": "/releases/v6/evidence/native_scene_v6.json",
+              "package_path": "native_scene_v6.json",
+              "available": true
+            },
+            {
+              "label": "實際媒體紀錄",
+              "path": "/releases/v6/evidence/render_production_v6.json",
+              "package_path": "render_production_v6.json",
+              "available": true
+            },
+            {
+              "label": "網站源碼清單",
+              "path": "/releases/v6/evidence/site_source/source_manifest.json",
+              "package_path": "site_source/source_manifest.json",
+              "available": true
+            }
+          ]
+        }
+      ],
+      "known_limitations": [
+        "V6 為使用者授權的原創暖漫畫／田園設計；新增葉層、家具、材質與展示安排不聲稱是電影逐鏡還原。",
+        "30／60 fps 是分檔目標，未在使用者的手機或顯卡實測；8K 靜圖、60 fps 時間線和即時 8K60 是不同指標。",
+        "GLB／WebGL 提供基準靜態模型與查看器著色；Blender 的完整天空、天氣、季節、風動、體積、合成器與全部材質動畫以 .blend 為準。",
+        "導航是單層高度場與固定障礙，沒有跳躍、蹲伏、動態剛體或上下疊層交通；不是通用遊戲物理或全場景零穿模認證。",
+        "門戶遮擋裁剪保守關閉；使用視錐、距離裁剪和按距離載入，沒有宣稱通用遮擋系統。",
+        "四組上部樹屋有完整殼體，沒有連續的上層通行路線。",
+        "葉冠覆霜是表面著色；部分屋頂、根部和地面另有幾何雪層，沒有物理厚雪沉積模擬。",
+        "降水避屋頂使用固定排除區，改動或新增建築後需同步更新，並非通用降水碰撞。",
+        "特殊點燈：依据剧情线索重建，具体灯光细节待原片核验。",
+        "獨立 HTML 只內嵌手機四區；電腦其他畫質使用完整本地網站或公開網站。"
+      ],
+      "completed_delivery_media": "reports/v6/completed_delivery_media.json",
+      "method_research": "references/METHOD_RESEARCH_V6.md",
+      "source_blend_sha256": "5dffbe7c2fad7b810d077e931543c1643bb121626187e385c27e8f05804e673a",
+      "evidence_policy": "Implemented construction and production records; not a claim of zero intersections, full acceptance testing, or measured device FPS.",
+      "artifact": {
+        "url": "/releases/v6/SkyTree_Blender_Complete.zip",
+        "latest_url": "/downloads/SkyTree_Blender_Complete.zip",
+        "available": false,
+        "status": "pending",
+        "filename": "SkyTree_Blender_Complete.zip"
+      },
+      "media_count": 19,
+      "video_count": 4,
+      "source_included": true,
+      "source_file_count": 39,
+      "source_model_version": "V6",
+      "release_manifest_url": "/releases/v6/release.json",
+      "local_reconstruction": true
+    },
+    {
+      "schema_version": "1.0",
+      "version": "V5",
+      "title": "天空樹 V5：樹蔭、小路與溫暖的家",
+      "status": "packaged",
+      "release_timezone": "America/Los_Angeles",
+      "summary": "以原創溫暖漫畫方向重整冠層與木色，加入真正分檔的手機／電腦資源、按區載入與第一人稱行走；完整Blender環境系統繼續保留。",
+      "changes": [
+        "18個有方向的冠瓣與10,528片封閉葉，主次分枝更清楚；葉基附著和冠層厚度同步修整。",
+        "原生物件8,693→3,691；四個畫質使用獨立實際幾何。",
+        "手機、普通、高、超高各4個分區，視野／距離裁剪與室內按需載入。",
+        "共同地面和障礙資料，桌面與觸屏第一人稱控制，沿用40秒原生導覽路線。",
+        "暖色漫畫材質、72個實際枝條吊燈掛接、可調原生漫畫平滑、分檔照明與空閒節能。",
+        "完整Release紀錄、手機離線HTML及可重建整站源碼隨ZIP交付。",
+        "實際生成4張1080p主視角、10張預設對比、4段影片及2張原生8K靜圖；各項引擎、採樣與FPS分別記錄。"
+      ],
+      "issues": [
+        {
+          "id": "WEB-01",
+          "title": "手機與電腦使用不同的實際資源",
+          "status": "implemented",
+          "problem": "同一份重型完整模型供所有裝置全量使用，手機端負擔過高。",
+          "cause": "V4 GLB按節點展開為5,082,621個三角形、8,232個網格節點；畫布、載入與空間提交缺少分檔控制。",
+          "fix": "輸出四個完整GLB和16個分區GLB。手機完整場景164,594個三角形，普通376,060，高677,566，超高1,176,270。獨立幾何預算、可視範圍裁剪、室內按距離載入、GPU資源卸載和自適應畫布已接入查看器。",
+          "prevention": "品質配置與實際每檔數量隨包保存；高畫質不嵌入手機單檔HTML。主幹減面對全部頂點分配權重，門窗附近給更低的折疊權重，防止錯誤地只減入口而保留整棵高密度主幹。",
+          "evidence": [
+            {
+              "label": "四檔實際匯出數據",
+              "path": "/releases/v5/evidence/reports/v5/runtime_asset_report.json",
+              "package_path": "reports/v5/runtime_asset_report.json",
+              "available": true
+            },
+            {
+              "label": "V4幾何基線",
+              "path": "/releases/v5/evidence/reports/v5/baseline_runtime_v4.json",
+              "package_path": "reports/v5/baseline_runtime_v4.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "NAV-01",
+          "title": "共同地面與入口障礙，加入觸控行走",
+          "status": "implemented",
+          "problem": "自由環繞無法代替第一人稱探索；視覺LOD若兼作移動地面，切檔容易改變接觸邊界。",
+          "cause": "上一版網頁未提供按實際地面與障礙導出的共同行走資料。",
+          "fix": "由33個地面物件和416個障礙物件生成0.25m格網，681×681節點；各檔共用1.6m眼高、0.26m角色半徑及0.30m跨階上限。加入桌面WASD、觸屏移動／轉頭、分段移動和沿障礙滑動；室內資源就緒後才允許進入。",
+          "prevention": "障礙遮罩已含角色半徑與半格覆蓋餘量，查看器不再次膨脹。門、窗與中空室內保留實際開口；修改家具、入口或地面時重建同一份導航資料。",
+          "evidence": [
+            {
+              "label": "地面與障礙生成記錄",
+              "path": "/releases/v5/evidence/reports/v5/navigation_build.json",
+              "package_path": "reports/v5/navigation_build.json",
+              "available": true
+            },
+            {
+              "label": "查看器資料契約",
+              "path": "/releases/v5/evidence/viewer/contract_v5.json",
+              "package_path": "viewer/contract_v5.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "LIGHT-01",
+          "title": "溫暖漫畫層次與分檔照明",
+          "status": "implemented",
+          "problem": "細碎高頻質感與平均密度削弱了樹屋的整體層次；手機和桌面不適合使用同一照明成本。",
+          "cause": "僅增加表面細節難以建立主次，而高成本即時陰影會增加移動端負荷。",
+          "fix": "原生工程採用蜂蜜木色、克制的陶瓦暖色、玉青綠主葉與較暖的嫩綠頂層；減輕噪聲凹凸。72個既有點燈燈體重新掛到實際木枝並補吊接，保留同步真實燈光。原生合成器加入可關閉的3px邊緣保留漫畫平滑。GLB保存柔和頂點明暗；網頁手機檔使用輕量受光近似，普通檔1024²方向光影圖，高／超高2048²影圖，搭配距離霧和柔和輪廓照明。",
+          "prevention": "明確區分藝術性頂點明暗、實際方向光影圖和Blender完整環境；不把近似陰影稱為烘焙GI，不把目標FPS或時間線設定稱為裝置實測。",
+          "evidence": [
+            {
+              "label": "製作方法來源",
+              "path": "/releases/v5/evidence/references/METHOD_RESEARCH_V5.md",
+              "package_path": "references/METHOD_RESEARCH_V5.md",
+              "available": true
+            },
+            {
+              "label": "燈體實際掛接記錄",
+              "path": "/releases/v5/evidence/reports/v5/native_presentation_v5.json",
+              "package_path": "reports/v5/native_presentation_v5.json",
+              "available": true
+            },
+            {
+              "label": "原生合成器與場景記錄",
+              "path": "/releases/v5/evidence/native_scene_v5.json",
+              "package_path": "native_scene_v5.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "CROWN-05",
+          "title": "枝條有主次，葉冠有呼吸",
+          "status": "implemented",
+          "problem": "上一版枝葉過密，分枝和小碎形爭搶輪廓，增加了視覺雜亂及幾何負擔。",
+          "cause": "大量重複葉束與向既有葉區回接的枝端，使細節密度高於主形體需要。",
+          "fix": "重做為18個有方向的冠瓣：11個下層、4個中層、3個上層；10,528片封閉葉、752個葉組與73條受控中枝。依實際製作畫面再擴寬並折疊既有葉片，730個短梢與葉基同步豎向展開，補足冠層厚度；沒有新增葉片或填充球。11處既有主枝端以短而向前的漸細末梢銜接。保留完整主木體、樹屋與室內接口。",
+          "prevention": "冠瓣配方、穩定葉ID和枝梢來源一起保存；輪廓葉優先保留。降低畫質以整片葉選擇和空間批次處理，不隨機刪除葉面三角形。",
+          "evidence": [
+            {
+              "label": "實際冠層生成記錄",
+              "path": "/releases/v5/evidence/reports/v5/art_structure_v5.json",
+              "package_path": "reports/v5/art_structure_v5.json",
+              "available": true
+            },
+            {
+              "label": "冠層厚度與附著修正",
+              "path": "/releases/v5/evidence/reports/v5/canopy_fullness_v5.json",
+              "package_path": "reports/v5/canopy_fullness_v5.json",
+              "available": true
+            },
+            {
+              "label": "V5原生場景數量",
+              "path": "/releases/v5/evidence/native_scene_v5.json",
+              "package_path": "native_scene_v5.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "SITE-01",
+          "title": "完整Release、離線手機版與全檔網站源碼",
+          "status": "implemented",
+          "problem": "重型首頁和不完整的版本／源碼交付不利於實際使用與後續重建。",
+          "cause": "展示頁與三維資源的啟動生命週期需要分開，且當前包與歷史發布需保留獨立身份。",
+          "fix": "首頁點擊後才載入3D；頁面隱藏時暫停繪製，靜止時降低重繪頻率。網頁先載入最高1280px寬的WebP派生縮圖，完整原圖保留並可點擊下載。單HTML只含手機四分區，完整本地網站讀取四個真實畫質。Release保留問題、成因、修正、預防、資料證據及固定歷史下載。ZIP收入全部網站源碼和實際demo.html。",
+          "prevention": "每版固定路徑和SHA-256，不覆寫歷史文件；源碼清單記錄實際包含項。最終ZIP哈希只在包外發布，避免自引用。",
+          "evidence": [
+            {
+              "label": "網站源碼清單",
+              "path": "/releases/v5/evidence/site_source/source_manifest.json",
+              "package_path": "site_source/source_manifest.json",
+              "available": true
+            },
+            {
+              "label": "網站重建說明",
+              "path": "/releases/v5/evidence/site_source/README_RECONSTRUCTION.md",
+              "package_path": "site_source/README_RECONSTRUCTION.md",
+              "available": true
+            }
+          ]
+        }
+      ],
+      "known_limitations": [
+        "30／60fps是畫質目標；未在使用者手機或顯卡實測，不承諾任何裝置即時8K60。",
+        "簡化導航為單層高度格網與固定障礙；不是通用物理引擎，不含跳躍、上下疊層交通或動態剛體。",
+        "門戶遮擋裁剪保守關閉；實際採用視錐、距離裁剪和室內距離載入，不聲稱完整遮擋系統。",
+        "手機陰影為頂點明暗與地面近似；桌面方向光影圖是有限範圍，不是動態全域照明。",
+        "網頁／GLB呈現基準靜態場景，完整晝夜、四季、天氣與特殊點燈以.blend為準。",
+        "上部四組樹屋為完整觀景小室，沒有連續上層通行路線。",
+        "特殊點燈：依据剧情线索重建，具体灯光细节待原片核验。",
+        "V5造型與配色包含使用者授權的原創設計，不再聲稱電影逐鏡還原。",
+        "獨立HTML只內嵌手機檔；電腦全部畫質使用完整本地網站或公開網站。V4歷史包需從既有公開地址下載。"
+      ],
+      "released_date": "2026-11-30",
+      "completed_delivery_media": "reports/v5/completed_delivery_media.json",
+      "artifact": {
+        "url": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/releases/v5/SkyTree_Blender_Complete.zip",
+        "latest_url": "/downloads/SkyTree_Blender_Complete.zip",
+        "available": true,
+        "status": "published_external_history",
+        "size_bytes": 545046353,
+        "sha256": "aa18899c7e30a95eb07560d38ad7e162df97a6fd7d675a945d5feff860db52de",
+        "files_in_zip": 397,
+        "filename": "SkyTree_Blender_Complete.zip",
+        "requires_network": true
+      },
+      "media_count": 17,
+      "video_count": 4,
+      "source_included": true,
+      "source_file_count": 34,
+      "source_model_version": "V5",
+      "release_manifest_url": "/releases/v5/release.json",
+      "local_reconstruction": false,
+      "historical": true,
+      "published": true
+    },
+    {
+      "version": "V4",
+      "label": "V4 · 枝叶、木构与生活空间",
+      "title": "天空树 V4：完整枝叶层级、树屋构造与可探索主室内",
+      "date": "2026-11-30",
+      "changes": [
+        "重建树冠为有父枝和连接端的三维生长层级；当前构建为28个引导节点、3584组喷束、64512片实体叶，使用12份共享喷束网格。",
+        "叶组采用冠瓣外法线方向框架，增加冠层体积并收细支撑枝，保留蓝绿色宽冠身份。",
+        "补足全部 11 个原主枝平截端头：11 个新木质网格，9 处分叉与 2 条单支渐细，共 20 条末梢；保留 64,512 片叶及其位置和风动层级，增加可追溯的主枝—末梢—叶束映射。",
+        "移除旧树冠球状雪帽，以实际叶面朝上法线和snow_cover驱动覆霜，保留环境几何雪层。",
+        "四组树屋改为平台板、搁栅、主梁、斜撑、薄屋面、椽条、瓦片和窗框的完整构件层级；上部连续通行仍未建模。",
+        "主室内形成连续墙窗、护墙与顶圈、贴顶承梁及有功能关系的家具分组；凳子默认收在桌下。",
+        "门口与 Window00 相邻内衬改为一个共用木构接点并重切两个净口，消除沿袭自 V3 的长内衬交叉；外部树体、外圆框和玻璃不移动。",
+        "沿用V3连续道路、真实入口和原生40秒漫游，保留十个环境预设与60fps时间线；不把时间线或8K设置写成实时帧率。",
+        "V4 媒体由修补后的当前模型重新生产：六张“材质色与结构视角”为 Workbench MATERIAL、1080p、工作室照明与 8× 抗锯齿；十预设对比为 Cycles CPU、960×540／12 样本，无 OIDN。8K 结构图按 16 块原生视锥渲染后精确拼接，另有标明来源的 1920×1080 缩略图。20 秒／12 fps Workbench 漫游及三段 8 秒／6 fps、480×270／4 样本变化短片的完成状态与精确规格，以新实际文件和生产记录为准。",
+        "完整站点源码和实际 demo.html 已生成并收入 site_source；保留原样 V3 历史 ZIP，可离线重建页面、当前模型与历史下载。"
+      ],
+      "issues": [
+        {
+          "id": "CROWN-01",
+          "title": "重复复叶外壳改为真实枝叶层级",
+          "status": "fixed",
+          "problem": "原冠层的相似复叶组反复排列，轮廓虽然完整，近看与仰视仍容易读成重复外壳。",
+          "cause": "叶簇以表面分布为主，缺少从承枝到末端细枝和叶柄的明确生长层级。",
+          "fix": "重建主承枝、次级枝、细枝和有厚度的单叶；28个引导节点使用12份共享喷束网格，当前构建为3584组喷束、64512片实体叶。",
+          "prevention": "每组叶束保留父枝及分枝索引，枢轴放在实际连接端；不以不透明冠壳或球面重复复叶代替近景三维结构。",
+          "evidence": [
+            {
+              "label": "实际树冠构建记录",
+              "path": "/releases/v4/evidence/reports/v4/canopy_refinement_v4.json",
+              "package_path": "reports/v4/canopy_refinement_v4.json",
+              "available": true
+            },
+            {
+              "label": "枝叶生成模块",
+              "path": "/releases/v4/evidence/scripts/v4/refine_canopy.py",
+              "package_path": "scripts/v4/refine_canopy.py",
+              "available": true
+            },
+            {
+              "label": "独立方法研究",
+              "path": "/releases/v4/evidence/references/METHOD_RESEARCH_V4.md",
+              "package_path": "references/METHOD_RESEARCH_V4.md",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "CROWN-02",
+          "title": "修正薄片层叠朝向与突出的枝网",
+          "status": "fixed",
+          "problem": "早期V4叶组多朝同一上方，正面显得偏薄，仰视时细枝比叶量更突出。",
+          "cause": "叶组采用统一世界上方向框架，枝叉在局部高度上的差异小，支撑枝的视觉比例偏重。",
+          "fix": "用冠瓣椭球外法线在枝梢垂直平面上的投影建立叶组方向；增加喷束内部高度差和冠层体积，收细次级支撑，并保留小幅稳定方向变化。",
+          "prevention": "从大轮廓、中尺度枝群和单片叶三个层级组织体积；朝向与附着点共同生成，避免再次把全部叶组铺成同方向平层。",
+          "evidence": [
+            {
+              "label": "叶组方向及冠瓣控制实现",
+              "path": "/releases/v4/evidence/scripts/v4/refine_canopy.py",
+              "package_path": "scripts/v4/refine_canopy.py",
+              "available": true
+            },
+            {
+              "label": "树冠实际构建记录",
+              "path": "/releases/v4/evidence/reports/v4/canopy_refinement_v4.json",
+              "package_path": "reports/v4/canopy_refinement_v4.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "CROWN-03",
+          "title": "旧悬浮雪帽改为实际叶面覆霜",
+          "status": "fixed",
+          "problem": "旧Snow_Crown雪帽基于已移除的冠壳设计，不再贴合新枝叶。",
+          "cause": "树冠几何替换后仍保留旧球状积雪支承形态。",
+          "fix": "移除旧树冠雪帽，在实际叶材质中以朝上法线与snow_cover驱动覆霜混合；保留屋顶、根部和地面的既有几何雪层。",
+          "prevention": "季节附加层必须对应当前几何；叶面覆霜如实标记为表面效果，不宣称深雪体积、压实或通用遮挡模拟。",
+          "evidence": [
+            {
+              "label": "移除旧雪帽与法线覆霜节点",
+              "path": "/releases/v4/evidence/scripts/v4/refine_canopy.py",
+              "package_path": "scripts/v4/refine_canopy.py",
+              "available": true
+            },
+            {
+              "label": "冬季效果边界说明",
+              "path": "/releases/v4/evidence/README.md",
+              "package_path": "README.md",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "CROWN-04",
+          "title": "旧主枝平截封口的渐细末梢与叶区衔接",
+          "status": "fixed",
+          "problem": "实际结构视图中，旧主枝以明显平截封口结束，读作锯断木桩，未自然延续进现有叶区。",
+          "cause": "原始 11 条 Branch_Primary 管状主枝以半径 0.26 m 的端帽结束。V3 合并主木体后删除了 Branch_Secondary_* 与 Twig_*，保留旧端帽；V4 的新冠层支持结构没有直接继续这些旧端头。",
+          "fix": "实际处理全部 11 个端头，新增 11 个木质网格：9 处分叉加 2 条单支渐细延续，共 20 条末梢。依据原主枝编号定位当前合并木体表面，内嵌接点包住旧封口，再渐细到既有叶束；冠缘一处柔和向上弯入原叶区。原主木体顶点和 64,512 片叶的位置、数量均未改动。原叶束保留风动父级；新增细末梢为静态木构。未作全局重网格或布林。",
+          "prevention": "重生成时保留明确的“原主枝编号 → SkyTree_MainTrunk_Hollow 实际端部 → V4_Primary_Tip_Fork_* → 既有 V4_LeafShoot_*”对应关系，不能只替换叶冠而遗留粗端帽。接点嵌入和分叉根部重叠是有意同木连接；此项只修补已定位端头，不作全局零相交保证。Blender Studio／SpeedTree 来源仅为实现方法，不是电影枝条设计证据。",
+          "evidence": [
+            {
+              "label": "枝端修补实际结果与逐端映射",
+              "path": "/releases/v4/evidence/reports/v4/branch_tips_refinement_v4.json",
+              "package_path": "reports/v4/branch_tips_refinement_v4.json",
+              "available": true
+            },
+            {
+              "label": "枝端渐细与衔接模块",
+              "path": "/releases/v4/evidence/scripts/v4/refine_branch_tips.py",
+              "package_path": "scripts/v4/refine_branch_tips.py",
+              "available": true
+            },
+            {
+              "label": "原主枝中心线与端帽参数",
+              "path": "/releases/v4/evidence/scripts/build_scene.py",
+              "package_path": "scripts/build_scene.py",
+              "available": true
+            },
+            {
+              "label": "V3 主枝合并来源",
+              "path": "/releases/v4/evidence/scripts/v3/repair_structure.py",
+              "package_path": "scripts/v3/repair_structure.py",
+              "available": true
+            },
+            {
+              "label": "原次级枝与细枝移除来源",
+              "path": "/releases/v4/evidence/scripts/v3/repair_foliage_layout.py",
+              "package_path": "scripts/v3/repair_foliage_layout.py",
+              "available": true
+            },
+            {
+              "label": "既有 V4 叶束构建",
+              "path": "/releases/v4/evidence/scripts/v4/refine_canopy.py",
+              "package_path": "scripts/v4/refine_canopy.py",
+              "available": true
+            },
+            {
+              "label": "当前版本对象与末梢映射",
+              "path": "/releases/v4/evidence/reference_manifest.json",
+              "package_path": "reference_manifest.json",
+              "available": true
+            },
+            {
+              "label": "制作方法参考，非电影设计证据",
+              "path": "/releases/v4/evidence/references/METHOD_RESEARCH_V4.md",
+              "package_path": "references/METHOD_RESEARCH_V4.md",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "HOUSE-01",
+          "title": "屋面、檐口与窗框分层",
+          "status": "fixed",
+          "problem": "屋面和部分立面构件缺少从下方可见的真实层次。",
+          "cause": "屋顶以实心楔体等概括体块表达，椽条、薄屋面、瓦片和封檐未形成统一构造。",
+          "fix": "四组树屋分别建立薄屋面壳、椽条、檐梁、错缝瓦层、屋脊与山墙；窗框围绕玻璃、窗台有厚度，保留原有位置和主要占地。",
+          "prevention": "屋面壳、承托木构与装饰分别组织，所有可近看侧面和檐下都使用真实三维构件。",
+          "evidence": [
+            {
+              "label": "树屋构造模块",
+              "path": "/releases/v4/evidence/scripts/v4/refine_treehouse.py",
+              "package_path": "scripts/v4/refine_treehouse.py",
+              "available": true
+            },
+            {
+              "label": "树屋应用记录",
+              "path": "/releases/v4/evidence/reports/v4/treehouse_refinement_v4.json",
+              "package_path": "reports/v4/treehouse_refinement_v4.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "HOUSE-02",
+          "title": "平台与树体具有可读的支撑链",
+          "status": "fixed",
+          "problem": "平台板、梁、斜撑和树体之间的承托关系不够明确。",
+          "cause": "既有构件虽有局部连接，整体仍容易被读成贴在树上的盒体。",
+          "fix": "按平台板、搁栅、主梁、斜撑、支座及树体连接件分层，栏杆柱落在边梁，连接件与梁保留可读的接点与树皮间隙。",
+          "prevention": "新增平台构件必须有可追溯支撑与明确两端接点；仅表达虚拟场景的视觉构造，不提供真实建筑承载认证。",
+          "evidence": [
+            {
+              "label": "结构与连接件实现",
+              "path": "/releases/v4/evidence/scripts/v4/refine_treehouse.py",
+              "package_path": "scripts/v4/refine_treehouse.py",
+              "available": true
+            },
+            {
+              "label": "树体锚点记录",
+              "path": "/releases/v4/evidence/reports/v4/treehouse_refinement_v4.json",
+              "package_path": "reports/v4/treehouse_refinement_v4.json",
+              "available": true
+            },
+            {
+              "label": "方法来源",
+              "path": "/releases/v4/evidence/references/method_research_v4.json",
+              "package_path": "references/method_research_v4.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "HOUSE-03",
+          "title": "上部观景小室范围明确",
+          "status": "limited",
+          "problem": "上部树屋尚未建成完整可行走的连续楼层和内部交通系统。",
+          "cause": "现有范围是四组观景壳体，原片资料也不足以确定它们的完整户型和连通方式。",
+          "fix": "完善壳体、平台与承托，并以封闭服务面板结束后部空间，避免暗示一条实际不存在的穿树通道。",
+          "prevention": "只有在真实开口、地面与连接路线全部建成后才把上层标为可通行；继续标明工程推定和设计扩展。",
+          "evidence": [
+            {
+              "label": "封闭背部与范围限制",
+              "path": "/releases/v4/evidence/scripts/v4/refine_treehouse.py",
+              "package_path": "scripts/v4/refine_treehouse.py",
+              "available": true
+            },
+            {
+              "label": "上部空间使用边界",
+              "path": "/releases/v4/evidence/README.md",
+              "package_path": "README.md",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "INTERIOR-01",
+          "title": "窗洞与内墙饰面相接",
+          "status": "fixed",
+          "problem": "定向观察记录了25组旧通高饰条与窗构件交叉，以及8组旧V2窗环或窗台与V3窗套交叉。",
+          "cause": "旧独立内墙层与新窗套叠加，没有共享一致的开孔和边界。",
+          "fix": "移除旧层，建立连续内墙和四个实际开孔；新内框在径向3.40m处与保留窗套端面对接，窗台顶面z2.36位于完整圆框下方。",
+          "prevention": "墙体、开孔、内框和窗台围绕同一接口建模；隐藏接合与可见重复表面分开处理，整组移动窗构件。",
+          "evidence": [
+            {
+              "label": "实际室内报告INT-01",
+              "path": "/releases/v4/evidence/reports/v4/interior_refinement_v4.json",
+              "package_path": "reports/v4/interior_refinement_v4.json",
+              "available": true
+            },
+            {
+              "label": "室内开孔与框台实现",
+              "path": "/releases/v4/evidence/scripts/v4/refine_interior.py",
+              "package_path": "scripts/v4/refine_interior.py",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "INTERIOR-02",
+          "title": "天花梁接触顶板与承托圈",
+          "status": "fixed",
+          "problem": "旧天花梁与顶板之间约有40mm间隙，缺少完整周边承托关系。",
+          "cause": "梁、顶板和上部饰圈按独立高度布置，接点没有共享同一支撑面。",
+          "fix": "建立8根梁、周边承托圈和中心木盘，梁上表面接至顶板下表面z5.82；灯具安装点与中心构件相接。",
+          "prevention": "天花、梁端和吊灯采用明确承托面和共用高度，保留可编辑结构分组。",
+          "evidence": [
+            {
+              "label": "实际室内报告INT-02",
+              "path": "/releases/v4/evidence/reports/v4/interior_refinement_v4.json",
+              "package_path": "reports/v4/interior_refinement_v4.json",
+              "available": true
+            },
+            {
+              "label": "顶圈、梁与吊灯实现",
+              "path": "/releases/v4/evidence/scripts/v4/refine_interior.py",
+              "package_path": "scripts/v4/refine_interior.py",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "INTERIOR-03",
+          "title": "家具使用关系与默认通路",
+          "status": "fixed",
+          "problem": "茶桌与沙发关系松散，桌下大抽屉和凳子位置影响日常使用及右侧通路。",
+          "cause": "家具主要按单件落地安放，尚未同时约束会客、书写、桌下空间和相机停点。",
+          "fix": "茶桌移至(-0.35,0.75)的会客区，书桌改为浅后抽屉与侧裙，凳子默认收在桌下；入口1.2m通道与原FP停点保留。模块记录的默认右侧保守净宽为1.258682m。",
+          "prevention": "家具作为功能组移动，保留入口与停点；把凳子拉出或重排家具后需重新安排通路。该修补不宣称全场景物体两两无相交。",
+          "evidence": [
+            {
+              "label": "实际室内报告INT-05与INT-06",
+              "path": "/releases/v4/evidence/reports/v4/interior_refinement_v4.json",
+              "package_path": "reports/v4/interior_refinement_v4.json",
+              "available": true
+            },
+            {
+              "label": "家具功能分组实现",
+              "path": "/releases/v4/evidence/scripts/v4/refine_interior.py",
+              "package_path": "scripts/v4/refine_interior.py",
+              "available": true
+            },
+            {
+              "label": "默认布局使用说明",
+              "path": "/releases/v4/evidence/README.md",
+              "package_path": "README.md",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "INTERIOR-04",
+          "title": "入口与相邻圆窗的共享木构接口",
+          "status": "fixed",
+          "problem": "反向入口视图暴露门内框与 Window00 圆窗组件的真实几何交叉。新门内框对新窗框、旧窗套的诊断分别记录 262 和 122 对交叉三角面，旧门内衬对新窗框记录 100 对。",
+          "cause": "V3 的长门洞内衬和长窗套已经互相穿过，旧接口记录 156 对交叉三角面。只移动家具或修改新装饰条不能消除底层相交。",
+          "fix": "把两件原 TREEHOUSE 门窗内接口与两件 V4 内框用三次 Exact Boolean UNION 合为 V4_Shared_Entry_Window00_Joinery，再重新切出净宽 2.82 m、高 3.82 m 的门洞和半径 0.64 m 的圆窗净口；内门框后退 60 mm。外部木体、外窗框和玻璃保持原位。该接点实际模块记录为一个连通实体、2,239 个多边形、非流形边 0；15 条门口和 5 条圆窗定向样本均未被新接点封堵。这些观察仅针对该具体接点。",
+          "prevention": "相邻门窗共用一个可编辑木构接点；统一切净口，避免分别堆叠本来相交的长内衬和独立框条。该修补的边界包含两件原 TREEHOUSE 内部接口，并非只改 INTERIOR 集合。",
+          "evidence": [
+            {
+              "label": "门窗共享接口的实际构建模块",
+              "path": "/releases/v4/evidence/scripts/v4/refine_interior.py",
+              "package_path": "scripts/v4/refine_interior.py",
+              "available": true
+            },
+            {
+              "label": "共享接点与净口生产记录",
+              "path": "/releases/v4/evidence/reports/v4/interior_refinement_v4.json",
+              "package_path": "reports/v4/interior_refinement_v4.json",
+              "available": true
+            }
+          ]
+        },
+        {
+          "id": "SITE-01",
+          "title": "完整站点源码与离线demo纳入交付",
+          "status": "fixed",
+          "problem": "展示站源码必须与最终模型包同步，包含实际demo.html和完整构建/本地服务工具。",
+          "cause": "网站发布与模型打包分离，最终GLB和内嵌HTML生成后才能封装一致的源码副本。",
+          "fix": "已实际生成 site_source 完整源包：index/viewer/demo、Worker 模板及产物、构建/上传/元数据/本地服务/源码封装工具、托管声明、版本记录和重建说明均已收入。demo.html 是最终离线查看器的逐字节副本，内嵌同一 V4 GLB；源码清单记录 26 项（不含清单自身）。原样历史 V3 ZIP 位于 history/releases/v3/；当前外层 V4 ZIP 通过可选 --current-zip 路径供应。",
+          "prevention": "从实际站点目录生成源码清单，将最终内嵌查看器逐字节作为demo.html归档；本地元数据不包含自身ZIP哈希，最终公开发布元数据在ZIP之后于包外生成。",
+          "evidence": [
+            {
+              "label": "完整源码清单",
+              "path": "/releases/v4/evidence/site_source/source_manifest.json",
+              "package_path": "site_source/source_manifest.json",
+              "available": true
+            },
+            {
+              "label": "源码包完成记录",
+              "path": "/releases/v4/evidence/site_source/source_bundle.json",
+              "package_path": "site_source/source_bundle.json",
+              "available": true
+            },
+            {
+              "label": "实际演示模型记录",
+              "path": "/releases/v4/evidence/site_source/demo_model.json",
+              "package_path": "site_source/demo_model.json",
+              "available": true
+            },
+            {
+              "label": "离线重建说明",
+              "path": "/releases/v4/evidence/site_source/README_RECONSTRUCTION.md",
+              "package_path": "site_source/README_RECONSTRUCTION.md",
+              "available": true
+            }
+          ]
+        }
+      ],
+      "known_limitations": [
+        "影视可见部分、空间推定与设计扩展分开记录；模型不代表官方尺寸、不可见背面或官方完整户型。",
+        "上部四组树屋为封闭背部的观景小室，连续上层交通和完整楼层未建模。",
+        "Walk/Fly为视口导航，不是通用游戏角色碰撞控制器；任意自由路线不承诺墙体防穿透。",
+        "凳子默认收在书桌下，家具移动会改变右侧通路和与预设相机路线的关系。",
+        "叶面冬季效果为法线遮罩覆霜，不是物理深雪沉积；降水使用现有建筑的固定XY排除区，不是通用屋顶碰撞。",
+        "依据剧情线索重建，具体灯光细节待原片核验。",
+        "GLB和网页仅展示Film_Base静态几何与兼容材质；完整环境、编辑和动画系统以.blend为准。",
+        "主工程保存 Eevee、7680×4320 输出尺寸与 60 fps 原生时间基，不构成实测 8K60 实时性能。Workbench 材质色与结构视角、8K 结构图和漫游使用工作室照明，不展示原生世界天空、体积或完整材质灯光；环境变化由 Cycles 状态预览展示。",
+        "媒体只有修补后当前模型的实际文件与 V4 新完成条目同时存在才计入交付；脚本任务与生产档位不是完成声明，此前 Cycles 关键图、历史和其他阶段画面不替代最终媒体。",
+        "针对性修补保留木构接合、根部入土、枝叶遮叠和承托嵌入，不作所有物体对全局零相交保证。",
+        "视频预览采用 12 fps 漫游和 6 fps 状态变化，并非 60 fps 视频；变化短片为 480×270、4 样本且不使用 OIDN，分辨率有限并可能保留噪点。原生 40 秒漫游在该视频档位中以 2 倍速度展示。"
+      ],
+      "schema_version": "1.0",
+      "status": "historical",
+      "artifact": {
+        "url": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/releases/v4/SkyTree_Blender_Complete.zip",
+        "latest_url": "/downloads/SkyTree_Blender_Complete.zip",
+        "available": true,
+        "status": "published_external_history",
+        "size_bytes": 331997837,
+        "sha256": "7d6b4a456f892c07403d16c62f45a1212b47cfb06e6d9c36e7a7ab4f5e4a52d8",
+        "files_in_zip": 278,
+        "filename": "SkyTree_Blender_Complete.zip",
+        "requires_network": true
+      },
+      "media_count": 23,
+      "video_count": 4,
+      "source_included": true,
+      "source_file_count": 26,
+      "source_model_version": "V4",
+      "release_manifest_url": "/releases/v4/release.json",
+      "local_reconstruction": false,
+      "historical": true,
+      "published": true,
+      "local_history_note": "V4 历史包保留原公开地址，完整包需联网下载；不重复收入 V5。"
+    },
+    {
+      "schema_version": "1.0",
+      "version": "V3",
+      "status": "historical",
+      "title": "连续木体、入口与庭院关系的修补",
+      "released_date": "2026-11-30",
+      "summary": "历史交付包含根干、片叶支撑、入口、家具落位、圆窗及道路连接的针对性修补。V3 文件作为固定历史版本保存。",
+      "artifact": {
+        "filename": "SkyTree_Blender_Complete.zip",
+        "url": "/releases/v3/SkyTree_Blender_Complete.zip",
+        "size_bytes": 80153726,
+        "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2",
+        "files_in_zip": 160,
+        "status": "local_historical_archive",
+        "available": true,
+        "package_path": "history/releases/v3/SkyTree_Blender_Complete.zip",
+        "local_copy": true
+      },
+      "changes": [
+        "根干与主要枝条形成连续木体，并切出主要室内空腔。",
+        "保留宽冠引导范围，使用连接细枝和有厚度的片叶重建冠层。",
+        "修补外开门、台阶、四个圆窗连接、家具承托和庭院落位。",
+        "道路与入口平台按原地形重建连续表面，并整理退化面、法线及厚度。"
+      ],
+      "issues": [
+        {
+          "id": "V3-SCOPE",
+          "title": "历史修补的实际范围",
+          "status": "documented",
+          "problem": "历史修补记录只能支持其所记录的局部范围。",
+          "cause": "V3 的生产与修补记录没有提供全场景任意两表面零交叉的证明。",
+          "fix": "保留原始 V3 包及其具体记录；后续反馈另开版本继续修补。",
+          "prevention": "新版本以明确问题编号、成因、修改及证据描述范围，不把局部结论推广到全场景。",
+          "evidence": []
+        }
+      ],
+      "known_limitations": [
+        "本历史包不包含 V4 新增的网站源码交付。",
+        "历史结构图仅描述 V3，不用作 V4 几何效果图。",
+        "V3 不代表已经证明全场景零碰撞；后续树冠/树屋和室内问题由 V4 单独记录。"
+      ],
+      "provenance": "Root retained the actual V3 ZIP and supplied its exact bytes, SHA-256 and file count; versioned R2 path is populated by the publishing step.",
+      "release_timezone": "America/Los_Angeles",
+      "historical": true
+    }
+  ],
+  "scope_note": "问题记录描述具体对象和实现范围；不从局部结论推断全场景零碰撞。",
+  "self_hash_policy": "Current archive size/hash is supplied after packaging; bundled local metadata omits them."
+}

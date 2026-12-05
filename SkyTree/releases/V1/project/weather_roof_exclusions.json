@@ -1,0 +1,204 @@
+{
+  "revision": "fixed_existing_roofs_and_aligned_wind_v2",
+  "zones": [
+    {
+      "name": "主树屋",
+      "center_xy_m": [
+        0,
+        0
+      ],
+      "radius_m": 17
+    },
+    {
+      "name": "西侧农舍",
+      "center_xy_m": [
+        -48,
+        -12
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东南农舍",
+      "center_xy_m": [
+        42,
+        -48
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东北农舍",
+      "center_xy_m": [
+        36,
+        36
+      ],
+      "radius_m": 15
+    }
+  ],
+  "method": "降水采用固定基准XY排除区：主树屋(0,0)半径17m；三个农舍(-48,-12)、(42,-48)、(36,36)各半径15m，包含保守的风漂移余量。这是按现有屋顶布置制作的排除范围，不是通用屋顶碰撞；新增或移动建筑需同步修改排除区。",
+  "wind_method": "云与雨雪均沿+cos/+sin的风向移动；雨丝上端向上风倾斜，降水横向漂移复用既有竖向下落fmod相位。这是统一方向的展示近似，不是流体模拟。",
+  "wind_driven_objects": 32,
+  "total_removed_elements_in_this_run": 0,
+  "objects": [
+    {
+      "object": "ENV_Rain_00",
+      "removed_elements": 0,
+      "retained_elements": 55
+    },
+    {
+      "object": "ENV_Rain_01",
+      "removed_elements": 0,
+      "retained_elements": 57
+    },
+    {
+      "object": "ENV_Rain_02",
+      "removed_elements": 0,
+      "retained_elements": 56
+    },
+    {
+      "object": "ENV_Rain_03",
+      "removed_elements": 0,
+      "retained_elements": 57
+    },
+    {
+      "object": "ENV_Rain_04",
+      "removed_elements": 0,
+      "retained_elements": 60
+    },
+    {
+      "object": "ENV_Rain_05",
+      "removed_elements": 0,
+      "retained_elements": 53
+    },
+    {
+      "object": "ENV_Rain_06",
+      "removed_elements": 0,
+      "retained_elements": 55
+    },
+    {
+      "object": "ENV_Rain_07",
+      "removed_elements": 0,
+      "retained_elements": 58
+    },
+    {
+      "object": "ENV_Rain_08",
+      "removed_elements": 0,
+      "retained_elements": 59
+    },
+    {
+      "object": "ENV_Rain_09",
+      "removed_elements": 0,
+      "retained_elements": 57
+    },
+    {
+      "object": "ENV_Rain_10",
+      "removed_elements": 0,
+      "retained_elements": 56
+    },
+    {
+      "object": "ENV_Rain_11",
+      "removed_elements": 0,
+      "retained_elements": 53
+    },
+    {
+      "object": "ENV_Rain_12",
+      "removed_elements": 0,
+      "retained_elements": 56
+    },
+    {
+      "object": "ENV_Rain_13",
+      "removed_elements": 0,
+      "retained_elements": 59
+    },
+    {
+      "object": "ENV_Rain_14",
+      "removed_elements": 0,
+      "retained_elements": 57
+    },
+    {
+      "object": "ENV_Rain_15",
+      "removed_elements": 0,
+      "retained_elements": 57
+    },
+    {
+      "object": "ENV_Snowfall_00",
+      "removed_elements": 0,
+      "retained_elements": 43
+    },
+    {
+      "object": "ENV_Snowfall_01",
+      "removed_elements": 0,
+      "retained_elements": 42
+    },
+    {
+      "object": "ENV_Snowfall_02",
+      "removed_elements": 0,
+      "retained_elements": 42
+    },
+    {
+      "object": "ENV_Snowfall_03",
+      "removed_elements": 0,
+      "retained_elements": 41
+    },
+    {
+      "object": "ENV_Snowfall_04",
+      "removed_elements": 0,
+      "retained_elements": 41
+    },
+    {
+      "object": "ENV_Snowfall_05",
+      "removed_elements": 0,
+      "retained_elements": 39
+    },
+    {
+      "object": "ENV_Snowfall_06",
+      "removed_elements": 0,
+      "retained_elements": 42
+    },
+    {
+      "object": "ENV_Snowfall_07",
+      "removed_elements": 0,
+      "retained_elements": 41
+    },
+    {
+      "object": "ENV_Snowfall_08",
+      "removed_elements": 0,
+      "retained_elements": 43
+    },
+    {
+      "object": "ENV_Snowfall_09",
+      "removed_elements": 0,
+      "retained_elements": 40
+    },
+    {
+      "object": "ENV_Snowfall_10",
+      "removed_elements": 0,
+      "retained_elements": 43
+    },
+    {
+      "object": "ENV_Snowfall_11",
+      "removed_elements": 0,
+      "retained_elements": 42
+    },
+    {
+      "object": "ENV_Snowfall_12",
+      "removed_elements": 0,
+      "retained_elements": 43
+    },
+    {
+      "object": "ENV_Snowfall_13",
+      "removed_elements": 0,
+      "retained_elements": 40
+    },
+    {
+      "object": "ENV_Snowfall_14",
+      "removed_elements": 0,
+      "retained_elements": 41
+    },
+    {
+      "object": "ENV_Snowfall_15",
+      "removed_elements": 0,
+      "retained_elements": 44
+    }
+  ],
+  "note": "直接从现有降水网格制作固定遮雨区域；保留材质和竖向相位，将横向/倾斜驱动统一为顺风。未执行渲染或碰撞测试。"
+}

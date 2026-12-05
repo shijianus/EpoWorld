@@ -1,0 +1,13 @@
+{
+  "version": "V6",
+  "state": "Film_Base frame 1, V6 original dense-canopy and pastoral art direction",
+  "base_glb_quality": "standard",
+  "file_size_bytes": 36356312,
+  "exported_objects": 210,
+  "unique_export_meshes": 210,
+  "unique_export_materials": 30,
+  "embedded_images": 8,
+  "triangles": 687231,
+  "quality_report": "reports/v6/runtime_asset_report.json",
+  "note": "Actual standard GLB container metadata. Material records may share a family while preserving separate roughness bins. This is not an import, acceptance test or device FPS measurement."
+}

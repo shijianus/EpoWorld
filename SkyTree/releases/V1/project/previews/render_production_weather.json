@@ -1,0 +1,28 @@
+{
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "job": "weather",
+  "still_samples": 8,
+  "video_samples": 8,
+  "items": [
+    {
+      "file": "Winter_Snow.png",
+      "camera": "Overview",
+      "source_frame": 161,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.694
+    },
+    {
+      "file": "Rain_After.png",
+      "camera": "Overview",
+      "source_frame": 321,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.223
+    }
+  ],
+  "note": "所有图像均由所载入的最终 Blender 工程实际渲染；此脚本不保存覆盖主工程。连续动画生产避免逐帧重新初始化；实际加速幅度未作对比测试，不承诺交互帧率。"
+}

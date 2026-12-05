@@ -1,0 +1,24 @@
+{
+  "source": "Interior_Refinement_Diagnostic.blend",
+  "master_overwritten": false,
+  "items": [
+    {
+      "file": "interior_living_after.png",
+      "scope": "Isolated actual room and unchanged structural interfaces; Workbench material display, no cast shadows.",
+      "width": 1000,
+      "height": 760
+    },
+    {
+      "file": "interior_ceiling_after.png",
+      "scope": "Isolated actual room and unchanged structural interfaces; Workbench material display, no cast shadows.",
+      "width": 1000,
+      "height": 760
+    },
+    {
+      "file": "interior_entry_after.png",
+      "scope": "Isolated actual room and unchanged structural interfaces; Workbench material display, no cast shadows.",
+      "width": 1000,
+      "height": 760
+    }
+  ]
+}

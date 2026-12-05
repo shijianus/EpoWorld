@@ -1,0 +1,51 @@
+{
+  "version": "V4",
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "items": [
+    {
+      "file": "previews_v4/SkyTree_V4_Ten_Presets_Contact_Sheet.png",
+      "path": "previews_v4/SkyTree_V4_Ten_Presets_Contact_Sheet.png",
+      "release_version": "V4",
+      "status": "reported_complete",
+      "label": "10個實際預設渲染的同機位對比總覽",
+      "kind": "comparison_sheet",
+      "camera": "V4_Overview",
+      "width": 2464,
+      "height": 752,
+      "engine": "CYCLES",
+      "media_type": "image",
+      "actual_blender_render": true,
+      "source_blend": "SkyTree_Master.blend",
+      "composited_contact_sheet": true,
+      "source_images": [
+        "previews_v4/preset_Film_Base.png",
+        "previews_v4/preset_Spring_Morning.png",
+        "previews_v4/preset_Summer_Day.png",
+        "previews_v4/preset_Autumn_Sunset.png",
+        "previews_v4/preset_Winter_Snow.png",
+        "previews_v4/preset_Clear_Night.png",
+        "previews_v4/preset_Cloudy_Day.png",
+        "previews_v4/preset_Mist_Morning.png",
+        "previews_v4/preset_Rain_After.png",
+        "previews_v4/preset_Film_LightsOn.png"
+      ],
+      "source_render_samples": 12,
+      "source_dimensions": [
+        960,
+        540
+      ],
+      "display_panel_dimensions": [
+        480,
+        270
+      ],
+      "upscaled": false,
+      "production_seconds": 0.694,
+      "file_bytes": 2546160,
+      "notes": "Layout made from the ten actual rendered source images. Each panel is downscaled, labelled and otherwise unchanged; this is not a separate native camera render."
+    }
+  ],
+  "notes": [
+    "A labelled contact sheet accompanies the ten unchanged original preset renders."
+  ]
+}

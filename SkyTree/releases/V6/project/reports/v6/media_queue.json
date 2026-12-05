@@ -1,0 +1,151 @@
+{
+  "version": "V6",
+  "jobs": [
+    {
+      "job": "key_beauty",
+      "command": [
+        "blender",
+        "-b",
+        "SkyTree_Master.blend",
+        "-t",
+        "8",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "scripts/v6/produce_media.py",
+        "--",
+        "--job",
+        "key",
+        "--engine",
+        "CYCLES",
+        "--samples",
+        "64",
+        "--threads",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1737.85
+    },
+    {
+      "job": "preset_comparisons",
+      "command": [
+        "blender",
+        "-b",
+        "SkyTree_Master.blend",
+        "-t",
+        "8",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "scripts/v6/produce_media.py",
+        "--",
+        "--job",
+        "presets",
+        "--engine",
+        "CYCLES",
+        "--samples",
+        "16",
+        "--threads",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 79.332
+    },
+    {
+      "job": "walk_structure",
+      "command": [
+        "blender",
+        "-b",
+        "SkyTree_Master.blend",
+        "-t",
+        "8",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "scripts/v6/produce_media.py",
+        "--",
+        "--job",
+        "walk",
+        "--engine",
+        "BLENDER_WORKBENCH",
+        "--walk-seconds",
+        "20",
+        "--threads",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 718.555
+    },
+    {
+      "job": "state_changes",
+      "command": [
+        "blender",
+        "-b",
+        "SkyTree_Master.blend",
+        "-t",
+        "8",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "scripts/v6/produce_media.py",
+        "--",
+        "--job",
+        "states",
+        "--engine",
+        "CYCLES",
+        "--samples",
+        "8",
+        "--threads",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 695.54
+    },
+    {
+      "job": "structure_8k",
+      "command": [
+        "blender",
+        "-b",
+        "SkyTree_Master.blend",
+        "-t",
+        "8",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "scripts/v6/produce_media.py",
+        "--",
+        "--job",
+        "structure8k",
+        "--threads",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 70.681
+    },
+    {
+      "job": "beauty_8k",
+      "command": [
+        "blender",
+        "-b",
+        "SkyTree_Master.blend",
+        "-t",
+        "8",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "scripts/v6/produce_media.py",
+        "--",
+        "--job",
+        "beauty8k",
+        "--engine",
+        "CYCLES",
+        "--samples",
+        "16",
+        "--threads",
+        "8"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 813.551
+    }
+  ]
+}

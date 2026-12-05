@@ -1,0 +1,84 @@
+{
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "job": "transitions",
+  "still_samples": 24,
+  "video_samples": 4,
+  "items": [
+    {
+      "file": "DayNight_Cycle.mp4",
+      "camera": "Overview",
+      "engine": "CYCLES",
+      "source_frames": [
+        1001,
+        1241
+      ],
+      "sampled_source_frames": [
+        1001,
+        1241
+      ],
+      "source_step": 4,
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "rendered_frames": 61,
+      "duration_seconds": 10.167,
+      "production_seconds": 703.239,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames"
+    },
+    {
+      "file": "Seasons_Cycle.mp4",
+      "camera": "Overview",
+      "engine": "CYCLES",
+      "source_frames": [
+        1301,
+        1541
+      ],
+      "sampled_source_frames": [
+        1301,
+        1541
+      ],
+      "source_step": 4,
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "rendered_frames": 61,
+      "duration_seconds": 10.167,
+      "production_seconds": 714.846,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames"
+    },
+    {
+      "file": "Special_Lights.mp4",
+      "camera": "Overview",
+      "engine": "CYCLES",
+      "source_frames": [
+        1601,
+        1841
+      ],
+      "sampled_source_frames": [
+        1601,
+        1841
+      ],
+      "source_step": 4,
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "rendered_frames": 61,
+      "duration_seconds": 10.167,
+      "production_seconds": 784.588,
+      "render_method": "single animation=True call; persistent data enabled; real material/light/environment animation",
+      "preview_quality": 0,
+      "samples": 4,
+      "postprocess": "FFmpeg hqdn3d light spatial/temporal denoise; no generated or interpolated frames"
+    }
+  ],
+  "note": "所有图像均由所载入的最终 Blender 工程实际渲染；此脚本不保存覆盖主工程。连续动画生产避免逐帧重新初始化；实际加速幅度未作对比测试，不承诺交互帧率。"
+}

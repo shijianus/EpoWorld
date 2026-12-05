@@ -1,0 +1,314 @@
+{
+  "version": "V5-method-research-1",
+  "research_date": "2026-12-01",
+  "scope": "Four quality tiers, mobile scene payload, screen-aware LOD, visibility, instancing/overdraw and an original warm comic environment.",
+  "authorization": "User explicitly requested web research, a mobile lowest tier and PC normal/high/ultra tiers, and authorized an original warm comic style beyond the film appearance.",
+  "source_policy": {
+    "primary_only": true,
+    "source_count": 8,
+    "engine_documents": 6,
+    "artist_or_studio_articles": 2,
+    "third_party_assets_downloaded": false,
+    "paid_assets_accessed": false,
+    "supplemental_official_document_count": 2
+  },
+  "evidence_boundary": {
+    "not_Mole_film_design_evidence": true,
+    "new_art_direction": "本項目原創／方法轉譯",
+    "engine_api_implementation_claimed": false,
+    "performance_benchmark_performed": false,
+    "environment_inspection_performed": false,
+    "runtime_testing_performed": false,
+    "universal_60fps_claimed": false
+  },
+  "sources": [
+    {
+      "id": "V5M01",
+      "author": "Godot Engine contributors",
+      "title": "Mesh level of detail (LOD)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html",
+      "type": "official_engine_documentation",
+      "access": "Official full HTML retrieved. The stable documentation URL is not an assertion about an installed runtime.",
+      "citation_refs": [
+        "turn325767861view0"
+      ],
+      "source_fact_zh": "網格 LOD 以螢幕空間指標選擇，會考慮視角與視口解析度；提高像素門檻會更早使用較簡模型。",
+      "application_zh": "手機採更積極的 LOD，保護主樹輪廓、入口和近景互動物。若輸出沒有幾何誤差資料，先用投影包圍球尺寸選離散 LOD，明確稱為投影尺寸選級，不宣稱具有可證明的螢幕誤差界限。",
+      "boundary_zh": "Godot 的自動匯入 LOD 不會自動出現在自製 WebGL 查看器；資產與選級邏輯需要本案另行實作。"
+    },
+    {
+      "id": "V5M02",
+      "author": "Godot Engine contributors",
+      "title": "Visibility ranges (HLOD)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html",
+      "type": "official_engine_documentation",
+      "access": "Official full HTML retrieved.",
+      "citation_refs": [
+        "turn134350353view0",
+        "turn305628742view1"
+      ],
+      "source_fact_zh": "HLOD 可在遠處用一個較簡整組模型替換多個子物件，降低繪製批次；遲滯切換避免邊界反覆跳級，透明交叉淡化另有成本。",
+      "application_zh": "主樹近處按冠瓣和承枝分組，中遠處切換為冠瓣代理；庭院遠處合為地形／植被小區塊。手機用有遲滯的直接切換，避免同時畫兩份透明冠層；遠景材質同步簡化。",
+      "boundary_zh": "HLOD 是可見表示替換，不等於資產卸載，也不等於人物碰撞或空間拓撲改變。"
+    },
+    {
+      "id": "V5M03",
+      "author": "Godot Engine contributors",
+      "title": "Optimizing 3D performance",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/optimizing_3d_performance.html",
+      "type": "official_engine_documentation",
+      "access": "Official full HTML retrieved.",
+      "citation_refs": [
+        "turn134350353view3"
+      ],
+      "source_fact_zh": "視錐剔除排除視野外物件；視野內被前方建物擋住的物件仍需另一套遮擋剔除。透明物件排序亦限制一般材質分組。",
+      "application_zh": "把前端的「畫面外不提交」與「被遮住不提交」分開命名、統計。每個冠瓣／院落區塊保留界限盒；不把 frustum culling 宣傳成已完成所有不可見物件優化。",
+      "boundary_zh": "文件描述 Godot 的渲染行為；本案若維持原生 WebGL，必須明確實作自己的視錐與可見性流程。"
+    },
+    {
+      "id": "V5M04",
+      "author": "Godot Engine contributors",
+      "title": "Occlusion culling",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html",
+      "type": "official_engine_documentation",
+      "access": "Official full HTML retrieved.",
+      "citation_refs": [
+        "turn134350353view1",
+        "turn305628742view3"
+      ],
+      "source_fact_zh": "遮擋剔除可少交付被遮住的幾何；需要足夠遮擋機會才值得額外成本。Godot 以簡化遮擋體與物件界限盒處理，界限盒完全被擋住才剔除。",
+      "application_zh": "只為厚樹幹、實牆、屋舍和確定不透的地形建立簡單保守遮擋體；不要把有縫葉冠變成實心遮擋球。主樹外的開闊田野主要靠 LOD、距離與區塊分組，避免用大量細葉 CPU 射線追求遮擋。",
+      "boundary_zh": "剔除當下看不到的物件不能永久刪除轉身後可見的背面；簡化遮擋體不能封死真門窗。Godot 的 CPU 遮擋實作不等於本案已擁有該功能。"
+    },
+    {
+      "id": "V5M05",
+      "author": "Godot Engine contributors",
+      "title": "MultiMesh",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_multimesh.html",
+      "type": "official_engine_documentation",
+      "access": "Official class documentation retrieved; selected in preference to an older tutorial carrying a work-in-progress notice.",
+      "citation_refs": [
+        "turn305628742view0"
+      ],
+      "source_fact_zh": "GPU instancing 可用較少 draw calls 畫同一網格的多份實例；整批共用空間索引，分布太廣會讓不可見實例仍一起繪製。",
+      "application_zh": "按網格／材質／空間區塊建立批次，例如同一冠瓣或同一小片花草；共用少量葉團網格與色彩參數。預先建立含風動餘量的界限，避免每幀逐葉重算或一個批次涵蓋整個世界。",
+      "boundary_zh": "Instancing 減少提交負擔，並不取消每個可見實例的頂點和像素工作；少 draw calls 不代表透明過度繪製也消失。"
+    },
+    {
+      "id": "V5M06",
+      "author": "Godot Engine contributors",
+      "title": "GPU optimization",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "type": "official_engine_documentation",
+      "access": "Official full HTML retrieved; only relevant general rendering principles are used.",
+      "citation_refs": [
+        "turn134350353view2",
+        "turn305628742view2"
+      ],
+      "source_fact_zh": "繪製呼叫、狀態切換、頂點工作與片元工作是不同成本。合批會犧牲獨立剔除；透明重疊、昂貴片元材質和陰影亦增加負載。",
+      "application_zh": "最低檔同時降低像素量、密集小三角片、透明層、局部陰影和材質分支。核心葉團優先使用有形狀的不透明低模，近景再加少量輪廓葉；重複物共享材質，靜態接合在資產製作時完成。",
+      "boundary_zh": "手機與 PC 的瓶頸不同；本研究不給未量測的 FPS 或通用三角形上限。文件中的平台個別實作或歷史壓縮格式敘述不直接當成本案兼容性結論。"
+    },
+    {
+      "id": "V5M07",
+      "author": "Rick Hoppmann / Tiny Worlds",
+      "title": "My Stylized Foliage Workflow",
+      "url": "https://tinyworlds.artstation.com/blog/VY13/my-stylized-foliage-workflow",
+      "type": "artist_authored_production_article",
+      "access": "Artist-authored full HTML retrieved. No assets, graphs, paid tools or textures downloaded.",
+      "citation_refs": [
+        "turn134350353view5"
+      ],
+      "source_fact_zh": "作者以更明確的輪廓、調整粗糙度和邊緣亮度改善植物的可讀性；改進並非僅依靠換一套顏色。",
+      "application_zh": "先把 V5 葉團做成少量清楚的大、中、小輪廓，刪減雜亂穿插的小枝；讓葉團有上亮下暗的寬面和少量柔和邊緣亮度，近景才保留幾片有厚度的葉，不用密集噪點掩蓋形狀。",
+      "boundary_zh": "這是將作者的形狀可讀性方法轉譯成本案原創設計；不複製其水生植物資產、圖集或付費工具，也不宣稱其具體畫法是摩爾莊園證據。"
+    },
+    {
+      "id": "V5M08",
+      "author": "Andy Goralczyk / Blender Studio",
+      "title": "Sprite Fright Master Class: Lighting & Rendering",
+      "url": "https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/",
+      "type": "studio_authored_production_article",
+      "access": "Direct open returned HTTP 402; official search-indexed article text was retrieved, including key/fill/background and composition sections. No subscriber file or asset accessed.",
+      "citation_refs": [
+        "turn134350353search0"
+      ],
+      "source_fact_zh": "工作室製作以暖主光、偏冷填光、柔和陰影和局部對比引導視線；背景保持較低對比，使主要內容清楚。",
+      "application_zh": "V5 採暖奶油日光、偏青綠的環境填色和溫暖木屋；把入口、休息區及可互動物作局部焦點，遠景降飽和及對比。手機用簡單直接光與環境項表達相同色彩關係，PC 檔再增加有限陰影細節。",
+      "boundary_zh": "不照搬影片單鏡頭的隱形遮光板、攝影機專用移景、密集補光或高成本體積。這些光色原則需轉成可環繞觀看的同一場景，也不是原作電影外觀證據。"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R01",
+      "topic": "Separate mobile asset payload",
+      "source_ids": [
+        "V5M01",
+        "V5M02",
+        "V5M05",
+        "V5M06"
+      ],
+      "classification": "project_engineering_inference",
+      "proposal_zh": "手機最低檔先載入專用精簡 GLB／分塊資產；高檔模型按選擇再載入。只隱藏完整高模不能同時解決下載、解析與常駐記憶體負擔。",
+      "status": "proposal_not_implemented_by_research"
+    },
+    {
+      "id": "R02",
+      "topic": "Screen-aware LOD and stable transitions",
+      "source_ids": [
+        "V5M01",
+        "V5M02"
+      ],
+      "classification": "project_engineering_inference",
+      "proposal_zh": "以投影尺寸或可取得的幾何誤差選 LOD，加入遲滯；原生高模留作編輯來源，不讓手機直接承擔其逐件物件結構。",
+      "status": "proposal_not_implemented_by_research"
+    },
+    {
+      "id": "R03",
+      "topic": "Spatial batches plus conservative visibility",
+      "source_ids": [
+        "V5M02",
+        "V5M03",
+        "V5M04",
+        "V5M05"
+      ],
+      "classification": "project_engineering_inference",
+      "proposal_zh": "以冠瓣、房屋、室內、庭院和田野區塊形成可見性單位；各區塊內合批或實例化。視錐、距離、遮擋是不同機制，分別記錄；保留轉身後所需的完整模型。",
+      "status": "proposal_not_implemented_by_research"
+    },
+    {
+      "id": "R04",
+      "topic": "Simpler comic canopy",
+      "source_ids": [
+        "V5M06",
+        "V5M07"
+      ],
+      "classification": "project_art_direction_inference",
+      "proposal_zh": "以少量自然走向的主枝支撐大中小葉團；不再以增加裸露細枝與單葉數量作為精細度指標。靠輪廓、體積、留白與寬明暗面呈現溫暖漫畫感。",
+      "status": "proposal_not_implemented_by_research"
+    },
+    {
+      "id": "R05",
+      "topic": "Lighting hierarchy with inexpensive baseline",
+      "source_ids": [
+        "V5M06",
+        "V5M08"
+      ],
+      "classification": "project_art_direction_inference",
+      "proposal_zh": "四檔共享暖主光／冷填色與焦點層次；最低檔採低成本直接光、環境色和少量接觸明暗，局部陰影、細風動與效果依檔位增加。",
+      "status": "proposal_not_implemented_by_research"
+    },
+    {
+      "id": "R06",
+      "topic": "Playable-space identity across tiers",
+      "source_ids": [
+        "V5M01",
+        "V5M02",
+        "V5M04"
+      ],
+      "classification": "project_engineering_inference",
+      "proposal_zh": "品質只切換可見表示和效果；地面、入口、道路與獨立的碰撞／互動骨架保持一致。角色控制、手機觸控與互動仍須專門實作，不能由顯示 WASD 或 LOD 的存在推導已完成。",
+      "status": "proposal_not_implemented_by_research"
+    }
+  ],
+  "quality_tier_directions": [
+    {
+      "tier": "Mobile_Low",
+      "label_zh": "手機最低",
+      "asset_policy": "專用精簡資產；避免先載入完整高模",
+      "visual_policy": "不透明低模冠瓣、少量主枝、基本建築與必要互動物；遠景合組",
+      "render_policy": "限制像素倍率；最簡材質／環境光；關閉昂貴體積及多重局部陰影",
+      "culling_policy": "分區視錐與距離；有遲滯的 LOD；只用可靠簡單遮擋體",
+      "performance_claim": null
+    },
+    {
+      "tier": "PC_Normal",
+      "label_zh": "PC 普通",
+      "asset_policy": "中等細節資產或中級 LOD",
+      "visual_policy": "入口與行走近景清楚；中遠冠瓣保持簡化",
+      "render_policy": "一般像素量；少量動態陰影與溫和風動",
+      "culling_policy": "保留所有基本剔除與 HLOD",
+      "performance_claim": null
+    },
+    {
+      "tier": "PC_High",
+      "label_zh": "PC 高",
+      "asset_policy": "近景高細節按需載入",
+      "visual_policy": "增加近景輪廓葉、屋面和家具細節",
+      "render_policy": "較高像素量與陰影解析度；效果仍有範圍限制",
+      "culling_policy": "保留分區、LOD 與可見性判定",
+      "performance_claim": null
+    },
+    {
+      "tier": "PC_Ultra",
+      "label_zh": "PC 超高",
+      "asset_policy": "近景最完整即時資產；不等於直接載入全部 Blender 編輯結構",
+      "visual_policy": "更多可見細節與較遠 LOD 距離；不增加雜亂枝條",
+      "render_policy": "增加畫面取樣與光影細節，保留使用者可退檔入口",
+      "culling_policy": "超高仍剔除不可見內容，不取消 LOD／批次整理",
+      "performance_claim": null
+    }
+  ],
+  "quality_tier_status": "Proposed production directions only; actual names, files, budgets and behavior belong to the executed V5 build report.",
+  "screen_metric_note": {
+    "classification": "general_perspective_approximation_not_Godot_internal_formula",
+    "formula": "projected_radius_pixels ≈ world_radius * viewport_height / (2 * camera_depth * tan(vertical_fov / 2))",
+    "geometric_error_note": "If a simplifier supplies a valid world-space geometric error, use it instead of radius for an approximate projected error. Otherwise report projected-size LOD, not a proven pixel-error bound."
+  },
+  "limits": [
+    "Culling is not asset unloading; visibility does not establish reduced download or resident memory.",
+    "Instancing reduces submission overhead but does not eliminate geometry work or overdraw.",
+    "Occlusion benefits depend on the actual view and scene; open canopies provide fewer reliable occluders than solid interior walls.",
+    "Quality tiers must not silently change the playable route, door openings or collision topology.",
+    "Actual mobile compatibility, latency, memory and frame rate are not established by this research.",
+    "No copied models, textures, paid node graphs, film evidence substitution or AI reference images are included."
+  ],
+  "native_compositor_supplement": {
+    "research_date": "2026-12-01",
+    "scope": "後補原生合成器方法，與初次8篇行動端／美術研究分列；不作原片證據。",
+    "sources": [
+      {
+        "id": "V5M09",
+        "author": "Blender Foundation / Blender documentation contributors",
+        "title": "Kuwahara Node — Blender 4.3 Manual",
+        "url": "https://docs.blender.org/manual/en/4.3/compositing/types/filter/kuwahara.html",
+        "role": "原生保留邊緣的影像平滑／方向性筆觸方法；本案3px等數值來自實際安裝腳本。",
+        "film_evidence": false,
+        "access_note": "直接開頁HTTP402；官方搜尋索引返回本文，版本4.3。",
+        "citation_refs": [
+          "turn599207930search0"
+        ]
+      },
+      {
+        "id": "V5M10",
+        "author": "Blender Foundation / Blender documentation contributors",
+        "title": "CompositorNodeKuwahara — Blender Python API 4.3",
+        "url": "https://docs.blender.org/api/4.3/bpy.types.CompositorNodeKuwahara.html",
+        "role": "4.3的variation、uniformity、sharpness、eccentricity與use_high_precision介面參考。",
+        "film_evidence": false,
+        "access_note": "直接開頁HTTP402；官方搜尋索引返回本文，版本4.3。",
+        "citation_refs": [
+          "turn599207930search1"
+        ]
+      }
+    ],
+    "source_fact_zh": "Kuwahara提供保留影像邊緣的平滑及各向異性變體；API文件提供4.3節點屬性介面。",
+    "actual_project_settings_source": "scripts/v5/install_comic_finish.py; native_scene_v5.json:compositor_finish",
+    "actual_project_settings": {
+      "variation": "ANISOTROPIC",
+      "size_pixels": 3,
+      "uniformity": 2,
+      "sharpness": 0.72,
+      "eccentricity": 0.65,
+      "use_high_precision": true,
+      "control": "ENV_Control.illustration_finish",
+      "range": [
+        0,
+        1
+      ],
+      "default": 1,
+      "before_glare": true
+    },
+    "boundary_zh": "參數是本專案選擇，非官方場景推薦；只用真實渲染像素作確定性處理，不改幾何，不使用OIDN／OptiX，不生成AI圖像。0繞過本濾鏡，原有Glare仍保留。GLB／WebGL及Workbench結構生產不套用。"
+  }
+}

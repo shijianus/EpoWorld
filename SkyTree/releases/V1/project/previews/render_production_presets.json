@@ -1,0 +1,92 @@
+{
+  "source_blend": "SkyTree_Master.blend",
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "job": "presets",
+  "still_samples": 8,
+  "video_samples": 8,
+  "items": [
+    {
+      "file": "Film_Base.png",
+      "camera": "Overview",
+      "source_frame": 1,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.448
+    },
+    {
+      "file": "Spring_Morning.png",
+      "camera": "Overview",
+      "source_frame": 41,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.248
+    },
+    {
+      "file": "Summer_Day.png",
+      "camera": "Overview",
+      "source_frame": 81,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.31
+    },
+    {
+      "file": "Autumn_Sunset.png",
+      "camera": "Overview",
+      "source_frame": 121,
+      "width": 960,
+      "height": 540,
+      "seconds": 16.446
+    },
+    {
+      "file": "Winter_Snow.png",
+      "camera": "Overview",
+      "source_frame": 161,
+      "width": 960,
+      "height": 540,
+      "seconds": 16.735
+    },
+    {
+      "file": "Clear_Night.png",
+      "camera": "Overview",
+      "source_frame": 201,
+      "width": 960,
+      "height": 540,
+      "seconds": 13.006
+    },
+    {
+      "file": "Cloudy_Day.png",
+      "camera": "Overview",
+      "source_frame": 241,
+      "width": 960,
+      "height": 540,
+      "seconds": 14.582
+    },
+    {
+      "file": "Mist_Morning.png",
+      "camera": "Overview",
+      "source_frame": 281,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.703
+    },
+    {
+      "file": "Rain_After.png",
+      "camera": "Overview",
+      "source_frame": 321,
+      "width": 960,
+      "height": 540,
+      "seconds": 17.312
+    },
+    {
+      "file": "Film_LightsOn.png",
+      "camera": "Overview",
+      "source_frame": 361,
+      "width": 960,
+      "height": 540,
+      "seconds": 15.962
+    }
+  ],
+  "note": "所有图像均由所载入的最终 Blender 工程实际渲染；此脚本不保存覆盖主工程。连续动画生产避免逐帧重新初始化；实际加速幅度未作对比测试，不承诺交互帧率。"
+}

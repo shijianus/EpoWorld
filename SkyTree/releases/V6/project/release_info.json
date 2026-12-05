@@ -1,0 +1,18 @@
+{
+  "release_version": "V5",
+  "release_date": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "title": "天空樹 V5：樹蔭、小路與溫暖的家",
+  "native": "SkyTree_Master.blend",
+  "base_glb": "exports/SkyTree_Base.glb",
+  "base_glb_quality": "standard",
+  "local_viewer": "SkyTree_Local_Viewer.html",
+  "public_origin": "https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site",
+  "current_reports": [
+    "native_scene_v5.json",
+    "reports/v5/runtime_asset_report.json",
+    "reports/v5/navigation_build.json",
+    "render_production_v5.json"
+  ],
+  "archive_hash_policy": "Complete ZIP hash is supplied outside the package after packaging."
+}

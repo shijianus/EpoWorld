@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "release": "V6",
+  "research_date": "2026-12-01",
+  "scope": "Professional foliage construction, coverage-preserving LOD, pastoral interior set dressing and material response",
+  "film_evidence": false,
+  "asset_imports_from_sources": [],
+  "source_images_or_videos_redistributed": false,
+  "implementation_claim": "Design recommendations only. Actual generated geometry and features are documented by release-specific build reports.",
+  "sources": [
+    {
+      "id": "M6-01",
+      "title": "Level of detail — SpeedTree Runtime SDK 10",
+      "author": "Unity / SpeedTree",
+      "url": "https://docs.unity.com/en-us/speedtree-runtime-sdk/10/level-of-detail",
+      "source_type": "official technical documentation",
+      "retrieval": "full page text",
+      "observation": "Leaf LOD reduces instance count while enlarging retained instances; tiny branches can be reduced according to visual contribution.",
+      "project_inference": "Preserve shell, internal and drooping-layer coverage separately at every quality. Do not equate random leaf thinning with preserved canopy volume."
+    },
+    {
+      "id": "M6-02",
+      "title": "Leaf mesh generator properties — SpeedTree Modeler 10",
+      "author": "Unity / SpeedTree",
+      "url": "https://docs.unity.com/en-us/speedtree-modeler/10/leaf-mesh-generator-properties",
+      "source_type": "official technical documentation",
+      "retrieval": "full page text including resolution, deformation, lighting and wind sections",
+      "observation": "Leaf resolution, fold/curl, normals and wind anchoring are distinct controls; normal adjustments help real-time leaf clusters.",
+      "project_inference": "Keep leaf bases fixed, arrange restrained directional folding, and balance cluster-facing shading with readable individual leaves."
+    },
+    {
+      "id": "M6-03",
+      "title": "My Stylized Foliage Workflow",
+      "author": "Rick Hoppmann",
+      "url": "https://tinyworlds.artstation.com/blog/VY13/my-stylized-foliage-workflow",
+      "published": "2021-05-14",
+      "source_type": "artist-authored process explanation",
+      "retrieval": "full page text",
+      "observation": "The author improved readable shape, edges and roughness while retaining the palette.",
+      "project_inference": "Improve leaf silhouette and grouping before adding surface microdetail."
+    },
+    {
+      "id": "M6-04",
+      "title": "Interior Environment Creation in Unreal Engine 5 / Rustic Kitchen",
+      "author": "Álvaro Ferrándiz",
+      "url": "https://www.therookies.co/blog/breakdowns/interior-environment-creation-in-unreal-engine-5",
+      "project_url": "https://www.therookies.co/projects/62848",
+      "published": "2024-06-03",
+      "source_type": "artist-authored first-person production article",
+      "retrieval": "Article body returned by search; direct article open returned HTTP 403; artist project page opened successfully.",
+      "observation": "Separate color and roughness work, window fill lighting and purposeful reusable props convey a lived-in rustic kitchen.",
+      "project_inference": "Use functional object groups and material-specific surface response while retaining clear walking space."
+    },
+    {
+      "id": "M6-05",
+      "title": "Bagshot Row — official interior gallery and Making of the Magic section",
+      "author": "Hobbiton Movie Set Tours",
+      "url": "https://www.hobbitontours.com/discover/bagshot/",
+      "source_type": "official production attraction description and gallery",
+      "retrieval": "Official page text and gallery links; behind-the-scenes video was not watched frame by frame.",
+      "timecodes": null,
+      "observation": "Official description identifies hand-painted and carved details, hand-stitched linens, inherited household objects, storage and soft interior lighting.",
+      "project_inference": "Use contrasting crafted materials and evidence of daily use, without copying Hobbiton architecture, branding or room plans."
+    },
+    {
+      "id": "M6-06",
+      "title": "OpenPBR artist guide",
+      "author": "Adobe Substance 3D",
+      "url": "https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/openpbr/openpbr-overview",
+      "source_type": "official technical documentation",
+      "retrieval": "full page text",
+      "observation": "Material differences follow reflection, transmission and scattering; roughness controls specular width; identical results across renderers are not guaranteed.",
+      "project_inference": "Keep material families distinct and add only motivated details. Dry wood, cloth, ceramic glaze, glass and metal should not all share one generic shiny shader."
+    }
+  ],
+  "recommendations": [
+    {
+      "component": "canopy",
+      "priority": "coverage and inward/downward layering",
+      "quality_invariant": "recognizable full silhouette",
+      "higher_quality": "additional small overlapping leaves and close-range leaf definition"
+    },
+    {
+      "component": "bark",
+      "priority": "directional growth and restrained relief",
+      "quality_invariant": "main trunk form and broad furrows",
+      "higher_quality": "local knots and small creases"
+    },
+    {
+      "component": "interior",
+      "priority": "functional rustic object groups and different material responses",
+      "quality_invariant": "complete furniture forms and clear circulation",
+      "higher_quality": "joinery, textile edges, pottery interiors and hardware"
+    }
+  ],
+  "limitations": [
+    "No claims that all real trees naturally grow foliage continuously from ground level to crown.",
+    "No use of non-Mole sources as original-film evidence.",
+    "No third-party models or textures downloaded or republished.",
+    "No device FPS claim or acceptance-test claim follows from this research."
+  ],
+  "official_gallery_observation": {
+    "page": "https://www.hobbitontours.com/discover/bagshot/",
+    "images_viewed": [
+      "https://www.hobbitontours.com/media/cdao2kgu/bagshot_row_hero-2023-sjp-16.jpg",
+      "https://www.hobbitontours.com/media/mthfcvfq/bagshot_row_hero-2023-sjp-7.jpg"
+    ],
+    "role": "Method reference only; not Mole film evidence.",
+    "photographs_redistributed": false,
+    "film_frames_claimed": false,
+    "observations": [
+      "Varied wood tone and grain along load-bearing members",
+      "Supported practical lamps with distinct material shade and metal hardware",
+      "Textile patchwork and woven storage as coherent household groups"
+    ]
+  }
+}

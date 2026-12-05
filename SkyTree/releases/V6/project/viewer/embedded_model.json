@@ -1,0 +1,53 @@
+{
+  "release_version": "V6",
+  "created_utc": "2026-12-01T09:53:33.292277+00:00",
+  "embedded_quality": "mobile",
+  "embedded_zones": [
+    {
+      "zone": "core",
+      "path": "runtime/mobile/core.glb",
+      "url": "/runtime/mobile/core.glb",
+      "size_bytes": 11413528,
+      "sha256": "7bdeebe4a950ed25aeb51f5fa9549343efacc0112e748bbd9430904758f4620c",
+      "triangles": 217029
+    },
+    {
+      "zone": "interior",
+      "path": "runtime/mobile/interior.glb",
+      "url": "/runtime/mobile/interior.glb",
+      "size_bytes": 2678664,
+      "sha256": "2d60766b0b42f069ccb325991b736a86efa24af37c478a03f5ccd926803004d3",
+      "triangles": 34024
+    },
+    {
+      "zone": "courtyard",
+      "path": "runtime/mobile/courtyard.glb",
+      "url": "/runtime/mobile/courtyard.glb",
+      "size_bytes": 3400892,
+      "sha256": "1fa5bbfffc0cdbc922dd28473f8143117778cf99b76ecec8ae7390494736f772",
+      "triangles": 44638
+    },
+    {
+      "zone": "distant",
+      "path": "runtime/mobile/distant.glb",
+      "url": "/runtime/mobile/distant.glb",
+      "size_bytes": 273604,
+      "sha256": "220de60e1f578837a9efee1c2e36104b9a88155c0153fe7f69dd2a24319f6224",
+      "triangles": 4746
+    }
+  ],
+  "embedded_zone_count": 4,
+  "embedded_glb_bytes": 17766688,
+  "runtime_manifest_path": "runtime/runtime_manifest.json",
+  "runtime_manifest_sha256": "be6bef52ed609c6a21969e104d548a7a9419504d83bf1604175a375bc8db4c48",
+  "embedded_manifest_sha256": "b6cbc0af9b8aa1d63f0f84ed11e99eb5321bd94ef94f6f7cc5ff99e3e7cb566b",
+  "template": "viewer_template.html",
+  "template_sha256": "389455518aad8595951f710576e22b74eebb305ad7aead3b4a1b3a58c63febde",
+  "output": "SkyTree_Local_Viewer.html",
+  "html_size_bytes": 25646115,
+  "html_sha256": "b1c6628b4011b6604c0611a76d2b5505b5a7b950960eacccca397604d71b7973",
+  "method": "Exact mobile GLB bytes in four inert base64 blocks; deferred per-zone decoding; shared exported navigation skeleton.",
+  "external_dependencies": [],
+  "higher_quality_embedded": false,
+  "scope": "Mobile base geometry, embedded original surface textures and material families with native WebGL exploration. Full qualities use the local website. Blender environment and editing remain in the native project."
+}

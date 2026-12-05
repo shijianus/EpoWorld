@@ -1,10 +1,24 @@
 # EpoWorld · 天空树
 
+![仓库检查](https://github.com/shijianus/EpoWorld/actions/workflows/check-repository.yml/badge.svg)
+[![最新发布](https://img.shields.io/github/v/release/shijianus/EpoWorld)](https://github.com/shijianus/EpoWorld/releases/latest)
+
 天空树是参照《摩尔庄园》电影与电视动画搭建的 Blender 三维场景。你可以沿院落小路走进树下的活动室，也可以打开原生工程，调整树冠、天气、家具和灯光。当前版本 **V7** 保留 V5 的折叠叶形，把低冠延伸到主干，并为整棵树加入渐变金光。
 
 ![V7 环境全景，可见巨树、树屋、院落和外围小路](docs/assets/v7/overview.webp)
 
 [下载 V7 完整工程（ZIP，517.4 MiB）](https://github.com/shijianus/EpoWorld/releases/download/skytree-v7/SkyTree_Blender_Complete.zip) · [历史版本与下载](CHANGELOG.md) · [完整图集](docs/gallery.md)
+
+[快速开始与排错](docs/GETTING_STARTED.md) · [完整技术规格](docs/TECHNICAL_SPECIFICATION.md) · [仓库架构](docs/ARCHITECTURE.md) · [文档导航](docs/README.md)
+
+## 功能与交付
+
+- **原生三维场景**：巨树、树屋、地面活动室、院落与外围小路；保留建模脚本、参数、参考映射和制作记录。
+- **环境与金冠**：原生工程提供十种预设，以及昼夜、四季、降水和全冠金光动画；浏览器提供适合实时展示的近似效果。
+- **网页与离线查看器**：V5–V7 提供四档 GLB 与分区加载，离线单页内嵌手机档；桌面和触屏均有操作入口。
+- **完整历史交付**：V1–V7 各自拥有规格、实图、源码快照与独立下载；V2 明确作为检查点恢复版。
+
+Git 保存可审阅源码和文档；完整 `.blend`、GLB、离线 HTML、原尺寸图像与影片在各版 Release 中。直接克隆仓库后，使用下方的 `restore` 恢复完整运行包。
 
 ## 打开工程
 
@@ -18,6 +32,8 @@ python site_source/scripts/serve_local.py --package . --version V7 --port 8765
 ```
 
 ## V7 技术规格
+
+制作环境为 **Blender 4.3.2**；浏览器需要 **WebGL 2**；仓库工具需要 **Python 3.11+**，无需第三方 Python 包。更高 Blender 版本的全部兼容性、所有手机的性能尚未逐项验证。[软件条件、坐标、动画与媒体边界](docs/TECHNICAL_SPECIFICATION.md)
 
 | 项目 | 交付规格 |
 | --- | --- |
@@ -43,11 +59,35 @@ python site_source/scripts/serve_local.py --package . --version V7 --port 8765
 
 活动室依据《谁动了神奇笔》同集的 TV007–TV009 三帧重建。家具的可见位置与配色有画面依据，树腔尺寸和背面结构属于工程推定；金冠是本项目的设计扩展。上图取自 V7 发布包内的实际渲染。[参考映射](SkyTree/releases/V7/project/references/reference_mapping_v7.json) · [原图路径、尺寸与 SHA-256](docs/assets/media.json)
 
+## 历史版本与实图
+
+| 版本 | 主要变化 | 包类型与规格 |
+| --- | --- | --- |
+| [V7](docs/releases/v7.md) | 33,789 片叶、低冠下延、同集动画室内与全冠金光 | 原始包 · [实际规格](docs/specs/v7.json) |
+| [V6](docs/releases/v6.md) | 36,826 片叶、连续浓荫与田园陈设 | 原始包 · [实际规格](docs/specs/v6.json) |
+| [V5](docs/releases/v5.md) | 暖色漫画、10,528 片叶、四档与地面导航 | 原始包 · [实际规格](docs/specs/v5.json) |
+| [V4](docs/releases/v4.md) | 枝叶层级、木构与主活动室 | 原始包 · [实际规格](docs/specs/v4.json) |
+| [V3](docs/releases/v3.md) | 木体、入口、室内通道与院落修补 | 原始包 · [实际规格](docs/specs/v3.json) |
+| [V2](docs/releases/v2.md) | 修补前检查点与查看器恢复 | 恢复包 · [实际规格](docs/specs/v2.json) |
+| [V1](docs/releases/v1.md) | 首次完整场景与十组原生环境预设 | 原始包 · [实际规格](docs/specs/v1.json) |
+
+| V1 首次交付 | V4 枝叶层级 · Workbench 材质色 |
+| --- | --- |
+| ![V1 原包环境全景](docs/assets/history/v1.webp) | ![V4 原包 Workbench 环境全景](docs/assets/history/v4.webp) |
+
+| V5 暖色树冠 | V6 田园活动室 |
+| --- | --- |
+| ![V5 原包环境全景](docs/assets/history/v5.webp) | ![V6 原包田园室内 Cycles 渲染](docs/assets/history/v6-interior.webp) |
+
+以上均来自对应归档，各自机位与渲染方式不同。每版 Release 另附 `SkyTree_VN_Release_Docs.zip`，集中提供说明、规格、来源清单和预览。原始工程包继续使用原来的下载地址和 SHA-256。V4、V6 的原包元数据遗留问题已在版本页说明。
+
 ## 从 Git 检出恢复指定版本
 
 Git 保存脚本、报告、版本索引和预览图。完整的 `.blend`、GLB、离线 HTML 与原尺寸媒体随各版 Release 的 ZIP 分发。仓库工具使用 Python 3.11 或更高版本的标准库：
 
 ```sh
+git clone https://github.com/shijianus/EpoWorld.git
+cd EpoWorld
 python tools/release.py list
 python tools/release.py check
 python tools/release.py restore V7
@@ -63,5 +103,13 @@ python tools/release.py restore V7
 | [工程文档与制作脚本](SkyTree/releases/V7/project) | V7 原始交付中的文本文件。工程手册里的模型、视频等相对路径以解压后的包根目录为准 |
 | [早期建模脚本](SkyTree/package/scripts) · [影视参考索引](SkyTree/package/references/mole_film_animation_scenes) | 建模起点以及参考素材的原始出处 |
 | [版本工具](tools) · [维护说明](CONTRIBUTING.md) | 校验归档、恢复工程、维护版本页和预览 |
+| [七版源码快照](SkyTree/releases) · [架构](docs/ARCHITECTURE.md) | 按原包保留可审阅文本，逐文件记录字节数与摘要 |
+| [技术规格](docs/TECHNICAL_SPECIFICATION.md) · [发布流程](docs/RELEASING.md) | 逐版数据来源、运行边界、Release 同步与远端验证 |
 | [工作区补充包](https://github.com/shijianus/EpoWorld/releases/download/skytree-v7/EpoWorld_Workspace_Supplement.zip) | 80 个早期制作文件，含中性材质底模、检查图与参考资料 |
 | [网站重建说明](SkyTree/releases/V7/project/site_source/README_RECONSTRUCTION.md) · [原始展示站](https://skytree-blender-studio-20261130.myteam-2246.chatgpt.site/) | 本地运行与原站入口 |
+
+## 维护与许可
+
+本地运行 `python tools/release.py check` 和 `python -m unittest discover -s tests -v`；提交会触发多平台仓库检查。[贡献指南](CONTRIBUTING.md)说明维护约定，问题请附具体版本与复现步骤。
+
+本项目参照《摩尔庄园》影视素材，当前没有覆盖全部代码、模型、渲染与第三方参考的统一开放许可；下载与再使用的权利边界见[素材来源与权利说明](docs/ATTRIBUTION.md)。

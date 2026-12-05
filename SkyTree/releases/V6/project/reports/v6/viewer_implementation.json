@@ -1,0 +1,56 @@
+{
+  "version": "V6",
+  "status": "implemented",
+  "scope": "Source implementation record; not a measured user-device FPS report or a claim of browser acceptance testing.",
+  "changes": {
+    "foliage": "Per botanical group balanced ranks, minimum collar coverage, complete closed blade selection, real native split upper/lower normals retained, lower-tier whole-blade expansion capped by authored house reserved boxes.",
+    "materials": "Original procedural base-colour texture tiles embedded in GLB, material families with native tagged roughness midpoint quantized to 0.05; high/ultra additional leaf veins.",
+    "gpu_textures": "Content-addressed SHA-256 sharing across simultaneously loaded zones when SubtleCrypto is available; otherwise per-asset allocation. Reference counting frees textures after last zone is unloaded.",
+    "interior_lighting": "A maximum of 1/2/4/4 explicitly exported fixture locations for mobile/standard/high/ultra. Unshadowed point approximation, only selected interior surface draws in radius 3.85 m at heights 0.45–4.7 m; no claim of full area light or GI equivalence.",
+    "quality_details": "Native object v6_detail_tier gates detailed props 0/1/2/3; actual geometry still differs per tier. Pixel, distance, streaming and navigation controls retained.",
+    "preserved_navigation": "Same supplied runtime navigation API; no full game physics or portal-occlusion upgrade claimed.",
+    "mobile_leaf_topology": "Selected mobile leaves use closed six-vertex/eight-triangle blades. Desktop and native leaves keep eight vertices/twelve triangles. UVs and upper/lower custom normals are copied by original corner. Exact saved triangle count is reported during actual export."
+  },
+  "source_files": [
+    {
+      "path": "viewer/runtime_v6.js",
+      "bytes": 48131,
+      "sha256": "8aa3792c21a3aa4c9b1966225b0b3ae1f97da3776d32fb01637e0ab04b376feb"
+    },
+    {
+      "path": "viewer/geometry_v6.js",
+      "bytes": 15932,
+      "sha256": "080fba903d5518de6fbe8319df393b1c5d0ee9f831f3110603ef13e67adc7937"
+    },
+    {
+      "path": "viewer/viewer_shell.html",
+      "bytes": 12745,
+      "sha256": "2e2f6943fc1420f128579ae2a881159a738f96cb5d24a1b3284ce1694aef2fc7"
+    },
+    {
+      "path": "viewer/contract_v6.json",
+      "bytes": 11943,
+      "sha256": "e7d774319fcc04911b26bd2fb42c3cb2ef8c0921a747f7f3b4e582260403a98b"
+    },
+    {
+      "path": "scripts/create_local_viewer.py",
+      "bytes": 6364,
+      "sha256": "4b16a4a1007e81e47dd9fa648a5f7062c5b51295d88058f98a760b29320742b9"
+    },
+    {
+      "path": "scripts/v6/export_runtime.py",
+      "bytes": 34263,
+      "sha256": "b9582b0e8191f66f15d99cea37398a9c5f68ab36d537656bec3b0dc07a52bc26"
+    },
+    {
+      "path": "scripts/v6/runtime_materials_v6.py",
+      "bytes": 6872,
+      "sha256": "7ec011d503cb652a9a6c039b21e23b09c5aaebf163b1b720cd9304192e27d7a4"
+    }
+  ],
+  "production_note": "Actual per-quality counts, materials and light samples are written during export to runtime/runtime_manifest.json and reports/v6/runtime_asset_report.json.",
+  "actual_export_report": "reports/v6/runtime_asset_report.json",
+  "actual_mobile_triangles": 300437,
+  "actual_mobile_leaf_triangles_saved": 70200,
+  "cost_scope": "All V6 full GLBs are larger than V5. Local topology and memory/load strategies are implemented; no overall runtime speedup is claimed."
+}

@@ -1,0 +1,1393 @@
+{
+  "schema_version": 4,
+  "release": "V4",
+  "file_count_excluding_hash_manifests": 276,
+  "size_bytes_excluding_hash_manifests": 404148970,
+  "self_hash_exclusion": [
+    "file_manifest.json",
+    "SHA256SUMS.txt"
+  ],
+  "note": "清单文件不参与自身或彼此的哈希；完整 ZIP 的 SHA-256 单独写入 ZIP 外的同名 .sha256 文件。",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 5895,
+      "sha256": "3080ffa1cda863427d31c4035098f09dba019ee6629442000371528972422256"
+    },
+    {
+      "path": "PROGRESS.md",
+      "size_bytes": 1896,
+      "sha256": "a8f91ace601efb8f1032c2b9aa8d3d73cbcac7df4a3f516d194e42e578c29bbc"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 28300,
+      "sha256": "49a8574a1885f5e616306f5f3b93d0d78126ca0b08333872e127454d7052ebdf"
+    },
+    {
+      "path": "SkyTree_Local_Viewer.html",
+      "size_bytes": 34964097,
+      "sha256": "b37acdaa4562c36068525da7bc6bc420dea0652fc1ca4b8ecb836d120b612591"
+    },
+    {
+      "path": "SkyTree_Master.blend",
+      "size_bytes": 15359429,
+      "sha256": "4870a795d8388e73e453f7072c5fe08d1d9c505ab3f7b821ceeca37efe46cbfc"
+    },
+    {
+      "path": "build_stats.json",
+      "size_bytes": 11080,
+      "sha256": "1bce03b7caf7eea08705b48f1e85b4d03dee876dc6d9f46ca576e1890e0f803e"
+    },
+    {
+      "path": "checkpoints/01_Complete_Form_Neutral.blend",
+      "size_bytes": 1575273,
+      "sha256": "1923cf57313b8416e94a0705a22d9d60fd2f42e69d0fa21daa8afd0f06842fbf"
+    },
+    {
+      "path": "checkpoints/05_V2_Before_Spatial_Repair.blend",
+      "size_bytes": 9149628,
+      "sha256": "d19f38f445b68bd0bd3bbf6ea6a8b753fbfb6ef2f22f0f3709b5d68621e09446"
+    },
+    {
+      "path": "checkpoints/05b_V3_Before_V4.blend",
+      "size_bytes": 14638290,
+      "sha256": "370966745c3665d20937ec1eab80b812a651b689cbef4b944651a185081ccc47"
+    },
+    {
+      "path": "checkpoints/06_V4_Canopy_Stage.blend",
+      "size_bytes": 14540312,
+      "sha256": "ecfcfc5af0712f4fa74b2a57346891f06ab433d5ef90ee132b0d0393d7a5a29c"
+    },
+    {
+      "path": "checkpoints/07_V4_Canopy_Treehouse.blend",
+      "size_bytes": 14381326,
+      "sha256": "9e9ac27f280c3d37b0a5ce0b5e9c7ff0c7af9b61da727b8ca3145d12fc1a2ec3"
+    },
+    {
+      "path": "checkpoints/08_V4_Before_Branch_Tip_Polish.blend",
+      "size_bytes": 15147851,
+      "sha256": "9f5168759432626a0cdfec3598e29047acce4b560e66c9272b0f9b26c9e495b8"
+    },
+    {
+      "path": "checkpoints/reports/v4/interior_refinement.json",
+      "size_bytes": 236450,
+      "sha256": "4e108398213d5169ab3845d9ed8cb83c8fb86a1a3f841b781b48b01aaf5f7d56"
+    },
+    {
+      "path": "delivery_inventory.json",
+      "size_bytes": 42604,
+      "sha256": "4a7cb776839436f4860e6c5bfd909c2a014eb2def86e2100afcc0909c8c99f9a"
+    },
+    {
+      "path": "export_stats.json",
+      "size_bytes": 1016,
+      "sha256": "76c0a3ab337d5266af84f0a1e14afdbbaec5d38af5408505be39249f5a93d018"
+    },
+    {
+      "path": "export_stats_v3.json",
+      "size_bytes": 946,
+      "sha256": "e539ee08c04093c619e44008b22ce981effe7affea549dc3313540042443fb39"
+    },
+    {
+      "path": "export_stats_v4.json",
+      "size_bytes": 1023,
+      "sha256": "bd5d49ab8cb1f7bf7f363adb07f4151612ac8957c228b72d8058738723778034"
+    },
+    {
+      "path": "exports/SkyTree_Base.glb",
+      "size_bytes": 26197484,
+      "sha256": "2dcbc041521dc433e28f532c404cf52168bb9f8063240684b3db1d13a792dd11"
+    },
+    {
+      "path": "final_scene_stats.json",
+      "size_bytes": 11086,
+      "sha256": "a1b4f60fc0dec1ae2e194923f4782b13d2e27e76d9e911c26576b563aa943bf6"
+    },
+    {
+      "path": "geometry_preview_production_v3.json",
+      "size_bytes": 2835,
+      "sha256": "c8caf749f2cad69a0544d7ac2ff2629c656408804714e95b94d491e338dccbbe"
+    },
+    {
+      "path": "history/README.md",
+      "size_bytes": 311,
+      "sha256": "7ca7a271ba616921f22d08bde04721f8d219becd6393b8f128a6ec94a4db6fad"
+    },
+    {
+      "path": "history/recovered_v1/PROGRESS.md",
+      "size_bytes": 4350,
+      "sha256": "8acbfb0afdd7583d50523d44176bd2509f708c281d1805930469e71ead1a7937"
+    },
+    {
+      "path": "history/recovered_v1/README.md",
+      "size_bytes": 35244,
+      "sha256": "7a1bbce3c123cf2df3cd929c5cb35fe8a10b0aaa2e75c94b6a2ccd66e2ffe088"
+    },
+    {
+      "path": "history/recovered_v1/README_HISTORY.md",
+      "size_bytes": 455,
+      "sha256": "6e5da4c059d3cc400d9002b20d300a72b6a931f4e9dc45840164c642583730e7"
+    },
+    {
+      "path": "history/recovered_v1/SHA256SUMS.txt",
+      "size_bytes": 14871,
+      "sha256": "1c8b0c57e4945477b719ffc094bfe27ede8f167602542df1456b9b5075b4f98f"
+    },
+    {
+      "path": "history/recovered_v1/build_stats.json",
+      "size_bytes": 519,
+      "sha256": "2f28de021b346ad39028e52e991dc2660d458f90de6d4a5b3cccb84ebd305d54"
+    },
+    {
+      "path": "history/recovered_v1/delivery_inventory.json",
+      "size_bytes": 6634,
+      "sha256": "9f070bc1bb4551e58d59d61e2ef3314320e67dfeb35a01c6c636a158ed0f7c0c"
+    },
+    {
+      "path": "history/recovered_v1/environment_controls.json",
+      "size_bytes": 10649,
+      "sha256": "eadcafd26f8fb3ffd65c4adc64e010f768f087296e1ce09e745e9566d5d7af4c"
+    },
+    {
+      "path": "history/recovered_v1/export_stats.json",
+      "size_bytes": 2036,
+      "sha256": "bb08c83c898360a55ba44129294cf7340e58e8954819d541f57a804b25155a97"
+    },
+    {
+      "path": "history/recovered_v1/file_manifest.json",
+      "size_bytes": 24889,
+      "sha256": "283a0d3ff4d4c0a44651da25d9cd7ec638caf41449f22c4d262d348078fe9599"
+    },
+    {
+      "path": "history/recovered_v1/final_scene_stats.json",
+      "size_bytes": 6509,
+      "sha256": "8c315d07eb71f240e6daee094b89b9213171a45ee615b93a18818315db528662"
+    },
+    {
+      "path": "history/recovered_v1/preset_actions_manifest.json",
+      "size_bytes": 3755,
+      "sha256": "d32ae6195d38e725eb53493983c14c206f1dd5f9ab13a2851411c5ceef5ebea4"
+    },
+    {
+      "path": "history/recovered_v1/presets.json",
+      "size_bytes": 14356,
+      "sha256": "0908d0de47867f76df47fd67bf61f1027ee826beae34aec1ceab7a087b81f83c"
+    },
+    {
+      "path": "history/recovered_v1/production_conditions.json",
+      "size_bytes": 1253,
+      "sha256": "bdf6fe9b0d63a2aa85f2a2603bded45704fd4b94d0da078af5339b8b61d44b1d"
+    },
+    {
+      "path": "history/recovered_v1/recovery_archive.json",
+      "size_bytes": 529,
+      "sha256": "58758af062567870202d7a3f474da64d0b15a08b6f55620bd6c48af5e6093137"
+    },
+    {
+      "path": "history/recovered_v1/reference_manifest.json",
+      "size_bytes": 134493,
+      "sha256": "57617bb0bf7e20eac3cb16a69a14f7f65ecf307ac1dc96230ab97badcacf3f3b"
+    },
+    {
+      "path": "history/recovered_v1/release_info.json",
+      "size_bytes": 781,
+      "sha256": "d88467953f852c9735e51700e3d798594d1639a15a1cadc147f642c1f07e47a6"
+    },
+    {
+      "path": "history/recovered_v1/timeline_manifest.json",
+      "size_bytes": 6262,
+      "sha256": "92189dbc4e9f4a81f65c31f6fe220a2d77c9d40cfc73effdf9a10df32930e695"
+    },
+    {
+      "path": "history/releases/v3/SkyTree_Blender_Complete.zip",
+      "size_bytes": 80153726,
+      "sha256": "c28d6a64b9ffb66c29ec1760ab9551875b30498cdf28d12d9ec8f203ae699aa2"
+    },
+    {
+      "path": "history/v3/README.md",
+      "size_bytes": 16312,
+      "sha256": "f45d565773e6063e8164d8d9bcd985b9a92490df255d265f52c0a15be3ab526c"
+    },
+    {
+      "path": "history/v3/production_conditions.json",
+      "size_bytes": 5685,
+      "sha256": "1d9867d75cef32af6b5e0590733cc8efe7b0e5734f59f863593dad909a9b837a"
+    },
+    {
+      "path": "native_scene_v3.json",
+      "size_bytes": 9894,
+      "sha256": "c1df1b74f8fb5dffbe3ae5464bc5e3603d1cab96ab7e5ee62b62bc75c29ae342"
+    },
+    {
+      "path": "native_scene_v4.json",
+      "size_bytes": 1974,
+      "sha256": "86fbac7295d71ee77b4af55268461dfc5c434a8a5d888836c51abd0177b1d308"
+    },
+    {
+      "path": "preset_actions_manifest.json",
+      "size_bytes": 1729,
+      "sha256": "fa5231deeb66f174ac327b058f525e7ca2d4c900301152ef886ec62d22692983"
+    },
+    {
+      "path": "presets.json",
+      "size_bytes": 7498,
+      "sha256": "0a4c00b1871362a3a67a9905ae89b42349e35220ae64709d19611bd40913ae90"
+    },
+    {
+      "path": "previews_v3/01_Structure_Front.png",
+      "size_bytes": 1126142,
+      "sha256": "51800db0f5adb03ceac1fbb183818ed8b82b16c4c483b3e707dbda1b7520ab89"
+    },
+    {
+      "path": "previews_v3/02_Structure_Rear.png",
+      "size_bytes": 1129461,
+      "sha256": "e7af2f0080ac5d59cee6cade9c7603cd31e410f00e8a49718fcbd0a46cc7e1b9"
+    },
+    {
+      "path": "previews_v3/03_Bay_Connections.png",
+      "size_bytes": 1074495,
+      "sha256": "79421d41032747e1795e2f066cf95346885cc41961c676158ecc1db714f2a605"
+    },
+    {
+      "path": "previews_v3/04_Entry_Connection.png",
+      "size_bytes": 992159,
+      "sha256": "582586f080caa58b4c709d8d7140e0e1061ca86a3f680892913cfe8e4455f1d8"
+    },
+    {
+      "path": "previews_v3/05_Interior_Clear_Path.png",
+      "size_bytes": 1070114,
+      "sha256": "6e40b216e33d61bf39d38b76e3cd3065a72590b1f008cb60e768f83a7a928869"
+    },
+    {
+      "path": "previews_v3/06_Courtyard_Circulation.png",
+      "size_bytes": 1272484,
+      "sha256": "b1d54ec34b1b4d52133fa2fd443a3207cddc1a2971aed62604501a54342faca8"
+    },
+    {
+      "path": "previews_v3/07_Crown_Underside.png",
+      "size_bytes": 1331609,
+      "sha256": "1fb3b03b8b13fc895ea49c444993663126ba331752d3f9b5b0b51e493c073567"
+    },
+    {
+      "path": "previews_v3/inventory.json",
+      "size_bytes": 6243,
+      "sha256": "398393209b2bd9d5e11817ea090fb52f6695545b042718074acaa07395418319"
+    },
+    {
+      "path": "previews_v4/01_FirstPerson_Approach.png",
+      "size_bytes": 2130757,
+      "sha256": "fcc760d0f29989f7eaebc0e20bf0562dfe4548f9b6ad9ad3333230671c6b2f48"
+    },
+    {
+      "path": "previews_v4/02_UnderCanopy_Entrance.png",
+      "size_bytes": 2760342,
+      "sha256": "54c4cb2a33c8e7cc082eaf2b536b9f97ee293bd254d29c433f29e95a23d031a5"
+    },
+    {
+      "path": "previews_v4/03_Main_Interior.png",
+      "size_bytes": 2136748,
+      "sha256": "dab155a72036c26e483005e9b5a8a69a69eaf3fb7626b181681080cffc38d048"
+    },
+    {
+      "path": "previews_v4/04_Environment_Overview.png",
+      "size_bytes": 2567810,
+      "sha256": "9c2b551eb656785ac965cf55b582d64c787255d15670c305c26465ebcfb7953a"
+    },
+    {
+      "path": "previews_v4/05_Timber_Detail.png",
+      "size_bytes": 2217895,
+      "sha256": "5c88f228c4c9cbb0d3f6832102e46178d4f1b69d3ab19d54f5104e85826e67a7"
+    },
+    {
+      "path": "previews_v4/06_Interior_Living_Area.png",
+      "size_bytes": 2184519,
+      "sha256": "7c4aa89a47c218043ce3fc7940ac1d13e312aae1b833ecaf909a1a6556176f5e"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_8K_Structure.png",
+      "size_bytes": 31334525,
+      "sha256": "35a795ab55c63c86245780b1161e19defe18d760c838af97550c2b9ebc75cbad"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_8K_Structure_Thumbnail.png",
+      "size_bytes": 2002935,
+      "sha256": "f7c85087ab9082970d457b26c5c57aaa7805c310633bb5f84e2f31b0e241ef56"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_DayNight.mp4",
+      "size_bytes": 1128763,
+      "sha256": "49b3454f8942044a06b95d7bcb44a504f70c33684d5ce0527f93c64b15b5f1dc"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_FirstPerson_Walk.mp4",
+      "size_bytes": 11129205,
+      "sha256": "fb340bb87fa9657d27d9d87fe853d958fcbb9dce5ac80b5d99c5a97882f031c9"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_Seasons.mp4",
+      "size_bytes": 524458,
+      "sha256": "069afeacfa24698df16013128e4e2c8830db1b99170d705c9f52ebbd2851451a"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_SpecialLights.mp4",
+      "size_bytes": 563861,
+      "sha256": "fe25d4aefa5ab918bb55d91b523144960b85731e16c8e4540c858e9f4d6c2987"
+    },
+    {
+      "path": "previews_v4/SkyTree_V4_Ten_Presets_Contact_Sheet.png",
+      "size_bytes": 2546160,
+      "sha256": "03694660952e7338ea134ae5809b37d9a6b77d1f5649e0035ea73636970129ec"
+    },
+    {
+      "path": "previews_v4/neutral_back.png",
+      "size_bytes": 1148305,
+      "sha256": "4e4807eeb742ab39ccf6b8714b9e88516e888008beb885fe97628ef453fda710"
+    },
+    {
+      "path": "previews_v4/neutral_front.png",
+      "size_bytes": 1109665,
+      "sha256": "1e365ab7b84466de88be1d6b960638718ea20849d5f6d79789b179648abb452d"
+    },
+    {
+      "path": "previews_v4/neutral_house.png",
+      "size_bytes": 1042612,
+      "sha256": "4d12411f627c270b370e180948458598b2ab8179d93bbbd68a75ec90efa6835d"
+    },
+    {
+      "path": "previews_v4/neutral_interior.png",
+      "size_bytes": 991071,
+      "sha256": "57a44c95ede10aa4a061d2c616f5c735d2092fc9ec36eafc52b30474bd6f3cba"
+    },
+    {
+      "path": "previews_v4/neutral_under_canopy.png",
+      "size_bytes": 1259170,
+      "sha256": "31a7c16cb9e8cece4ab8e29bb0d19cd5dd6bc4183bf100b8b1480e38f0fa76dc"
+    },
+    {
+      "path": "previews_v4/preset_Autumn_Sunset.png",
+      "size_bytes": 1133292,
+      "sha256": "9a78f8b5caabe3415e78d86597fa629a3b0bcf8551f882c416de5b7ea48127f0"
+    },
+    {
+      "path": "previews_v4/preset_Clear_Night.png",
+      "size_bytes": 991095,
+      "sha256": "5b526d823b2ab8cb55101ca02a459185f1bbd391318f60461db933c3e13e02e0"
+    },
+    {
+      "path": "previews_v4/preset_Cloudy_Day.png",
+      "size_bytes": 1178796,
+      "sha256": "40c7b53da7885e95375cf68b60a8167dd1a29584b9a9979b3f63f01861b3f665"
+    },
+    {
+      "path": "previews_v4/preset_Film_Base.png",
+      "size_bytes": 1199131,
+      "sha256": "4f06f9ce3ae4b57f4484e5f2229709acf606da9bf3dd53bc88290692d184c91c"
+    },
+    {
+      "path": "previews_v4/preset_Film_LightsOn.png",
+      "size_bytes": 1157561,
+      "sha256": "e6a632e216b3921ca08f1ce42d606e217b30d540aa7281a50aa6e4b9ac1ce9fb"
+    },
+    {
+      "path": "previews_v4/preset_Mist_Morning.png",
+      "size_bytes": 1209708,
+      "sha256": "f6280329c88072bd274335947a88f3a78092f046d1a5775e9dc429f74f64486f"
+    },
+    {
+      "path": "previews_v4/preset_Rain_After.png",
+      "size_bytes": 1213715,
+      "sha256": "6cbc6ce20692c3fcafe78564900479a2f756c4904343e0c5651a3415d35d8c64"
+    },
+    {
+      "path": "previews_v4/preset_Spring_Morning.png",
+      "size_bytes": 1241383,
+      "sha256": "af12ac2815fad2d41d7d7c0d02ea6d613a6892c025e30bb242311ffca3fcc54f"
+    },
+    {
+      "path": "previews_v4/preset_Summer_Day.png",
+      "size_bytes": 1182734,
+      "sha256": "2f8883bd83d292fce1f1bc4904fdf9f2dbeaaa6f035fc8ad7b0aafa049eaf1b4"
+    },
+    {
+      "path": "previews_v4/preset_Winter_Snow.png",
+      "size_bytes": 1223691,
+      "sha256": "f72b42d1cdc616d48ab4a593fd8f00cb140dc6e126ed76b08e17908240711406"
+    },
+    {
+      "path": "production_conditions.json",
+      "size_bytes": 22298,
+      "sha256": "baf7ac32590c8b86a19196968a974029b697d3dc3f34cb8575c9c9f4b8f173ef"
+    },
+    {
+      "path": "proportions.csv",
+      "size_bytes": 644,
+      "sha256": "0f337750854324943c6995562dcd09523c4d60049a724f2a9a4e314abb95aba0"
+    },
+    {
+      "path": "proportions.json",
+      "size_bytes": 1893,
+      "sha256": "2b513677bee9de7a9c1937f3ceda6007cf07ff89ca22b516b9b248504382fa80"
+    },
+    {
+      "path": "reference_manifest.json",
+      "size_bytes": 161188,
+      "sha256": "4ba6370d888f08ad4332cfaaf775cb9f4808e36ca4550fff7adef825631fb4a4"
+    },
+    {
+      "path": "references/METHOD_RESEARCH_V4.md",
+      "size_bytes": 9968,
+      "sha256": "c1971c63d11e2acdaad4a2016dd7e5606acc7a770aac546e96ea1def302b2476"
+    },
+    {
+      "path": "references/REFERENCE_ANALYSIS.md",
+      "size_bytes": 9174,
+      "sha256": "ea982fe62795d02257bc08661a1f2e0ae55a54ec040387adf2cfc4120be9ea33"
+    },
+    {
+      "path": "references/contact_all.jpg",
+      "size_bytes": 1307728,
+      "sha256": "784272ce45381a722e50f848d9a488507e0dbad01a995e01b34fe5a01fc9cc2b"
+    },
+    {
+      "path": "references/contact_interiors.jpg",
+      "size_bytes": 283234,
+      "sha256": "3f9577348ca2dd633678ae542fc59ca87508bec9005508377a34a8348a35a3fe"
+    },
+    {
+      "path": "references/contact_structure.jpg",
+      "size_bytes": 247341,
+      "sha256": "20d2ca4fb7cd8ed7dc5a709e9bc69a3f66b0887d22abe3f8b71971aa97ffaa9c"
+    },
+    {
+      "path": "references/download_README.md",
+      "size_bytes": 69648,
+      "sha256": "78f41f3a7e0a252950e459b8ee8e4fb491a8353e79b78785e409b0de7cbeea8c"
+    },
+    {
+      "path": "references/method_research_v4.json",
+      "size_bytes": 11243,
+      "sha256": "4ddd8e1396df0c4fd3c64190ce13eded0f8e1dfc056432a37cc470e5319a4f19"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/README.md",
+      "size_bytes": 69648,
+      "sha256": "78f41f3a7e0a252950e459b8ee8e4fb491a8353e79b78785e409b0de7cbeea8c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/SHA256SUMS.txt",
+      "size_bytes": 5706,
+      "sha256": "4d7bac85e15f1952d00fe8ff6dccb15a972ba1683d367a2c7ad9d86dcba9843d"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/hosted_image_urls.txt",
+      "size_bytes": 4918,
+      "sha256": "ea6ae433963bb7c7f0f0417c6d5f3c2f97011bf2acc3699929903527506063ff"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A02.png",
+      "size_bytes": 1032511,
+      "sha256": "4a1e187b5c09dd66b89b032c592759481d19291cec1dcbfb8aca8b93566ab2a2"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A06.png",
+      "size_bytes": 1288891,
+      "sha256": "9190e8d7e7fd7b7a76ce78b3b1e577bfd0d8249483e36fd5b828fed15b3485a9"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A07.png",
+      "size_bytes": 2039028,
+      "sha256": "374a7f220e198b7bfcc683f52a85ccb44fd6834f379e248b45c075e2f2be2511"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A08.png",
+      "size_bytes": 1479897,
+      "sha256": "3980126c609e6a394d1d8dbea08c1adf40594804cdb6fafd13be61f957c8ed52"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A15.png",
+      "size_bytes": 1547705,
+      "sha256": "70179b551d649dfb69b0e0912064e947cd0fd5429f7966ff6a225ec8d463847e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A16.png",
+      "size_bytes": 2014887,
+      "sha256": "444e24db8fdd1eeb1a6b2205e660d4a2eafde77d88fed51bb9324561ffb5ede4"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A18.png",
+      "size_bytes": 1330406,
+      "sha256": "ee968d22bd0237a387eefe1bad803c3ced98462ffa0fbc3a2f420a8e8a3419f1"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A19.png",
+      "size_bytes": 1293901,
+      "sha256": "fcdb16eb7af6db9f96e776dfe081826b225ff0d447ec1eb1dcf9266f3ef22bcf"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A20.png",
+      "size_bytes": 1172301,
+      "sha256": "be9a661c7c7eed9793a0f8b7a772990d3ddd1fe81628792e72629d6b889e129b"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A21.png",
+      "size_bytes": 1303066,
+      "sha256": "20478a94a89b4d869760926a11cea5ae6a089036deac695184a6e106e5eee905"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/01_animation_stills/A22.png",
+      "size_bytes": 1427192,
+      "sha256": "e4e42de6cc1cabefe9b1e50f8f184ba12eb9cdbe0ae53c887e6e4009c682d629"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV001.png",
+      "size_bytes": 234934,
+      "sha256": "5656ee7851dab89d7321126e1c8909be37e117b519815415ad548028b87c9d2a"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV002.png",
+      "size_bytes": 266669,
+      "sha256": "d77c6d6685545dda32a1c704e9703d8178bfa061fce8414ec7491fe9af6470e7"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV003.png",
+      "size_bytes": 172841,
+      "sha256": "1a1d4e17a8879c0053ff131bbabf12739963b6a58615c77665ade1c1c7bbfbbf"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV004.png",
+      "size_bytes": 264361,
+      "sha256": "48e12325ae1a895e0ba5a0e6017882ae523d26f9b267223b4fe959c2547e7190"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV005.png",
+      "size_bytes": 193070,
+      "sha256": "f5edb146c77b98aef8b70634787ea72e84b9c0567d32d33a057327f945142068"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV006.png",
+      "size_bytes": 169080,
+      "sha256": "0de4a56834c98da2ad1e0432a0af72be7c646d3b76b96186a6e2714ac69647d5"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV007.png",
+      "size_bytes": 160476,
+      "sha256": "863eeca4c8fb9e08d85ad70a7ae31432cad5470dd13868a3c8b51258fceb451e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV008.png",
+      "size_bytes": 205214,
+      "sha256": "6c10f8c477584a4250b3634ae869c59c0b4881bea83fd3dae25c595e9525fee7"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV009.png",
+      "size_bytes": 180048,
+      "sha256": "b2023fda76ac9f814daaa17a4c93d0c23e293face13c7e3352ede82fd0ad46ed"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV010.png",
+      "size_bytes": 291619,
+      "sha256": "7c0c293d9f160a9e3285f805310fe05b5aa684f8a39b853417537475f9394ad5"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV011.png",
+      "size_bytes": 204756,
+      "sha256": "c708e33c934866b7e3b8a2591ffaf2de1009428bc652c60db4c3c6da5b576525"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV012.png",
+      "size_bytes": 191684,
+      "sha256": "d9cb27fafe488011e2901e372dcab63282b52b584762955524bace178e259f2e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV013.png",
+      "size_bytes": 187914,
+      "sha256": "1b3f499f9a86d2e5953b45fdf6c8283dd1786ed9ca76255d5b3b4dbb48072b75"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV014.png",
+      "size_bytes": 223897,
+      "sha256": "5891def38050c730639f222bf381db958eafbe9c8dc8a63f2abd64e329112859"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV015.png",
+      "size_bytes": 205071,
+      "sha256": "f63f26ab60c795d023e04a6e0d057e6674aceb7a3d4297987dacdb1eedec9f7e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV016.png",
+      "size_bytes": 190196,
+      "sha256": "d9287913a76382948923a4e2ac1c268ac332b5bc210e92fbab2d396f4e0f6c23"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV017.png",
+      "size_bytes": 150249,
+      "sha256": "b1a52dd69fb0781260ff6f408f9f1b5b8d5535cbe00c64d6bf46a2bce3f1af98"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV018.png",
+      "size_bytes": 299043,
+      "sha256": "510f480ccbf03c1955e138057bb1841994853dc95d05d3446ee79992364d0680"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV019.png",
+      "size_bytes": 320600,
+      "sha256": "fcdcdab1c4bffaa1df4a80aa2cf609673b7c695ee239312e552a263d3170ec7a"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV020.png",
+      "size_bytes": 249430,
+      "sha256": "a9eed418a0ebdeb3058ab597226a60081c6f55b11bdd79e30b33459ebb0c3d60"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV021.png",
+      "size_bytes": 181874,
+      "sha256": "12c564941d785e1184a13671e6b90cf429ae996a45d15171fb5bab5ea1de2139"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV022.png",
+      "size_bytes": 164271,
+      "sha256": "174904ac868be4b842499368082a36c1216a62fab15bc53edb698aaf660f6bd8"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV023.png",
+      "size_bytes": 233482,
+      "sha256": "061a5f74d6c43a06643abdb58078caa8dd48e58b4aa968945d392c1da13e5c5d"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV024.png",
+      "size_bytes": 266230,
+      "sha256": "1cfa28e6a1d88bd2f56efae348401d1f2e01267753c99082ef8cef15eee35363"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/02_verified_tv_frames/TV025.png",
+      "size_bytes": 304170,
+      "sha256": "b14880e38ddd4929f1153687cde289f68b2ef77b566c5e2bdd2737bfe620713e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM001.jpg",
+      "size_bytes": 31783,
+      "sha256": "c7a055f3b1b7974b3823fdaa5fb5ec7b62d5eaea70072cda0a9a07ed20b0cf93"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM002.jpg",
+      "size_bytes": 132937,
+      "sha256": "de5440d8ce7b3cdbba970746de2751a32eb64e1acc19d90e690a303cf999841c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM003.jpg",
+      "size_bytes": 104209,
+      "sha256": "fb7c24536fe40d044f29918af547920bfe5c1a4848dacab348c890c8e81828cc"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM004.jpg",
+      "size_bytes": 15921,
+      "sha256": "042ab086476cda5105e65436b2ca042d744c9ff195304a65f2b5d53648de1bfb"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM005.jpg",
+      "size_bytes": 60750,
+      "sha256": "d606737c3cb6482637499f1a3c65e3b5d8d135f2e12ca2419363ce10527a91e1"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM006.png",
+      "size_bytes": 330518,
+      "sha256": "6cbb4aa6be07d074bdd99a37becddbddb3886d962dbd7a7310c45338bd9d70fa"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM007.png",
+      "size_bytes": 381752,
+      "sha256": "dd16636dc40ea1526ba53558831ed71cb12699a589a83ead0a5f0b2fc801ad7a"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM008.jpg",
+      "size_bytes": 41345,
+      "sha256": "e1d62abf7d60cd4b36708e2e0450b2d14156aeedf3ccfc1c21b5bc8ab2bb626c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM009.jpg",
+      "size_bytes": 41884,
+      "sha256": "b6cd5c473d733b665dcdc986195508c1e2074f577481874ae6ed16c2cdd46dbe"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM010.jpg",
+      "size_bytes": 84496,
+      "sha256": "29eb3a715b3a05f1cfbc1bb51c6a75107978d7b5aa00c71a8bd82800f08c47ce"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM011.jpg",
+      "size_bytes": 403923,
+      "sha256": "1cd4021720d934083641355168727cd891e9cd408e3fae7b3565a123874a5ce4"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM012.gif",
+      "size_bytes": 128922,
+      "sha256": "114ec5cf108979d469a845ef49e648e15b890712fa38a8ed159b3a2d1ef84d6e"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM013.jpg",
+      "size_bytes": 243361,
+      "sha256": "93b694ffccc69a20b862b247c977d44fa0155c266de431ffca714a3aaf996d96"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM014.jpg",
+      "size_bytes": 24975,
+      "sha256": "c9707d76d770adf2bb99b973c910b42bfc0434311613ef22101ca74256574e86"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM015.jpg",
+      "size_bytes": 53972,
+      "sha256": "31de81ba6b17994b132f003d65eeb3f3aa05be75f666820e6e1f8bafe76a1dff"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/images/03_film_stills/FM016.jpg",
+      "size_bytes": 72776,
+      "sha256": "4c4958b3dfd4d15a60e5a04df176d81627aa7ddd5c7a3f738a032f99cec8ac06"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/index.html",
+      "size_bytes": 101222,
+      "sha256": "09dde2c3acaee4a7261d0c3f2732926cd6ba621cbd52e749b1fbf919813b8918"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/source_urls.txt",
+      "size_bytes": 2663,
+      "sha256": "6fb00b5d165fc60f990aaf8ea366552bf04829b7b2af12f9198101bf1760f700"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/sources.json",
+      "size_bytes": 110622,
+      "sha256": "10a3c81f8ce283864aac165bce5636ac20434d13dcb530404c1e42a18512bc41"
+    },
+    {
+      "path": "references/reference_manifest.draft.json",
+      "size_bytes": 131013,
+      "sha256": "961894e1bd6ac571ef222b33ee1614b6792066a8990aa731d7f7849bfe1d8eec"
+    },
+    {
+      "path": "release_info.json",
+      "size_bytes": 464,
+      "sha256": "16bbcc6d676c8a663fdaa4a234b08989bbfd88b307b35cf4074bd486e0109411"
+    },
+    {
+      "path": "release_notes_v4.json",
+      "size_bytes": 18183,
+      "sha256": "f2393c7ea3a8d0805bd203da4b08c3c0e23c90db78c3971c17baf2b1ee82759a"
+    },
+    {
+      "path": "render_production_v4.json",
+      "size_bytes": 21058,
+      "sha256": "9490a1df5c9a2307618ceeaa74faaaf08c1e5a8bcb554e3318626dceb79d2c94"
+    },
+    {
+      "path": "reports/v3/README_DIAGNOSTICS.md",
+      "size_bytes": 765,
+      "sha256": "5555825b4c2a199399d76dce72de40f81eaa551bc237ce640faa36b488cc6240"
+    },
+    {
+      "path": "reports/v3/bay_shadow_diagnostic.json",
+      "size_bytes": 3975,
+      "sha256": "bd0e0f83270bcb2b8e1b75be704c6d2296beb8feaa69b9ac1003c4c242934c07"
+    },
+    {
+      "path": "reports/v3/bay_shadow_off.png",
+      "size_bytes": 292063,
+      "sha256": "0c32adf818c4566bd775ee8db05ebab36c0af21dcb80ed9f906425365b9e7b65"
+    },
+    {
+      "path": "reports/v3/interior_after_layout_neutral.png",
+      "size_bytes": 948234,
+      "sha256": "7ccb2c3885f3566f197c29c9c32cecdabd1063bd7c4dd2e87706ebd718de0620"
+    },
+    {
+      "path": "reports/v3/interior_before_layout_neutral.png",
+      "size_bytes": 947695,
+      "sha256": "f70792c666d9bf7929210dd3bd5ef09001e688131dbc6e65afddb42416e85306"
+    },
+    {
+      "path": "reports/v3/interior_layout_before.json",
+      "size_bytes": 196329,
+      "sha256": "8826889052c9e5ddc869ec70366e91364e2be56b02a6632701c26b0e6d3f06bf"
+    },
+    {
+      "path": "reports/v3/interior_layout_repair.json",
+      "size_bytes": 272823,
+      "sha256": "b8cc92538b367125a5df347f93e75bdbb07ffa58d33a4bcb6c56ef559f44f2a6"
+    },
+    {
+      "path": "reports/v4/Interior_Refinement_Diagnostic.blend",
+      "size_bytes": 14934087,
+      "sha256": "a214855328ee5ea4676cf50cff9b111d2fe57ac632df665817d64904bc8fc417"
+    },
+    {
+      "path": "reports/v4/branch_tips_refinement_v4.json",
+      "size_bytes": 20275,
+      "sha256": "7b5ae007ff14f604e34a599c60df0a0caa2e9f1980cef71d207584e57b04467b"
+    },
+    {
+      "path": "reports/v4/canopy_refinement_v4.json",
+      "size_bytes": 11437,
+      "sha256": "38c0a2ab3115bbdcccd0ec49b9bcd494d3e8188aa60b3d5fe8aad425a92680c1"
+    },
+    {
+      "path": "reports/v4/canopy_stage_V3_Crown_Underside.png",
+      "size_bytes": 1346715,
+      "sha256": "ce91df50c41118b25f454a0c3132ad3f2e99384d8e7767249104faca8a537908"
+    },
+    {
+      "path": "reports/v4/canopy_stage_V3_Structure_Front.png",
+      "size_bytes": 1161019,
+      "sha256": "3923ea79296002e69ab8940294e6f7b68d3f635739aa37ef087800f8955c608f"
+    },
+    {
+      "path": "reports/v4/crown_house_before.json",
+      "size_bytes": 256235,
+      "sha256": "160cca6c6f608174993aee1acd15a57caef3177eb8d2bb98fe6060fd89e3f896"
+    },
+    {
+      "path": "reports/v4/entry_floor_fragment_diagnosis.json",
+      "size_bytes": 31656,
+      "sha256": "82b0d4627b381998e3156a63c668208eff7d7f4e90deab63de7da733f10537a4"
+    },
+    {
+      "path": "reports/v4/entry_window_joint_before_fix.json",
+      "size_bytes": 684,
+      "sha256": "9261fc2acf206e964cbe5bd00e19c790e4dae501e0f8a17d1dc7a9a486ebdd30"
+    },
+    {
+      "path": "reports/v4/house_stage_V3_Bay_Connections.png",
+      "size_bytes": 1105868,
+      "sha256": "1c028e2839fbd7dd7d75986654ce4ae55ebfd746348e79af21aa66c13b543db1"
+    },
+    {
+      "path": "reports/v4/house_stage_V3_Crown_Underside.png",
+      "size_bytes": 1214653,
+      "sha256": "b32090effca91d22a9ee39aeaa1e9d5d505c89cd2c5243ec2eed5a8e0bcbf32b"
+    },
+    {
+      "path": "reports/v4/interior_ceiling_after.png",
+      "size_bytes": 824940,
+      "sha256": "08f11da684db7b3914725d35604072c1b75000e3c1ab1d93ffd5f49d3f6c4a6a"
+    },
+    {
+      "path": "reports/v4/interior_diagnostic_views.json",
+      "size_bytes": 756,
+      "sha256": "4ceab492f070f916890a34eba5e67796d02b598917f3755d68a3786069df5dc2"
+    },
+    {
+      "path": "reports/v4/interior_entry_after.png",
+      "size_bytes": 785066,
+      "sha256": "8e0399bf24bcc48c29018e4a8166de8592032ccfe64817cbc9bf6f292719e787"
+    },
+    {
+      "path": "reports/v4/interior_layers_before.json",
+      "size_bytes": 251270,
+      "sha256": "6a38992013fa70c478bed74193e8ecd444dbcf05de879e1c7eba99b00e9a94ea"
+    },
+    {
+      "path": "reports/v4/interior_living_after.png",
+      "size_bytes": 868128,
+      "sha256": "cc41c7de0ad41b7dddccfca412faac0762db085e2f385450271d89887e5044c6"
+    },
+    {
+      "path": "reports/v4/interior_refinement.json",
+      "size_bytes": 247449,
+      "sha256": "bbd4a2d03b554fcbc373bfc3b1efe52c84e78df3cd517bd7760bad7ff27cda2e"
+    },
+    {
+      "path": "reports/v4/interior_refinement_v4.json",
+      "size_bytes": 247481,
+      "sha256": "fb6386db240f376c375e2d8eac89c8cadabd0128fe37e310414b377a4e1c3bc1"
+    },
+    {
+      "path": "reports/v4/media_contactsheet.json",
+      "size_bytes": 1718,
+      "sha256": "2f0f66cee0d9f00de149afe539c3258c4509eeeeb786d89378c02435eaea372a"
+    },
+    {
+      "path": "reports/v4/media_hero8k.json",
+      "size_bytes": 2109,
+      "sha256": "2b7179735815560097a430ef73a20c46d5cad72d8ffd34e2c340447dfbaaa64a"
+    },
+    {
+      "path": "reports/v4/media_keys.json",
+      "size_bytes": 4412,
+      "sha256": "b59894e95f8afc917c5442331eb4bb4809a88d55e355086ba799e92cc370be81"
+    },
+    {
+      "path": "reports/v4/media_neutral.json",
+      "size_bytes": 3639,
+      "sha256": "a21bc90f847bf4a2fcbb663aefa6caddbfecc334402e4652d44d61f3aa8884d6"
+    },
+    {
+      "path": "reports/v4/media_presets.json",
+      "size_bytes": 6738,
+      "sha256": "f14d3fc675e94a8f907eb18679abcec483643f728bd36f3d576f8c3dc9423fdc"
+    },
+    {
+      "path": "reports/v4/media_transitions.json",
+      "size_bytes": 3002,
+      "sha256": "1217be27c3c480a15e80c237dd7eeffa08b3cc7bf809830bbb498f7035cc9671"
+    },
+    {
+      "path": "reports/v4/media_walk.json",
+      "size_bytes": 1347,
+      "sha256": "660b2a386a6bf2433d880ee828741a385445df262c54399d21911d94861d2d91"
+    },
+    {
+      "path": "reports/v4/render_8k_tiles.json",
+      "size_bytes": 4854,
+      "sha256": "8eba3adef2724c4d406a6cfd9cd23c479412f4a1b22dea87ca7f26f0b26221d1"
+    },
+    {
+      "path": "reports/v4/treehouse_refinement_v4.json",
+      "size_bytes": 4712,
+      "sha256": "ceb22313e450571a07d7df1dec6fcedecf4fd7a4b2a943d4c94229ca4a48f4a0"
+    },
+    {
+      "path": "scripts/V3_DELIVERY_PREPARATION.md",
+      "size_bytes": 5625,
+      "sha256": "75c2558d55cc09bc5018c3603305156e2ef080ad05bd180b170681eef503e473"
+    },
+    {
+      "path": "scripts/apply_preset.py",
+      "size_bytes": 748,
+      "sha256": "8ab02ec1b05dc78b8a9ccf031e38ee999040c1979c1493632970ca4d85a9eed9"
+    },
+    {
+      "path": "scripts/build_scene.py",
+      "size_bytes": 42388,
+      "sha256": "00ab4df976761e032e934a5567cb12484943aa6d952a23b21ec8c6a36d53179a"
+    },
+    {
+      "path": "scripts/create_local_viewer.py",
+      "size_bytes": 3411,
+      "sha256": "ffa685ac31239626b2d252533854b4f85944f31dab0144f5a95598cdd70755aa"
+    },
+    {
+      "path": "scripts/create_native_preset_actions.py",
+      "size_bytes": 7049,
+      "sha256": "93910b9ecc76f5b4f79d010ffbcc1165d5f7144aed092172f0a6bd0b07b1af4b"
+    },
+    {
+      "path": "scripts/embed_delivery_notes.py",
+      "size_bytes": 3228,
+      "sha256": "c9528de73f64f772fa300675213bd929b8083be1918285bb6fb4d6ee2c9ce68f"
+    },
+    {
+      "path": "scripts/environment_controls.json",
+      "size_bytes": 31996,
+      "sha256": "9194967b95517e6f634e9e8a00e3700c5460d08cab0b585d926bd42431b2473e"
+    },
+    {
+      "path": "scripts/environment_system.py",
+      "size_bytes": 28589,
+      "sha256": "0bf89359bbaf21492c1ec1687b620c56e38ca8f7efc4c5a1258de1b42b261c17"
+    },
+    {
+      "path": "scripts/final_camera_route.py",
+      "size_bytes": 12182,
+      "sha256": "153b73c0836a4353e48913429ac262bdff497920ac874143ca78590626417dca"
+    },
+    {
+      "path": "scripts/final_weather_roofs.py",
+      "size_bytes": 7916,
+      "sha256": "630f81e78bef5fb038c63cf0f89deeda80f78ce5f60c0844decfdb6662284dfa"
+    },
+    {
+      "path": "scripts/finalize_delivery_metadata.py",
+      "size_bytes": 5970,
+      "sha256": "b3cd154553e5354e19fc260d6d64b11328c8be37caf0ea4b3e110568bcb1b1ee"
+    },
+    {
+      "path": "scripts/finalize_export.py",
+      "size_bytes": 13515,
+      "sha256": "72b959bc4394cbbabbb4e0bfa11acd5da4ff1c0307e8db89b88b71314311dee9"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "size_bytes": 2610,
+      "sha256": "10453166a17e6444f2900b0f39328003596c780845ee78e5ee4eec29f370d551"
+    },
+    {
+      "path": "scripts/package_v4_release.py",
+      "size_bytes": 4400,
+      "sha256": "1f31df0626015a10a8ada6ad62eabf6536e424f8703fe1df07ce8bf3cc71e73a"
+    },
+    {
+      "path": "scripts/prepare_v3_delivery.py",
+      "size_bytes": 47552,
+      "sha256": "0d1fb93385a028e9cf67996a1687874d9275a73a64f0a3f931391964a509200d"
+    },
+    {
+      "path": "scripts/recover_optimized_viewer_source.py",
+      "size_bytes": 4141,
+      "sha256": "9ea7e8f0f9b159b84ec20e0c7b5133903316d283d57203de9cdf097601f7929a"
+    },
+    {
+      "path": "scripts/render_frames.py",
+      "size_bytes": 12494,
+      "sha256": "35f39bf1fec2c77e438eb6265c1d4679ffcd1f7fdf111136ba64b66d58408308"
+    },
+    {
+      "path": "scripts/render_neutral.py",
+      "size_bytes": 1080,
+      "sha256": "9e460902acd35775fba9b121be7d963d259d9e5c109b49f675a8896af98804cd"
+    },
+    {
+      "path": "scripts/v3/apply_final_road_patch.py",
+      "size_bytes": 3932,
+      "sha256": "9a83713268a4ebd2ca55e9977bde9d081f1a92fcc69fc2c0bec183c895a40de7"
+    },
+    {
+      "path": "scripts/v3/apply_final_window_patch.py",
+      "size_bytes": 2523,
+      "sha256": "47046f1be26c59a0efd970dbab033f65180833eeb9ea1ebf341493cb1db89340"
+    },
+    {
+      "path": "scripts/v3/diagnose_bay_shadow.py",
+      "size_bytes": 3561,
+      "sha256": "1ed7e9e5f3210b362667f9ca0c3465fe218638acbd360b3fcaa47e35cbb4f021"
+    },
+    {
+      "path": "scripts/v3/finalize_delivery_docs.py",
+      "size_bytes": 2295,
+      "sha256": "0029a4d40a9e01f62a9673bd63600483deb2108c5057a18d5199423a13c3a984"
+    },
+    {
+      "path": "scripts/v3/inspect_interior_layout.py",
+      "size_bytes": 2786,
+      "sha256": "ca24b7091893a1cc883a0f18e322f7a6a8a50f6c670d7929f1501c051a78893f"
+    },
+    {
+      "path": "scripts/v3/inspect_structure.py",
+      "size_bytes": 4849,
+      "sha256": "3da132651d1f269f43c98e58827d80ecbb48e29ab89b46959893e7a9a97b2d76"
+    },
+    {
+      "path": "scripts/v3/integrate_spatial_repair.py",
+      "size_bytes": 12167,
+      "sha256": "1772c2cdd51e8dcbf212fe40901aca0442685e85c7a1d5ade67966b02db7f4d2"
+    },
+    {
+      "path": "scripts/v3/render_geometry_views.py",
+      "size_bytes": 2828,
+      "sha256": "663e3bd3a453de0a52d923cd4842b2f16bc9a2eb7014d8226baecbceaec2a7a2"
+    },
+    {
+      "path": "scripts/v3/render_interior_layout_diagnostic.py",
+      "size_bytes": 3282,
+      "sha256": "211c6828f1bd3b55cfe69162d2d8876129bef9684bb4e146c3befb86a4e03e87"
+    },
+    {
+      "path": "scripts/v3/repair_foliage_layout.py",
+      "size_bytes": 8853,
+      "sha256": "9ca66e5473d36165cf66c982ba697340bb92526dc93f0c8a1868a701de0c0604"
+    },
+    {
+      "path": "scripts/v3/repair_ground_layout.py",
+      "size_bytes": 23907,
+      "sha256": "3e87452ffddd57e4b4b022ed58d27192810fc2c8dfed02f5206e0b3571297cf6"
+    },
+    {
+      "path": "scripts/v3/repair_interior_layout.py",
+      "size_bytes": 26007,
+      "sha256": "ce3790179154f29aca29debb1e489d5543c4638dfbae2e103ad69a4d78b88f53"
+    },
+    {
+      "path": "scripts/v3/repair_road_junction.py",
+      "size_bytes": 16963,
+      "sha256": "a63d91fd200572df32d839fac304b9ffa39513fa977cfb2e0e188c47aded10e1"
+    },
+    {
+      "path": "scripts/v3/repair_road_surface_normals.py",
+      "size_bytes": 5706,
+      "sha256": "fe51bf68f1aa12ce4130e9de487cb07c2cafc5b7d74fb6b69e83a6d2df7a5377"
+    },
+    {
+      "path": "scripts/v3/repair_structure.py",
+      "size_bytes": 17179,
+      "sha256": "72b743a04a542bf9c3444f03e7234c3f464af4458582de01add557953b454fae"
+    },
+    {
+      "path": "scripts/v3/repair_window_connections.py",
+      "size_bytes": 4939,
+      "sha256": "e7867659552a2695c3fc4bc06c9b86124fb5315df0977d7f89a1922e28155194"
+    },
+    {
+      "path": "scripts/v4/build_canopy_stage.py",
+      "size_bytes": 1419,
+      "sha256": "abcd2e9804a5c7366e7df3497cfd90c743afb98eeebeb66ce9b9bdbfbeb9c54a"
+    },
+    {
+      "path": "scripts/v4/build_house_stage.py",
+      "size_bytes": 1331,
+      "sha256": "4046453b5f8f97acb9b28fdbc89feaf66c55478ff02b711a5197fb0e220783b0"
+    },
+    {
+      "path": "scripts/v4/collect_media.py",
+      "size_bytes": 3029,
+      "sha256": "06875f14d5f2d96363da13a8746a174bcfbb9b3b0635f39d96a0d0297df371b8"
+    },
+    {
+      "path": "scripts/v4/create_preset_contact_sheet.py",
+      "size_bytes": 3292,
+      "sha256": "41510260b887b1d0a3fcbd0d599dc34b77b7362c79f0b878df22ca80b82a0398"
+    },
+    {
+      "path": "scripts/v4/diagnose_entry_floor_fragment.py",
+      "size_bytes": 3019,
+      "sha256": "0d035a8447692062132164967093d0f82e312697bc7cd16ae59e281690880f9f"
+    },
+    {
+      "path": "scripts/v4/diagnose_entry_window_joint.py",
+      "size_bytes": 861,
+      "sha256": "3eabeebbb003179dbdaa2f5a392ee1b49cbf4f76664c918774707f16160dd2dc"
+    },
+    {
+      "path": "scripts/v4/embed_release_docs.py",
+      "size_bytes": 2045,
+      "sha256": "3f2012f97c3d0924b60d5b29d7a568dc9d54154a164a43a6636cdc659db00261"
+    },
+    {
+      "path": "scripts/v4/geometry_utils.py",
+      "size_bytes": 3461,
+      "sha256": "88fca4b1c66162907da696dd76bb52da52e4dfc03c9359f9ae663c867e82bce1"
+    },
+    {
+      "path": "scripts/v4/inspect_crown_house.py",
+      "size_bytes": 1016,
+      "sha256": "7e1f2f720cf6ce8fa124fbaf4c9d6d738baf5bb3d22756a0bcb20766e3161c7a"
+    },
+    {
+      "path": "scripts/v4/inspect_interior_layers.py",
+      "size_bytes": 3331,
+      "sha256": "ce0402d5ac76ae768d6e278784ca8c95aede785b8c7e01d403522227633ef94a"
+    },
+    {
+      "path": "scripts/v4/integrate_refinement.py",
+      "size_bytes": 7213,
+      "sha256": "30b7c1e587b9581be4458fd753ca7260e13b657ac224327569d896fc5870f39e"
+    },
+    {
+      "path": "scripts/v4/produce_remaining_media.py",
+      "size_bytes": 1726,
+      "sha256": "b01fe315348eb2fc95c9c1064864163de37e40d488076d657fd5d48ff8baf6d2"
+    },
+    {
+      "path": "scripts/v4/refine_branch_tips.py",
+      "size_bytes": 14240,
+      "sha256": "d34fdc336c8a6b6400cbb4c1c96e1d52d652bb0274dd95008fc84757fc9614f6"
+    },
+    {
+      "path": "scripts/v4/refine_canopy.py",
+      "size_bytes": 12504,
+      "sha256": "ca638e3a1d921ee6e9909a19676a92366d8e32b58a6d7a6ab8dc60f55c45de91"
+    },
+    {
+      "path": "scripts/v4/refine_interior.py",
+      "size_bytes": 50413,
+      "sha256": "272d9c378b6ae0e5147cc03b9a6a68586d01eb59d0b4078eab1fb18b077162db"
+    },
+    {
+      "path": "scripts/v4/refine_treehouse.py",
+      "size_bytes": 12300,
+      "sha256": "9220ddc13f6d8ea41815cff4cddfb8d1d40fa1029e90685e3a3bdf7ebed7b7af"
+    },
+    {
+      "path": "scripts/v4/render_8k_tiles.py",
+      "size_bytes": 2475,
+      "sha256": "19147971eb749909d85bd7cdd121dc1342bf13dad3e6d55edde44b039ac92029"
+    },
+    {
+      "path": "scripts/v4/render_interior_diagnostics.py",
+      "size_bytes": 3049,
+      "sha256": "cd2b91db56b4892b3a240b5debc4fcc6dc7bad6d34b7ef935619f22fb1a50787"
+    },
+    {
+      "path": "scripts/v4/render_release.py",
+      "size_bytes": 8396,
+      "sha256": "4e0940b8aabf8f96b7d39b1a56ed4ede01efcceb7e527de994d6fcd82ac3fab5"
+    },
+    {
+      "path": "scripts/v4/stitch_8k_tiles.py",
+      "size_bytes": 2792,
+      "sha256": "ce9189dd6807a783131b17e18ea85da8715fc8af7149c86d220f7e0545293298"
+    },
+    {
+      "path": "site_source/.openai/hosting.json",
+      "size_bytes": 95,
+      "sha256": "6c2339f9cd2170f527fef657372b9dfb7c4307ca985e311b76ac6238fb4c34c2"
+    },
+    {
+      "path": "site_source/HOSTING.md",
+      "size_bytes": 6006,
+      "sha256": "34124e51e004bf5c76021e54a135c835c8a8445f342ef328b2289ff0c6346f27"
+    },
+    {
+      "path": "site_source/README_RECONSTRUCTION.md",
+      "size_bytes": 8926,
+      "sha256": "e6f11021fc355ec8f8ff561440e1c2b6c2887f9a8558ed7c9e2ad7e783d88adf"
+    },
+    {
+      "path": "site_source/data.json",
+      "size_bytes": 68582,
+      "sha256": "40832764751f40687293a04ca05f00dfe6f33df3474077194a6ce98c7dd6d067"
+    },
+    {
+      "path": "site_source/demo.html",
+      "size_bytes": 34964097,
+      "sha256": "b37acdaa4562c36068525da7bc6bc420dea0652fc1ca4b8ecb836d120b612591"
+    },
+    {
+      "path": "site_source/demo_model.json",
+      "size_bytes": 410,
+      "sha256": "560c75f6fcaceb5a40eb5aaf35b99d30851a3b4d25f1e6501ab6eaf6ad0fc4f1"
+    },
+    {
+      "path": "site_source/dist/.openai/hosting.json",
+      "size_bytes": 95,
+      "sha256": "6c2339f9cd2170f527fef657372b9dfb7c4307ca985e311b76ac6238fb4c34c2"
+    },
+    {
+      "path": "site_source/dist/server/index.js",
+      "size_bytes": 84205,
+      "sha256": "49108713060bfc0be1e326d205d4769f8c998ee11178be30db3db84e0cfd5501"
+    },
+    {
+      "path": "site_source/index.html",
+      "size_bytes": 42933,
+      "sha256": "9e5a375de1030c51d54171b274c49e975f0209f6e16582bcb60793394dde86a0"
+    },
+    {
+      "path": "site_source/releases/SCHEMA.md",
+      "size_bytes": 3223,
+      "sha256": "fdfeb2807189f55ce4daa1124d190b01e93d34192f957cee7f4d4abbb844864a"
+    },
+    {
+      "path": "site_source/releases/catalog.json",
+      "size_bytes": 26860,
+      "sha256": "527745b0d0c1490c766aa135fa8009c99dbea170794df1d633a56e33f06d98df"
+    },
+    {
+      "path": "site_source/releases/history/v3.json",
+      "size_bytes": 2147,
+      "sha256": "9ddbf6073ee1f1e5f2846b5f7354fa59cf04710a1a77844898bad39467b524f5"
+    },
+    {
+      "path": "site_source/releases/notes/v4.json",
+      "size_bytes": 18183,
+      "sha256": "f2393c7ea3a8d0805bd203da4b08c3c0e23c90db78c3971c17baf2b1ee82759a"
+    },
+    {
+      "path": "site_source/releases/schema.json",
+      "size_bytes": 4226,
+      "sha256": "eb195506ae1e6326894406867dbfc6501c6ed7593cdee7021b2b06d098c2a625"
+    },
+    {
+      "path": "site_source/releases/v4/release.json",
+      "size_bytes": 22566,
+      "sha256": "779a7be589aba63806d425c20f58c29b1e21a67964455f53a50fc1fbc8629fe1"
+    },
+    {
+      "path": "site_source/scripts/build_worker.py",
+      "size_bytes": 1194,
+      "sha256": "c97a0f86e03783a6d18c79f0a5bbf3d73414e76383412c38f8348fc804e032b2"
+    },
+    {
+      "path": "site_source/scripts/bundle_site_source.py",
+      "size_bytes": 9818,
+      "sha256": "cf08b756fef12044d0f8cc21ce1a49c822fd6e3b62f4ac0062ae313b5a85910a"
+    },
+    {
+      "path": "site_source/scripts/rebuild_local_metadata.py",
+      "size_bytes": 781,
+      "sha256": "e4360e94a860e7c89f1489239503bb9b1ec7ec674efc55761c5fcd552cd4d76d"
+    },
+    {
+      "path": "site_source/scripts/release_metadata.py",
+      "size_bytes": 18099,
+      "sha256": "086601fc9b4bd2b9df4eff8dd3fa811a2fbea73160923adada495f2886f61ae8"
+    },
+    {
+      "path": "site_source/scripts/serve_local.py",
+      "size_bytes": 8911,
+      "sha256": "af72c3dea089cf75725448a4d932bfe746c1e663516a4a16a9eb49591cbf73f3"
+    },
+    {
+      "path": "site_source/scripts/sync_release_metadata.py",
+      "size_bytes": 5239,
+      "sha256": "9776d50acf5f455815d281ff65907f600b0bf3363924c2f37e8ec6423bce164b"
+    },
+    {
+      "path": "site_source/scripts/upload_release.py",
+      "size_bytes": 4548,
+      "sha256": "6497d3a479cbecffcef81782728cee6711106457cbc4f09da01ca8a308a37306"
+    },
+    {
+      "path": "site_source/source_bundle.json",
+      "size_bytes": 1205,
+      "sha256": "6d8e14543cc6516abf69c63ec4f05ade10f3ee6141847085f6a9fa103246681c"
+    },
+    {
+      "path": "site_source/source_manifest.json",
+      "size_bytes": 4543,
+      "sha256": "219f3be563aed72b8c5904a15cce964519467aff7e9483b80bd1ee3c951eea62"
+    },
+    {
+      "path": "site_source/viewer.html",
+      "size_bytes": 34033,
+      "sha256": "e5f954fc40c1bed2df62eeca4b69e1113cf47a6b1275141940beb804e471faed"
+    },
+    {
+      "path": "site_source/worker/index.js",
+      "size_bytes": 84205,
+      "sha256": "49108713060bfc0be1e326d205d4769f8c998ee11178be30db3db84e0cfd5501"
+    },
+    {
+      "path": "site_source/worker/index.template.js",
+      "size_bytes": 6297,
+      "sha256": "6656be241db64ddf51208b6afb86b17aab0ad993dc53bcd49feb5d7f73b15ccc"
+    },
+    {
+      "path": "spatial_repairs_v3.json",
+      "size_bytes": 349917,
+      "sha256": "cbedf34f97fa968d99d7aff4bc2e30d23c0f96f416aacf30e54bfd44c213897f"
+    },
+    {
+      "path": "spatial_repairs_v4.json",
+      "size_bytes": 311560,
+      "sha256": "b460a220eb5782e9061acaeb690f29df83b8b3842fd8145ec3cc9f3fc0dc490b"
+    },
+    {
+      "path": "timeline_manifest.json",
+      "size_bytes": 6238,
+      "sha256": "607fe0683870580754defb6e14cedbd0ab2418d32901f31e5a192127020c8494"
+    },
+    {
+      "path": "viewer/embedded_model.json",
+      "size_bytes": 737,
+      "sha256": "f9d8e600274637eb14f891d538151705dd7be1cd868eb0444b0c6516dabada85"
+    },
+    {
+      "path": "viewer/index.html",
+      "size_bytes": 34017,
+      "sha256": "59957ad196cf2fe5abd326242f45bd1ddba55f38f8a14db1dc5317c228d1509f"
+    },
+    {
+      "path": "viewer/recovery_manifest.json",
+      "size_bytes": 1078,
+      "sha256": "edd623080b45fd2992a480a7cfc96ba323dbe1cbdfd0969248faeddb1f2d0533"
+    },
+    {
+      "path": "viewer/viewer_template.html",
+      "size_bytes": 34109,
+      "sha256": "92441073421b07d3ace535c52355d4ff4c4f3d171af82ae04b64a85b5752d860"
+    },
+    {
+      "path": "weather_roof_exclusions.json",
+      "size_bytes": 4677,
+      "sha256": "d57b12b819c232937a656052caa182a6ce8e6029575b61f67d041d93ab4c4329"
+    }
+  ]
+}

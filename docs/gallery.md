@@ -58,6 +58,8 @@
 
 以下各图采用各自交付时的机位与渲染方式。可到[版本记录](../CHANGELOG.md)选择对应工程，打开原图或检查点。
 
+旧版补充的室内、环境和结构实图见 [V1](releases/v1.md)、[V3](releases/v3.md)、[V4](releases/v4.md)、[V5](releases/v5.md)、[V6](releases/v6.md)。全部 35 张仓库预览均在[媒体清单](assets/media.json)登记转换前后的摘要；各版文档附件包含对应预览。
+
 | V6：低垂叶层 | V5：环境总览 |
 | --- | --- |
 | ![V6：低垂叶层](assets/history/v6.webp) | ![V5：环境总览](assets/history/v5.webp) |

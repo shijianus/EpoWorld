@@ -1,0 +1,92 @@
+{
+  "release_version": "V5",
+  "date": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "source_report": "render_production_v5.json",
+  "source_blend_sha256": [
+    "40602e02d1010dee6b03ffa9d4ceebc04ffcc5cd8ea6640581613352b5029b5c"
+  ],
+  "completed_media_count": 23,
+  "main_1080p_keys": [
+    "previews_v5/01_FirstPerson_Approach.png",
+    "previews_v5/02_Entrance_Warm.png",
+    "previews_v5/03_Main_Interior.png",
+    "previews_v5/04_Environment_Overview.png"
+  ],
+  "preset_comparisons": [
+    "previews_v5/preset_Film_Base.png",
+    "previews_v5/preset_Spring_Morning.png",
+    "previews_v5/preset_Summer_Day.png",
+    "previews_v5/preset_Autumn_Sunset.png",
+    "previews_v5/preset_Winter_Snow.png",
+    "previews_v5/preset_Clear_Night.png",
+    "previews_v5/preset_Cloudy_Day.png",
+    "previews_v5/preset_Mist_Morning.png",
+    "previews_v5/preset_Rain_After.png",
+    "previews_v5/preset_Film_LightsOn.png"
+  ],
+  "videos": [
+    {
+      "file": "previews_v5/SkyTree_V5_FirstPerson_Walk.mp4",
+      "engine": "BLENDER_WORKBENCH",
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 20,
+      "fps": 12,
+      "rendered_frames": 240,
+      "sourceframe_range": [
+        5001,
+        7400
+      ],
+      "playback_source_phase_speed": 1.999167
+    },
+    {
+      "file": "previews_v5/SkyTree_V5_DayNight.mp4",
+      "engine": "CYCLES",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 4,
+      "fps": 12,
+      "rendered_frames": 48,
+      "sourceframe_range": [
+        2501,
+        3101
+      ],
+      "playback_source_phase_speed": 2.5
+    },
+    {
+      "file": "previews_v5/SkyTree_V5_Seasons.mp4",
+      "engine": "CYCLES",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 4,
+      "fps": 12,
+      "rendered_frames": 48,
+      "sourceframe_range": [
+        3251,
+        3851
+      ],
+      "playback_source_phase_speed": 2.5
+    },
+    {
+      "file": "previews_v5/SkyTree_V5_SpecialLights.mp4",
+      "engine": "CYCLES",
+      "width": 640,
+      "height": 360,
+      "duration_seconds": 4,
+      "fps": 12,
+      "rendered_frames": 48,
+      "sourceframe_range": [
+        4001,
+        4601
+      ],
+      "playback_source_phase_speed": 2.5
+    }
+  ],
+  "native_8k_stills": [
+    "previews_v5/SkyTree_V5_8K_Structure.png",
+    "previews_v5/SkyTree_V5_8K_Beauty.png"
+  ],
+  "production_scope": "Actual Blender output; not a hardware FPS benchmark, no AI image generation or frame interpolation.",
+  "highest_recorded_process_rss_mib": 1291.44
+}

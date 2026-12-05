@@ -1,0 +1,26 @@
+{
+  "source": "/workspace/scratch/c607f4dbebcd/skytree_v4/package/reports/v4/Interior_Refinement_Diagnostic.blend",
+  "pairs": [
+    {
+      "a": "V4_Entry_Interior_Casing",
+      "b": "V4_Window_00_Fitted_Casing",
+      "surface_triangle_pairs": 262
+    },
+    {
+      "a": "V4_Entry_Interior_Casing",
+      "b": "V3_Window_0_Continuous_Reveal",
+      "surface_triangle_pairs": 122
+    },
+    {
+      "a": "V3_Entry_Solid_Arch_Reveal",
+      "b": "V4_Window_00_Fitted_Casing",
+      "surface_triangle_pairs": 100
+    },
+    {
+      "a": "V3_Entry_Solid_Arch_Reveal",
+      "b": "V3_Window_0_Continuous_Reveal",
+      "surface_triangle_pairs": 156
+    }
+  ],
+  "master_saved": false
+}

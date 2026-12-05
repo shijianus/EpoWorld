@@ -1,0 +1,10 @@
+{
+  "project": "天空树 Blender 影视参考空间重建",
+  "release_version": "V3",
+  "prepared_utc": "2026-12-01T01:04:38.990492+00:00",
+  "primary_archive": "SkyTree_Blender_Complete.zip",
+  "default_local_view": "SkyTree_Local_Viewer.html",
+  "publication_status": "This packaging script does not publish; public addresses are supplied by the actual publishing step.",
+  "references_preserved": true,
+  "geometry_repair_report": "spatial_repairs_v3.json"
+}

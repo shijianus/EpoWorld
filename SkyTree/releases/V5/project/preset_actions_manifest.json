@@ -1,0 +1,70 @@
+{
+  "release_version": "V3",
+  "source_report": "native_scene_v3.json",
+  "timeline_action": "ENV_Timeline_All_States",
+  "presets": [
+    {
+      "preset": "Film_Base",
+      "native_action": "ENV_PRESET__Film_Base",
+      "frame": 1
+    },
+    {
+      "preset": "Spring_Morning",
+      "native_action": "ENV_PRESET__Spring_Morning",
+      "frame": 101
+    },
+    {
+      "preset": "Summer_Day",
+      "native_action": "ENV_PRESET__Summer_Day",
+      "frame": 201
+    },
+    {
+      "preset": "Autumn_Sunset",
+      "native_action": "ENV_PRESET__Autumn_Sunset",
+      "frame": 301
+    },
+    {
+      "preset": "Winter_Snow",
+      "native_action": "ENV_PRESET__Winter_Snow",
+      "frame": 401
+    },
+    {
+      "preset": "Clear_Night",
+      "native_action": "ENV_PRESET__Clear_Night",
+      "frame": 501
+    },
+    {
+      "preset": "Cloudy_Day",
+      "native_action": "ENV_PRESET__Cloudy_Day",
+      "frame": 601
+    },
+    {
+      "preset": "Mist_Morning",
+      "native_action": "ENV_PRESET__Mist_Morning",
+      "frame": 701
+    },
+    {
+      "preset": "Rain_After",
+      "native_action": "ENV_PRESET__Rain_After",
+      "frame": 801
+    },
+    {
+      "preset": "Film_LightsOn",
+      "native_action": "ENV_PRESET__Film_LightsOn",
+      "frame": 901
+    }
+  ],
+  "actual_action_records": [
+    "ENV_PRESET__Autumn_Sunset",
+    "ENV_PRESET__Clear_Night",
+    "ENV_PRESET__Cloudy_Day",
+    "ENV_PRESET__Film_Base",
+    "ENV_PRESET__Film_LightsOn",
+    "ENV_PRESET__Mist_Morning",
+    "ENV_PRESET__Rain_After",
+    "ENV_PRESET__Spring_Morning",
+    "ENV_PRESET__Summer_Day",
+    "ENV_PRESET__Winter_Snow"
+  ],
+  "note": "动作端点与漫游帧段以 native_scene_v3.json 为准；没有继承 V1 的 3241 端点。"
+}

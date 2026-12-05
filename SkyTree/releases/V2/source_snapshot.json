@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "version": "V2",
+  "archive": "SkyTree_V2_Recovery.zip",
+  "archive_sha256": "9388031a05dc9540576e4e1866c086434d645ab965b3b7d4e2e9cc319cb5b683",
+  "policy": "Verbatim UTF-8 text up to 2 MiB; exclude embedded binary viewers.",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 968,
+      "sha256": "2481446c35d3016c823ef8beed1cef141b0a1f6c45b764769a31158dd5c86ab0"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 1034,
+      "sha256": "34122d0bd5fc4846bf038451b708c8126ac715825d1353a2611605f26a41f1f9"
+    },
+    {
+      "path": "file_manifest.json",
+      "size_bytes": 2043,
+      "sha256": "ecedd6391f0c0b3e1fe00cb6c062149818e99792384cfec2ce26e9123600b52d"
+    },
+    {
+      "path": "recovery_report.json",
+      "size_bytes": 1470,
+      "sha256": "be1f10868afc240b308e3e3c6a599c7d8874eeb0f20983b8760635316cb1bc06"
+    },
+    {
+      "path": "scripts/recover_optimized_viewer_source.py",
+      "size_bytes": 4141,
+      "sha256": "9ea7e8f0f9b159b84ec20e0c7b5133903316d283d57203de9cdf097601f7929a"
+    },
+    {
+      "path": "scripts/recover_v2.py",
+      "size_bytes": 3804,
+      "sha256": "81ef3d5542965e811cf52112d172f0fc32ca5f5d6663f645fd6d0c52013b1ff7"
+    },
+    {
+      "path": "viewer/index.html",
+      "size_bytes": 34017,
+      "sha256": "59957ad196cf2fe5abd326242f45bd1ddba55f38f8a14db1dc5317c228d1509f"
+    },
+    {
+      "path": "viewer/recovery_manifest.json",
+      "size_bytes": 1078,
+      "sha256": "edd623080b45fd2992a480a7cfc96ba323dbe1cbdfd0969248faeddb1f2d0533"
+    },
+    {
+      "path": "viewer/viewer_template.html",
+      "size_bytes": 34109,
+      "sha256": "92441073421b07d3ace535c52355d4ff4c4f3d171af82ae04b64a85b5752d860"
+    }
+  ]
+}

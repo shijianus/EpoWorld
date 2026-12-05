@@ -1,0 +1,158 @@
+{
+  "timeline_action": "ENV_Timeline_All_States",
+  "default_action_after_save": "ENV_Timeline_All_States",
+  "default_frame_after_save": 1,
+  "presets": [
+    {
+      "preset": "Film_Base",
+      "native_action": "ENV_PRESET__Film_Base",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "电影主参考启发的基准；绝对尺度、背面及空间连接为工程推定"
+    },
+    {
+      "preset": "Spring_Morning",
+      "native_action": "ENV_PRESET__Spring_Morning",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展"
+    },
+    {
+      "preset": "Summer_Day",
+      "native_action": "ENV_PRESET__Summer_Day",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展，保留电影主参考蓝绿色冠层身份"
+    },
+    {
+      "preset": "Autumn_Sunset",
+      "native_action": "ENV_PRESET__Autumn_Sunset",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展；仅部分暖色变化，不替换为红枫"
+    },
+    {
+      "preset": "Winter_Snow",
+      "native_action": "ENV_PRESET__Winter_Snow",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展；保留常绿主冠，独立上向积雪层"
+    },
+    {
+      "preset": "Clear_Night",
+      "native_action": "ENV_PRESET__Clear_Night",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展"
+    },
+    {
+      "preset": "Cloudy_Day",
+      "native_action": "ENV_PRESET__Cloudy_Day",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展；云量可继续调至1成为阴天"
+    },
+    {
+      "preset": "Mist_Morning",
+      "native_action": "ENV_PRESET__Mist_Morning",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展"
+    },
+    {
+      "preset": "Rain_After",
+      "native_action": "ENV_PRESET__Rain_After",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "设计扩展；小雨与雨后湿润可独立控制"
+    },
+    {
+      "preset": "Film_LightsOn",
+      "native_action": "ENV_PRESET__Film_LightsOn",
+      "constant_parameter_count": 13,
+      "keyframes": [
+        1,
+        3241
+      ],
+      "use_fake_user": true,
+      "walk_frames": [
+        2001,
+        2720
+      ],
+      "evidence": "依据剧情线索重建，具体灯光细节待原片核验。 黄昏是本项目展示选择，未认定为原片时段。"
+    }
+  ],
+  "method": "Native constant FCurves on ENV_Control custom properties; no Python handler, new scene or model duplication."
+}

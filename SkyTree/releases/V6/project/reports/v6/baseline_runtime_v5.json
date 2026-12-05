@@ -1,0 +1,7 @@
+{
+  "file_bytes": 13392792,
+  "triangles_counting_nodes": 376060,
+  "mesh_nodes": 197,
+  "draw_primitives_before_viewer_batching": 213,
+  "note": "Static glTF content counts, not measured frame time; V4 viewer may batch some draws."
+}

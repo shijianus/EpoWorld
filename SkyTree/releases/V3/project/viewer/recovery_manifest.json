@@ -1,0 +1,23 @@
+{
+  "operation": "Recover optimized V2 viewer implementation for subsequent V3 model embedding",
+  "source_html": "SkyTree_Local_Viewer.html",
+  "source_html_sha256": "d8818addc4c113721b841267594b89a7054beb72bb0c700b952f8337c2bea66e",
+  "source_model_metadata": {
+    "data-filename": "SkyTree_Base.glb",
+    "data-size": "14950620",
+    "data-sha256": "900bcba08928535bbe88654ca2ae6bc93fe50d3fb6d78bc20138b676b090f157"
+  },
+  "source_model_is_v3": false,
+  "template": "viewer/viewer_template.html",
+  "template_sha256": "92441073421b07d3ace535c52355d4ff4c4f3d171af82ae04b64a85b5752d860",
+  "fallback": "viewer/index.html",
+  "preserved_features": [
+    "WebGL 2 GLB renderer and actual source materials",
+    "Shared-geometry instancing and material batches",
+    "Measured FPS and per-frame draw-call HUD",
+    "1x / 1.5x / 2x canvas pixel-ratio controls",
+    "Main-tree, entrance and garden viewpoints",
+    "Local GLB file picker, drag-and-drop and context recovery"
+  ],
+  "scope": "Source recovery only; the existing offline HTML and embedded model are not modified."
+}

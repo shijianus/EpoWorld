@@ -1,0 +1,3455 @@
+{
+  "version": "V6",
+  "build_version": "V6_Continuous_Broadleaf_2026_12_01",
+  "status": "applied",
+  "evidence_level": "authorised original project design extension",
+  "module": "scripts/v6/refine_foliage_v6.py",
+  "old_leaf_count": 10528,
+  "old_leaf_objects_removed": [
+    "V5_CrownLeaves_00",
+    "V5_CrownLeaves_01",
+    "V5_CrownLeaves_02",
+    "V5_CrownLeaves_03",
+    "V5_CrownLeaves_04",
+    "V5_CrownLeaves_05",
+    "V5_CrownLeaves_06",
+    "V5_CrownLeaves_07",
+    "V5_CrownLeaves_08",
+    "V5_CrownLeaves_09",
+    "V5_CrownLeaves_10",
+    "V5_CrownLeaves_11",
+    "V5_CrownLeaves_12",
+    "V5_CrownLeaves_13",
+    "V5_CrownLeaves_14",
+    "V5_CrownLeaves_15",
+    "V5_CrownLeaves_16",
+    "V5_CrownLeaves_17",
+    "V5_TerminalLeaves"
+  ],
+  "new_leaf_count": 36826,
+  "leaf_count_ratio": 3.498,
+  "closed_leaf_vertices": 8,
+  "closed_leaf_triangles": 12,
+  "new_leaf_triangles": 441912,
+  "patch_count": 32,
+  "patch_layers": {
+    "outer": 11,
+    "middle": 7,
+    "top": 3,
+    "collar": 11
+  },
+  "patches": [
+    {
+      "patch": 0,
+      "role": "outer",
+      "centre_m": [
+        11.25439,
+        1.81623,
+        21.5
+      ],
+      "design_extent_m": [
+        5.35,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          6.68992,
+          -2.84658,
+          18.30882
+        ],
+        [
+          15.67873,
+          6.41294,
+          26.04126
+        ]
+      ],
+      "support_anchor_m": [
+        10.40154,
+        1.55091,
+        20.58767
+      ],
+      "wind_pivot_m": [
+        9.92163,
+        1.60115,
+        21.0
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        600000,
+        601151
+      ],
+      "group_id_range": [
+        60000,
+        60063
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5051,
+        0.9282
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00556,
+        0.01021
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_00",
+        "V6_CrownWind_00",
+        "V6_CrownBranches_00",
+        "V6_CrownLeaves_00"
+      ]
+    },
+    {
+      "patch": 1,
+      "role": "outer",
+      "centre_m": [
+        8.78362,
+        7.8796,
+        21.98
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          4.22814,
+          3.825,
+          18.73607
+        ],
+        [
+          13.44577,
+          11.40791,
+          26.55641
+        ]
+      ],
+      "support_anchor_m": [
+        7.92406,
+        7.00929,
+        21.32969
+      ],
+      "wind_pivot_m": [
+        7.77871,
+        6.97812,
+        21.48
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        601152,
+        602303
+      ],
+      "group_id_range": [
+        60064,
+        60127
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5032,
+        0.9316
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00554,
+        0.01025
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_01",
+        "V6_CrownWind_01",
+        "V6_CrownBranches_01",
+        "V6_CrownLeaves_01"
+      ]
+    },
+    {
+      "patch": 2,
+      "role": "outer",
+      "centre_m": [
+        2.97011,
+        10.799,
+        22.46
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -1.10968,
+          6.00057,
+          19.30247
+        ],
+        [
+          7.62076,
+          15.03054,
+          27.11358
+        ]
+      ],
+      "support_anchor_m": [
+        2.71505,
+        9.59044,
+        21.80392
+      ],
+      "wind_pivot_m": [
+        2.6121,
+        9.49734,
+        21.96
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        602304,
+        603455
+      ],
+      "group_id_range": [
+        60128,
+        60191
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5036,
+        0.932
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00554,
+        0.01025
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_02",
+        "V6_CrownWind_02",
+        "V6_CrownBranches_02",
+        "V6_CrownLeaves_02"
+      ]
+    },
+    {
+      "patch": 3,
+      "role": "outer",
+      "centre_m": [
+        -3.78706,
+        12.12222,
+        21.5
+      ],
+      "design_extent_m": [
+        5.35,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -8.35738,
+          7.62574,
+          18.34394
+        ],
+        [
+          1.36212,
+          16.4879,
+          26.04872
+        ]
+      ],
+      "support_anchor_m": [
+        -3.2937,
+        11.31984,
+        20.33666
+      ],
+      "wind_pivot_m": [
+        -3.3845,
+        10.83364,
+        21.0
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        603456,
+        604607
+      ],
+      "group_id_range": [
+        60192,
+        60255
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5039,
+        0.9328
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00554,
+        0.01026
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_03",
+        "V6_CrownWind_03",
+        "V6_CrownBranches_03",
+        "V6_CrownLeaves_03"
+      ]
+    },
+    {
+      "patch": 4,
+      "role": "outer",
+      "centre_m": [
+        -8.89605,
+        7.44448,
+        21.98
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -12.57279,
+          2.88176,
+          18.80293
+        ],
+        [
+          -5.07392,
+          11.863,
+          26.39335
+        ]
+      ],
+      "support_anchor_m": [
+        -7.86114,
+        6.59573,
+        21.47071
+      ],
+      "wind_pivot_m": [
+        -7.86074,
+        6.57809,
+        21.48
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        604608,
+        605759
+      ],
+      "group_id_range": [
+        60256,
+        60319
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5023,
+        0.9292
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00553,
+        0.01022
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_04",
+        "V6_CrownWind_04",
+        "V6_CrownBranches_04",
+        "V6_CrownLeaves_04"
+      ]
+    },
+    {
+      "patch": 5,
+      "role": "outer",
+      "centre_m": [
+        -11.90547,
+        1.50323,
+        22.46
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -16.42109,
+          -2.2894,
+          19.13027
+        ],
+        [
+          -7.55659,
+          5.93702,
+          27.10417
+        ]
+      ],
+      "support_anchor_m": [
+        -10.6383,
+        1.15936,
+        21.91327
+      ],
+      "wind_pivot_m": [
+        -10.56611,
+        1.33412,
+        21.96
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        605760,
+        606911
+      ],
+      "group_id_range": [
+        60320,
+        60383
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5043,
+        0.9303
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00555,
+        0.01023
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_05",
+        "V6_CrownWind_05",
+        "V6_CrownBranches_05",
+        "V6_CrownLeaves_05"
+      ]
+    },
+    {
+      "patch": 6,
+      "role": "outer",
+      "centre_m": [
+        -11.55011,
+        -5.51678,
+        21.5
+      ],
+      "design_extent_m": [
+        5.35,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -16.18238,
+          -9.81832,
+          18.33291
+        ],
+        [
+          -6.60748,
+          -0.62158,
+          25.7634
+        ]
+      ],
+      "support_anchor_m": [
+        -10.64274,
+        -4.93703,
+        20.63643
+      ],
+      "wind_pivot_m": [
+        -10.33194,
+        -4.93494,
+        21.0
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        606912,
+        608063
+      ],
+      "group_id_range": [
+        60384,
+        60447
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5041,
+        0.9306
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00555,
+        0.01024
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_06",
+        "V6_CrownWind_06",
+        "V6_CrownBranches_06",
+        "V6_CrownLeaves_06"
+      ]
+    },
+    {
+      "patch": 7,
+      "role": "outer",
+      "centre_m": [
+        -6.83919,
+        -11.05556,
+        21.98
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -11.42626,
+          -15.26867,
+          18.73293
+        ],
+        [
+          -2.32489,
+          -7.11202,
+          26.5577
+        ]
+      ],
+      "support_anchor_m": [
+        -6.16102,
+        -9.92118,
+        21.43609
+      ],
+      "wind_pivot_m": [
+        -6.12897,
+        -9.90748,
+        21.48
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        608064,
+        609215
+      ],
+      "group_id_range": [
+        60448,
+        60511
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5061,
+        0.9287
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00557,
+        0.01022
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_07",
+        "V6_CrownWind_07",
+        "V6_CrownBranches_07",
+        "V6_CrownLeaves_07"
+      ]
+    },
+    {
+      "patch": 8,
+      "role": "outer",
+      "centre_m": [
+        0.19435,
+        -11.29833,
+        22.46
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          -4.12208,
+          -15.7125,
+          19.19354
+        ],
+        [
+          3.88504,
+          -6.69616,
+          26.72784
+        ]
+      ],
+      "support_anchor_m": [
+        0.32554,
+        -9.89042,
+        22.0112
+      ],
+      "wind_pivot_m": [
+        0.17113,
+        -9.94853,
+        21.96
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        609216,
+        610367
+      ],
+      "group_id_range": [
+        60512,
+        60575
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5037,
+        0.93
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00554,
+        0.01023
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_08",
+        "V6_CrownWind_08",
+        "V6_CrownBranches_08",
+        "V6_CrownLeaves_08"
+      ]
+    },
+    {
+      "patch": 9,
+      "role": "outer",
+      "centre_m": [
+        6.38284,
+        -9.56605,
+        21.5
+      ],
+      "design_extent_m": [
+        5.35,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          1.87269,
+          -14.09518,
+          18.22476
+        ],
+        [
+          10.26861,
+          -5.02366,
+          26.12715
+        ]
+      ],
+      "support_anchor_m": [
+        5.78398,
+        -9.0823,
+        20.32583
+      ],
+      "wind_pivot_m": [
+        5.63355,
+        -8.44308,
+        21.0
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        610368,
+        611519
+      ],
+      "group_id_range": [
+        60576,
+        60639
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5022,
+        0.9272
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00552,
+        0.0102
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_09",
+        "V6_CrownWind_09",
+        "V6_CrownBranches_09",
+        "V6_CrownLeaves_09"
+      ]
+    },
+    {
+      "patch": 10,
+      "role": "outer",
+      "centre_m": [
+        11.09137,
+        -4.83647,
+        21.98
+      ],
+      "design_extent_m": [
+        4.95,
+        4.55,
+        4.3
+      ],
+      "bounds_at_rest_m": [
+        [
+          6.63294,
+          -9.63284,
+          18.90594
+        ],
+        [
+          15.06038,
+          -0.20293,
+          26.42978
+        ]
+      ],
+      "support_anchor_m": [
+        9.96404,
+        -4.45759,
+        21.26201
+      ],
+      "wind_pivot_m": [
+        9.85391,
+        -4.29686,
+        21.48
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        611520,
+        612671
+      ],
+      "group_id_range": [
+        60640,
+        60703
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.5042,
+        0.9311
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00555,
+        0.01024
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_10",
+        "V6_CrownWind_10",
+        "V6_CrownBranches_10",
+        "V6_CrownLeaves_10"
+      ]
+    },
+    {
+      "patch": 11,
+      "role": "middle",
+      "centre_m": [
+        5.54372,
+        2.88612,
+        26.05
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          0.72085,
+          -1.01798,
+          22.88592
+        ],
+        [
+          10.05946,
+          6.42412,
+          30.18421
+        ]
+      ],
+      "support_anchor_m": [
+        0.24613,
+        -0.06517,
+        23.43962
+      ],
+      "wind_pivot_m": [
+        4.34628,
+        2.26272,
+        25.55
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        612672,
+        613823
+      ],
+      "group_id_range": [
+        60704,
+        60767
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4793,
+        0.8867
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00975
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_11",
+        "V6_CrownWind_11",
+        "V6_CrownBranches_11",
+        "V6_CrownLeaves_11"
+      ]
+    },
+    {
+      "patch": 12,
+      "role": "middle",
+      "centre_m": [
+        1.29519,
+        6.62033,
+        26.45469
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -3.39195,
+          2.43146,
+          23.35597
+        ],
+        [
+          5.95423,
+          10.42316,
+          30.95281
+        ]
+      ],
+      "support_anchor_m": [
+        -0.22574,
+        0.06516,
+        23.77431
+      ],
+      "wind_pivot_m": [
+        1.03599,
+        5.29544,
+        25.95469
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        613824,
+        614975
+      ],
+      "group_id_range": [
+        60768,
+        60831
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4797,
+        0.8868
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00528,
+        0.00976
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_12",
+        "V6_CrownWind_12",
+        "V6_CrownBranches_12",
+        "V6_CrownLeaves_12"
+      ]
+    },
+    {
+      "patch": 13,
+      "role": "middle",
+      "centre_m": [
+        -3.96461,
+        4.66514,
+        26.26651
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -7.57634,
+          0.02172,
+          22.9579
+        ],
+        [
+          -0.14855,
+          9.15483,
+          30.80947
+        ]
+      ],
+      "support_anchor_m": [
+        -0.56898,
+        -0.05075,
+        23.75634
+      ],
+      "wind_pivot_m": [
+        -3.09038,
+        3.63644,
+        25.76651
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        614976,
+        616127
+      ],
+      "group_id_range": [
+        60832,
+        60895
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.479,
+        0.8845
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00973
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_13",
+        "V6_CrownWind_13",
+        "V6_CrownBranches_13",
+        "V6_CrownLeaves_13"
+      ]
+    },
+    {
+      "patch": 14,
+      "role": "middle",
+      "centre_m": [
+        -5.78428,
+        -0.18053,
+        25.76114
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -10.42525,
+          -3.84414,
+          22.37929
+        ],
+        [
+          -1.03913,
+          3.77257,
+          29.95667
+        ]
+      ],
+      "support_anchor_m": [
+        -0.74035,
+        -0.45589,
+        23.70007
+      ],
+      "wind_pivot_m": [
+        -4.43493,
+        -0.13842,
+        25.26114
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        616128,
+        617279
+      ],
+      "group_id_range": [
+        60896,
+        60959
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4809,
+        0.8832
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00529,
+        0.00972
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_14",
+        "V6_CrownWind_14",
+        "V6_CrownBranches_14",
+        "V6_CrownLeaves_14"
+      ]
+    },
+    {
+      "patch": 15,
+      "role": "middle",
+      "centre_m": [
+        -3.89041,
+        -5.2035,
+        25.67895
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -8.56783,
+          -9.08027,
+          22.47115
+        ],
+        [
+          0.71699,
+          -1.38328,
+          30.04423
+        ]
+      ],
+      "support_anchor_m": [
+        -0.46215,
+        -0.8369,
+        23.73267
+      ],
+      "wind_pivot_m": [
+        -3.08204,
+        -4.12228,
+        25.17895
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        617280,
+        618431
+      ],
+      "group_id_range": [
+        60960,
+        61023
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4791,
+        0.8841
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00973
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_15",
+        "V6_CrownWind_15",
+        "V6_CrownBranches_15",
+        "V6_CrownLeaves_15"
+      ]
+    },
+    {
+      "patch": 16,
+      "role": "middle",
+      "centre_m": [
+        1.6811,
+        -6.43322,
+        26.14035
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -2.49238,
+          -11.13751,
+          23.01634
+        ],
+        [
+          5.34448,
+          -1.82094,
+          30.38858
+        ]
+      ],
+      "support_anchor_m": [
+        0.0139,
+        -0.84175,
+        23.62813
+      ],
+      "wind_pivot_m": [
+        1.33979,
+        -5.12708,
+        25.64035
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        618432,
+        619583
+      ],
+      "group_id_range": [
+        61024,
+        61087
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4816,
+        0.8878
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.0053,
+        0.00977
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_16",
+        "V6_CrownWind_16",
+        "V6_CrownBranches_16",
+        "V6_CrownLeaves_16"
+      ]
+    },
+    {
+      "patch": 17,
+      "role": "middle",
+      "centre_m": [
+        5.39305,
+        -2.39286,
+        26.46939
+      ],
+      "design_extent_m": [
+        5.45,
+        4.8,
+        4.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          0.75982,
+          -7.5286,
+          23.21884
+        ],
+        [
+          9.85475,
+          2.33783,
+          30.94953
+        ]
+      ],
+      "support_anchor_m": [
+        0.23136,
+        -0.46992,
+        23.71958
+      ],
+      "wind_pivot_m": [
+        4.15906,
+        -1.84535,
+        25.96939
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        619584,
+        620735
+      ],
+      "group_id_range": [
+        61088,
+        61151
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4807,
+        0.8804
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00529,
+        0.00968
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_17",
+        "V6_CrownWind_17",
+        "V6_CrownBranches_17",
+        "V6_CrownLeaves_17"
+      ]
+    },
+    {
+      "patch": 18,
+      "role": "top",
+      "centre_m": [
+        -2.9,
+        1.5,
+        30.0
+      ],
+      "design_extent_m": [
+        4.3,
+        3.95,
+        3.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -7.19169,
+          -2.63061,
+          27.34961
+        ],
+        [
+          1.00276,
+          5.43267,
+          33.67585
+        ]
+      ],
+      "support_anchor_m": [
+        -0.60014,
+        -0.25085,
+        23.9252
+      ],
+      "wind_pivot_m": [
+        -4.22309,
+        1.2318,
+        29.5
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        620736,
+        621887
+      ],
+      "group_id_range": [
+        61152,
+        61215
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4602,
+        0.852
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00506,
+        0.00937
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_18",
+        "V6_CrownWind_18",
+        "V6_CrownBranches_18",
+        "V6_CrownLeaves_18"
+      ]
+    },
+    {
+      "patch": 19,
+      "role": "top",
+      "centre_m": [
+        3.3,
+        1.7,
+        29.8
+      ],
+      "design_extent_m": [
+        4.3,
+        3.95,
+        3.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          0.15648,
+          -2.41006,
+          27.11758
+        ],
+        [
+          6.66592,
+          5.67598,
+          33.40176
+        ]
+      ],
+      "support_anchor_m": [
+        0.1096,
+        -0.42976,
+        23.92276
+      ],
+      "wind_pivot_m": [
+        4.19382,
+        0.68827,
+        29.3
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        621888,
+        623039
+      ],
+      "group_id_range": [
+        61216,
+        61279
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4609,
+        0.8487
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00507,
+        0.00934
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_19",
+        "V6_CrownWind_19",
+        "V6_CrownBranches_19",
+        "V6_CrownLeaves_19"
+      ]
+    },
+    {
+      "patch": 20,
+      "role": "top",
+      "centre_m": [
+        0.0,
+        -3.0,
+        30.25
+      ],
+      "design_extent_m": [
+        4.3,
+        3.95,
+        3.45
+      ],
+      "bounds_at_rest_m": [
+        [
+          -4.1754,
+          -6.73733,
+          27.74735
+        ],
+        [
+          3.75862,
+          1.28425,
+          33.98526
+        ]
+      ],
+      "support_anchor_m": [
+        -0.03544,
+        -0.78567,
+        23.86697
+      ],
+      "wind_pivot_m": [
+        0.42927,
+        -1.72007,
+        29.75
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        623040,
+        624191
+      ],
+      "group_id_range": [
+        61280,
+        61343
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4636,
+        0.8488
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.0051,
+        0.00934
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_20",
+        "V6_CrownWind_20",
+        "V6_CrownBranches_20",
+        "V6_CrownLeaves_20"
+      ]
+    },
+    {
+      "patch": 21,
+      "role": "collar",
+      "centre_m": [
+        5.34136,
+        1.08275,
+        16.9
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          2.09626,
+          -2.93764,
+          13.06415
+        ],
+        [
+          8.68276,
+          4.73262,
+          20.09404
+        ]
+      ],
+      "support_anchor_m": [
+        5.09686,
+        0.79607,
+        15.76672
+      ],
+      "wind_pivot_m": [
+        4.65532,
+        0.94368,
+        16.4
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        624192,
+        625343
+      ],
+      "group_id_range": [
+        61344,
+        61407
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4791,
+        0.8859
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00974
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_21",
+        "V6_CrownWind_21",
+        "V6_CrownBranches_21",
+        "V6_CrownLeaves_21"
+      ]
+    },
+    {
+      "patch": 22,
+      "role": "collar",
+      "centre_m": [
+        4.22806,
+        4.10966,
+        17.3788
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          0.64684,
+          1.18131,
+          13.46089
+        ],
+        [
+          7.47412,
+          6.976,
+          20.72007
+        ]
+      ],
+      "support_anchor_m": [
+        3.73571,
+        3.61664,
+        16.87046
+      ],
+      "wind_pivot_m": [
+        3.7261,
+        3.62176,
+        16.8788
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        625344,
+        626495
+      ],
+      "group_id_range": [
+        61408,
+        61471
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4801,
+        0.8861
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00528,
+        0.00975
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_22",
+        "V6_CrownWind_22",
+        "V6_CrownBranches_22",
+        "V6_CrownLeaves_22"
+      ]
+    },
+    {
+      "patch": 23,
+      "role": "collar",
+      "centre_m": [
+        1.20794,
+        5.19646,
+        16.96774
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -2.22988,
+          1.57307,
+          13.27409
+        ],
+        [
+          4.64557,
+          8.63899,
+          20.35765
+        ]
+      ],
+      "support_anchor_m": [
+        0.53083,
+        4.75653,
+        16.48987
+      ],
+      "wind_pivot_m": [
+        1.04945,
+        4.51464,
+        16.46774
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        626496,
+        627647
+      ],
+      "group_id_range": [
+        61472,
+        61535
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4817,
+        0.8879
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.0053,
+        0.00977
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_23",
+        "V6_CrownWind_23",
+        "V6_CrownBranches_23",
+        "V6_CrownLeaves_23"
+      ]
+    },
+    {
+      "patch": 24,
+      "role": "collar",
+      "centre_m": [
+        -1.69185,
+        4.74053,
+        16.43079
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -4.98551,
+          1.09751,
+          12.68878
+        ],
+        [
+          2.01974,
+          8.21894,
+          19.63834
+        ]
+      ],
+      "support_anchor_m": [
+        -1.397,
+        4.39511,
+        15.46885
+      ],
+      "wind_pivot_m": [
+        -1.45656,
+        4.08126,
+        15.93079
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        627648,
+        628799
+      ],
+      "group_id_range": [
+        61536,
+        61599
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4793,
+        0.8808
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00969
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_24",
+        "V6_CrownWind_24",
+        "V6_CrownBranches_24",
+        "V6_CrownLeaves_24"
+      ]
+    },
+    {
+      "patch": 25,
+      "role": "collar",
+      "centre_m": [
+        -4.49223,
+        3.46345,
+        16.76588
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -7.6892,
+          -0.0646,
+          12.91758
+        ],
+        [
+          -1.37807,
+          6.88067,
+          19.93655
+        ]
+      ],
+      "support_anchor_m": [
+        -3.9894,
+        2.82854,
+        16.43413
+      ],
+      "wind_pivot_m": [
+        -3.93786,
+        3.03604,
+        16.26588
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        628800,
+        629951
+      ],
+      "group_id_range": [
+        61600,
+        61663
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4803,
+        0.8852
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00528,
+        0.00974
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_25",
+        "V6_CrownWind_25",
+        "V6_CrownBranches_25",
+        "V6_CrownLeaves_25"
+      ]
+    },
+    {
+      "patch": 26,
+      "role": "collar",
+      "centre_m": [
+        -5.78805,
+        0.49667,
+        17.35024
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -9.25854,
+          -2.40038,
+          13.51876
+        ],
+        [
+          -2.44199,
+          3.95222,
+          20.54466
+        ]
+      ],
+      "support_anchor_m": [
+        -5.19788,
+        -0.01983,
+        16.88007
+      ],
+      "wind_pivot_m": [
+        -5.09061,
+        0.43682,
+        16.85024
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        629952,
+        631103
+      ],
+      "group_id_range": [
+        61664,
+        61727
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4792,
+        0.8865
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00975
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_26",
+        "V6_CrownWind_26",
+        "V6_CrownBranches_26",
+        "V6_CrownLeaves_26"
+      ]
+    },
+    {
+      "patch": 27,
+      "role": "collar",
+      "centre_m": [
+        -4.54142,
+        -2.39673,
+        17.09782
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -7.87833,
+          -5.84944,
+          13.41893
+        ],
+        [
+          -1.10491,
+          1.15891,
+          20.45637
+        ]
+      ],
+      "support_anchor_m": [
+        -4.52787,
+        -2.15206,
+        15.75046
+      ],
+      "wind_pivot_m": [
+        -3.92234,
+        -2.07001,
+        16.59782
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        631104,
+        632255
+      ],
+      "group_id_range": [
+        61728,
+        61791
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4806,
+        0.8863
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00529,
+        0.00975
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_27",
+        "V6_CrownWind_27",
+        "V6_CrownBranches_27",
+        "V6_CrownLeaves_27"
+      ]
+    },
+    {
+      "patch": 28,
+      "role": "collar",
+      "centre_m": [
+        -2.5428,
+        -4.50356,
+        16.47775
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -5.96446,
+          -7.8239,
+          12.89352
+        ],
+        [
+          1.006,
+          -1.2705,
+          19.98939
+        ]
+      ],
+      "support_anchor_m": [
+        -2.02346,
+        -3.928,
+        16.32137
+      ],
+      "wind_pivot_m": [
+        -2.19864,
+        -3.89401,
+        15.97775
+      ],
+      "leaves": 1115,
+      "leaf_id_range": [
+        632256,
+        633371
+      ],
+      "group_id_range": [
+        61792,
+        61855
+      ],
+      "shoot_groups": 62,
+      "house_clearance_omitted_sprays": 2,
+      "house_clearance_omitted_leaves": 1,
+      "leaf_length_range_m": [
+        0.4794,
+        0.8853
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00527,
+        0.00974
+      ],
+      "leaf_triangles": 13380,
+      "stem_polygons": 1636,
+      "objects": [
+        "V6_CrownSupport_28",
+        "V6_CrownWind_28",
+        "V6_CrownBranches_28",
+        "V6_CrownLeaves_28"
+      ]
+    },
+    {
+      "patch": 29,
+      "role": "collar",
+      "centre_m": [
+        0.33367,
+        -5.82708,
+        16.64244
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          -2.78964,
+          -9.27672,
+          12.8923
+        ],
+        [
+          3.23141,
+          -2.27056,
+          20.23472
+        ]
+      ],
+      "support_anchor_m": [
+        0.44261,
+        -5.25697,
+        16.03514
+      ],
+      "wind_pivot_m": [
+        0.29366,
+        -5.12822,
+        16.14244
+      ],
+      "leaves": 1151,
+      "leaf_id_range": [
+        633372,
+        634523
+      ],
+      "group_id_range": [
+        61856,
+        61919
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 1,
+      "leaf_length_range_m": [
+        0.486,
+        0.8812
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00535,
+        0.00969
+      ],
+      "leaf_triangles": 13812,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_29",
+        "V6_CrownWind_29",
+        "V6_CrownBranches_29",
+        "V6_CrownLeaves_29"
+      ]
+    },
+    {
+      "patch": 30,
+      "role": "collar",
+      "centre_m": [
+        3.30874,
+        -4.55331,
+        17.28582
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          0.02701,
+          -8.07361,
+          13.43072
+        ],
+        [
+          6.49723,
+          -1.1549,
+          20.52576
+        ]
+      ],
+      "support_anchor_m": [
+        2.92987,
+        -4.5756,
+        16.00467
+      ],
+      "wind_pivot_m": [
+        2.89724,
+        -3.98703,
+        16.78582
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        634524,
+        635675
+      ],
+      "group_id_range": [
+        61920,
+        61983
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4801,
+        0.8826
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00528,
+        0.00971
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_30",
+        "V6_CrownWind_30",
+        "V6_CrownBranches_30",
+        "V6_CrownLeaves_30"
+      ]
+    },
+    {
+      "patch": 31,
+      "role": "collar",
+      "centre_m": [
+        4.67565,
+        -1.81996,
+        17.21214
+      ],
+      "design_extent_m": [
+        3.5,
+        3.2,
+        4.15
+      ],
+      "bounds_at_rest_m": [
+        [
+          1.20976,
+          -5.45057,
+          13.4024
+        ],
+        [
+          8.24527,
+          1.70756,
+          20.27376
+        ]
+      ],
+      "support_anchor_m": [
+        4.039,
+        -1.68179,
+        16.56152
+      ],
+      "wind_pivot_m": [
+        4.02333,
+        -1.56605,
+        16.71214
+      ],
+      "leaves": 1152,
+      "leaf_id_range": [
+        635676,
+        636827
+      ],
+      "group_id_range": [
+        61984,
+        62047
+      ],
+      "shoot_groups": 64,
+      "house_clearance_omitted_sprays": 0,
+      "house_clearance_omitted_leaves": 0,
+      "leaf_length_range_m": [
+        0.4784,
+        0.8875
+      ],
+      "leaf_midrib_thickness_range_m": [
+        0.00526,
+        0.00976
+      ],
+      "leaf_triangles": 13824,
+      "stem_polygons": 1680,
+      "objects": [
+        "V6_CrownSupport_31",
+        "V6_CrownWind_31",
+        "V6_CrownBranches_31",
+        "V6_CrownLeaves_31"
+      ]
+    }
+  ],
+  "material_changes": [
+    {
+      "material": "Leaf_Main",
+      "summer_linear_rgb": [
+        0.105,
+        0.29,
+        0.12
+      ],
+      "roughness": 0.76,
+      "ior": 1.38,
+      "thin_blade_mid_rib": "UV mapped native, restrained 9.5% multiply; seasonal/frost network retained"
+    },
+    {
+      "material": "Leaf_Light",
+      "summer_linear_rgb": [
+        0.205,
+        0.385,
+        0.16
+      ],
+      "roughness": 0.76,
+      "ior": 1.38,
+      "thin_blade_mid_rib": "UV mapped native, restrained 9.5% multiply; seasonal/frost network retained"
+    },
+    {
+      "material": "Leaf_Shade",
+      "summer_linear_rgb": [
+        0.05,
+        0.185,
+        0.082
+      ],
+      "roughness": 0.76,
+      "ior": 1.38,
+      "thin_blade_mid_rib": "UV mapped native, restrained 9.5% multiply; seasonal/frost network retained"
+    }
+  ],
+  "house_clearance_roots": [
+    "Treehouse_Bay_00",
+    "Treehouse_Bay_01",
+    "Treehouse_Bay_02",
+    "Treehouse_Bay_03"
+  ],
+  "lod_contract": {
+    "FACE_INT": [
+      "v5_leaf_id",
+      "v5_leaf_group",
+      "v5_leaf_role",
+      "v6_leaf_rank"
+    ],
+    "POINT_FLOAT_VECTOR": [
+      "v5_leaf_center",
+      "v5_leaf_base"
+    ],
+    "UV": "V6_LeafUV",
+    "role_semantics": {
+      "0": "inner",
+      "1": "middle",
+      "2": "silhouette or tip",
+      "3": "lower branch collar / coverage priority"
+    },
+    "leaves_per_group_before_clearance": 18,
+    "ordinal_by_rank": [
+      8,
+      0,
+      17,
+      4,
+      13,
+      2,
+      15,
+      6,
+      11,
+      1,
+      16,
+      3,
+      14,
+      5,
+      12,
+      7,
+      10,
+      9
+    ],
+    "mobile_advice": "per-group ceil(n*.42), collar at least ceil(n*.50); leaf scale1.47 about its base; preserve all32patches; do not delete arbitrary triangles",
+    "standard_advice": "per-group ceil(n*.64), scale1.23",
+    "high_advice": "per-group ceil(n*.83), scale1.08",
+    "ultra_advice": "all leaves, native size"
+  },
+  "native_controls": {
+    "season": "existing seasonal RGB/frost plus restrained local leaf-size shape keys",
+    "wind": "native simple-expression pivot rotation and leaf-tip shape keys; no Python handlers"
+  },
+  "preserved": [
+    "unified main trunk and roots",
+    "all old structural crown supports and their special-light parents",
+    "house geometry and windows",
+    "door, interior and ground routes",
+    "all original environment presets and timelines"
+  ],
+  "design_notes": [
+    "The low collar reaches toward the trunk forks; foliage does not grow indiscriminately across the door or roots.",
+    "Leaves and tapered stems have genuine geometry and backs; no hidden opaque spheres, screenshot cards, billboard crowns or imported assets.",
+    "Fine stem intersections inside wood are intentional botanical joints. This construction report is not an all-object collision certificate or hardware FPS measurement."
+  ],
+  "master_saved_by_module": false,
+  "rendered_by_module": false,
+  "thin_leaf_normal_finish": {
+    "version": "V6",
+    "status": "applied",
+    "leaf_meshes": 32,
+    "leaves": 36826,
+    "objects": [
+      {
+        "object": "V6_CrownLeaves_00",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_01",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_02",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_03",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_04",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_05",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_06",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_07",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_08",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_09",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_10",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_11",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_12",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_13",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_14",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_15",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_16",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_17",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_18",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_19",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_20",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_21",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_22",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_23",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_24",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_25",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_26",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_27",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_28",
+        "leaf_count": 1115,
+        "loops": 40140,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_29",
+        "leaf_count": 1151,
+        "loops": 41436,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_30",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      },
+      {
+        "object": "V6_CrownLeaves_31",
+        "leaf_count": 1152,
+        "loops": 41472,
+        "closed_geometry_preserved": true,
+        "method": "Separate top and bottom corner normals with gentle midrib curvature; no averaged opposing rim normals."
+      }
+    ],
+    "geometry_mutated": false,
+    "master_saved_by_module": false
+  },
+  "coverage_finish": {
+    "version": "V6",
+    "build_version": "V6_Coverage_Finish_A",
+    "status": "applied",
+    "reason": "Actual first V6 hero showed wispy silhouettes and too much exposed primary wood.",
+    "scope": "All32canopy patches, all viewing directions; no camera-facing concealment.",
+    "blade_length_multiplier": {
+      "inner_and_collar": 1.48,
+      "middle_and_silhouette": 1.38
+    },
+    "blade_width_multiplier": {
+      "inner_and_collar": 1.82,
+      "middle_and_silhouette": 1.68
+    },
+    "blade_area_multiplier_before_clearance": {
+      "inner_and_collar": 2.6936,
+      "middle_and_silhouette": 2.3184
+    },
+    "leaf_meshes": 32,
+    "leaves": 36826,
+    "house_clearance_limited_blades": 1,
+    "leaf_count_changed": false,
+    "leaf_bases_changed": false,
+    "stem_geometry_changed": false,
+    "closed_topology_changed": false,
+    "new_spheres_or_shells": 0,
+    "new_objects": 0,
+    "midrib_thickness_multiplier": 1.0,
+    "native_shape_keys_preserved": true,
+    "split_blade_normals_refreshed": true,
+    "objects": [
+      {
+        "object": "V6_CrownLeaves_00",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            6.68989,
+            -2.84659,
+            18.30878
+          ],
+          [
+            15.67875,
+            6.41294,
+            26.04127
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            6.44097,
+            -3.08377,
+            18.1562
+          ],
+          [
+            15.93991,
+            6.67843,
+            26.16803
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_01",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            4.22848,
+            3.82519,
+            18.7349
+          ],
+          [
+            13.44708,
+            11.40731,
+            26.5558
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            3.91222,
+            3.53385,
+            18.61141
+          ],
+          [
+            13.67303,
+            11.62787,
+            26.70711
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_02",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -1.11008,
+            6.00104,
+            19.30361
+          ],
+          [
+            7.6219,
+            15.02963,
+            27.11214
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -1.33632,
+            5.71186,
+            19.19407
+          ],
+          [
+            7.83039,
+            15.30983,
+            27.28965
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_03",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -8.35787,
+            7.62613,
+            18.34528
+          ],
+          [
+            1.36308,
+            16.48723,
+            26.04824
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -8.5499,
+            7.38844,
+            18.17034
+          ],
+          [
+            1.62051,
+            16.82501,
+            26.21146
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_04",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -12.57213,
+            2.88176,
+            18.80372
+          ],
+          [
+            -5.07401,
+            11.86283,
+            26.39327
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -12.80852,
+            2.56883,
+            18.72969
+          ],
+          [
+            -4.82226,
+            12.13315,
+            26.57611
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_05",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -16.42204,
+            -2.28957,
+            19.12857
+          ],
+          [
+            -7.55705,
+            5.93741,
+            27.10368
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -16.7206,
+            -2.59718,
+            18.94795
+          ],
+          [
+            -7.28631,
+            6.15015,
+            27.24473
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_06",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -16.18423,
+            -9.81876,
+            18.33047
+          ],
+          [
+            -6.60678,
+            -0.62085,
+            25.763
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -16.51895,
+            -9.99014,
+            18.18416
+          ],
+          [
+            -6.36062,
+            -0.41125,
+            25.93849
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_07",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -11.42742,
+            -15.26789,
+            18.73246
+          ],
+          [
+            -2.32471,
+            -7.11299,
+            26.55668
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -11.69547,
+            -15.47898,
+            18.51816
+          ],
+          [
+            -2.05463,
+            -6.82404,
+            26.6952
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_08",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -4.12258,
+            -15.71194,
+            19.19436
+          ],
+          [
+            3.88409,
+            -6.69589,
+            26.72745
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -4.4224,
+            -15.9781,
+            19.07037
+          ],
+          [
+            4.20648,
+            -6.49569,
+            26.86792
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_09",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            1.87301,
+            -14.09559,
+            18.22398
+          ],
+          [
+            10.26927,
+            -5.02352,
+            26.12738
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            1.63051,
+            -14.40433,
+            18.10553
+          ],
+          [
+            10.55223,
+            -4.76866,
+            26.26841
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_10",
+        "patch_role": "outer",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            6.63252,
+            -9.63359,
+            18.90341
+          ],
+          [
+            15.06159,
+            -0.20267,
+            26.42971
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            6.36095,
+            -9.86502,
+            18.78445
+          ],
+          [
+            15.30126,
+            0.03656,
+            26.56312
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_11",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            0.72097,
+            -1.01676,
+            22.88446
+          ],
+          [
+            10.06036,
+            6.42462,
+            30.18255
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            0.41094,
+            -1.30749,
+            22.75016
+          ],
+          [
+            10.32307,
+            6.653,
+            30.29318
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_12",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -3.39211,
+            2.43222,
+            23.35595
+          ],
+          [
+            5.95494,
+            10.42266,
+            30.95241
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -3.67273,
+            2.16549,
+            23.21208
+          ],
+          [
+            6.2295,
+            10.66216,
+            31.1147
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_13",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -7.57658,
+            0.02166,
+            22.95763
+          ],
+          [
+            -0.14852,
+            9.15493,
+            30.80951
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -7.84254,
+            -0.27148,
+            22.85263
+          ],
+          [
+            0.09471,
+            9.41365,
+            30.97971
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_14",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -10.42653,
+            -3.84278,
+            22.37709
+          ],
+          [
+            -1.03823,
+            3.77314,
+            29.95563
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -10.69283,
+            -4.15062,
+            22.24637
+          ],
+          [
+            -0.77833,
+            3.9721,
+            30.04492
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_15",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -8.56983,
+            -9.07807,
+            22.46955
+          ],
+          [
+            0.71794,
+            -1.38364,
+            30.04367
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -8.79553,
+            -9.34596,
+            22.35029
+          ],
+          [
+            0.99169,
+            -1.15499,
+            30.20026
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_16",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -2.49326,
+            -11.13654,
+            23.01817
+          ],
+          [
+            5.34271,
+            -1.82128,
+            30.38806
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -2.69095,
+            -11.41797,
+            22.92631
+          ],
+          [
+            5.5664,
+            -1.55883,
+            30.53134
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_17",
+        "patch_role": "middle",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.4122,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            0.75991,
+            -7.52849,
+            23.2194
+          ],
+          [
+            9.85454,
+            2.33779,
+            30.94963
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            0.56125,
+            -7.76309,
+            23.12091
+          ],
+          [
+            10.09693,
+            2.57589,
+            31.05323
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_18",
+        "patch_role": "top",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.3184,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -7.19204,
+            -2.63103,
+            27.3481
+          ],
+          [
+            1.00337,
+            5.43277,
+            33.67578
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -7.40724,
+            -2.85177,
+            27.2417
+          ],
+          [
+            1.24131,
+            5.67602,
+            33.78946
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_19",
+        "patch_role": "top",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.3184,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            0.15898,
+            -2.41066,
+            27.12051
+          ],
+          [
+            6.66562,
+            5.67612,
+            33.40165
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -0.04874,
+            -2.6184,
+            27.0135
+          ],
+          [
+            6.92024,
+            5.94326,
+            33.55532
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_20",
+        "patch_role": "top",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.3184,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -4.1744,
+            -6.73846,
+            27.74647
+          ],
+          [
+            3.7582,
+            1.28457,
+            33.98634
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -4.39077,
+            -7.02385,
+            27.59232
+          ],
+          [
+            3.95619,
+            1.53267,
+            34.12173
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_21",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            2.09589,
+            -2.93786,
+            13.06345
+          ],
+          [
+            8.68297,
+            4.7329,
+            20.09392
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            1.79149,
+            -3.26719,
+            12.88875
+          ],
+          [
+            8.9924,
+            5.03459,
+            20.23401
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_22",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            0.64747,
+            1.18104,
+            13.46134
+          ],
+          [
+            7.4743,
+            6.97616,
+            20.72067
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            0.36884,
+            0.87036,
+            13.26655
+          ],
+          [
+            7.79709,
+            7.24023,
+            20.87808
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_23",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -2.229,
+            1.57229,
+            13.27374
+          ],
+          [
+            4.64484,
+            8.64,
+            20.35883
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -2.49854,
+            1.27227,
+            13.08378
+          ],
+          [
+            4.87068,
+            9.04387,
+            20.5753
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_24",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -4.98481,
+            1.09669,
+            12.68808
+          ],
+          [
+            2.01898,
+            8.21954,
+            19.63943
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -5.21431,
+            0.7856,
+            12.50966
+          ],
+          [
+            2.32306,
+            8.61641,
+            19.81372
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_25",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -7.68956,
+            -0.06476,
+            12.91665
+          ],
+          [
+            -1.3775,
+            6.88101,
+            19.93674
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -7.9437,
+            -0.43887,
+            12.78369
+          ],
+          [
+            -1.07093,
+            7.19542,
+            20.10655
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_26",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -9.25831,
+            -2.40032,
+            13.5191
+          ],
+          [
+            -2.44195,
+            3.95214,
+            20.54484
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -9.61419,
+            -2.63782,
+            13.35756
+          ],
+          [
+            -2.10162,
+            4.25469,
+            20.76358
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_27",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -7.87715,
+            -5.84893,
+            13.42027
+          ],
+          [
+            -1.10458,
+            1.15845,
+            20.45612
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -8.24499,
+            -6.13569,
+            13.28895
+          ],
+          [
+            -0.83761,
+            1.43985,
+            20.58708
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_28",
+        "patch_role": "collar",
+        "leaf_count": 1115,
+        "leaf_area_multiplier_average": 2.6932,
+        "house_clearance_limited_blades": 1,
+        "previous_world_bounds_m": [
+          [
+            -5.96377,
+            -7.82435,
+            12.89417
+          ],
+          [
+            1.00501,
+            -1.26974,
+            19.99032
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -6.24339,
+            -8.01814,
+            12.74964
+          ],
+          [
+            1.27554,
+            -1.01145,
+            20.15191
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_29",
+        "patch_role": "collar",
+        "leaf_count": 1151,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            -2.78904,
+            -9.27757,
+            12.89127
+          ],
+          [
+            3.23068,
+            -2.27077,
+            20.23556
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -3.0259,
+            -9.66675,
+            12.70633
+          ],
+          [
+            3.48748,
+            -2.01463,
+            20.40562
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_30",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            0.02707,
+            -8.0737,
+            13.43065
+          ],
+          [
+            6.49714,
+            -1.15483,
+            20.52583
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            -0.17387,
+            -8.43693,
+            13.28763
+          ],
+          [
+            6.71025,
+            -0.80083,
+            20.72999
+          ]
+        ]
+      },
+      {
+        "object": "V6_CrownLeaves_31",
+        "patch_role": "collar",
+        "leaf_count": 1152,
+        "leaf_area_multiplier_average": 2.6936,
+        "house_clearance_limited_blades": 0,
+        "previous_world_bounds_m": [
+          [
+            1.21053,
+            -5.45021,
+            13.40378
+          ],
+          [
+            8.24489,
+            1.70718,
+            20.27388
+          ]
+        ],
+        "final_world_bounds_m": [
+          [
+            0.96792,
+            -5.743,
+            13.30068
+          ],
+          [
+            8.52393,
+            1.97478,
+            20.4124
+          ]
+        ]
+      }
+    ],
+    "master_saved_by_module": false,
+    "rendered_by_module": false
+  }
+}

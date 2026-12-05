@@ -1,0 +1,647 @@
+{
+  "version": "V4_Primary_Terminal_Forks_2026-12-01",
+  "status": "applied",
+  "issue_id": "CROWN-04",
+  "source_primary_tip_count": 11,
+  "original_problem": "Original primary tube radius ended at0.26m and its closed cap remained after V3 removed the secondary/twig objects; V4 crown supports did not continue those old ends.",
+  "method": "Source-derived endpoint positions, actual merged-wood surface anchoring, cap-enclosing continuous leader and forward-preferred tapered terminals in existing leaf volumes; source limbs at the crown edge may turn gently upward into those same leaves.",
+  "extensions": [
+    {
+      "source_primary_branch": "Branch_Primary_00",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_00",
+      "source_endpoint_m": [
+        12.63651,
+        2.03927,
+        23.0
+      ],
+      "actual_terminal_surface_m": [
+        12.63417,
+        2.03866,
+        22.9969
+      ],
+      "embedded_start_m": [
+        12.26598,
+        1.94272,
+        22.50738
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.30477,
+      "embedded_first_ring_radius_m": 0.24426,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 52.755,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_01_02_0_1",
+          "target_kind": "existing_stem_tip_0",
+          "world_endpoint_m": [
+            13.2901,
+            1.94779,
+            23.26217
+          ],
+          "source_tangent_advance_m": 0.58491,
+          "new_branch_length_chord_m": 0.58931,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_01_02_1_2",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            12.87509,
+            2.01465,
+            23.87427
+          ],
+          "source_tangent_advance_m": 0.83208,
+          "new_branch_length_chord_m": 0.7975,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_01",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_01",
+      "source_endpoint_m": [
+        10.42124,
+        9.34867,
+        24.2
+      ],
+      "actual_terminal_surface_m": [
+        10.42025,
+        9.34764,
+        24.19858
+      ],
+      "embedded_start_m": [
+        10.11596,
+        9.03061,
+        23.76119
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.30354,
+      "embedded_first_ring_radius_m": 0.24042,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 30.549,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_13_01_0_3",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            9.51062,
+            8.4373,
+            26.53921
+          ],
+          "source_tangent_advance_m": 0.7393,
+          "new_branch_length_chord_m": 2.6313,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_13_01_3_2",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            10.61771,
+            6.9531,
+            26.88899
+          ],
+          "source_tangent_advance_m": 0.77048,
+          "new_branch_length_chord_m": 3.58247,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_02",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_02",
+      "source_endpoint_m": [
+        4.03086,
+        14.65579,
+        25.4
+      ],
+      "actual_terminal_surface_m": [
+        4.03052,
+        14.65419,
+        25.39868
+      ],
+      "embedded_start_m": [
+        3.93139,
+        14.18176,
+        25.00959
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.30409,
+      "embedded_first_ring_radius_m": 0.23837,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 0.0,
+      "terminal_profile": "single_tapered_leader",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_14_04_3_3",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            2.65452,
+            11.95151,
+            29.28757
+          ],
+          "source_tangent_advance_m": 0.16115,
+          "new_branch_length_chord_m": 4.93032,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 260
+    },
+    {
+      "source_primary_branch": "Branch_Primary_03",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_03",
+      "source_endpoint_m": [
+        -4.89038,
+        15.65389,
+        23.0
+      ],
+      "actual_terminal_surface_m": [
+        -4.88954,
+        15.65165,
+        22.9983
+      ],
+      "embedded_start_m": [
+        -4.7138,
+        15.17779,
+        22.63917
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.29932,
+      "embedded_first_ring_radius_m": 0.22995,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 0.02,
+      "terminal_profile": "single_tapered_leader",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_14_07_3_3",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            -2.94199,
+            12.86337,
+            27.75084
+          ],
+          "source_tangent_advance_m": 0.06978,
+          "new_branch_length_chord_m": 5.84394,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 260
+    },
+    {
+      "source_primary_branch": "Branch_Primary_04",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_04",
+      "source_endpoint_m": [
+        -9.81633,
+        8.2146,
+        24.2
+      ],
+      "actual_terminal_surface_m": [
+        -9.81439,
+        8.21326,
+        24.19701
+      ],
+      "embedded_start_m": [
+        -9.49731,
+        7.99545,
+        23.71078
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.31898,
+      "embedded_first_ring_radius_m": 0.24655,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 30.211,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_15_07_0_3",
+          "target_kind": "existing_stem_tip_0",
+          "world_endpoint_m": [
+            -8.79724,
+            7.03715,
+            25.95678
+          ],
+          "source_tangent_advance_m": 0.44673,
+          "new_branch_length_chord_m": 2.32655,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_15_07_1_0",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            -8.04052,
+            8.22023,
+            27.07888
+          ],
+          "source_tangent_advance_m": 1.35535,
+          "new_branch_length_chord_m": 3.34563,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_05",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_05",
+      "source_endpoint_m": [
+        -13.88972,
+        1.75377,
+        25.4
+      ],
+      "actual_terminal_surface_m": [
+        -13.88517,
+        1.75354,
+        25.39554
+      ],
+      "embedded_start_m": [
+        -13.44239,
+        1.73098,
+        24.96214
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.31847,
+      "embedded_first_ring_radius_m": 0.24325,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 24.034,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_16_07_3_2",
+          "target_kind": "existing_stem_tip_0",
+          "world_endpoint_m": [
+            -13.63278,
+            2.97235,
+            26.04
+          ],
+          "source_tangent_advance_m": 0.31461,
+          "new_branch_length_chord_m": 1.38891,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_16_07_3_0",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            -13.17749,
+            2.70043,
+            26.3676
+          ],
+          "source_tangent_advance_m": 0.20857,
+          "new_branch_length_chord_m": 1.52694,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_06",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_06",
+      "source_endpoint_m": [
+        -13.71576,
+        -6.55118,
+        23.0
+      ],
+      "actual_terminal_surface_m": [
+        -13.7143,
+        -6.55037,
+        22.99861
+      ],
+      "embedded_start_m": [
+        -13.29837,
+        -6.31926,
+        22.60113
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.29534,
+      "embedded_first_ring_radius_m": 0.23985,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 125.565,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_06_01_3_2",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            -15.38929,
+            -5.28539,
+            22.14151
+          ],
+          "source_tangent_advance_m": 0.10266,
+          "new_branch_length_chord_m": 2.26606,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_07_01_3_3",
+          "target_kind": "existing_stem_tip_0",
+          "world_endpoint_m": [
+            -12.84203,
+            -10.30053,
+            21.91368
+          ],
+          "source_tangent_advance_m": 0.11718,
+          "new_branch_length_chord_m": 4.00033,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_07",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_07",
+      "source_endpoint_m": [
+        -8.6279,
+        -13.94702,
+        24.2
+      ],
+      "actual_terminal_surface_m": [
+        -8.62703,
+        -13.94541,
+        24.19872
+      ],
+      "embedded_start_m": [
+        -8.38257,
+        -13.49968,
+        23.84382
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.29614,
+      "embedded_first_ring_radius_m": 0.22849,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 2.875,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_08_01_2_3",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            -4.06336,
+            -14.51739,
+            24.32389
+          ],
+          "source_tangent_advance_m": -1.31652,
+          "new_branch_length_chord_m": 4.62459,
+          "growth_direction_rule": "gentle_upward_crown_edge_bend",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_08_01_2_2",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            -3.14129,
+            -14.82542,
+            24.55358
+          ],
+          "source_tangent_advance_m": -1.32714,
+          "new_branch_length_chord_m": 5.57809,
+          "growth_direction_rule": "gentle_upward_crown_edge_bend",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_08",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_08",
+      "source_endpoint_m": [
+        0.22015,
+        -12.79811,
+        25.4
+      ],
+      "actual_terminal_surface_m": [
+        0.21994,
+        -12.79621,
+        25.39762
+      ],
+      "embedded_start_m": [
+        0.17643,
+        -12.40971,
+        24.91479
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.30809,
+      "embedded_first_ring_radius_m": 0.24879,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 25.954,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_19_07_2_2",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            0.15295,
+            -11.37705,
+            26.93361
+          ],
+          "source_tangent_advance_m": 0.30679,
+          "new_branch_length_chord_m": 2.08782,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_18_05_2_3",
+          "target_kind": "existing_stem_tip_0",
+          "world_endpoint_m": [
+            -0.79663,
+            -11.3963,
+            26.74777
+          ],
+          "source_tangent_advance_m": 0.10743,
+          "new_branch_length_chord_m": 2.19468,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_09",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_09",
+      "source_endpoint_m": [
+        7.77042,
+        -11.64563,
+        23.0
+      ],
+      "actual_terminal_surface_m": [
+        7.76928,
+        -11.64416,
+        22.99812
+      ],
+      "embedded_start_m": [
+        7.50118,
+        -11.30091,
+        22.55686
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.30107,
+      "embedded_first_ring_radius_m": 0.24121,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 79.308,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_10_01_1_1",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            8.26232,
+            -12.88166,
+            21.79875
+          ],
+          "source_tangent_advance_m": 0.04472,
+          "new_branch_length_chord_m": 1.7922,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_10_04_1_1",
+          "target_kind": "existing_stem_tip_2",
+          "world_endpoint_m": [
+            9.75994,
+            -11.11639,
+            22.69472
+          ],
+          "source_tangent_advance_m": 0.35268,
+          "new_branch_length_chord_m": 2.08543,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    },
+    {
+      "source_primary_branch": "Branch_Primary_10",
+      "current_primary_owner": "SkyTree_MainTrunk_Hollow",
+      "extension_object": "V4_Primary_Tip_Fork_10",
+      "source_endpoint_m": [
+        13.93296,
+        -6.07557,
+        24.2
+      ],
+      "actual_terminal_surface_m": [
+        13.93169,
+        -6.0751,
+        24.19889
+      ],
+      "embedded_start_m": [
+        13.48143,
+        -5.91093,
+        23.80556
+      ],
+      "original_source_cap_radius_m": 0.26,
+      "continuation_cap_radius_m": 0.30196,
+      "embedded_first_ring_radius_m": 0.23727,
+      "embedded_length_m": 0.62,
+      "paired_direction_angle_degrees": 41.24,
+      "terminal_profile": "paired_fork",
+      "fork_targets": [
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_11_01_3_2",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            14.90575,
+            -7.52327,
+            22.7714
+          ],
+          "source_tangent_advance_m": 0.18526,
+          "new_branch_length_chord_m": 2.25335,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.006,
+          "new_leaf_objects": 0
+        },
+        {
+          "existing_leaf_shoot": "V4_LeafShoot_11_01_2_3",
+          "target_kind": "existing_stem_tip_1",
+          "world_endpoint_m": [
+            15.49209,
+            -6.05325,
+            22.51262
+          ],
+          "source_tangent_advance_m": 0.05765,
+          "new_branch_length_chord_m": 2.29808,
+          "growth_direction_rule": "forward",
+          "terminal_radius_m": 0.004,
+          "new_leaf_objects": 0
+        }
+      ],
+      "target_shoot_shared": false,
+      "polygons": 406
+    }
+  ],
+  "new_objects": 11,
+  "primary_tips_processed": 11,
+  "fork_count": 9,
+  "terminal_stem_count": 20,
+  "single_tapered_leaders": 2,
+  "leaf_count_unchanged": true,
+  "existing_leaf_shoot_count": 3584,
+  "existing_solid_leaf_count": 64512,
+  "new_leaf_objects": 0,
+  "solid_leaf_count_before": 64512,
+  "solid_leaf_count_after": 64512,
+  "existing_leaf_objects_changed": 0,
+  "existing_main_wood_vertices_changed": 0,
+  "global_remesh_or_boolean": false,
+  "geometry_scope": "Only new terminal wooden continuations. Main trunk, original branch body, entire crown distribution, architecture, terrain and all original leaf transforms remain unchanged.",
+  "intentional_contact": "Embedded branch roots and overlapping fork bases are deliberate same-wood growth junctions; cap surfaces are inside the continuation, not exposed cut faces.",
+  "wind_note": "Existing leaf shoots keep their original wind parents and supporting hierarchy. The new static thin terminal ends lie within those leaf volumes; no leaf is detached or reassigned.",
+  "evidence_level": "本项目设计扩充：补足原工程粗枝末端的自然渐细和分叉，不宣称电影官方树木构造。",
+  "module_source": "scripts/v4/refine_branch_tips.py",
+  "source_provenance": {
+    "primary_centerlines": "scripts/build_scene.py: 11 Branch_Primary tubes; angle=2*pi*i/11+.16, reach=12.8+(i%4)*1.2, endz=23+(i%3)*1.2, terminal radius=.26m.",
+    "merged_current_owner": "scripts/v3/repair_structure.py: primary branches merged into SkyTree_MainTrunk_Hollow.",
+    "removed_original_fine_tips": "scripts/v3/repair_foliage_layout.py removes Branch_Secondary_* and Twig_*.",
+    "preserved_existing_leaf_growth": "scripts/v4/refine_canopy.py creates fixed-seed V4_LeafShoot_*; this pass reads target positions only."
+  },
+  "master_saved_by_module": false,
+  "production_seconds": 1.04
+}

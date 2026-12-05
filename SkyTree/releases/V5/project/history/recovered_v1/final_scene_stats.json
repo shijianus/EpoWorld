@@ -1,0 +1,309 @@
+{
+  "stage": "final native scene after fixed roof precipitation exclusions",
+  "blender_version": "4.3.2",
+  "render_engine_saved": "BLENDER_EEVEE_NEXT",
+  "objects": 5728,
+  "mesh_objects": 4738,
+  "unique_scene_meshes": 1520,
+  "unique_scene_mesh_polygons": 127433,
+  "instance_mesh_polygons": 1535213,
+  "saved_camera": "FP_Start",
+  "saved_frame": 1,
+  "first_person_route": {
+    "camera": "FP_Start",
+    "frames": [
+      2001,
+      2720
+    ],
+    "duration_seconds": 30.0,
+    "fps": 24,
+    "horizontal_path_length_m": 63.21247,
+    "moving_duration_seconds": 28.541667,
+    "average_moving_speed_m_per_second": 2.21474,
+    "stops": [
+      {
+        "waypoint": 2,
+        "label": "树冠观景停留",
+        "frames": [
+          2217,
+          2234
+        ],
+        "seconds": 0.708333
+      },
+      {
+        "waypoint": 9,
+        "label": "室内停留与转身",
+        "frames": [
+          2605,
+          2622
+        ],
+        "seconds": 0.708333
+      }
+    ],
+    "segments": [
+      {
+        "segment": 0,
+        "from_xy_m": [
+          0,
+          -44
+        ],
+        "to_xy_m": [
+          0,
+          -29
+        ],
+        "frames": [
+          2001,
+          2163
+        ],
+        "distance_m": 15.0,
+        "average_m_per_second": 2.2222
+      },
+      {
+        "segment": 1,
+        "from_xy_m": [
+          0,
+          -29
+        ],
+        "to_xy_m": [
+          0,
+          -24
+        ],
+        "frames": [
+          2163,
+          2217
+        ],
+        "distance_m": 5.0,
+        "average_m_per_second": 2.2222
+      },
+      {
+        "segment": 2,
+        "from_xy_m": [
+          0,
+          -24
+        ],
+        "to_xy_m": [
+          6,
+          -17
+        ],
+        "frames": [
+          2234,
+          2334
+        ],
+        "distance_m": 9.21954,
+        "average_m_per_second": 2.2127
+      },
+      {
+        "segment": 3,
+        "from_xy_m": [
+          6,
+          -17
+        ],
+        "to_xy_m": [
+          9,
+          -9
+        ],
+        "frames": [
+          2334,
+          2427
+        ],
+        "distance_m": 8.544,
+        "average_m_per_second": 2.2049
+      },
+      {
+        "segment": 4,
+        "from_xy_m": [
+          9,
+          -9
+        ],
+        "to_xy_m": [
+          4.2,
+          -6.3
+        ],
+        "frames": [
+          2427,
+          2487
+        ],
+        "distance_m": 5.50727,
+        "average_m_per_second": 2.2029
+      },
+      {
+        "segment": 5,
+        "from_xy_m": [
+          4.2,
+          -6.3
+        ],
+        "to_xy_m": [
+          0,
+          -7.4
+        ],
+        "frames": [
+          2487,
+          2534
+        ],
+        "distance_m": 4.34166,
+        "average_m_per_second": 2.217
+      },
+      {
+        "segment": 6,
+        "from_xy_m": [
+          0,
+          -7.4
+        ],
+        "to_xy_m": [
+          0,
+          -4.9
+        ],
+        "frames": [
+          2534,
+          2561
+        ],
+        "distance_m": 2.5,
+        "average_m_per_second": 2.2222
+      },
+      {
+        "segment": 7,
+        "from_xy_m": [
+          0,
+          -4.9
+        ],
+        "to_xy_m": [
+          0,
+          -2.8
+        ],
+        "frames": [
+          2561,
+          2584
+        ],
+        "distance_m": 2.1,
+        "average_m_per_second": 2.1913
+      },
+      {
+        "segment": 8,
+        "from_xy_m": [
+          0,
+          -2.8
+        ],
+        "to_xy_m": [
+          0,
+          -0.9
+        ],
+        "frames": [
+          2584,
+          2605
+        ],
+        "distance_m": 1.9,
+        "average_m_per_second": 2.1714
+      },
+      {
+        "segment": 9,
+        "from_xy_m": [
+          0,
+          -0.9
+        ],
+        "to_xy_m": [
+          0,
+          -2.6
+        ],
+        "frames": [
+          2622,
+          2640
+        ],
+        "distance_m": 1.7,
+        "average_m_per_second": 2.2667
+      },
+      {
+        "segment": 10,
+        "from_xy_m": [
+          0,
+          -2.6
+        ],
+        "to_xy_m": [
+          0,
+          -5.5
+        ],
+        "frames": [
+          2640,
+          2671
+        ],
+        "distance_m": 2.9,
+        "average_m_per_second": 2.2452
+      },
+      {
+        "segment": 11,
+        "from_xy_m": [
+          0,
+          -5.5
+        ],
+        "to_xy_m": [
+          0,
+          -10
+        ],
+        "frames": [
+          2671,
+          2720
+        ],
+        "distance_m": 4.5,
+        "average_m_per_second": 2.2041
+      }
+    ],
+    "eye_height_default_m": 1.6,
+    "eye_offset_object": "FP_Rig",
+    "eye_offset_property": "eye_height_offset",
+    "rotation_method": "continuous shortest-arc yaw plus pitch; Euler Y = 0; no animated look-at target",
+    "note": "30秒路线按各段水平距离分配移动时长；树冠与室内各停留约0.7秒。围栏绕行路点改为(4.2,-6.3)。视向采用端点yaw最短角/pitch插值，Euler Y固定0，室内停留至离开连贯转身；原分段眼高仅在跳变处做短窗平滑。此为路径设计，未运行碰撞验收。",
+    "source_script": "scripts/final_camera_route.py",
+    "height_transition_count_authored": 2
+  },
+  "note": "直接记录正在保存的最终数据；未重新打开、导入或执行验收。",
+  "weather_roof_exclusions": [
+    {
+      "name": "主树屋",
+      "center_xy_m": [
+        0,
+        0
+      ],
+      "radius_m": 17
+    },
+    {
+      "name": "西侧农舍",
+      "center_xy_m": [
+        -48,
+        -12
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东南农舍",
+      "center_xy_m": [
+        42,
+        -48
+      ],
+      "radius_m": 15
+    },
+    {
+      "name": "东北农舍",
+      "center_xy_m": [
+        36,
+        36
+      ],
+      "radius_m": 15
+    }
+  ],
+  "native_environment_preset_count": 10,
+  "native_environment_preset_actions": {
+    "Film_Base": "ENV_PRESET__Film_Base",
+    "Spring_Morning": "ENV_PRESET__Spring_Morning",
+    "Summer_Day": "ENV_PRESET__Summer_Day",
+    "Autumn_Sunset": "ENV_PRESET__Autumn_Sunset",
+    "Winter_Snow": "ENV_PRESET__Winter_Snow",
+    "Clear_Night": "ENV_PRESET__Clear_Night",
+    "Cloudy_Day": "ENV_PRESET__Cloudy_Day",
+    "Mist_Morning": "ENV_PRESET__Mist_Morning",
+    "Rain_After": "ENV_PRESET__Rain_After",
+    "Film_LightsOn": "ENV_PRESET__Film_LightsOn"
+  },
+  "environment_timeline_action": "ENV_Timeline_All_States",
+  "saved_render_threads_mode": "AUTO",
+  "packed_reference_images": 8,
+  "reference_collection_default": "hidden viewport / hidden render"
+}

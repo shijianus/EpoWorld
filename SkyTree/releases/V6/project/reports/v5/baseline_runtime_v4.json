@@ -1,0 +1,7 @@
+{
+  "file_bytes": 26197484,
+  "triangles_counting_nodes": 5082621,
+  "mesh_nodes": 8232,
+  "draw_primitives_before_viewer_batching": 20646,
+  "note": "Actual static GLB content counts; V4 viewer may batch some draws. Not a measured frame-time result."
+}

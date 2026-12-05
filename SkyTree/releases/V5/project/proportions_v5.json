@@ -1,0 +1,26 @@
+{
+  "version": "V5",
+  "units": "meters",
+  "source": "Actual full-detail exported tree structure and foliage bounds at nativeframe1; glTF Y-up.",
+  "tree_bounds": [
+    [
+      -17.298431396484375,
+      -0.19069528579711914,
+      -18.050045013427734
+    ],
+    [
+      16.491268157958984,
+      34.58748245239258,
+      16.659896850585938
+    ]
+  ],
+  "tree_width_x": 33.79,
+  "tree_height_y": 34.778,
+  "tree_depth_z": 34.71,
+  "default_eye_height": 1.6,
+  "main_entry_clear_width": 2.82,
+  "main_entry_clear_height": 3.82,
+  "interior_floor_top_native_z": 0.625,
+  "scale_evidence": "工程尺度與原創設計，不是原作官方尺寸。",
+  "export_bounds_not_collision_shape": true
+}

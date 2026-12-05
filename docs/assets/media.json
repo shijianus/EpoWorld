@@ -391,6 +391,141 @@
         "width": 1920,
         "height": 1080
       }
+    },
+    {
+      "path": "docs/assets/history/v6-interior.webp",
+      "label": "V6 主活动室 · Cycles",
+      "release": "V6",
+      "width": 1000,
+      "height": 563,
+      "sha256": "52221dbb5a940dca69ca80e2d37a633be4dcbd5df64f7f5d34f8b41ca1a72fdf",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V6.zip",
+        "file": "previews_v6/03_Main_Interior.png",
+        "sha256": "4d9545b6df88f2387059b87111f07255aeb08ef5ecfd6a4ac1d9109fa9fb920d",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v6-overview.webp",
+      "label": "V6 环境全景 · Cycles",
+      "release": "V6",
+      "width": 1000,
+      "height": 563,
+      "sha256": "53ed53884e444e983b9e2d8d500c702704b25a3b1257fd955407e200a76adf73",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V6.zip",
+        "file": "previews_v6/04_Environment_Overview.png",
+        "sha256": "a14ec6e860595766a03fe1c9a6995570daa2463a991bcff82684f283559a77d2",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v5-interior.webp",
+      "label": "V5 主活动室 · Cycles",
+      "release": "V5",
+      "width": 1000,
+      "height": 563,
+      "sha256": "ebb61d0cd6f98f67262c60b343120578cc4dea0ffc985c19b45cb8e579165cfb",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V5.zip",
+        "file": "previews_v5/03_Main_Interior.png",
+        "sha256": "7ca6c3f0719598e683d37f1ef34f57c63793325f7cdf3cba7a31da70b59fde52",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v4-interior.webp",
+      "label": "V4 主活动室 · Workbench 材质色",
+      "release": "V4",
+      "width": 1000,
+      "height": 563,
+      "sha256": "1cb8942b84f17ae471e2ddf8b25487452de4916a233aa133afda9ef9d37ee205",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V4.zip",
+        "file": "previews_v4/03_Main_Interior.png",
+        "sha256": "dab155a72036c26e483005e9b5a8a69a69eaf3fb7626b181681080cffc38d048",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v4-structure.webp",
+      "label": "V4 前视结构 · Workbench",
+      "release": "V4",
+      "width": 1000,
+      "height": 563,
+      "sha256": "3f6f115d2819dea6a36c87354e18227ed192482744cdfe80fe31563b5aab7529",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V4.zip",
+        "file": "previews_v4/neutral_front.png",
+        "sha256": "1e365ab7b84466de88be1d6b960638718ea20849d5f6d79789b179648abb452d",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "path": "docs/assets/history/v3-interior.webp",
+      "label": "V3 室内净通道 · 中性结构图",
+      "release": "V3",
+      "width": 1000,
+      "height": 563,
+      "sha256": "d988e755fbd4f78cfe16cd6c744c0ac5b132eb1fc14368382450640e01ec941c",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V3.zip",
+        "file": "previews_v3/05_Interior_Clear_Path.png",
+        "sha256": "6e40b216e33d61bf39d38b76e3cd3065a72590b1f008cb60e768f83a7a928869",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "path": "docs/assets/history/v3-overview.webp",
+      "label": "V3 正面结构 · 中性结构图",
+      "release": "V3",
+      "width": 1000,
+      "height": 563,
+      "sha256": "9ff33084d0a9e8e21a738216bc9c558f422ee1925df943eb0c1ae874d387467d",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_V3.zip",
+        "file": "previews_v3/01_Structure_Front.png",
+        "sha256": "51800db0f5adb03ceac1fbb183818ed8b82b16c4c483b3e707dbda1b7520ab89",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "path": "docs/assets/history/v1-interior.webp",
+      "label": "V1 主活动室 · Cycles",
+      "release": "V1",
+      "width": 1000,
+      "height": 563,
+      "sha256": "a23913b5cf62a49c4cbec6cdfa37ea9a19f306db4bf6396481284b3f5b8f1a63",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_20261130.zip",
+        "file": "previews/03_Main_Interior.png",
+        "sha256": "c3fed51f77c5d30e7e6edef4bbe93a18adb4ffaf94fd5de80ef836db57ef08a5",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "path": "docs/assets/history/v1-structure.webp",
+      "label": "V1 底模检查点前视 · Workbench 材质色",
+      "release": "V1",
+      "width": 960,
+      "height": 540,
+      "sha256": "1981a46d2dd67d99fa3ddb41160b4cc5f6efa134bf287c003614fe80ccf1e7b0",
+      "source": {
+        "archive": "SkyTree_Blender_Complete_20261130.zip",
+        "file": "previews/neutral/Neutral_Front.png",
+        "sha256": "8284773e4b4e38bc6353c5f95386596a1fa5568db3a4eb15c9934c6aabaded1d",
+        "width": 960,
+        "height": 540
+      }
     }
   ]
 }

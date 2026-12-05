@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:skytree:release-catalog:1",
+  "title": "SkyTree release catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "current_version",
+    "releases"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "current_version": {
+      "type": "string",
+      "pattern": "^V[1-9][0-9]*$"
+    },
+    "updated": {
+      "type": "string"
+    },
+    "scope_note": {
+      "type": "string"
+    },
+    "self_hash_policy": {
+      "type": "string"
+    },
+    "releases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/release"
+      }
+    }
+  },
+  "$defs": {
+    "artifact": {
+      "type": "object",
+      "properties": {
+        "filename": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "latest_url": {
+          "type": "string"
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "files_in_zip": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "label"
+      ],
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "package_path": {
+          "type": "string"
+        },
+        "available": {
+          "type": "boolean"
+        }
+      }
+    },
+    "issue": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "implemented_pending_bundle",
+            "implemented",
+            "fixed",
+            "resolved",
+            "partial",
+            "limited",
+            "documented",
+            "pending_evidence"
+          ]
+        },
+        "problem": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "null"
+          ]
+        },
+        "cause": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "null"
+          ]
+        },
+        "fix": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "null"
+          ]
+        },
+        "prevention": {
+          "type": [
+            "string",
+            "array",
+            "object",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "release": {
+      "type": "object",
+      "required": [
+        "version",
+        "status",
+        "title",
+        "issues"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^V[1-9][0-9]*$"
+        },
+        "status": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "released_date": {
+          "type": "string"
+        },
+        "release_timezone": {
+          "type": "string"
+        },
+        "historical": {
+          "type": "boolean"
+        },
+        "artifact": {
+          "$ref": "#/$defs/artifact"
+        },
+        "source_included": {
+          "type": "boolean"
+        },
+        "source_file_count": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "changes": {
+          "type": "array"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          }
+        },
+        "known_limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

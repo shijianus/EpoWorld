@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "version": "V1",
+  "archive": "SkyTree_Blender_Complete_20261130.zip",
+  "archive_sha256": "f85b4aeda07b15dcffdd7c95495196a423f5895930b5593aac5cf021792fc199",
+  "policy": "Verbatim UTF-8 text up to 2 MiB; exclude embedded binary viewers.",
+  "files": [
+    {
+      "path": "PROGRESS.md",
+      "size_bytes": 4350,
+      "sha256": "8acbfb0afdd7583d50523d44176bd2509f708c281d1805930469e71ead1a7937"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 35244,
+      "sha256": "7a1bbce3c123cf2df3cd929c5cb35fe8a10b0aaa2e75c94b6a2ccd66e2ffe088"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "size_bytes": 14871,
+      "sha256": "1c8b0c57e4945477b719ffc094bfe27ede8f167602542df1456b9b5075b4f98f"
+    },
+    {
+      "path": "build_stats.json",
+      "size_bytes": 519,
+      "sha256": "2f28de021b346ad39028e52e991dc2660d458f90de6d4a5b3cccb84ebd305d54"
+    },
+    {
+      "path": "delivery_inventory.json",
+      "size_bytes": 6634,
+      "sha256": "9f070bc1bb4551e58d59d61e2ef3314320e67dfeb35a01c6c636a158ed0f7c0c"
+    },
+    {
+      "path": "export_stats.json",
+      "size_bytes": 2036,
+      "sha256": "bb08c83c898360a55ba44129294cf7340e58e8954819d541f57a804b25155a97"
+    },
+    {
+      "path": "file_manifest.json",
+      "size_bytes": 24889,
+      "sha256": "283a0d3ff4d4c0a44651da25d9cd7ec638caf41449f22c4d262d348078fe9599"
+    },
+    {
+      "path": "final_scene_stats.json",
+      "size_bytes": 6509,
+      "sha256": "8c315d07eb71f240e6daee094b89b9213171a45ee615b93a18818315db528662"
+    },
+    {
+      "path": "preset_actions_manifest.json",
+      "size_bytes": 3755,
+      "sha256": "d32ae6195d38e725eb53493983c14c206f1dd5f9ab13a2851411c5ceef5ebea4"
+    },
+    {
+      "path": "presets.json",
+      "size_bytes": 14356,
+      "sha256": "0908d0de47867f76df47fd67bf61f1027ee826beae34aec1ceab7a087b81f83c"
+    },
+    {
+      "path": "previews/neutral/production.json",
+      "size_bytes": 827,
+      "sha256": "c7446d80dd0e4ce72c17bf0b0e982a15aff6772f6b9477b554e0b398d7a07e07"
+    },
+    {
+      "path": "previews/render_production_keys.json",
+      "size_bytes": 1141,
+      "sha256": "0e949594cd5991fb24ace4980568efcd7dcfecd58e7403fdce41218f28079791"
+    },
+    {
+      "path": "previews/render_production_presets.json",
+      "size_bytes": 2081,
+      "sha256": "3f1e37aaa35e3bbf66fedf205f8971b53628af6b32631bb70bdc2aad75893751"
+    },
+    {
+      "path": "previews/render_production_presets_final.json",
+      "size_bytes": 2709,
+      "sha256": "f30facd0ae3b26865af225e0aebd4647ddf42be342d67c5bf957b0002c268908"
+    },
+    {
+      "path": "previews/render_production_transitions.json",
+      "size_bytes": 2500,
+      "sha256": "5bad550abccd10f5ecb93da6c7476a2a4e6a32c5a5b258319ccb86cce232d15e"
+    },
+    {
+      "path": "previews/render_production_walk.json",
+      "size_bytes": 1114,
+      "sha256": "7fbef9e8fb207d411b0afef926720f78e69182adc1f8daa4e1fadebad3a36d9b"
+    },
+    {
+      "path": "previews/render_production_weather.json",
+      "size_bytes": 754,
+      "sha256": "25d60feb91deb7e5048f9371a07b3df33c78a59609e6c765ba3e6974cfaac38d"
+    },
+    {
+      "path": "production_conditions.json",
+      "size_bytes": 1253,
+      "sha256": "bdf6fe9b0d63a2aa85f2a2603bded45704fd4b94d0da078af5339b8b61d44b1d"
+    },
+    {
+      "path": "proportions.csv",
+      "size_bytes": 644,
+      "sha256": "0f337750854324943c6995562dcd09523c4d60049a724f2a9a4e314abb95aba0"
+    },
+    {
+      "path": "proportions.json",
+      "size_bytes": 1893,
+      "sha256": "2b513677bee9de7a9c1937f3ceda6007cf07ff89ca22b516b9b248504382fa80"
+    },
+    {
+      "path": "reference_manifest.json",
+      "size_bytes": 134493,
+      "sha256": "57617bb0bf7e20eac3cb16a69a14f7f65ecf307ac1dc96230ab97badcacf3f3b"
+    },
+    {
+      "path": "references/REFERENCE_ANALYSIS.md",
+      "size_bytes": 9174,
+      "sha256": "ea982fe62795d02257bc08661a1f2e0ae55a54ec040387adf2cfc4120be9ea33"
+    },
+    {
+      "path": "references/download_README.md",
+      "size_bytes": 69648,
+      "sha256": "78f41f3a7e0a252950e459b8ee8e4fb491a8353e79b78785e409b0de7cbeea8c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/README.md",
+      "size_bytes": 69648,
+      "sha256": "78f41f3a7e0a252950e459b8ee8e4fb491a8353e79b78785e409b0de7cbeea8c"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/SHA256SUMS.txt",
+      "size_bytes": 5706,
+      "sha256": "4d7bac85e15f1952d00fe8ff6dccb15a972ba1683d367a2c7ad9d86dcba9843d"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/hosted_image_urls.txt",
+      "size_bytes": 4918,
+      "sha256": "ea6ae433963bb7c7f0f0417c6d5f3c2f97011bf2acc3699929903527506063ff"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/index.html",
+      "size_bytes": 101222,
+      "sha256": "09dde2c3acaee4a7261d0c3f2732926cd6ba621cbd52e749b1fbf919813b8918"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/source_urls.txt",
+      "size_bytes": 2663,
+      "sha256": "6fb00b5d165fc60f990aaf8ea366552bf04829b7b2af12f9198101bf1760f700"
+    },
+    {
+      "path": "references/mole_film_animation_scenes/sources.json",
+      "size_bytes": 110622,
+      "sha256": "10a3c81f8ce283864aac165bce5636ac20434d13dcb530404c1e42a18512bc41"
+    },
+    {
+      "path": "references/reference_manifest.draft.json",
+      "size_bytes": 131013,
+      "sha256": "961894e1bd6ac571ef222b33ee1614b6792066a8990aa731d7f7849bfe1d8eec"
+    },
+    {
+      "path": "release_info.json",
+      "size_bytes": 781,
+      "sha256": "d88467953f852c9735e51700e3d798594d1639a15a1cadc147f642c1f07e47a6"
+    },
+    {
+      "path": "scripts/apply_preset.py",
+      "size_bytes": 748,
+      "sha256": "8ab02ec1b05dc78b8a9ccf031e38ee999040c1979c1493632970ca4d85a9eed9"
+    },
+    {
+      "path": "scripts/build_scene.py",
+      "size_bytes": 42388,
+      "sha256": "00ab4df976761e032e934a5567cb12484943aa6d952a23b21ec8c6a36d53179a"
+    },
+    {
+      "path": "scripts/create_local_viewer.py",
+      "size_bytes": 3915,
+      "sha256": "09c272ba14c34027a82d0413c8fcb507dad65065aa47cf51d09df396408abcce"
+    },
+    {
+      "path": "scripts/create_native_preset_actions.py",
+      "size_bytes": 7049,
+      "sha256": "93910b9ecc76f5b4f79d010ffbcc1165d5f7144aed092172f0a6bd0b07b1af4b"
+    },
+    {
+      "path": "scripts/embed_delivery_notes.py",
+      "size_bytes": 3228,
+      "sha256": "c9528de73f64f772fa300675213bd929b8083be1918285bb6fb4d6ee2c9ce68f"
+    },
+    {
+      "path": "scripts/environment_controls.json",
+      "size_bytes": 10649,
+      "sha256": "eadcafd26f8fb3ffd65c4adc64e010f768f087296e1ce09e745e9566d5d7af4c"
+    },
+    {
+      "path": "scripts/environment_system.py",
+      "size_bytes": 28589,
+      "sha256": "0bf89359bbaf21492c1ec1687b620c56e38ca8f7efc4c5a1258de1b42b261c17"
+    },
+    {
+      "path": "scripts/final_camera_route.py",
+      "size_bytes": 12150,
+      "sha256": "afde3ec4e53d2981e56782360454a2e3651e6773c18a77a69ac4aab5886317fc"
+    },
+    {
+      "path": "scripts/final_weather_roofs.py",
+      "size_bytes": 7916,
+      "sha256": "630f81e78bef5fb038c63cf0f89deeda80f78ce5f60c0844decfdb6662284dfa"
+    },
+    {
+      "path": "scripts/finalize_delivery_metadata.py",
+      "size_bytes": 5970,
+      "sha256": "b3cd154553e5354e19fc260d6d64b11328c8be37caf0ea4b3e110568bcb1b1ee"
+    },
+    {
+      "path": "scripts/finalize_export.py",
+      "size_bytes": 13515,
+      "sha256": "72b959bc4394cbbabbb4e0bfa11acd5da4ff1c0307e8db89b88b71314311dee9"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "size_bytes": 2610,
+      "sha256": "10453166a17e6444f2900b0f39328003596c780845ee78e5ee4eec29f370d551"
+    },
+    {
+      "path": "scripts/render_frames.py",
+      "size_bytes": 12494,
+      "sha256": "35f39bf1fec2c77e438eb6265c1d4679ffcd1f7fdf111136ba64b66d58408308"
+    },
+    {
+      "path": "scripts/render_neutral.py",
+      "size_bytes": 1080,
+      "sha256": "9e460902acd35775fba9b121be7d963d259d9e5c109b49f675a8896af98804cd"
+    },
+    {
+      "path": "timeline_manifest.json",
+      "size_bytes": 6262,
+      "sha256": "92189dbc4e9f4a81f65c31f6fe220a2d77c9d40cfc73effdf9a10df32930e695"
+    },
+    {
+      "path": "viewer/index.html",
+      "size_bytes": 13391,
+      "sha256": "ec5ea8886bca6373c2e67199ebf186c4ed8d8554c03b33f6e6cb0e9ccaa3e0ba"
+    },
+    {
+      "path": "weather_roof_exclusions.json",
+      "size_bytes": 4677,
+      "sha256": "d57b12b819c232937a656052caa182a6ce8e6029575b61f67d041d93ab4c4329"
+    }
+  ]
+}

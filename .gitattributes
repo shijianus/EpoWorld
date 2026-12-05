@@ -1,2 +1,11 @@
 /SkyTree/releases/** -text
 /docs/assets/**/*.webp binary
+/SkyTree/releases/**/source_snapshot.json text eol=lf
+/SkyTree/releases/catalog.json text eol=lf
+/SkyTree/releases/**/*.zip.sha256 text eol=lf
+/docs/**/*.md text eol=lf
+/docs/specs/*.json text eol=lf
+/docs/assets/*.json text eol=lf
+/tools/*.py text eol=lf
+/tests/*.py text eol=lf
+/*.md text eol=lf

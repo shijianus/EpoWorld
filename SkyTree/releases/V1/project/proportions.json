@@ -1,0 +1,70 @@
+{
+  "units": "m",
+  "axes": "Z up; entrance -Y",
+  "all_absolute_dimensions_are_engineering_choices": true,
+  "rows": [
+    {
+      "part": "主树名义高度",
+      "meters": 34.2,
+      "relative_to_eye_height": 21.375,
+      "relative_to_door_height": 8.8831,
+      "evidence": "FM001可见轮廓；绝对尺度为空间推定"
+    },
+    {
+      "part": "名义冠幅",
+      "meters": 39,
+      "relative_to_eye_height": 24.375,
+      "relative_to_door_height": 10.1299,
+      "evidence": "FM001；后侧与透视补足为空间推定"
+    },
+    {
+      "part": "基部干径",
+      "meters": 11.4,
+      "relative_to_eye_height": 7.125,
+      "relative_to_door_height": 2.961,
+      "evidence": "工程设定"
+    },
+    {
+      "part": "入口净宽",
+      "meters": 2.8,
+      "relative_to_eye_height": 1.75,
+      "relative_to_door_height": 0.7273,
+      "evidence": "A18兼容入口空间推定"
+    },
+    {
+      "part": "入口净高",
+      "meters": 3.85,
+      "relative_to_eye_height": 2.4062,
+      "relative_to_door_height": 1.0,
+      "evidence": "A18兼容入口空间推定"
+    },
+    {
+      "part": "主要室内半径",
+      "meters": 3.62,
+      "relative_to_eye_height": 2.2625,
+      "relative_to_door_height": 0.9403,
+      "evidence": "工程重建"
+    },
+    {
+      "part": "环路中心半径",
+      "meters": 33,
+      "relative_to_eye_height": 20.625,
+      "relative_to_door_height": 8.5714,
+      "evidence": "FM001布局语言；绝对位置为工程设定"
+    },
+    {
+      "part": "环路宽",
+      "meters": 4.3,
+      "relative_to_eye_height": 2.6875,
+      "relative_to_door_height": 1.1169,
+      "evidence": "工程设定"
+    },
+    {
+      "part": "第一人称眼高",
+      "meters": 1.6,
+      "relative_to_eye_height": 1.0,
+      "relative_to_door_height": 0.4156,
+      "evidence": "工程初值，可经FP_Rig调整"
+    }
+  ]
+}

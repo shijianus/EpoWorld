@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "version": "V1",
+  "kind": "original",
+  "archive": {
+    "filename": "SkyTree_Blender_Complete_20261130.zip",
+    "size_bytes": 168564968,
+    "sha256": "f85b4aeda07b15dcffdd7c95495196a423f5895930b5593aac5cf021792fc199",
+    "file_count": 131
+  },
+  "native": {
+    "blender_version": "4.3.2",
+    "objects": 5728,
+    "mesh_objects": 4738,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "output": null,
+    "walk_frames": [
+      2001,
+      2720
+    ],
+    "walk_seconds": 30.0,
+    "fps": 24
+  },
+  "base_glb": {
+    "path": "exports/SkyTree_Base.glb",
+    "bytes": 10208268,
+    "quality": "single"
+  },
+  "runtime_qualities": {},
+  "images": [
+    {
+      "path": "previews/01_FirstPerson_Approach.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 4788239
+    },
+    {
+      "path": "previews/02_UnderCanopy_Entrance.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 5416919
+    },
+    {
+      "path": "previews/03_Main_Interior.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 4758822
+    },
+    {
+      "path": "previews/04_Environment_Overview.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 4206257
+    },
+    {
+      "path": "previews/neutral/FP_Entrance.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 574779
+    },
+    {
+      "path": "previews/neutral/FP_Start.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 685289
+    },
+    {
+      "path": "previews/neutral/Neutral_Back.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 750836
+    },
+    {
+      "path": "previews/neutral/Neutral_Front.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 783255
+    },
+    {
+      "path": "previews/neutral/Neutral_Side.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 745547
+    },
+    {
+      "path": "previews/neutral/Neutral_Top.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 805805
+    },
+    {
+      "path": "previews/presets/Autumn_Sunset.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1340407
+    },
+    {
+      "path": "previews/presets/Clear_Night.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 997683
+    },
+    {
+      "path": "previews/presets/Cloudy_Day.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1320187
+    },
+    {
+      "path": "previews/presets/Film_Base.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1244817
+    },
+    {
+      "path": "previews/presets/Film_LightsOn.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1164043
+    },
+    {
+      "path": "previews/presets/Mist_Morning.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1195737
+    },
+    {
+      "path": "previews/presets/Rain_After.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1302086
+    },
+    {
+      "path": "previews/presets/Spring_Morning.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1336314
+    },
+    {
+      "path": "previews/presets/Summer_Day.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1224578
+    },
+    {
+      "path": "previews/presets/Winter_Snow.png",
+      "width": 960,
+      "height": 540,
+      "bytes": 1266235
+    }
+  ],
+  "videos": [
+    {
+      "path": "previews/FirstPerson_Walk.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 8.0,
+      "duration_seconds": 30.0,
+      "engine": "CYCLES"
+    },
+    {
+      "path": "previews/DayNight_Cycle.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "duration_seconds": 10.167,
+      "engine": "CYCLES"
+    },
+    {
+      "path": "previews/Seasons_Cycle.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "duration_seconds": 10.167,
+      "engine": "CYCLES"
+    },
+    {
+      "path": "previews/Special_Lights.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 6.0,
+      "duration_seconds": 10.167,
+      "engine": "CYCLES"
+    }
+  ],
+  "limitations": "早期静态 GLB 为简化 PBR 材质；程序材质、天气与原生预设以 .blend 为准。原生路线为 24 fps、30 秒，不能套用 V3 以后的 60 fps 路线。",
+  "evidence": [
+    {
+      "path": "SkyTree/releases/V1/project/final_scene_stats.json",
+      "sha256": "8c315d07eb71f240e6daee094b89b9213171a45ee615b93a18818315db528662"
+    },
+    {
+      "path": "SkyTree/releases/V1/project/previews/render_production_walk.json",
+      "sha256": "7fbef9e8fb207d411b0afef926720f78e69182adc1f8daa4e1fadebad3a36d9b"
+    },
+    {
+      "path": "SkyTree/releases/V1/project/previews/render_production_transitions.json",
+      "sha256": "5bad550abccd10f5ecb93da6c7476a2a4e6a32c5a5b258319ccb86cce232d15e"
+    }
+  ]
+}

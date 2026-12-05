@@ -1,0 +1,93 @@
+"""Generate live release metadata and an ordered upload list AFTER final ZIP.
+
+This writes only the Site checkout and an optional external upload-list file.
+It never writes into package/site_source, changes a model, or creates the ZIP.
+Use --allow-pending only to prepare source UI while this version is unfinished.
+"""
+from pathlib import Path
+import argparse
+from release_metadata import build_data, digest, normalize_version, read_json, write_json
+
+SITE = Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--package', type=Path, required=True)
+    parser.add_argument('--version', default='V4')
+    parser.add_argument('--zip-metadata', type=Path)
+    parser.add_argument('--historical-v3-zip', type=Path)
+    parser.add_argument('--notes', type=Path)
+    parser.add_argument('--output', type=Path, default=SITE/'data.json')
+    parser.add_argument('--upload-list', type=Path)
+    parser.add_argument('--allow-pending', action='store_true')
+    args = parser.parse_args()
+    version = normalize_version(args.version)
+    package = args.package.resolve()
+    metadata = read_json(args.zip_metadata) if args.zip_metadata else None
+    historical_zip = args.historical_v3_zip or package/'history/releases/v3/SkyTree_Blender_Complete.zip'
+    if not historical_zip.is_file() and not args.historical_v3_zip:
+        historical_zip = None
+    data = build_data(package, SITE, version, metadata, 'live', args.notes,
+                      historical_archives_ready=bool(historical_zip))
+    if data['generation_stage'] == 'in_preparation' and not args.allow_pending:
+        raise ValueError('The current package inventory is not this release. Finish its docs stage first, or explicitly prepare a pending UI.')
+    catalog = data['release_catalog']
+    historical = next((row for row in catalog['releases'] if row.get('version') == 'V3'), None)
+    if historical_zip:
+        if not historical:
+            raise ValueError('No immutable V3 history record is present in this source.')
+        if not historical_zip.is_file() or historical_zip.stat().st_size != historical['artifact']['size_bytes'] or digest(historical_zip) != historical['artifact']['sha256']:
+            raise ValueError('The supplied historical V3 ZIP is not the retained immutable artifact.')
+    release_dir = SITE/'releases'/version.lower()
+    current_release = catalog['releases'][0]
+    catalog_path = SITE/'releases'/'catalog.json'
+    release_path = release_dir/'release.json'
+    write_json(args.output, data)
+    write_json(catalog_path, catalog)
+    write_json(release_path, current_release)
+    uploads = []
+    def add(path, key):
+        path = Path(path)
+        if path.is_file() and not any(row['key'] == key for row in uploads):
+            uploads.append({'path':str(path.resolve()), 'key':key})
+    for row in data['files'].values():
+        if row.get('available') and row.get('package_path'):
+            add(package/row['package_path'], row['url'].lstrip('/'))
+            add(package/row['package_path'], row['latest_url'].lstrip('/'))
+    for row in data['geometry_views']+data['videos']:
+        add(package/row['package_path'], row['path'].lstrip('/'))
+        add(package/row['package_path'], row['latest_url'].lstrip('/'))
+        if row.get('thumbnail_package_path'):
+            add(package/row['thumbnail_package_path'],row['thumbnail_url'].lstrip('/'))
+    for issue in current_release.get('issues', []):
+        for evidence in issue.get('evidence', []):
+            if evidence.get('package_path'):
+                add(package/evidence['package_path'], evidence['path'].lstrip('/'))
+    if metadata:
+        archive = Path(metadata['absolute_path'])
+        for key in ('url','latest_url'):
+            add(archive, data['files']['zip'][key].lstrip('/'))
+            add(archive.with_name(archive.name+'.sha256'), data['files']['zip_sha256'][key].lstrip('/'))
+        add(release_path, f'releases/{version.lower()}/release.json')
+    if historical_zip:
+        if historical:
+            # The retained archive's original size/hash come from the immutable
+            # historical record. The uploader computes its input hash normally.
+            add(historical_zip, historical['artifact']['url'].lstrip('/'))
+            history_manifest = SITE/'releases'/'v3'/'release.json'
+            write_json(history_manifest, historical)
+            add(history_manifest, 'releases/v3/release.json')
+    # Catalog/current aliases are mutable. Publish them only after all matching
+    # versioned artifacts; the current page data remains the final uploaded item.
+    add(catalog_path, 'releases/catalog.json')
+    add(args.output, 'data.json')
+    if args.upload_list:
+        write_json(args.upload_list, {'release_version':version, 'files':uploads,
+                   'note':'Versioned objects are write-once. Upload catalog and data.json after their matching artifacts; data.json is last.'})
+    print({'data_file':str(args.output), 'release_version':version, 'geometry_views':len(data['geometry_views']),
+           'videos':len(data['videos']), 'zip_metadata_present':bool(metadata), 'assets_to_upload':len(uploads)})
+
+
+if __name__ == '__main__':
+    main()
