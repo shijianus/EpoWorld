@@ -90,6 +90,7 @@ def build_plan(data, output, commit):
         body_path = output / f'{version}.md'
         body_path.write_text(body, encoding='utf-8')
         rows.append({'version': version, 'tag': entry['tag'], 'name': f'天空树 {version} · {entry["title"]}',
+                     'prerelease': entry['kind'] == 'recovery',
                      'body_file': body_path.name, 'original_archive': entry['filename'],
                      'original_sha256': entry['sha256'], 'original_size': entry['size_bytes'],
                      'assets': [{'filename': p.name, 'size_bytes': p.stat().st_size, 'sha256': release.file_sha256(p)}
@@ -148,6 +149,13 @@ def check_original(entry, remote):
     return assets
 
 
+def check_release_notes(entry, remote, body):
+    release.require(remote['name'] == entry['name'] and remote['body'] == body,
+                    f'Release notes mismatch: {entry["tag"]}')
+    release.require(not remote['draft'] and remote['prerelease'] == entry['prerelease'],
+                    f'Release publication state mismatch: {entry["tag"]}')
+
+
 def synchronize(api, plan, output, publish):
     results = []
     for entry in plan['releases']:
@@ -177,12 +185,12 @@ def synchronize(api, plan, output, publish):
                                 f'Downloaded document mismatch: {expected["filename"]}')
         body = (output / entry['body_file']).read_text(encoding='utf-8')
         payload = {'name': entry['name'], 'body': body,
+                   'prerelease': entry['prerelease'],
                    'make_latest': 'true' if entry['tag'] == plan['latest_tag'] else 'false'}
         if publish:
             api.request('/releases/' + str(remote['id']), method='PATCH', payload=payload)
         else:
-            release.require(remote['name'] == entry['name'] and remote['body'] == body and
-                            not remote['draft'] and not remote['prerelease'], f'Release notes mismatch: {entry["tag"]}')
+            check_release_notes(entry, remote, body)
         results.append({'tag': entry['tag'], 'original_sha256': entry['original_sha256'],
                         'documentation': entry['assets'], 'status': 'published' if publish else 'verified'})
         print(f'{entry["version"]}: original ZIP, checksum, release notes and document assets OK', flush=True)

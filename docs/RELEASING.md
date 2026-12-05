@@ -2,6 +2,8 @@
 
 本流程维护已有 V1–V7 和历史合辑，原始工程 ZIP 与既有标签保留其身份。新增的是可审阅源码、实际规格、预览与独立的 `SkyTree_VN_Release_Docs.zip` 文档附件；V7 继续作为最新版本。
 
+V2 以恢复预发布（Prerelease）状态提供，其余六版为正式发布。同步与核验会保留这个区别；恢复预发布不会取代 V7 最新入口。
+
 ## 1. 归档与本地资料
 
 1. 在 [catalog.json](../SkyTree/releases/catalog.json)确认版本、归档类型、标签、文件名、字节数、SHA-256 和文件数。原始字节使用 `original`，检查点恢复使用 `recovery`。

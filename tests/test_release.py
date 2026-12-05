@@ -117,6 +117,7 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(one, two)
             self.assertEqual(len(one['releases']), 7)
             self.assertEqual(one['latest_tag'], 'skytree-v7')
+            self.assertEqual([r['version'] for r in one['releases'] if r['prerelease']], ['V2'])
             for row in one['releases']:
                 self.assertEqual(row['assets'], next(r['assets'] for r in two['releases'] if r['version'] == row['version']))
                 bundle = first / row['assets'][0]['filename']
@@ -138,6 +139,14 @@ class PublicationTests(unittest.TestCase):
                 return remote
         with TemporaryDirectory() as directory, self.assertRaisesRegex(ValueError, 'identity mismatch'):
             publish_releases.synchronize(ReadOnlyAPI(), {'releases': [entry]}, Path(directory), publish=True)
+
+    def test_recovery_release_preserves_prerelease_state(self):
+        entry = {'tag': 'skytree-v2-recovery', 'name': 'Recovery', 'prerelease': True}
+        remote = {'name': 'Recovery', 'body': 'notes', 'draft': False, 'prerelease': True}
+        publish_releases.check_release_notes(entry, remote, 'notes')
+        remote['prerelease'] = False
+        with self.assertRaisesRegex(ValueError, 'publication state mismatch'):
+            publish_releases.check_release_notes(entry, remote, 'notes')
 
 
 if __name__ == '__main__':
